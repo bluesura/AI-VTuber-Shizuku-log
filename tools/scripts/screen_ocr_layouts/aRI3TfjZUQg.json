@@ -1,0 +1,33 @@
+{
+  "video_id": "aRI3TfjZUQg",
+  "size": [
+    1280,
+    720
+  ],
+  "regions": [
+    {
+      "start_ms": 61000,
+      "end_ms": 7188000,
+      "crop": [
+        28,
+        555,
+        851,
+        140
+      ],
+      "mode": "replace",
+      "dark_on_light": true
+    },
+    {
+      "start_ms": 7189000,
+      "end_ms": 8051000,
+      "crop": [
+        10,
+        594,
+        613,
+        90
+      ],
+      "mode": "replace",
+      "dark_on_light": true
+    }
+  ]
+}

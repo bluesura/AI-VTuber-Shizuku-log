@@ -1,0 +1,8 @@
+{
+  "video_id": "YnaKMCjfCKM",
+  "size": [1280, 720],
+  "regions": [
+    {"start_ms": 105000, "end_ms": 3662500, "crop": [14, 600, 636, 87], "mode": "replace", "dark_on_light": true},
+    {"start_ms": 3673000, "end_ms": 7752000, "crop": [14, 600, 636, 87], "mode": "replace", "dark_on_light": true}
+  ]
+}

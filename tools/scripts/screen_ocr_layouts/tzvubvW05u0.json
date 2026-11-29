@@ -1,0 +1,33 @@
+{
+  "video_id": "tzvubvW05u0",
+  "size": [
+    1280,
+    720
+  ],
+  "regions": [
+    {
+      "start_ms": 83000,
+      "end_ms": 4830000,
+      "crop": [
+        28,
+        555,
+        851,
+        140
+      ],
+      "mode": "replace",
+      "dark_on_light": true
+    },
+    {
+      "start_ms": 4834000,
+      "end_ms": 5414000,
+      "crop": [
+        10,
+        594,
+        613,
+        90
+      ],
+      "mode": "replace",
+      "dark_on_light": true
+    }
+  ]
+}
