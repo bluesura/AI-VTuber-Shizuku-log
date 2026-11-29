@@ -27,9 +27,9 @@ AI VTuber「しずく」のFandom Wiki（<https://shizuku.fandom.com>）を、�
 
 **対象ページの現在のwikiソースを確認することが、全作業の起点**である。
 
-`動画・配信` ページは例外として、`references/page-videos-streams.md` の自動更新フローを使い、MediaWiki APIから現在のソースと基準リビジョンを取得する。認証情報をユーザーに貼らせず、指定された環境変数からだけ読む。
+`動画・配信` ページは `references/page-videos-streams.md` の自動更新フローを使い、MediaWiki APIから現在のソースと基準リビジョンを取得する。認証情報をユーザーに貼らせず、指定された環境変数からだけ読む。
 
-それ以外のページでAPI取得手段が用意されていない場合は、対象ページの現在のwikiソースをユーザーに貼ってもらう。
+その他のページも、ローカル実行環境で `python tools/skills/shizuku-wiki/scripts/fetch_wiki_pages.py`（既定で日英主要24ページ、言語絞り込みは `--lang ja|en`、全ページは `--all`、個別指定は `--titles <ページ名>`）を実行できる場合は、認証不要のMediaWiki APIから現在のソースと基準リビジョン（`outputs/shizuku-wiki/pages/`）を取得してよい。ネットワーク制限やアクセス拒否等でAPI取得ができない環境では、対象ページの現在のwikiソースをユーザーに貼ってもらう（または取得済み `snapshot.json` を添付してもらう）。
 
 ソースなしで生成を始めると、既存エントリとの重複、`ref name` の衝突、挿入位置の誤りが必ず起きる。推測で補ってはならない。
 

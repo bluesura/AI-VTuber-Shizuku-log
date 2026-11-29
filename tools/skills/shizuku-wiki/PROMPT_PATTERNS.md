@@ -17,7 +17,14 @@
 
 ## 作業前の準備
 
-[主要8ページのAPIレスポンスを開く](https://shizuku.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E3%81%97%E3%81%9A%E3%81%8F%7C%E5%B9%B4%E8%A1%A8%7C%E5%8B%95%E7%94%BB%E3%83%BB%E9%85%8D%E4%BF%A1%7C%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E9%9C%B2%E5%87%BA%7C%E3%83%95%E3%82%A1%E3%83%B3%E6%B4%BB%E5%8B%95%7C%E5%85%AC%E5%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF%7CShizuku_Lab%7C%E7%B7%A8%E9%9B%86%E8%80%85%E3%81%AE%E6%96%B9%E3%81%B8&format=json&formatversion=2) からJSONを保存し、スキルと依頼文に添えます。対象は「しずく」「年表」「動画・配信」「メディア露出」「ファン活動」「公式リンク」「Shizuku Lab」「編集者の方へ」です。`rvprop=ids|timestamp|content` で本文に加えてリビジョンIDと更新日時を取得できます。[MediaWiki Revisions API](https://www.mediawiki.org/wiki/API:Revisions)
+ローカルのPython環境がある場合は、次のコマンドで主要24ページ（日本語13＋英語11）の最新リビジョンとWikitextを `outputs/shizuku-wiki/pages/`（`snapshot.json` とページ別 `.wikitext`）へ一括保存できます（認証不要）。
+
+```powershell
+python tools/skills/shizuku-wiki/scripts/fetch_wiki_pages.py
+# 全ページ取得する場合: python tools/skills/shizuku-wiki/scripts/fetch_wiki_pages.py --all
+```
+
+ブラウザから手動で保存する場合は、[主要8ページのAPIレスポンスを開く](https://shizuku.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E3%81%97%E3%81%9A%E3%81%8F%7C%E5%B9%B4%E8%A1%A8%7C%E5%8B%95%E7%94%BB%E3%83%BB%E9%85%8D%E4%BF%A1%7C%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E9%9C%B2%E5%87%BA%7C%E3%83%95%E3%82%A1%E3%83%B3%E6%B4%BB%E5%8B%95%7C%E5%85%AC%E5%BC%8F%E3%83%AA%E3%83%B3%E3%82%AF%7CShizuku_Lab%7C%E7%B7%A8%E9%9B%86%E8%80%85%E3%81%AE%E6%96%B9%E3%81%B8&format=json&formatversion=2) からJSONを保存し、スキルと依頼文に添えます。対象は「しずく」「年表」「動画・配信」「メディア露出」「ファン活動」「公式リンク」「Shizuku Lab」「編集者の方へ」です。`rvprop=ids|timestamp|content` で本文に加えてリビジョンIDと更新日時を取得できます。[MediaWiki Revisions API](https://www.mediawiki.org/wiki/API:Revisions)
 
 トップページや英語版を渡す場合は、正式なページ名を `titles` に追加するか、そのページのソースを別途添付します。トップページの正式名は `query.general.mainpage` で確認できます。[Shizuku Wikiのサイト情報JSON](https://shizuku.fandom.com/api.php?action=query&meta=siteinfo&siprop=general&format=json&formatversion=2) · [MediaWiki Siteinfo API](https://www.mediawiki.org/wiki/API:Siteinfo)
 

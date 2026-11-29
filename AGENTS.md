@@ -63,7 +63,9 @@ GitHubとFandom Wikiの役割、収録範囲、取得・加工履歴の記録方
 ## よくある作業の入口
 
 - しずくのログ更新: `python tools/scripts/update_shizuku_logs.py --apply`
+- 収録済み動画コメントの一括更新（レート制御・再開対応）: `python tools/scripts/refresh_youtube_comments.py`（既定ドライラン、実更新は `--apply`）
 - 収録済み動画の字幕補完・日本語ASRの再生成: 下記「字幕なし配信・日本語ASRのワークフロー」と `tools/workflows/字幕なし配信の文字起こし.md`
+- Fandom Wikiの現行ソース取得（読み取り専用）: `python tools/skills/shizuku-wiki/scripts/fetch_wiki_pages.py`（既定の主要24ページ＝日本語13＋英語11を `outputs/shizuku-wiki/pages/` へ保存、`--lang ja|en` や `--all` も指定可）
 - Fandom Wikiの調査・振り分け・差分提案・更新: 下記「Fandom Wiki編集スキル」と [スキル本体](tools/skills/shizuku-wiki/SKILL.md)
 - ログの取得: `tools/scripts/download_youtube_subtitles.py` の先頭説明と `--help`
 - 既存ログの匿名化: `tools/scripts/anonymize_chat.py <対象ファイル>`。このスクリプトには `--help` がなく、既存ファイルを明示しないとカレントディレクトリ以下の一括処理へフォールバックします。必ず対象を確認して実行してください（ファイルを上書きします）
@@ -86,7 +88,7 @@ Shizuku Fandom（<https://shizuku.fandom.com/>）向けの `shizuku-wiki` スキ
 3. 同スキルの `references/page-*.md` にある対象ページの手順と [文体ガイド](tools/skills/shizuku-wiki/references/tone-style-guide.md)。英語版を扱う場合は `references/translation-guide.md` も参照します。
 4. [スキルのREADME](tools/skills/shizuku-wiki/README.md)：導入、補助スクリプト、BotPasswordの設定・確認手順。
 
-作業は対象ページの現在のWikiソースと基準リビジョンの確認から始めます。配信ログなどの一次資料に戻り、本人の発言・視聴者の発言・分析者の解釈、確定情報・未確認情報を区別して掲載先を決めます。提案は「追記／置換」、既存本文の挿入位置、実際のMediaWiki記法、出典を含む差分として示し、連動ページと英語版の扱いも報告します。
+作業は対象ページの現在のWikiソースと基準リビジョンの確認から始めます。ローカル環境でAPIへ到達できる場合は `python tools/skills/shizuku-wiki/scripts/fetch_wiki_pages.py` で現行ソースを `outputs/shizuku-wiki/pages/` へ取得できます。配信ログなどの一次資料に戻り、本人の発言・視聴者の発言・分析者の解釈、確定情報・未確認情報を区別して掲載先を決めます。提案は「追記／置換」、既存本文の挿入位置、実際のMediaWiki記法、出典を含む差分として示し、連動ページと英語版の扱いも報告します。
 
 調査・本文作成・公開確認の具体的な手順は [記事の調査・編集・新規作成](tools/skills/shizuku-wiki/references/article-workflow.md) にまとめています。
 

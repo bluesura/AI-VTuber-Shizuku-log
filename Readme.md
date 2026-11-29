@@ -54,6 +54,7 @@ Readme.md                       利用者向けの入口（本書）
 | 作業 | 入口 |
 |---|---|
 | 終了済みの未収録配信を追加する | 下記「ログの更新」 |
+| 収録済み動画のコメントを慎重なペースで一括更新する | `python tools/scripts/refresh_youtube_comments.py --apply`（既定はドライラン・ランダム待機・429検知で停止） |
 | 未収録の X 投稿をアカウント別に追加する | [Xログの収集・統合手順](tools/workflows/x_collection_workflow.md) |
 | 字幕の補完・日本語ASRの再生成 | [字幕なし配信の文字起こし](tools/workflows/字幕なし配信の文字起こし.md) |
 | 既存字幕と比較するNemotron文字起こし | [比較用の一括処理](tools/workflows/字幕なし配信の文字起こし.md#既存字幕と比較するnemotron文字起こし) |
