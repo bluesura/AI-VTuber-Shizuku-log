@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import gzip
 import json
 import sys
 import tempfile
@@ -123,6 +124,26 @@ class FetchWikiPagesTest(unittest.TestCase):
             self.assertIn("revid", index_text)
             self.assertIn("500", index_text)
             self.assertIn("未作成 (missing)", index_text)
+
+
+    def test_decode_response_bytes_handles_gzip_and_plain(self) -> None:
+        raw = b'{"ok": true}'
+        compressed = gzip.compress(raw)
+        self.assertEqual(fwp._decode_response_bytes(compressed, "gzip"), raw)
+        self.assertEqual(fwp._decode_response_bytes(raw, None), raw)
+
+    def test_fetch_pages_by_titles_includes_rvlimit_and_maxlag(self) -> None:
+        seen_urls: list[str] = []
+
+        def fake_get(url: str) -> dict:
+            seen_urls.append(url)
+            return {"query": {"pages": []}}
+
+        fwp.fetch_pages_by_titles(["しずく"], maxlag=5, get_json=fake_get)
+        self.assertEqual(len(seen_urls), 1)
+        self.assertIn("rvlimit=1", seen_urls[0])
+        self.assertIn("maxlag=5", seen_urls[0])
+        self.assertEqual(fwp.DEFAULT_BATCH_SIZE, 50)
 
 
 if __name__ == "__main__":

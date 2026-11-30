@@ -66,6 +66,12 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+import youtube_access_guard as yag
+
 # Windows コンソールが CP932 でも文字化けしないよう UTF-8 に強制
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -719,9 +725,11 @@ def write_comments(comments: list[dict], path: Path, video_title: str, url: str,
 # ============================================================
 
 def fetch_metadata(url: str) -> dict | None:
-    result = subprocess.run(
-        YTDLP + ["--dump-json", "--no-playlist", "--no-warnings", url],
-        capture_output=True, text=True, encoding="utf-8", errors="replace",
+    yag.assert_not_tripped()
+    result = yag.run_ytdlp_guarded(
+        YTDLP + ["--dump-json", "--no-playlist", "--no-warnings", *yag.safe_ytdlp_flags(), url],
+        script="download_youtube_subtitles.py",
+        action="fetch_metadata",
     )
     if result.returncode != 0 or not (result.stdout or "").strip():
         print(f"  [ERROR] 動画情報の取得に失敗しました:\n{(result.stderr or '').strip()}")
@@ -787,25 +795,34 @@ def process_video(url: str, session_dir: Path, args, anon: Anonymizer) -> bool:
 
     common = YTDLP + [
         "--skip-download", "--no-playlist", "--no-part",
-        "--retries", "3", "--socket-timeout", "30",
+        *yag.safe_ytdlp_flags(media_download=False),
     ]
     if args.cookies_from_browser:
         common += ["--cookies-from-browser", args.cookies_from_browser]
 
-    # ── 3. 字幕 ＋ ライブチャット（1回の呼び出しにまとめる） ──
+    # ── 3. 字幕 ＋ ライブチャット ＋ コメント（1回の呼び出しに統合） ──
     sub_langs = args.lang
     if not args.no_chat:
         sub_langs = f"{sub_langs},live_chat"
 
-    subtitle_result = run_cmd(
-        common + [
-            "--write-subs", "--write-auto-subs",
-            "--sub-langs", sub_langs,
-            "-o", output_template,
-            url,
-        ],
-        f"字幕・ライブチャットのダウンロード（{sub_langs}）",
-    )
+    combined_cmd = common + [
+        "--write-subs", "--write-auto-subs",
+        "--sub-langs", sub_langs,
+        "--no-write-playlist-metafiles",
+        "-o", output_template,
+    ]
+    if not args.no_comments:
+        combined_cmd += ["--write-info-json", "--write-comments"]
+        if args.max_comments:
+            combined_cmd += ["--extractor-args", f"youtube:max_comments={args.max_comments}"]
+    combined_cmd += [url]
+
+    yag.assert_not_tripped()
+    with yag.acquire_youtube_lock("download_youtube_subtitles.py"):
+        subtitle_result = run_cmd(
+            combined_cmd,
+            f"字幕・ライブチャット・コメントのダウンロード（{sub_langs}）",
+        )
 
     vtt_files = sorted(video_dir.glob(f"{glob_escape(base_name)}.*.vtt"))
     if vtt_files:
@@ -833,18 +850,8 @@ def process_video(url: str, session_dir: Path, args, anon: Anonymizer) -> bool:
         else:
             print("    [INFO] ライブチャットなし（通常動画の場合は正常）")
 
-    # ── 4. 通常コメント ───────────────────────────────────
+    # ── 4. 通常コメント（ステップ3で一括取得済みのファイルを整形） ──
     if not args.no_comments:
-        cmd = common + [
-            "--write-info-json", "--write-comments",
-            "--no-write-playlist-metafiles",
-            "-o", output_template,
-        ]
-        if args.max_comments:
-            cmd += ["--extractor-args", f"youtube:max_comments={args.max_comments}"]
-        cmd += [url]
-
-        run_cmd(cmd, "通常コメントのダウンロード")
 
         info_json_path = find_file(video_dir, base_name, ".info.json")
         comments_txt_path = video_dir / f"{base_name}.comments.txt"
@@ -956,7 +963,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--no-transcribe", action="store_true", help="字幕なし動画のspeech.cpp文字起こしを行わない")
     p.add_argument("--cookies-from-browser", metavar="BROWSER",
                    help="会員限定/年齢制限動画用（chrome, firefox, edge ...）")
-    p.add_argument("--sleep", type=float, default=1.0, help="動画1本ごとの待機秒数")
+    p.add_argument("--sleep", type=float, default=8.0, help="動画1本ごとの待機秒数")
 
     g = p.add_argument_group("匿名化")
     g.add_argument("--no-anon", action="store_true", help="匿名化しない")

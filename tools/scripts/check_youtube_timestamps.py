@@ -18,6 +18,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import download_youtube_subtitles as archive
+import youtube_access_guard as yag
 
 
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
@@ -75,6 +76,7 @@ def fetch_comments(video_id: str) -> dict:
     logger = Logger()
     with YoutubeDL({"skip_download": True, "getcomments": True, "noplaylist": True,
                     "quiet": True, "logger": logger,
+                    "sleep_interval_requests": 1.5, "retries": 2, "extractor_retries": 2,
                     "extractor_args": {"youtube": {"comment_sort": ["new"]}}}) as ydl:
         info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False)
         ydl.post_extract(info)
@@ -98,7 +100,36 @@ def check_video(repo: Path, video_id: str, *, refresh=False, check_only=False,
     if check_only:
         return {**result, "status": "refresh_required", "generate": False}
 
-    info = fetcher(video_id)
+    yag.assert_not_tripped()
+    try:
+        with yag.acquire_youtube_lock("check_youtube_timestamps.py"):
+            info = fetcher(video_id)
+        yag.append_access_log({
+            "script": "check_youtube_timestamps.py",
+            "action": "fetch_comments",
+            "video_id": video_id,
+            "returncode": 0,
+            "rate_limited": False,
+        })
+    except Exception as exc:
+        msg = str(exc)
+        rate_limited = yag.detect_rate_limit(msg)
+        yag.append_access_log({
+            "script": "check_youtube_timestamps.py",
+            "action": "fetch_comments",
+            "video_id": video_id,
+            "returncode": 1,
+            "status_code": yag.extract_http_status(msg),
+            "rate_limited": rate_limited,
+        })
+        if rate_limited:
+            yag.trip_circuit_breaker(
+                script="check_youtube_timestamps.py",
+                reason="コメント取得中にレート制限またはBot検知を検出しました。",
+                video_id=video_id,
+                status_code=yag.extract_http_status(msg),
+            )
+        raise
     comments = info.get("comments")
     if info.get("id") != video_id or not isinstance(comments, list):
         raise RuntimeError("取得結果が対象動画のコメントではありません。")

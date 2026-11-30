@@ -20,6 +20,12 @@ import sys
 import tempfile
 from dataclasses import dataclass
 from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+import youtube_access_guard as yag
 from typing import Any, Iterable
 
 
@@ -137,24 +143,49 @@ def parse_completed_streams(payload: dict[str, Any]) -> list[Stream]:
     return streams
 
 
-def fetch_streams(channel_url: str, playlist_end: int | None = None) -> list[Stream]:
+def fetch_streams(channel_url: str, playlist_end: int | None = 20) -> list[Stream]:
+    yag.assert_not_tripped()
     command = resolve_ytdlp() + [
         "--flat-playlist",
         "--dump-single-json",
         "--no-warnings",
+        "--sleep-requests",
+        "1.5",
+        "--retries",
+        "2",
+        "--retry-sleep",
+        "http:exp=2:20",
     ]
     if playlist_end is not None:
         command += ["--playlist-end", str(playlist_end)]
     command.append(channel_url)
 
-    result = subprocess.run(
-        command,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        timeout=180,
-    )
+    with yag.acquire_youtube_lock("update_shizuku_logs.py"):
+        result = subprocess.run(
+            command,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            timeout=180,
+        )
+    combined = f"{result.stderr or ''}\n{result.stdout or ''}"
+    rate_limited = yag.detect_rate_limit(combined)
+    yag.append_access_log({
+        "script": "update_shizuku_logs.py",
+        "action": "fetch_streams",
+        "video_id": None,
+        "returncode": result.returncode,
+        "status_code": yag.extract_http_status(combined),
+        "rate_limited": rate_limited,
+    })
+    if rate_limited:
+        yag.trip_circuit_breaker(
+            script="update_shizuku_logs.py",
+            reason="チャンネル配信一覧取得中にレート制限またはBot検知を検出しました。",
+            status_code=yag.extract_http_status(combined),
+        )
+        raise yag.RateLimitTrippedError("YouTubeのレート制限/Bot検知を検出したため停止しました。")
     if result.returncode != 0:
         detail = (result.stderr or result.stdout or "不明なエラー").strip()
         raise RuntimeError(f"YouTube配信一覧を取得できませんでした:\n{detail}")
@@ -295,7 +326,13 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--playlist-end",
         type=int,
-        help="確認する最新配信数。省略時はstreamsタブ全件",
+        default=20,
+        help="確認する最新配信数（既定: 20）",
+    )
+    parser.add_argument(
+        "--all-history",
+        action="store_true",
+        help="チャンネル全件を遡って確認する",
     )
     parser.add_argument(
         "--keep-staging",
@@ -312,7 +349,7 @@ def main() -> int:
 
     print(f"YouTube : {args.channel_url}")
     print(f"ローカル: {library_root}")
-    remote = fetch_streams(args.channel_url, args.playlist_end)
+    remote = fetch_streams(args.channel_url, None if args.all_history else args.playlist_end)
     local_ids = collect_local_video_ids(library_root)
     missing = missing_streams(remote, local_ids)
 

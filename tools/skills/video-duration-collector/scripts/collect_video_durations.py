@@ -315,6 +315,7 @@ def fetch_one_ytdlp(
         "--no-playlist",
         "--no-warnings",
         "--ignore-no-formats-error",
+        "--sleep-requests", "1.5",
         "--socket-timeout",
         str(max(1, int(timeout))),
     ]
@@ -803,7 +804,7 @@ def build_parser() -> argparse.ArgumentParser:
         default=os.getenv("YOUTUBE_API_KEY"),
         help="YouTube Data API key; defaults to YOUTUBE_API_KEY",
     )
-    parser.add_argument("--workers", type=int, default=4, help="Parallel workers for yt-dlp/HTML")
+    parser.add_argument("--workers", type=int, default=1, help="Parallel workers for yt-dlp/HTML (default: 1)")
     parser.add_argument("--timeout", type=float, default=20.0, help="Per-request network timeout in seconds")
     parser.add_argument(
         "--cookies-from-browser",

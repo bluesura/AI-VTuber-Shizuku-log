@@ -496,7 +496,7 @@ def collect_candidates(
     channel_tabs = CORE_CHANNEL_TABS + ((SHORTS_TAB,) if include_shorts else ())
     for kind, url in channel_tabs:
         payload = _run_ytdlp_json(
-            command + ["--flat-playlist", "--dump-single-json", "--no-warnings", url],
+            command + ["--flat-playlist", "--dump-single-json", "--no-warnings", "--sleep-requests", "1.5", url],
             timeout=180,
         )
         entries = payload.get("entries")
@@ -923,7 +923,7 @@ def build_parser() -> argparse.ArgumentParser:
         type=Path,
         help="確認案JSONの保存先（省略時はリビジョンと差分ハッシュを含む名前）",
     )
-    check.add_argument("--workers", type=int, default=4, help="個別動画の並列取得数")
+    check.add_argument("--workers", type=int, default=1, help="個別動画の並列取得数（既定: 1 / 直列）")
     check.add_argument(
         "--include-shorts",
         action="store_true",

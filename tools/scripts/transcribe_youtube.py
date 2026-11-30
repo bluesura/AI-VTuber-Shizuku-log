@@ -22,6 +22,12 @@ import wave
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+import youtube_access_guard as yag
+
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 NEMOTRON_PROFILE = ("nemotron-3.5-transcribe", ("--speakers",))
@@ -341,13 +347,46 @@ def transcribe_video(
                 backup.write_bytes(output.read_bytes())
         audio = run_dir / "audio.wav"
         if not resume_workdir:
+            yag.assert_not_tripped()
             # 映像は文字起こしに使わないため、ダウンロード容量を480p以下へ抑える。
-            run_logged(ytdlp + [
+            # 分割フラグメント並列数を1に制限し、帯域・リトライ上限も強制する。
+            dl_cmd = ytdlp + [
                 "--ignore-config", "--no-playlist", "--no-part", "--no-overwrites",
-                "--retries", "3", "--socket-timeout", "30", "--ffmpeg-location", ffmpeg,
+                *yag.safe_ytdlp_flags(media_download=True),
+                "--ffmpeg-location", ffmpeg,
                 "-f", "bv*[height<=480]+ba/b[height<=480]/b", "--merge-output-format", "mkv",
                 "-o", str(run_dir / "source.%(ext)s"), url,
-            ], run_dir, "download")
+            ]
+            try:
+                with yag.acquire_youtube_lock("transcribe_youtube.py"):
+                    run_logged(dl_cmd, run_dir, "download")
+                yag.append_access_log({
+                    "script": "transcribe_youtube.py",
+                    "action": "download_media",
+                    "video_id": video_id,
+                    "returncode": 0,
+                    "rate_limited": False,
+                })
+            except Exception as exc:
+                log_file = run_dir / "download.log"
+                log_text = log_file.read_text(encoding="utf-8", errors="replace") if log_file.exists() else str(exc)
+                rate_limited = yag.detect_rate_limit(log_text)
+                yag.append_access_log({
+                    "script": "transcribe_youtube.py",
+                    "action": "download_media",
+                    "video_id": video_id,
+                    "returncode": 1,
+                    "status_code": yag.extract_http_status(log_text),
+                    "rate_limited": rate_limited,
+                })
+                if rate_limited:
+                    yag.trip_circuit_breaker(
+                        script="transcribe_youtube.py",
+                        reason="動画ダウンロード中にレート制限またはBot検知を検出しました。",
+                        video_id=video_id,
+                        status_code=yag.extract_http_status(log_text),
+                    )
+                raise
             media = [p for p in run_dir.glob("source.*") if p.suffix.lower() in {".mkv", ".mp4", ".webm", ".mov", ".flv", ".3gp"}]
             if len(media) != 1:
                 raise RuntimeError("取得した動画ファイルを一意に特定できません。")

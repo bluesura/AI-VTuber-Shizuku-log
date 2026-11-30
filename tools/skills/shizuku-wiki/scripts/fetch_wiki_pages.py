@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import gzip
 import hashlib
 import json
 import re
@@ -28,10 +29,10 @@ if hasattr(sys.stderr, "reconfigure"):
 
 API_URL = "https://shizuku.fandom.com/api.php"
 DEFAULT_OUTPUT_DIR = Path("outputs/shizuku-wiki/pages")
-DEFAULT_BATCH_SIZE = 20
+DEFAULT_BATCH_SIZE = 50
 JST = dt.timezone(dt.timedelta(hours=9))
 USER_AGENT = (
-    "ShizukuWikiFetcher/1.0 "
+    "ShizukuWikiSync/1.0 "
     "(https://github.com/Bluesura/AI-VTuber-Shizuku-log; MediaWiki API)"
 )
 
@@ -91,22 +92,36 @@ def chunked(items: Sequence[str], size: int) -> list[list[str]]:
     return [list(items[i : i + size]) for i in range(0, len(items), size)]
 
 
+def _decode_response_bytes(raw: bytes, content_encoding: str | None) -> bytes:
+    if (content_encoding or "").strip().lower() == "gzip":
+        return gzip.decompress(raw)
+    return raw
+
+
 def _default_get_json(url: str, timeout: int = 45) -> dict[str, Any]:
     request = urllib.request.Request(
         url,
         headers={
             "User-Agent": USER_AGENT,
             "Accept": "application/json",
+            "Accept-Encoding": "gzip",
         },
         method="GET",
     )
     try:
         with urllib.request.urlopen(request, timeout=timeout) as response:
-            payload = json.loads(response.read().decode("utf-8"))
+            raw = _decode_response_bytes(
+                response.read(),
+                response.headers.get("Content-Encoding") if response.headers else None,
+            )
+            payload = json.loads(raw.decode("utf-8"))
     except urllib.error.HTTPError as exc:
         hint = ""
         if exc.code == 403:
             hint = " (Cloudflare/WAF 等によりアクセスが拒否された可能性があります)"
+        elif exc.code == 429:
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
+            hint = f" (レート制限。Retry-After={retry_after})" if retry_after else " (レート制限)"
         raise FetchError(f"Fandom API が HTTP {exc.code} を返しました。{hint}") from exc
     except urllib.error.URLError as exc:
         raise FetchError(f"Fandom API への接続に失敗しました: {exc.reason}") from exc
@@ -170,6 +185,7 @@ def fetch_pages_by_titles(
     api_url: str = API_URL,
     batch_size: int = DEFAULT_BATCH_SIZE,
     redirects: bool = True,
+    maxlag: int = 5,
     get_json: Callable[[str], dict[str, Any]] = _default_get_json,
 ) -> dict[str, Any]:
     """指定タイトル群の最新リビジョンと Wikitext を取得して統合 JSON を返す。"""
@@ -187,10 +203,13 @@ def fetch_pages_by_titles(
             "prop": "revisions",
             "rvprop": "ids|timestamp|content",
             "rvslots": "main",
+            "rvlimit": "1",
             "titles": "|".join(batch),
         }
         if redirects:
             params["redirects"] = "1"
+        if maxlag > 0:
+            params["maxlag"] = str(maxlag)
         payload = get_json(build_api_url(api_url, params))
         query = payload.get("query", {})
         if isinstance(query.get("normalized"), list):
@@ -369,6 +388,12 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
         action="store_true",
         help="リダイレクト解決（redirects=1）を無効化する。",
     )
+    parser.add_argument(
+        "--maxlag",
+        type=int,
+        default=5,
+        help="MediaWiki maxlag 秒数（既定: 5、0で無効）。",
+    )
     return parser.parse_args(argv)
 
 
@@ -386,6 +411,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             titles,
             batch_size=args.batch_size,
             redirects=not args.no_redirects,
+            maxlag=args.maxlag,
         )
         summary = save_outputs(snapshot, args.output_dir, json_only=args.json_only)
     except FetchError as exc:
