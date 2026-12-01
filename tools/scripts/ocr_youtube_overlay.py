@@ -14,6 +14,7 @@ import threading
 from collections import Counter
 from dataclasses import dataclass
 from decimal import Decimal
+from difflib import SequenceMatcher
 from itertools import groupby
 from pathlib import Path
 from time import monotonic
@@ -23,6 +24,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_MODELS = REPO_ROOT / "outputs" / "shizuku-screen-ocr" / "models"
 PTS = re.compile(rb"\bn:\s*(\d+)\s+pts:\s*(-?\d+)\s+pts_time:")
 TIME_BASE = re.compile(rb"config in time_base:\s*(\d+)/(\d+)")
+SINGLE_JAPANESE_ADDRESS = re.compile(r"(?<!\w)[ぁ-んァ-ン一-龯々ー](?=(?:ご)?主人様)")
 
 
 @dataclass(frozen=True)
@@ -32,6 +34,7 @@ class Region:
     crop: tuple[int, int, int, int]
     mode: str
     dark_on_light: bool = False
+    group_dark_ink: bool = False
 
 
 def timecode(ms: int) -> str:
@@ -73,7 +76,10 @@ def load_layout(path: Path, width: int, height: int, duration: int) -> tuple[str
         dark_on_light = item.get("dark_on_light", False)
         if type(dark_on_light) is not bool:
             raise ValueError("dark_on_light は true または false です。")
-        regions.append(Region(start, end, (x, y, w, h), mode, dark_on_light))
+        group_dark_ink = item.get("group_dark_ink", dark_on_light)
+        if type(group_dark_ink) is not bool:
+            raise ValueError("group_dark_ink は true または false です。")
+        regions.append(Region(start, end, (x, y, w, h), mode, dark_on_light, group_dark_ink))
         last_end = end
     if not regions:
         raise ValueError("対象の表示枠が指定されていません。")
@@ -152,13 +158,17 @@ def selection_reason(image, previous, elapsed_ms: int, all_frames: bool, change_
     return None
 
 
-def make_ocr(models: Path):
+def make_ocr(models: Path, recognition_language: str = "ch"):
     from rapidocr import LangRec, ModelType, OCRVersion, RapidOCR
 
+    languages = {"ch": LangRec.CH, "japan": LangRec.JAPAN}
+    if recognition_language not in languages:
+        raise ValueError("認識言語は ch または japan で指定してください。")
     return RapidOCR(params={
         "Global.model_root_dir": str(models.resolve()), "Global.use_cls": False,
         "Det.ocr_version": OCRVersion.PPOCRV4, "Det.model_type": ModelType.MOBILE,
-        "Rec.ocr_version": OCRVersion.PPOCRV5, "Rec.model_type": ModelType.MOBILE, "Rec.lang_type": LangRec.CH,
+        "Rec.ocr_version": OCRVersion.PPOCRV5, "Rec.model_type": ModelType.MOBILE,
+        "Rec.lang_type": languages[recognition_language],
         "EngineConfig.onnxruntime.intra_op_num_threads": 2,
         "EngineConfig.onnxruntime.inter_op_num_threads": 1,
         "EngineConfig.onnxruntime.use_cuda": False,
@@ -214,12 +224,39 @@ def recognize(engine, frame, gray, dark_on_light=False):
 
 
 def new_scroll_lines(previous: list[dict], current: list[dict]) -> list[dict]:
-    """表示順が連続する範囲だけ同一とみなす。"""
-    for count in range(min(len(previous), len(current)), 0, -1):
-        if all(a["text"] == b["text"] and abs(a["box"][0] - b["box"][0]) <= 12
-               for a, b in zip(previous[-count:], current[:count])):
-            return current[count:]
-    return current
+    """前フレームと順序が重なる行を除き、新しく末尾へ現れた行を返す。"""
+    rows, columns = len(previous), len(current)
+    lengths = [[0] * (columns + 1) for _ in range(rows + 1)]
+
+    def same_line(left: dict, right: dict) -> bool:
+        if abs(left["box"][0] - right["box"][0]) > 12:
+            return False
+        previous_text, current_text = left["text"], right["text"]
+        if previous_text == current_text or current_text in previous_text:
+            return True
+        if previous_text in current_text:
+            return False
+        return SequenceMatcher(None, previous_text, current_text).ratio() >= 0.9
+
+    for row in range(rows - 1, -1, -1):
+        for column in range(columns - 1, -1, -1):
+            if same_line(previous[row], current[column]):
+                lengths[row][column] = lengths[row + 1][column + 1] + 1
+            else:
+                lengths[row][column] = max(lengths[row + 1][column], lengths[row][column + 1])
+
+    row = column = 0
+    last_match = -1
+    while row < rows and column < columns:
+        if same_line(previous[row], current[column]):
+            last_match = column
+            row += 1
+            column += 1
+        elif lengths[row + 1][column] >= lengths[row][column + 1]:
+            row += 1
+        else:
+            column += 1
+    return current[last_match + 1:] if last_match >= 0 else current
 
 
 def same_ink(a, b) -> bool:
@@ -228,6 +265,12 @@ def same_ink(a, b) -> bool:
 
     kernel = np.ones((3, 3), dtype=np.uint8)
     return not (np.any(a > cv2.dilate(b, kernel)) or np.any(b > cv2.dilate(a, kernel)))
+
+
+def display_assignment(mask, previous_mask, display, sampled):
+    if previous_mask is None or not same_ink(mask, previous_mask):
+        return mask, sampled
+    return previous_mask, display
 
 
 def merge_display_readings(records):
@@ -255,7 +298,7 @@ def timeline_events(records):
         lines = row["lines"]
         if row["mode"] == "scroll":
             for line in new_scroll_lines(previous, lines):
-                yield (row["pts_ms"], line["text"], line["score"], row["frame"], False)
+                yield (row["pts_ms"], line["text"], line["score"], row["frame"], row["disagreement"])
             previous = lines
             continue
         body = "\n".join(line["text"] for line in lines)
@@ -274,7 +317,8 @@ def timeline_events(records):
         yield pending
 
 
-def write_timeline(manifest: Path, timeline: Path, video_id: str) -> int:
+def write_timeline(manifest: Path, timeline: Path, video_id: str, min_score: float = 0.85,
+                   include_frame_path: bool = False) -> int:
     with manifest.open(encoding="utf-8") as source:
         events = list(timeline_events(json.loads(line) for line in source))
     with timeline.open("x", encoding="utf-8", newline="\n") as target:
@@ -284,8 +328,10 @@ def write_timeline(manifest: Path, timeline: Path, video_id: str) -> int:
                      "# 時刻は画面の文字を確認したフレームの時刻です。\n\n")
         for pts, body, score, frame, disagreement in events:
             target.write(f"[{timecode(pts)}] {body}")
-            if score < 0.85 or disagreement:
-                target.write(f" [要確認: {Path(frame).stem}]")
+            ambiguous_address = include_frame_path and SINGLE_JAPANESE_ADDRESS.search(body)
+            if score < min_score or disagreement or ambiguous_address:
+                frame_reference = frame if include_frame_path else Path(frame).stem
+                target.write(f" [要確認: {frame_reference}]")
             target.write("\n\n")
     return len(events)
 
@@ -297,12 +343,15 @@ def run(args: argparse.Namespace):
         raise ValueError("サンプル頻度は毎秒0超〜60枚で指定してください。")
     if args.change_pixels < 1:
         raise ValueError("変化判定のピクセル数は1以上で指定してください。")
+    if not math.isfinite(args.min_score) or not 0 <= args.min_score <= 1:
+        raise ValueError("要確認の信頼度下限は0〜1で指定してください。")
     width, height, duration = video_info(args.input)
     video_id, layout = load_layout(args.layout, width, height, duration)
     start, end = args.start_ms, duration if args.end_ms is None else args.end_ms
     if not 0 <= start < end <= duration:
         raise ValueError("処理する時刻範囲が元動画の範囲外です。")
-    ranges = [Region(max(start, r.start_ms), min(end, r.end_ms), r.crop, r.mode, r.dark_on_light)
+    ranges = [Region(max(start, r.start_ms), min(end, r.end_ms), r.crop, r.mode,
+                     r.dark_on_light, r.group_dark_ink)
               for r in layout if r.start_ms < end and r.end_ms > start]
     if not ranges:
         raise ValueError("処理する時刻範囲に対象の表示枠がありません。")
@@ -310,7 +359,7 @@ def run(args: argparse.Namespace):
     images = args.workdir / "frames"
     images.mkdir()
     cv2.setNumThreads(1)
-    engine = make_ocr(args.models)
+    engine = make_ocr(args.models, args.recognition_language)
     started = monotonic()
     sampled, selected = 0, 0
     manifest = args.workdir / "frames.jsonl"
@@ -329,9 +378,9 @@ def run(args: argparse.Namespace):
                 if reason is None:
                     continue
                 selected += 1
-                if region.dark_on_light and region.mode == "replace":
-                    if display_mask is None or not same_ink(mask, display_mask):
-                        display_mask, display = mask, sampled
+                if region.group_dark_ink:
+                    stable_ink = mask if region.dark_on_light else ((gray < 150).astype("uint8") * 255)
+                    display_mask, display = display_assignment(stable_ink, display_mask, display, sampled)
                 else:
                     display = sampled
                 filename = f"f{sampled:07}_{timecode(pts).replace(':', '-')}.png"
@@ -348,7 +397,7 @@ def run(args: argparse.Namespace):
     if not sampled:
         raise RuntimeError("指定された範囲でサンプルが取得できませんでした。")
     timeline = args.workdir / f"{video_id}.screen-ocr.txt"
-    events = write_timeline(manifest, timeline, video_id)
+    events = write_timeline(manifest, timeline, video_id, args.min_score)
     stats = {"sampled": sampled, "ocr_frames": selected, "timeline_entries": events,
              "seconds": round(monotonic() - started, 2)}
     (args.workdir / "stats.json").write_text(json.dumps(stats) + "\n", encoding="utf-8")
@@ -362,10 +411,14 @@ def main() -> int:
     parser.add_argument("--layout", type=Path, required=True, help="表示枠のJSON設定")
     parser.add_argument("--workdir", type=Path, required=True, help="結果と確認画像を置く新規フォルダ")
     parser.add_argument("--models", type=Path, default=DEFAULT_MODELS)
+    parser.add_argument("--recognition-language", choices=("ch", "japan"), default="ch",
+                        help="RapidOCRの文字認識モデル言語")
     parser.add_argument("--start-ms", type=int, default=0)
     parser.add_argument("--end-ms", type=int)
     parser.add_argument("--fps", type=float, default=4)
     parser.add_argument("--change-pixels", type=int, default=6, help="OCRを再実行する最小の差分画素数")
+    parser.add_argument("--min-score", type=float, default=0.85,
+                        help="この信頼度未満の候補に [要確認] を付ける")
     parser.add_argument("--all-frames", action="store_true", help="比較試験用に全サンプルをOCRする")
     try:
         run(parser.parse_args())
