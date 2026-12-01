@@ -1,0 +1,20 @@
+{
+  "video_id": "eGWi_T2_b_8",
+  "size": [1280, 720],
+  "regions": [
+    {
+      "start_ms": 60000,
+      "end_ms": 7096750,
+      "crop": [18, 604, 592, 92],
+      "mode": "replace",
+      "dark_on_light": true
+    },
+    {
+      "start_ms": 7096750,
+      "end_ms": 7249000,
+      "crop": [18, 604, 592, 92],
+      "mode": "scroll",
+      "dark_on_light": true
+    }
+  ]
+}

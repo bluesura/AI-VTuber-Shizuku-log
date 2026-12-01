@@ -1,0 +1,14 @@
+{
+  "video_id": "AG_dsANTPd0",
+  "size": [1280, 720],
+  "regions": [
+    {
+      "start_ms": 0,
+      "end_ms": 7200000,
+      "crop": [25, 608, 630, 96],
+      "mode": "scroll",
+      "dark_on_light": false,
+      "group_dark_ink": true
+    }
+  ]
+}
