@@ -287,6 +287,42 @@ javascript:(()=>{if(window.__shizukuCollectorCleanup)window.__shizukuCollectorCl
 
 3. 末尾に到達して `✅ 収集完了` になったら、自動コピー結果を確認するか **「TXT保存」**（`shizuku_post_ids_YYYY-MM-DD.txt`）または **「IDをコピー」** をクリックして ID リストを確定する。
 
+
+## 代替ルート: Weir API / MCP による ID 発見・定期監視と FxTwitter 補完
+
+ブラウザ手動スクロール（Step 1〜2）の代替・補完として、**Weir（`https://weirapp.io/`）** を用いた差分取得・過去タイムラインの漏れチェックを行えます。
+
+### 役割分担とコスト管理
+
+* **新着の定期検知（Weir `Monitors` / REST API）**: Weir は毎月 5,000 クレジット無料（失敗時は課金なし）で、`Monitors` によりアカウントの新着差分のみをスケジュール取得できます。定期実行スクリプトから使う場合は REST API（`Authorization: Bearer $WEIR_API_KEY`）で `post_id` 差分を取得します。
+* **過去期間の漏れチェック（Weir `search_x`）**: タイムライン取得系エンドポイント（`get_x_user_posts` 等）は X 側の遡及上限に当たる場合があるため、2023年などの古い期間を検証する際は `search_x` で `from:<ハンドル> since:YYYY-MM-DD until:YYYY-MM-DD` のように月別・週別で分割検索し、既存 TSV と `post_id` を突合します。
+* **確定データ取得・匿名化（FxTwitter + ローカルスクリプト）**: 大量の `post_id` を確定する際や、既存の `raw_text.facets` 展開パイプラインに乗せる際は、FxTwitter（`status` / `thread`）で補完すると Weir のクレジット消費を抑えられます。なお、Weir・FxTwitter のいずれも **単純 RT の除外** と **一般視聴者の `User_XXXXXXXX` 匿名化（親本文非保存）** は自動で行わないため、必ず Step 3〜4 のローカルスクリプトを通してください。
+* **`source_method` の記録**: Weir 単独で確定した場合は `weir_search` / `weir_replies` / `weir_monitor`、Weir で ID を発見し FxTwitter で補完した場合は `weir+fx` を記録します。
+
+### しずく本体の2023年〜2026年12月2日を照合する
+
+リポジトリのルートで `WEIR_API_KEY` を実行環境に設定し、以下を上から順に実行します。`audit` は検索、未収録IDのFxTwitter確認、TSVへの追記を行います。HTTP 402で検索が止まった場合も、取得済みのIDの確認と追記を行います。残高が回復したら、止まったステージの同じコマンドを実行します。
+
+```powershell
+python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py inventory --until 2026-12-03
+python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit --stage 1
+python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit --stage 2
+python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit --stage 3
+python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit-summary
+```
+
+`outputs/x_intake/weir_audit_cache/` に月別の検索結果、ページカーソル、取得日時、APIの課金ヘッダー、FxTwitterの確認結果、集計を保存します。ステージ2は2023年12月〜2025年の低頻度期間を先に、ステージ3は直近の月から確認します。JSTの日付境界を含むUTC日を検索し、境界の日の結果を隣のステージでも参照します。集計の検索完了は、予定した全検索区間でページの終端を確認したことを示します。検索に現れなかった既存投稿や、FxTwitterで確認できなかった投稿は個別に確認が必要です。
+
+### AI エージェント・環境別の使い分け（Codex / Junie Lite）
+
+| 環境・モデル | 接続方式と設定上の注意 | 推奨する担当範囲 |
+|---|---|---|
+| **Codex** | Streamable HTTP に標準対応。`codex mcp add weir --url https://api.weirapp.io/mcp` で OAuth 接続可。 | 収集・突合用 Python スクリプトの実装・改修、過去期間の大規模補完、スポット調査。 |
+| **Junie Lite（GPT-6 Luna）** | JetBrains IDE の Junie は stdio 接続前提のため、リモート MCP（`https://api.weirapp.io/mcp`）を使う場合は `~/.junie/mcp/mcp.json`（または `.junie/mcp/mcp.json`）に `npx` 等の stdio アダプター構成が必要。 | ローカル中心の定期監査（`tools/prompts/junie_lite_audit_prompts.md`）、スクリプトの局所修正、数件単位のスポット確認。 |
+
+* **Junie Lite へ大量取得を直接投げない**: 軽量モデル・ステップ数制約のある環境では、MCP ツール呼び出しだけで数百件のタイムライン取得や TSV 全件照合を連続実行させるとコンテキスト肥大や途中抜けが起きやすくなります。定常収集・全件突合の実処理は Python スクリプト（REST API ＋ FxTwitter）に任せ、AI エージェントにはスクリプトの保守と結果の検証を任せてください。
+* **API キー管理**: `WEIR_API_KEY` は Windows のユーザー環境変数等で管理し、リポジトリ内の設定ファイル・プロンプト・チャットログへ実値を書き込まないでください。
+
 ## Step 3: 差分抽出と FxTwitter による 20 列データ生成（AI / スクリプト実行）
 
 保存した `shizuku_post_ids_YYYY-MM-DD.txt` をリポジトリ作業フォルダ（例: `outputs/x_intake/`）に置き、以下の処理を実行します。
