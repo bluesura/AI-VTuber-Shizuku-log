@@ -17,13 +17,17 @@ from ocr_youtube_overlay import video_info, write_timeline
 REPO_ROOT = Path(__file__).resolve().parents[2]
 TIMESTAMP = re.compile(r"^\[(\d{2}:\d{2}:\d{2}\.\d{3})\]")
 EVENT_LINE = re.compile(r"^(\[\d{2}:\d{2}:\d{2}\.\d{3}\]\s+)(.*)$")
-VIEWER_NAME = re.compile(r"^[\w@.()\-]+(?:[ '][\w@.()\-]+)*$")
+VIEWER_NAME = re.compile(r"^[\w@.()（）\-]+(?:[ '][\w@.()（）\-]+)*$")
 DIRECT_ADDRESS = re.compile(
-    r"^(?P<name>[\w@.()\-]+(?:[ '][\w@.()\-]+)*)(?:、|，|,)\s*"
+    r"^(?P<name>[\w@.()（）\-]+(?:[ '][\w@.()（）\-]+)*)(?:、|，|,)\s*"
     r"(?=了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい)")
+VIEWER_HONORIFIC = re.compile(
+    r"(?<!\w)(?P<name>[\w@.()（）\-]+(?:[ '][\w@.()（）\-]+)*)"
+    r"(?<!ご主人)(?<!主人)様(?=[、，,！!]|のご希望)")
 ENGLISH_HANDLE = re.compile(r"(?<![A-Za-z0-9_])[A-Za-z][A-Za-z0-9_]{2,}master(?![A-Za-z0-9_])")
 NON_VIEWER_PREFIXES = {
-    "ご", "しずくは", "わたしは", "私は", "あなたは", "私たち", "わが", "我が",
+    "ご", "お客", "しずくは", "わたしは", "私は", "あなたは", "私たち", "わが", "我が",
+    "本日は", "今日は", "今日も", "大切な", "これからも",
     "もちろん", "そうですね", "それでは", "あらら", "ありがとうございます",
 }
 
@@ -94,7 +98,7 @@ def anonymize_viewer_names(text: str, hash_name=hash_username) -> tuple[str, int
             pattern = re.compile(rf"(?<![A-Za-z0-9_]){re.escape(name)}(?![A-Za-z0-9_])")
         else:
             pattern = re.compile(
-                rf"(?<!\w){re.escape(name)}(?=(?:ご)?主人様|[、，,]\s*(?:了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
+                rf"(?<!\w){re.escape(name)}(?=(?:ご)?主人様|様|[、，,]\s*(?:了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
         text, count = pattern.subn(lambda _: anonymized, text)
         replacements += count
 
@@ -140,15 +144,22 @@ def is_ambiguous_single_name(name: str) -> bool:
 
 
 def viewer_name_prefix(body: str) -> str | None:
-    positions = [position for title in ("ご主人様", "主人様")
-                 if (position := body.find(title)) >= 0]
-    if positions:
-        name = body[:min(positions)].strip()
+    honorific = VIEWER_HONORIFIC.search(body)
+    if (honorific and honorific.start() == 0
+            and body[honorific.end():].startswith("のご希望")):
+        honorific = None
+    if honorific:
+        name = honorific.group("name").strip()
     else:
-        match = DIRECT_ADDRESS.match(body)
-        if not match:
-            return None
-        name = match.group("name").strip()
+        positions = [position for title in ("ご主人様", "主人様")
+                     if (position := body.find(title)) >= 0]
+        if positions:
+            name = body[:min(positions)].strip()
+        else:
+            match = DIRECT_ADDRESS.match(body)
+            if not match:
+                return None
+            name = match.group("name").strip()
     if not name or not VIEWER_NAME.fullmatch(name):
         return None
     return name
@@ -189,7 +200,7 @@ def pixel_compare_frame(source: Path, saved_crop: Path, pts_ms: int, crop: list[
     }
 
 
-def make_candidate(workdir: Path) -> dict:
+def make_candidate(workdir: Path, rebuild: bool = False) -> dict:
     parts_data_path = workdir / "parts.json"
     parts_data = json.loads(parts_data_path.read_text(encoding="utf-8"))
     parts = parts_data["parts"]
@@ -200,8 +211,20 @@ def make_candidate(workdir: Path) -> dict:
     summary_path = workdir / "merge_summary.json"
     if safe_candidate.exists() or summary_path.exists():
         if safe_candidate.is_file() and summary_path.is_file():
-            return json.loads(summary_path.read_text(encoding="utf-8"))
-        raise FileExistsError("匿名化の途中ファイルが残っています。上書きせず状態を確認してください。")
+            if not rebuild:
+                return json.loads(summary_path.read_text(encoding="utf-8"))
+            archive_index = 1
+            while True:
+                suffix = ".superseded" if archive_index == 1 else f".superseded_{archive_index}"
+                superseded_candidate = workdir / f"merged_candidate.anonymized.screen-ocr{suffix}.txt"
+                superseded_summary = workdir / f"merge_summary{suffix}.json"
+                if not superseded_candidate.exists() and not superseded_summary.exists():
+                    break
+                archive_index += 1
+            safe_candidate.replace(superseded_candidate)
+            summary_path.replace(superseded_summary)
+        else:
+            raise FileExistsError("匿名化の途中ファイルが残っています。上書きせず状態を確認してください。")
     if not manifest.exists() and not raw_candidate.exists():
         record_count = merge_manifests(workdir, parts, manifest, frame_prefix)
         entry_count = write_timeline(manifest, raw_candidate, parts_data["video_id"],
@@ -244,14 +267,39 @@ def make_candidate(workdir: Path) -> dict:
     return result
 
 
-def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str]) -> dict:
+def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str],
+                      replace_existing: bool = False) -> dict:
     output = output.resolve()
     if not output.is_relative_to(REPO_ROOT):
         raise ValueError("公開先はリポジトリ内に指定してください。")
-    if output.exists():
-        raise FileExistsError(f"既存ログを上書きしません: {output}")
     if not output.parent.is_dir():
         raise FileNotFoundError(output.parent)
+    data = json.loads((workdir / "parts.json").read_text(encoding="utf-8"))
+    verification_path = workdir / "verification.json"
+    archived_output = archived_verification = None
+    if output.exists():
+        if not replace_existing:
+            raise FileExistsError(f"既存ログを上書きしません: {output}")
+        if not verification_path.is_file():
+            raise FileNotFoundError("既存ログの検証記録がないため安全に差し替えできません。")
+        previous_verification = json.loads(verification_path.read_text(encoding="utf-8"))
+        expected_path = output.relative_to(REPO_ROOT).as_posix()
+        if (previous_verification.get("video_id") != data["video_id"]
+                or previous_verification.get("output", {}).get("path") != expected_path):
+            raise ValueError("既存ログの動画IDまたは保存先が検証記録と一致しません。")
+        previous_hash = previous_verification.get("output", {}).get("sha256")
+        if not previous_hash or sha256(output) != previous_hash:
+            raise ValueError("既存ログのSHA-256が検証記録と一致しません。差し替えを中止します。")
+        archive_index = 1
+        while True:
+            suffix = ".superseded" if archive_index == 1 else f".superseded_{archive_index}"
+            archived_output = workdir / f"published{suffix}.screen-ocr.txt"
+            archived_verification = workdir / f"verification{suffix}.json"
+            if not archived_output.exists() and not archived_verification.exists():
+                break
+            archive_index += 1
+    elif verification_path.exists():
+        raise FileExistsError("既存の検証記録があり、保存本文がありません。上書きしません。")
     safe_candidate = workdir / "merged_candidate.anonymized.screen-ocr.txt"
     summary = json.loads((workdir / "merge_summary.json").read_text(encoding="utf-8"))
     candidate_text = safe_candidate.read_text(encoding="utf-8")
@@ -259,7 +307,6 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str]) -
     if not timestamps or timestamps != sorted(timestamps):
         raise ValueError("統合候補の時刻が空、または時刻順ではありません。")
 
-    data = json.loads((workdir / "parts.json").read_text(encoding="utf-8"))
     parts = data["parts"]
     layout_path = REPO_ROOT / data["layout"]
     layout = json.loads(layout_path.read_text(encoding="utf-8"))
@@ -277,10 +324,15 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str]) -
             raise ValueError(f"元動画とのcrop画素比較に失敗しました: {relative_path}")
         review_checks.append({"pts_ms": pts_ms, "frame": Path(relative_path).as_posix(), **comparison})
 
-    with output.open("x", encoding="utf-8", newline="\n") as target:
+    temp_output = output.with_name(output.name + ".tmp")
+    temp_verification = verification_path.with_name(verification_path.name + ".tmp")
+    if temp_output.exists() or temp_verification.exists():
+        raise FileExistsError("公開用の一時ファイルが残っています。上書きしません。")
+    with temp_output.open("x", encoding="utf-8", newline="\n") as target:
         target.write(candidate_text)
-    output_hash = sha256(output)
+    output_hash = sha256(temp_output)
     if output_hash != expected_output_hash:
+        temp_output.unlink()
         raise ValueError("公開本文と検証済み候補のSHA-256が一致しません。")
     verification = {
         "video_id": data["video_id"],
@@ -338,10 +390,35 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str]) -
             *data.get("notes", []),
         ],
     }
-    verification_path = workdir / "verification.json"
-    with verification_path.open("x", encoding="utf-8", newline="\n") as target:
-        json.dump(verification, target, ensure_ascii=False, indent=2)
-        target.write("\n")
+    try:
+        with temp_verification.open("x", encoding="utf-8", newline="\n") as target:
+            json.dump(verification, target, ensure_ascii=False, indent=2)
+            target.write("\n")
+        if archived_output is not None:
+            output.replace(archived_output)
+            try:
+                verification_path.replace(archived_verification)
+            except Exception:
+                archived_output.replace(output)
+                raise
+        try:
+            temp_output.replace(output)
+            temp_verification.replace(verification_path)
+        except Exception:
+            if output.exists():
+                output.unlink()
+            if verification_path.exists():
+                verification_path.unlink()
+            if archived_output is not None:
+                archived_output.replace(output)
+                archived_verification.replace(verification_path)
+            raise
+    except Exception:
+        if temp_output.exists():
+            temp_output.unlink()
+        if temp_verification.exists():
+            temp_verification.unlink()
+        raise
     return verification
 
 
@@ -350,6 +427,10 @@ def main() -> None:
     parser.add_argument("--workdir", type=Path, required=True)
     parser.add_argument("--publish", action="store_true", help="parts.jsonに記録された新規ログ先へ保存")
     parser.add_argument("--publish-to", type=Path)
+    parser.add_argument("--replace-published", action="store_true",
+                        help="検証記録と本文ハッシュが一致する既存ログを退避して差し替え")
+    parser.add_argument("--rebuild-candidate", action="store_true",
+                        help="旧候補を退避し、匿名化候補を再生成")
     parser.add_argument("--reviewed-frame", action="append", default=[],
                         help="画素比較するフレームを pts_ms=リポジトリ相対PNGパス で指定")
     args = parser.parse_args()
@@ -358,19 +439,24 @@ def main() -> None:
         raise ValueError("作業フォルダーはリポジトリ内に指定してください。")
     if args.publish and args.publish_to is not None:
         raise ValueError("--publish と --publish-to は同時に指定できません。")
+    if args.replace_published and not (args.publish or args.publish_to is not None):
+        raise ValueError("--replace-published は公開指定と同時に使ってください。")
+    if args.rebuild_candidate and (args.publish or args.publish_to is not None or args.replace_published):
+        raise ValueError("候補再生成と公開指定は同時に使えません。")
     if args.publish:
         parts_data = json.loads((workdir / "parts.json").read_text(encoding="utf-8"))
         output = REPO_ROOT / parts_data["publish_to"]
     elif args.publish_to is not None:
         output = args.publish_to
     else:
-        result = make_candidate(workdir)
+        result = make_candidate(workdir, rebuild=args.rebuild_candidate)
         print(json.dumps(result, ensure_ascii=True))
         print(workdir / "merged_candidate.anonymized.screen-ocr.txt")
         return
     if len(args.reviewed_frame) < 3:
         raise ValueError("冒頭・中盤・終盤の3フレーム以上を指定してください。")
-    result = publish_candidate(workdir, output, args.reviewed_frame)
+    result = publish_candidate(workdir, output, args.reviewed_frame,
+                               replace_existing=args.replace_published)
     print(json.dumps(result, ensure_ascii=True))
 
 

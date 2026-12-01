@@ -77,15 +77,33 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
                     patch.object(MERGE, "pixel_compare_frame", return_value={
                         "identical": True, "max_abs_difference": 0, "shape": [96, 630, 3],
                     }):
-                verification = MERGE.publish_candidate(
+                first_verification = MERGE.publish_candidate(
                     workdir, output, ["1000=outputs/review.png"])
+                previous_text = output.read_text(encoding="utf-8")
+                candidate.write_text("# OCR\n[00:00:01.000] corrected\n", encoding="utf-8")
+                verification = MERGE.publish_candidate(
+                    workdir, output, ["1000=outputs/review.png"], replace_existing=True)
 
             self.assertTrue(output.is_file())
             self.assertEqual(MERGE.sha256(output), verification["output"]["sha256"])
             self.assertTrue((workdir / "verification.json").is_file())
+            self.assertIn("corrected", output.read_text(encoding="utf-8"))
+            self.assertEqual(
+                (workdir / "published.superseded.screen-ocr.txt").read_text(
+                    encoding="utf-8"), previous_text)
+            self.assertEqual(
+                json.loads((workdir / "verification.superseded.json").read_text(
+                    encoding="utf-8"))["output"]["sha256"],
+                first_verification["output"]["sha256"])
             self.assertEqual(verification["processing"]["range_ms"], [500, 2000])
             self.assertEqual(verification["processing"]["fps"], 4)
             self.assertIn("終了カードの直前で対象範囲を終了。", verification["notes"])
+            output.write_text("外部変更", encoding="utf-8")
+            with patch.object(MERGE, "REPO_ROOT", root):
+                with self.assertRaisesRegex(ValueError, "SHA-256"):
+                    MERGE.publish_candidate(
+                        workdir, output, ["1000=outputs/review.png"], replace_existing=True)
+            self.assertEqual(output.read_text(encoding="utf-8"), "外部変更")
 
     def test_merge_keeps_part_frame_paths_and_deduplicates_boundary_rows(self):
         with TemporaryDirectory() as temporary:
@@ -160,6 +178,34 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
         self.assertNotIn("天狼きみ", anonymized)
         self.assertEqual(alias_count, 1)
 
+    def test_anonymize_viewer_names_with_sama_honorific_but_keep_common_addresses(self):
+        source = (
+            "[00:00:01.000] こんばんは、ウンフェルス様！ウンフェルス様のご希望に沿います。\n"
+            "[00:00:02.000] 天狼様、こんにちは！\n"
+            "[00:00:03.000] ♪うどんカレ一様のご希望に沿います。\n"
+            "[00:00:04.000] （たがね）様、こんにちは！\n"
+            "[00:00:05.000] 皆様、お客様、ご主人様もどうぞ。\n"
+            "[00:00:06.000] した、皆様に感謝と愛をこめて。\n"
+            "[00:00:07.000] 本日は皆様のご希望に沿います。\n"
+        )
+        fake_hash = lambda name: f"User_{sum(ord(char) for char in name):08X}"
+        anonymized, alias_count, replacements = anonymize_viewer_names(
+            source, fake_hash)
+        self.assertIn(f"{fake_hash('ウンフェルス')}様！", anonymized)
+        self.assertIn(f"{fake_hash('ウンフェルス')}様のご希望", anonymized)
+        self.assertIn(f"{fake_hash('天狼')}様、こんにちは", anonymized)
+        self.assertIn(f"{fake_hash('うどんカレ一')}様のご希望", anonymized)
+        self.assertIn(f"{fake_hash('（たがね）')}様、こんにちは", anonymized)
+        self.assertIn("皆様、お客様、ご主人様", anonymized)
+        self.assertIn("した、皆様に感謝と愛をこめて", anonymized)
+        self.assertIn("本日は皆様のご希望に沿います", anonymized)
+        self.assertNotIn("ウンフェルス", anonymized)
+        self.assertNotIn("天狼", anonymized)
+        self.assertNotIn("うどんカレ一", anonymized)
+        self.assertNotIn("たがね", anonymized)
+        self.assertEqual(alias_count, 4)
+        self.assertEqual(replacements, 5)
+
     def test_exact_ui_status_exclusion_preserves_other_speech(self):
         source = (
             "# OCR\n"
@@ -200,6 +246,11 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
             self.assertIn("実際の返答", candidate)
             self.assertEqual(summary["excluded_entries"], 1)
             self.assertEqual(summary["candidate_entries"], 1)
+            with patch.object(MERGE, "REPO_ROOT", root):
+                rebuilt_summary = MERGE.make_candidate(workdir, rebuild=True)
+            self.assertEqual(rebuilt_summary["excluded_entries"], 1)
+            self.assertTrue((workdir / "merged_candidate.anonymized.screen-ocr.superseded.txt").is_file())
+            self.assertTrue((workdir / "merge_summary.superseded.json").is_file())
 
 
 if __name__ == "__main__":

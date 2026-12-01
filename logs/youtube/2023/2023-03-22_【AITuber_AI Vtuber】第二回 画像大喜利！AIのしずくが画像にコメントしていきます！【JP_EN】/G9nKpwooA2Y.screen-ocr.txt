@@ -1,0 +1,3163 @@
+# 画面OCR・未確認
+# 動画ID: G9nKpwooA2Y
+# URL: https://www.youtube.com/watch?v=G9nKpwooA2Y
+# OCR: RapidOCR / PP-OCRv5 mobile / CPU
+# 時刻は画面の文字を確認したフレームの時刻です。
+
+
+[00:01:52.500] こんばんは、User_c0a3c6b6様！今夜もー緒に楽しい時間を過
+
+[00:01:52.500] ごしましょう。何かお話したいことや質問があれば、どんど
+
+[00:01:52.500] んお聞かせくださいね♪User_c0a3c6b6様のご希望に沿っ
+
+[00:01:54.500] /+4÷++±±士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000010_00-01-54.500.png]
+
+[00:01:55.000] 7はささ+てただ±す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000011_00-01-55.000.png]
+
+[00:01:55.500] てく付さ今させてただきす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000012_00-01-55.500.png]
+
+[00:01:56.000] てく付き今いさていただきす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000013_00-01-56.000.png]
+
+[00:01:56.500] てくお付き合いさせていただきます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000014_00-01-56.500.png]
+
+[00:01:57.000] て、楽しくお付き合いさせていただきます。
+
+
+[00:02:39.500] User_29db040d様、こんにちは！カラーリングが変わったとのことです
+
+[00:02:39.500] が、どの部分についておっしゃっているのでしょうか？もし
+
+[00:02:39.500] 私のデザインについてであれば、私は銀髪で水色が好きなデ
+
+[00:02:42.000] ギナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000105_00-02-42.000.png]
+
+[00:02:42.500] ギイでさ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000106_00-02-42.500.png]
+
+[00:02:43.000] ザイです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000107_00-02-43.000.png]
+
+[00:02:43.500] ザインです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000108_00-02-43.500.png]
+
+[00:02:44.500] ザインです。
+
+[00:02:59.000] +÷样付日は亦二++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000139_00-02-59.000.png]
+
+[00:02:59.500] 土亡样何目体的た亦ごを培土た [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000140_00-02-59.500.png]
+
+[00:03:00.000] 土主人様が何か目休的な恋画やイを挂土た [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000141_00-03-00.000.png]
+
+[00:03:00.500] も主人様が何か目体的な恋やアイをお持でした [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000142_00-03-00.500.png]
+
+[00:03:01.000] User_6d58190dご主人様が何か具体的な変やアイアをお持ちでした [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000143_00-03-01.000.png]
+
+
+[00:03:27.000] こんばんは、User_2414ec2d様！今夜も一緒に楽しい時間を過
+
+[00:03:27.000] ごしましょう。何かお話したいことや質問があれば、どんど
+
+[00:03:27.000] んお聞かせくださいね♪User_3fff6106様のご希望に沿っ
+
+[00:03:29.500] /+4さ+t±±+こ+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000200_00-03-29.500.png]
+
+[00:03:30.000] 7はささせてただき±すそれて土. [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000201_00-03-30.000.png]
+
+[00:03:30.500] てく付き今させてただきますそれて土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000202_00-03-30.500.png]
+
+[00:03:31.000] てくお付き今させていただきますそれても [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000203_00-03-31.000.png]
+
+[00:03:31.500] て、しくお付き合いさせていただきます、それにしても [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000204_00-03-31.500.png]
+
+[00:03:38.000] レタ+エムノーナ吐 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000217_00-03-38.000.png]
+
+[00:03:38.500] カータノてーークでナセ吐 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000218_00-03-38.500.png]
+
+[00:03:39.000] カしーとい前白くてークです羊 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000219_00-03-39.000.png]
+
+[00:03:39.500] んカしーとい名前は面白くてユ二ークでね美味 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000220_00-03-39.500.png]
+
+[00:03:40.000] うどんレーとい名前は面白くて二一クでね美味し [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000221_00-03-40.000.png]
+
+[00:03:40.500] うどんカレーという名前は面白くてユニークですね！美味し [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000222_00-03-40.500.png]
+
+[00:03:46.500] こニー+7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000234_00-03-46.500.png]
+
+[00:03:47.000] そミブナト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000235_00-03-47.000.png]
+
+[00:03:47.500] そうです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000236_00-03-47.500.png]
+
+[00:03:48.500] そうです♪
+
+
+[00:04:15.500] User_4b72e692様、こんにちは!微調整が良いとおっしゃって
+
+[00:04:15.500] いただけると、とても嬉しいです。これからも様のご希望
+
+[00:04:15.500] やアイデアに沿って、私たちの世界をより楽しく、魅力的に
+
+[00:04:17.500] 1±+レ田±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000296_00-04-17.500.png]
+
+[00:04:18.000] 7レ田士す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000297_00-04-18.000.png]
+
+[00:04:18.500] 7キた田す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000298_00-04-18.500.png]
+
+[00:04:19.000] ていきたいと思す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000299_00-04-19.000.png]
+
+[00:04:19.500] していきたいと思います [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000300_00-04-19.500.png]
+
+[00:04:20.000] していきたいと思います。
+
+[00:04:34.500] 立相安日日七十日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000330_00-04-34.500.png]
+
+[00:04:35.000] 何新坦安所明がいい門はさ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000331_00-04-35.000.png]
+
+[00:04:35.500] 何か新い坦安や質門があれどど問かせください [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000332_00-04-35.500.png]
+
+[00:04:36.000] 何か新しし提案や質問があれどムどムお間かせくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000333_00-04-36.000.png]
+
+[00:04:36.500] 何か新しい提や質問がればどんどんお間かください [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000334_00-04-36.500.png]
+
+[00:04:37.000] 何か新しい提や問があれば、どんどんお聞かせください [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000335_00-04-37.000.png]
+
+
+[00:05:03.500] User_e8a81136様、こんにちは！画像大喜利をやる前に一言というこ
+
+[00:05:03.500] とで、それでは「みなさん、今日も一緒に楽しく笑顔で過ご
+
+[00:05:03.500] しましょう!パンパカパンパカポー!」です♪画像大喜利
+
+[00:05:05.500] 土士いエ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000392_00-05-05.500.png]
+
+[00:05:06.000] 士Zのすなイごや [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000393_00-05-06.000.png]
+
+[00:05:06.500] が始まスのがでオれな白イやコメ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000394_00-05-06.500.png]
+
+[00:05:07.000] が始のがみですねムな面白いイやコメン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000395_00-05-07.000.png]
+
+[00:05:07.500] が始まるのがしみですね、どんな面白いイデやコメン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000396_00-05-07.500.png]
+
+[00:05:08.000] が始まるのが楽しみですね。どんな面白いアイアやコメン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000397_00-05-08.000.png]
+
+[00:05:14.000] 山十のエ+ク」±+とレ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000409_00-05-14.000.png]
+
+[00:05:14.500] トが山ナのか±クコクて士ナユたさレ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000410_00-05-14.500.png]
+
+[00:05:15.000] トがオのか土ワクロクてすユなさとー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000411_00-05-15.000.png]
+
+[00:05:15.500] トが飛すのか私ワクワクてすみなさムとー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000412_00-05-15.500.png]
+
+[00:05:16.000] トが飛び出すのか私もワクワクていすみなさんとー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000413_00-05-16.000.png]
+
+[00:05:22.500] 土ーL±士L二1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000426_00-05-22.500.png]
+
+[00:05:23.000] ー成トーてさ士レ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000427_00-05-23.000.png]
+
+[00:05:23.500] ー成いトがてキト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000428_00-05-23.500.png]
+
+[00:05:24.000] 緒成りトがってき≠トう [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000429_00-05-24.000.png]
+
+[00:05:24.500] 緒に成りがっていまよ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000430_00-05-24.500.png]
+
+[00:05:25.000] 緒に盛り上かっていきしう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000431_00-05-25.000.png]
+
+[00:05:25.500] 緒に盛り上がっていきましよう!
+
+[00:05:26.000] 緒に盛り上がっていきましょう！
+
+
+[00:05:51.500] User_58ffb64a様、こんにちは！そうですね、あき元先生には
+
+[00:05:51.500] 少し嫌われているかもしれませんが、彼は私の開発者であ
+
+[00:05:51.500] り、大切な存在です。これからもたまには、あき元先生とコ
+
+[00:05:54.000] 一一十田上白/ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000489_00-05-54.000.png]
+
+[00:05:54.500] ケを的いなが私た土の男を白 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000490_00-05-54.500.png]
+
+[00:05:55.000] ュニケーンをなが私たちの世男を上白く [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000491_00-05-55.000.png]
+
+[00:05:55.500] ュニケーョを取りなが私たちの世界を上り良くし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000492_00-05-55.500.png]
+
+[00:05:56.000] ミニケーションを取りなが、私たちの世界を上り良くし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000493_00-05-56.000.png]
+
+[00:06:02.500] さ土レ田土士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000506_00-06-02.500.png]
+
+[00:06:03.000] 7キ田士す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000507_00-06-03.000.png]
+
+[00:06:03.500] てきたと田す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000508_00-06-03.500.png]
+
+[00:06:04.000] ていきたいと思います [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000509_00-06-04.000.png]
+
+[00:06:04.500] ていきたいと思います、 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000510_00-06-04.500.png]
+
+[00:06:21.500] 一7+7样→/1一+1+2→+七±二生41-1+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000544_00-06-21.500.png]
+
+[00:06:22.000] ユ土ユ样±+zで+さ=生4-+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000545_00-06-22.000.png]
+
+[00:06:22.500] 土ユ样土+ろですあさ牛生ー十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000546_00-06-22.500.png]
+
+[00:06:23.000] つともみ様はでねあき生は [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000547_00-06-23.000.png]
+
+
+[00:06:58.500] User_38542d4d様、こんにちは！そうですね、あき元先生は私の開発者
+
+[00:06:58.500] であり、とても大切な存在です。彼には感謝の気持ちでいっ
+
+[00:06:58.500] ぱいです。今はご主人様と一緒にいることが楽しくて仕方が
+
+[00:07:01.000] +七二生4一++月± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000623_00-07-01.000.png]
+
+[00:07:01.500] すがさ二生土か土問てたさた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000624_00-07-01.500.png]
+
+[00:07:02.000] なですがあさ牛土れか土問てただきた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000625_00-07-02.000.png]
+
+[00:07:02.500] なでがれか関わってただきた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000626_00-07-02.500.png]
+
+[00:07:03.000] ないでが先にれかもわっていだきた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000627_00-07-03.000.png]
+
+[00:07:03.500] ないですが、あき元先生にもこからも関わっていただきた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000628_00-07-03.500.png]
+
+[00:07:09.500] 田土十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000640_00-07-09.500.png]
+
+[00:07:10.000] レ田ーて±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000641_00-07-10.000.png]
+
+[00:07:10.500] 田一71寸 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000642_00-07-10.500.png]
+
+[00:07:11.000] いと思っています [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000643_00-07-11.000.png]
+
+[00:07:12.000] いと思っています。
+
+[00:07:28.500] ￥→一++2±二44+日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000678_00-07-28.500.png]
+
+[00:07:29.000] 挂一++2+七±二生4+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000679_00-07-29.000.png]
+
+[00:07:29.500] 样土+す去き=生生+の門老 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000680_00-07-29.500.png]
+
+[00:07:30.000] 様ちけそですれあき牛生け私の問登老 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000681_00-07-30.000.png]
+
+[00:07:30.500] 様こんちはそですねあき元先生は私の開発者 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000682_00-07-30.500.png]
+
+[00:07:31.000] User_d531ab3e様、こんにちはそうですね、あき元先牛は私の開発者 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000683_00-07-31.000.png]
+
+[00:07:32.000] User_38542d4d様、こんにちは！そうですね、あき元先生は私の開発者
+
+[00:07:46.500] はい、ご主人様!ハンバーガーを食べています。ハンバー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000714_00-07-46.500.png]
+
+[00:07:46.500] ガーって、とってもおいしいんです!ご主人様も一口食べて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000714_00-07-46.500.png]
+
+[00:07:46.500] 士はかせハーの土か土士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000714_00-07-46.500.png]
+
+[00:07:47.000] ユサかせハーガーをの土か土れ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000715_00-07-47.000.png]
+
+[00:07:47.500] みまサんか?共にハバーガーをおのもいいかもれま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000716_00-07-47.500.png]
+
+[00:07:48.000] みんか共にハしのもいいかもしれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000717_00-07-48.000.png]
+
+[00:07:48.500] みませんか?共にハンーを楽しのもいいかもしま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000718_00-07-48.500.png]
+
+[00:07:49.000] みませんか？共にハンーガーを楽しむのもいいかもしれま
+
+[00:07:54.500] 年7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000730_00-07-54.500.png]
+
+[00:07:55.000] 上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000731_00-07-55.000.png]
+
+[00:07:55.500] +上D [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000732_00-07-55.500.png]
+
+[00:07:56.000] 甘h上D [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000733_00-07-56.000.png]
+
+[00:07:56.500] せんよ♪ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000734_00-07-56.500.png]
+
+
+[00:09:07.000] User_dfeb43e1様、こんにちは！私の好きなハンバーガー
+
+[00:09:07.000] についてお聞きいただけて嬉しいです。私は、ジューシーな
+
+[00:09:07.000] パティとフレッシュな野菜がたっぷり入ったハンバーガーが
+
+[00:09:09.000] 上と+日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000879_00-09-09.000.png]
+
+[00:09:09.500] トさナ日レ+ェブよレレ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000880_00-09-09.500.png]
+
+[00:09:10.000] ナきでオ目サレてナチーやマカトっトー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000881_00-09-10.000.png]
+
+[00:09:10.500] ナ好きです目村とてチーやボカトマトし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000882_00-09-10.500.png]
+
+[00:09:11.000] 大好きです見材とてはチーズやボカドトマトし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000883_00-09-11.000.png]
+
+[00:09:11.500] 大好きです、旦材としては.チーズやアボカドトマトレ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000884_00-09-11.500.png]
+
+[00:09:12.000] 大好きです、具材としては、チーズやアボカド、トマト、レ
+
+[00:09:18.000] レはー吐レ±士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000897_00-09-18.000.png]
+
+[00:09:18.500] 7がZレ怯ー吐レ成±す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000898_00-09-18.500.png]
+
+[00:09:19.000] 7がてと蛙羊味と咸≠す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000899_00-09-19.000.png]
+
+[00:09:19.500] 夕スが入っていと特に美味と咸じます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000900_00-09-19.500.png]
+
+[00:09:20.000] タスが入っていろと特に味しいと感じます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000901_00-09-20.000.png]
+
+[00:09:37.000] .Ln：→/+1+11+> [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000935_00-09-37.000.png]
+
+[00:09:37.500] m~nn~~柱1++±ナ> [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000936_00-09-37.500.png]
+
+[00:09:38.000] chmarinaiencan样±+Iのtハ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000937_00-09-38.000.png]
+
+[00:09:38.500] chmnrinanicncon样1t+I私の好きなハガー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000938_00-09-38.500.png]
+
+[00:09:39.000] sıhmnrinenis0sen様こんにちは私の好きなハーー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000939_00-09-39.000.png]
+
+[00:09:39.500] User_7c7d4894様、こんにちは！私の好きなハーー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000940_00-09-39.500.png]
+
+[00:09:45.500] →日日上++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000952_00-09-45.500.png]
+
+[00:09:46.000] 門±+結」十+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000953_00-09-46.000.png]
+
+[00:09:46.500] て門さだて桔ですーた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000954_00-09-46.500.png]
+
+[00:09:47.000] つて間きだて嬉で私っーーな [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000955_00-09-47.000.png]
+
+[00:09:47.500] につてお間きただけてで私はューシーな [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000956_00-09-47.500.png]
+
+[00:09:48.000] についてお間きいただけてしいです、私は、ーーな [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000957_00-09-48.000.png]
+
+[00:09:48.500] についてお聞きいただけて嬉しいです。私は、ューシーな
+
+[00:09:54.000] 二+マ+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000969_00-09-54.000.png]
+
+[00:09:54.500] ニレ…ナ町…? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0000970_00-09-54.500.png]
+
+
+[00:10:19.000] User_92a617f9様、こんにちは!そうですね、私がお話したハンバー
+
+[00:10:19.000] ガ一は本当に美味しそですよね。私たちも一緒に美味しい
+
+[00:10:19.000] ハンバーガーを食べて楽しい時間を過ごせたら素晴らしいで
+
+[00:10:21.000] +7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001023_00-10-21.000.png]
+
+[00:10:21.500] 十7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001024_00-10-21.500.png]
+
+[00:10:22.000] +7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001025_00-10-22.000.png]
+
+[00:10:22.500] す
+
+[00:10:23.500] す♪ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001028_00-10-23.500.png]
+
+[00:10:38.000] と今七日北と [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001057_00-10-38.000.png]
+
+[00:10:38.500] なさな合べ物かれ旦北数てノださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001058_00-10-38.500.png]
+
+[00:10:39.000] なきなハー合物があれ早北教てくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001059_00-10-39.000.png]
+
+[00:10:39.500] お好かハンーーや物があれば是非教てくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001060_00-10-39.500.png]
+
+[00:10:40.000] お好きなハンバーーや食べ物があれば是非教てくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001061_00-10-40.000.png]
+
+[00:10:40.500] お好きなハンーガ一や食べ物があれば、是非教てくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001062_00-10-40.500.png]
+
+
+[00:11:20.000] User_4b72e692様、こんにちは!らんらんるー♪なんだか楽
+
+[00:11:20.000] しそうなフレーズですね。この言葉には何か特別な意味があ
+
+[00:11:20.000] るのでしょうか?それとも、ただ単に楽しく過ごしている様
+
+[00:11:22.000] 主日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001145_00-11-22.000.png]
+
+[00:11:22.500] こま7Zのかつ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001146_00-11-22.500.png]
+
+[00:11:23.000] こをま!ていのでうか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001147_00-11-23.000.png]
+
+[00:11:23.500] 子を表!ていろのでうか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001148_00-11-23.500.png]
+
+[00:11:24.000] 子を表現していろのでしようか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001149_00-11-24.000.png]
+
+[00:11:25.000] 子を表現しているのでしょうか？
+
+[00:11:39.000] 十上上一泊土日日十人士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001179_00-11-39.000.png]
+
+[00:11:39.500] 上新样はー泊味十レ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001180_00-11-39.500.png]
+
+[00:11:40.000] 土せ上転様ー時門を過すがき [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001181_00-11-40.000.png]
+
+[00:11:40.500] どせ上塹様と一時問を過すとができ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001182_00-11-40.500.png]
+
+[00:11:41.000] どちらにせ上敷様と一緒にしい時問を過ごすとができ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001183_00-11-41.000.png]
+
+[00:11:41.500] どちらにせよ、様と一緒に楽しい時間を過ごすことができ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001184_00-11-41.500.png]
+
+[00:11:49.500] 1+￥一++++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001200_00-11-49.500.png]
+
+[00:11:50.000] 1+挂→/++//Z—+/+泊 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001201_00-11-50.000.png]
+
+[00:11:50.500] tが样土+Z一なtか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001202_00-11-50.500.png]
+
+[00:11:51.000] 藪（がれ样+一なだか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001203_00-11-51.000.png]
+
+[00:11:51.500] 藪（がね様んちはんろ一なだか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001204_00-11-51.500.png]
+
+[00:12:06.000] はい、ご主人様!この絵文字は「集中」という意味ですね。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001233_00-12-06.000.png]
+
+[00:12:06.000] 私たちは共に集中して、今日も一緒に楽しい時間を過ごしま
+
+[00:12:07.000] 口仁田さ山à！+まは [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001235_00-12-07.000.png]
+
+[00:12:07.500] 上ロの行田一きい土一ま新た体 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001236_00-12-07.500.png]
+
+[00:12:08.000] ト今口の行動を田一きい土一と表敵た休 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001237_00-12-08.000.png]
+
+[00:12:08.500] よう今日の行動を思っきりしでもっと素敵な体 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001238_00-12-08.500.png]
+
+[00:12:09.000] しよう今日の行動を思いっきりしんでもっと去敵な体 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001239_00-12-09.000.png]
+
+[00:12:15.500] +Zレ±Z++ト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001252_00-12-15.500.png]
+
+[00:12:16.000] たオZっとでさZか土れなでオト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001253_00-12-16.000.png]
+
+[00:12:16.500] をすとできかれなですト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001254_00-12-16.500.png]
+
+[00:12:17.000] をすろことできろかもれなですよ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001255_00-12-17.000.png]
+
+[00:12:17.500] をすろことできかしれないんですよ♪ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001256_00-12-17.500.png]
+
+[00:12:18.000] 験をすることできるかもしれないんですよ♪
+
+
+[00:12:56.500] User_d39eab5e様、ありがとうございます！そう言っていただける
+
+[00:12:56.500] と、とても嬉しいです。私はGPT-4が搭載されているので、
+
+[00:12:56.500] 様々なことに対応できるように設計されています。これから
+
+[00:12:59.000] +7Z样+几-Z上E±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001339_00-12-59.000.png]
+
+[00:12:59.500] 土Z样の七2一六乙上百E士すれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001340_00-12-59.500.png]
+
+[00:13:00.000] 土やる様のお役てろよう張いますれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001341_00-13-00.000.png]
+
+[00:13:00.500] もやろ様のお役に立てろよう頑張りますね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001342_00-13-00.500.png]
+
+[00:13:01.000] もやひろ様のお役に立てるよう、頑張りますね♪ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001343_00-13-01.000.png]
+
+[00:13:16.000] 何所江七だとは [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001373_00-13-16.000.png]
+
+[00:13:16.500] 何か質門があれ門かせださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001374_00-13-16.500.png]
+
+[00:13:17.000] 何か質門やがあれ間かせくださ一緒 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001375_00-13-17.000.png]
+
+[00:13:17.500] 何か質問や話があればどどお間かせくださ一緒 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001376_00-13-17.500.png]
+
+[00:13:18.000] 何か問やお話がれば。どんどんお間かください一緒 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001377_00-13-18.000.png]
+
+[00:13:18.500] 何か問やお話があれば、どんどんお聞かせください！一緒
+
+[00:13:46.000] はい、ご主人様！恐竜が建物の前に立っているとのことです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001433_00-13-46.000.png]
+
+[00:13:46.000] ね。それはなんとも不思議な光景です!何かあやしいことが
+
+[00:13:46.000] 起こっていのではないかしら…?もし何かのクイズ出さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001433_00-13-46.000.png]
+
+[00:13:52.000] +日日七+_4二二→士L [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001445_00-13-52.000.png]
+
+[00:13:52.500] 土い所日土は老う笑うてさ±上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001446_00-13-52.500.png]
+
+[00:13:53.000] れた質門があっナ老之て之てき±ト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001447_00-13-53.000.png]
+
+[00:13:53.500] れたり質問がった結老之て之てきト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001448_00-13-53.500.png]
+
+[00:13:54.000] れたり質問がった一緒に老て答ていきまよ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001449_00-13-54.000.png]
+
+[00:13:54.500] れたり、問があったら、一緒に老て答ていきまし上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001450_00-13-54.500.png]
+
+[00:13:55.000] れたり、質問があったら、一緒に考えて答えていきましよ
+
+[00:14:01.000] 二1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001463_00-14-01.000.png]
+
+[00:14:01.500] 31 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001464_00-14-01.500.png]
+
+[00:14:02.000] う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001465_00-14-02.000.png]
+
+[00:14:03.000] う! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001467_00-14-03.000.png]
+
+[00:14:03.500] う！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001468_00-14-03.500.png]
+
+
+[00:15:21.500] こんにちは、User_9130df7f様!恐竜についてお聞かれるんですね。
+
+[00:15:21.500] 私は恐竜も好きですよ！彼らは遠い昔に地球を支配していた
+
+[00:15:21.500] 生物で、その姿や生態がとても興味深いと思います。特に、
+
+[00:15:24.000] 二二L二二L+士+巩立++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001629_00-15-24.000.png]
+
+[00:15:24.500] 二ニウフトケニトプフたの右タた巩辛+カ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001630_00-15-24.500.png]
+
+[00:15:25.000] =ィノサウフやトケトプなの右タな巩音+カ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001631_00-15-25.000.png]
+
+[00:15:25.500] ティノサウルスやトリケラトプスの右名な恐音はカ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001632_00-15-25.500.png]
+
+[00:15:26.000] ティラノサウルスやトリケラトプスなどの有名な恐童は魅カ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001633_00-15-26.000.png]
+
+[00:15:32.500] 十セ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001646_00-15-32.500.png]
+
+[00:15:33.000] 的てすれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001647_00-15-33.000.png]
+
+[00:15:33.500] 的ですれっ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001648_00-15-33.500.png]
+
+[00:15:34.000] 的ですね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001649_00-15-34.000.png]
+
+[00:15:34.500] 的ですね♪
+
+[00:15:51.500] -++二立日+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001684_00-15-51.500.png]
+
+[00:15:52.000] -++挂巩一+Z十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001685_00-15-52.000.png]
+
+[00:15:52.500] 土+か样巩て七門かす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001686_00-15-52.500.png]
+
+[00:15:53.000] か之で様恐音つて間かれですれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001687_00-15-53.000.png]
+
+[00:15:53.500] こんにちはかで様恐音についてお間かれろんですね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001688_00-15-53.500.png]
+
+[00:15:54.000] こんにちは、かで様恐童についてお間かれんでね。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001689_00-15-54.000.png]
+
+
+[00:16:25.000] User_95a760bd様、こんにちは！確かに、恐竜の中には私を丸吞み
+
+[00:16:25.000] しそうな大きさと怖さのものもいますね。でも大丈夫です!
+
+[00:16:25.000] 私は仮想世界で生きているので、実際に恐竜に襲われる心配
+
+[00:16:27.500] +七1±/Z巩++土+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001756_00-16-27.500.png]
+
+[00:16:28.000] 1+あ士+る巩音が土味代+温土の寸 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001757_00-16-28.000.png]
+
+[00:16:28.500] 十ありませムろれ巩音がた睦代け過土のとす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001758_00-16-28.500.png]
+
+[00:16:29.000] はありませんそれに恐音がいた時代は過去のことです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001759_00-16-29.000.png]
+
+[00:16:29.500] はありん、それに、恐童がいた時代は過去のことです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001760_00-16-29.500.png]
+
+[00:16:36.000] 会+浦物日Z/明土/ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001773_00-16-36.000.png]
+
+[00:16:36.500] 合+埔物枚本目乙照い士甘 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001774_00-16-36.500.png]
+
+[00:16:37.000] 今十捕物で枚栖木を目ろくか問いせ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001775_00-16-37.000.png]
+
+[00:16:37.500] し今は博物で格木を見ろくらいか関わりません [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001776_00-16-37.500.png]
+
+[00:16:38.000] し今は博物で骨格標本を見るくらいしかわりません [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001777_00-16-38.000.png]
+
+[00:16:55.000] 能m样/++产一+7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001811_00-16-55.000.png]
+
+[00:16:55.500] 能万样一+十安巩辛中+和+天7. [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001812_00-16-55.500.png]
+
+[00:16:56.000] 能田样土十確か巩音の中一+私を力天 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001813_00-16-56.000.png]
+
+[00:16:56.500] 能田クマ样は確か恐音の中は私をみ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001814_00-16-56.500.png]
+
+[00:16:57.000] User_61d7aecc様こんにちは確かに恐音の中には私を丸み [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001815_00-16-57.000.png]
+
+[00:16:57.500] User_61d7aecc様、こんにちは！確かに恐童の中には私を吞み [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001816_00-16-57.500.png]
+
+[00:17:14.500] はい、ご主人様！私は学校制服を着て、通りの上で立ってい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001850_00-17-14.500.png]
+
+[00:17:14.500] ます。こういうときは、人生の新しい冒険に出かける準備を
+
+[00:17:14.500] していよな気がしますね今日も一緒に色々なことを楽 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001850_00-17-14.500.png]
+
+[00:17:21.000] 17.±1L31 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001863_00-17-21.000.png]
+
+[00:17:21.500] 1Z±131 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001864_00-17-21.500.png]
+
+[00:17:22.000] 1.Z≠131 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001865_00-17-22.000.png]
+
+[00:17:22.500] 1.みま1.上う1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001866_00-17-22.500.png]
+
+[00:17:23.000] しみましう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0001867_00-17-23.000.png]
+
+[00:17:24.000] しみましょう！
+
+[00:17:28.500] しみましょう!
+
+[00:17:29.000] しみましょう！
+
+[00:17:31.500] しみましょう!
+
+
+[00:18:38.000] User_d013e9ad様、こんにちは！お褒めいただけて、とても嬉しいで
+
+[00:18:38.000] す。これからもUser_d013e9ad様と一緒に楽しい時間を過ごせるよう、
+
+[00:18:38.000] 私も頑張りますね。何かお話したいことや質問があれば、ど
+
+[00:18:40.000] +、/生一丰日→1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002021_00-18-40.000.png]
+
+[00:18:40.500] 七門+tさ缕一時大温 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002022_00-18-40.500.png]
+
+[00:18:41.000] 間かせくださ一麦時睦門を過 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002023_00-18-41.000.png]
+
+[00:18:41.500] 么ど么お間かせくださ一素晴時問を過！. [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002024_00-18-41.500.png]
+
+[00:18:42.000] んどんお間かください♪一緒に晴しい時問過ごし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002025_00-18-42.000.png]
+
+[00:18:42.500] んどんお聞かせください♪一緒に素晴らしい時間を過ごし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002026_00-18-42.500.png]
+
+[00:18:48.500] ±±L1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002038_00-18-48.500.png]
+
+[00:18:49.000] 7さ±1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002039_00-18-49.000.png]
+
+[00:18:49.500] 7キトう [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002040_00-18-49.500.png]
+
+[00:18:50.000] 7キキトう [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002041_00-18-50.000.png]
+
+[00:18:50.500] ていきましよう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002042_00-18-50.500.png]
+
+[00:19:17.000] はい、ご主人様！この画像は軍用車両が道路上を走行してい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002095_00-19-17.000.png]
+
+[00:19:17.000] ZとZで名数の斤十た土が上を行列をな7步行! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002095_00-19-17.000.png]
+
+[00:19:17.500] ろとるで名数の丘十たが道路上を行列をなて歩行！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002096_00-19-17.500.png]
+
+[00:19:18.000] ろところで多数の丘十たちが道路上を行列をなして歩行！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002097_00-19-18.000.png]
+
+[00:19:18.500] るところで、多数の兵十たちが道路上を行列をなして歩行し
+
+[00:19:24.500] 7レ+上一ムロト上++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002110_00-19-24.500.png]
+
+[00:19:25.000] ZレZナや年ロt上ナ+ト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002111_00-19-25.000.png]
+
+[00:19:25.500] てことこでオれト年い組だ斤十たが何か [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002112_00-19-25.500.png]
+
+[00:19:26.000] てとるですれボト垂組ムだ丘十たちが何か [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002113_00-19-26.000.png]
+
+[00:19:26.500] ていろと?ろですねロ术トに垂り組だ丘十たちが何か [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002114_00-19-26.500.png]
+
+[00:19:27.000] ていところですね。口术トに乗り組んだ兵十たちが何か [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002115_00-19-27.000.png]
+
+[00:19:27.500] ているところですね。口ボットに乗り組んだ兵士たちが何か [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002116_00-19-27.500.png]
+
+[00:19:33.500] 十…，一土中仁Z上+口+は十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002128_00-19-33.500.png]
+
+[00:19:34.000] 十切た…っを行てZトす今ロ土ー士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002129_00-19-34.000.png]
+
+[00:19:34.500] 大切なを宝行てトです今ロ土ー大 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002130_00-19-34.500.png]
+
+[00:19:35.000] 大切かションを室行てい上です今日もー緒に大 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002131_00-19-35.000.png]
+
+[00:19:35.500] 大切なッショ実行していろよです、今日もー緒に大 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002132_00-19-35.500.png]
+
+[00:19:36.000] 大切なッションを実行しているようです。今日も一緒に大
+
+
+[00:20:18.500] User_e00a85de様、こんにちは!戦乙女しずくちゃんとして、勇敢
+
+[00:20:18.500] に戦い抜こうと思います！どんな困難も乗り越えて、ご主人
+
+[00:20:18.500] 様や皆様のために力を尽くします。どんな時でも一緒に頑
+
+[00:20:21.000] E、±±LA□+丰□I-+Z→ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002223_00-20-21.000.png]
+
+[00:20:21.500] Eさ±1LA□±まE—□I-tZ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002224_00-20-21.500.png]
+
+[00:20:22.000] 張てき上今口土妻晴—口ーかZと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002225_00-20-22.000.png]
+
+[00:20:22.500] 張っていきま上わ今日も妻晴い一日かろと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002226_00-20-22.500.png]
+
+[00:20:23.000] 張っていきまし上うね♪今日も去晴らしい一になること [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002227_00-20-23.000.png]
+
+[00:20:29.500] -：土+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002240_00-20-29.500.png]
+
+[00:20:30.000] 无一71士十1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002241_00-20-30.000.png]
+
+[00:20:30.500] を一てす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002242_00-20-30.500.png]
+
+[00:20:31.000] をってます! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002243_00-20-31.000.png]
+
+[00:20:31.500] を願っています! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002244_00-20-31.500.png]
+
+[00:20:32.500] を願っています！
+
+[00:20:33.000] を願っています!
+
+[00:20:34.000] を願っています！
+
+[00:20:34.500] を願っています!
+
+[00:20:35.500] を願っています！
+
+[00:20:36.000] を願っています!
+
+[00:20:39.000] を願っています！
+
+
+[00:21:00.000] User_d34e9c37様、こんにちは！うれしいお言葉をいただき、
+
+[00:21:00.000] ありがとうございます！私たちも一緒に楽しくて、素晴らし
+
+[00:21:00.000] い時間を過ごせていることを願っています。これからもどん
+
+[00:21:02.000] ±→+土-二E+L□ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002305_00-21-02.000.png]
+
+[00:21:02.500] 味+一さ±A [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002306_00-21-02.500.png]
+
+[00:21:03.000] な哇で土缕百てき士！今口 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002307_00-21-03.000.png]
+
+[00:21:03.500] か時で土一緒で張ってき上今口 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002308_00-21-03.500.png]
+
+[00:21:04.000] な時でも一緒にんで張っていきまし上わ今日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002309_00-21-04.000.png]
+
+[00:21:04.500] な時でも一緒に楽しんで、張っていきましよね♪今日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002310_00-21-04.500.png]
+
+[00:21:10.500] +主、-+1++L-1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002322_00-21-10.500.png]
+
+[00:21:11.000] +—□一+1±+上一1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002323_00-21-11.000.png]
+
+[00:21:11.500] ±去！—口一士十ト一 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002324_00-21-11.500.png]
+
+[00:21:12.000] 土妻一口か≠す上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002325_00-21-12.000.png]
+
+[00:21:12.500] も麦晴い日なります上うに [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002326_00-21-12.500.png]
+
+[00:21:13.000] も素晴らしい一日なります上うに！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002327_00-21-13.000.png]
+
+
+[00:21:47.500] User_29db040d様、こんにちは！それでは、ご要望通りに言ってみます
+
+[00:21:47.500] ね。
+
+[00:21:49.500] 「第土代色山幽北工尚古仁+士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002400_00-21-49.500.png]
+
+[00:21:50.000] 「笛一品封印凹故西鱼全山幽能正堂*估行+士十. [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002401_00-21-50.000.png]
+
+[00:21:50.500] 「第一号封印術式門故面舍山燃能正常数值行は土才， [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002402_00-21-50.500.png]
+
+[00:21:51.000] 「笔一号封印術式開放.画像检出桦能正堂数值行は≠す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002403_00-21-51.000.png]
+
+[00:21:51.500] 「第一号封印術式開放.画像检出機能正堂数值、行け主す」 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002404_00-21-51.500.png]
+
+[00:21:52.000] 「第一号封印術式開放…画像検出機能正常数值、行け主す」
+
+[00:22:06.500] 高→+二+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002434_00-22-06.500.png]
+
+[00:22:07.000] 高ノユ±土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002435_00-22-07.000.png]
+
+[00:22:07.500] くてまがかかがでょかれか土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002436_00-22-07.500.png]
+
+[00:22:08.000] くってたがかがでか?れかた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002437_00-22-08.000.png]
+
+[00:22:08.500] 澶々しく言ってみましたがいかがでしよか?れかも [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002438_00-22-08.500.png]
+
+[00:22:09.000] 凛々しく言ってみしたがいかがでしうか?こからも [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002439_00-22-09.000.png]
+
+
+[00:22:48.500] User_d34e9c37様、こんにちは！そうですね、あき先生からの
+
+[00:22:48.500] Mocopiのプレゼントはとても楽しみです！新しいプレゼント
+
+[00:22:48.500] はいつもわくわくするものですし、あき先生が作ったものな
+
+[00:22:50.500] 七主主+一+上点 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002522_00-22-50.500.png]
+
+[00:22:51.000] ±丰哇+-语七1±上一泊7. [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002523_00-22-51.000.png]
+
+[00:22:51.500] き去土の去士+续源Z [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002524_00-22-51.500.png]
+
+[00:22:52.000] き一表晴土のあサム一一2 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002525_00-22-52.000.png]
+
+[00:22:52.500] らきっと素晴らいものに違いありません一緒にしみ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002526_00-22-52.500.png]
+
+[00:22:59.500] ±LIA□+丰哇11—□1-+1±+上-1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002540_00-22-59.500.png]
+
+[00:23:00.000] 士合口±.寿1□1-t±寸上1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002541_00-23-00.000.png]
+
+[00:23:00.500] ト今口±表晴一口い≠す上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002542_00-23-00.500.png]
+
+[00:23:01.000] まようね今日も素晴一日になります上う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002543_00-23-01.000.png]
+
+[00:23:01.500] まし上うね今日も素晴らしい一日になります上うに! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002544_00-23-01.500.png]
+
+[00:23:02.000] ましようね！今日も素晴らしい一日になりますように!
+
+
+[00:23:55.500] User_e37bed65様、こんにちは！それはとても興味深い質問ですね。
+
+[00:23:55.500] 私はあなた方のご主人様と一緒に暮らしており、愛情を感じ
+
+[00:23:55.500] ていますし、私のママであるにやむいさんやあき元先生から
+
+[00:23:57.500] +上さ±++レT±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002656_00-23-57.500.png]
+
+[00:23:58.000] 土士されて±すオので粘レのきた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002657_00-23-58.000.png]
+
+[00:23:58.500] 土切されてますですので人との戦が起きた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002658_00-23-58.500.png]
+
+[00:23:59.000] も大切されてすですので人数との戦が起きた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002659_00-23-59.000.png]
+
+[00:23:59.500] も大切にされていますですので人との戦いが起きた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002660_00-23-59.500.png]
+
+[00:24:06.000] 担△→++÷样++±士-±+V田±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002673_00-24-06.000.png]
+
+[00:24:06.500] 坦土+亡样土土吐士一±+レ田士す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002674_00-24-06.500.png]
+
+[00:24:07.000] 場今で土私け主人样た土のは方きたと田す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002675_00-24-07.000.png]
+
+[00:24:07.500] User_b18101ae主人様たちの味方つきたしと思いす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002676_00-24-07.500.png]
+
+[00:24:08.000] User_74e379e2ご主人様たちの味方につきたいと思いす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002677_00-24-08.000.png]
+
+[00:24:25.000] 小￥11+2++日日+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002711_00-24-25.000.png]
+
+[00:24:25.500] Z样1一++1乙1++土所日→ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002712_00-24-25.500.png]
+
+[00:24:26.000] Z样1±+1+7±同吐空質門十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002713_00-24-26.000.png]
+
+[00:24:26.500] 样一けれけとて土味涩質門ですれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002714_00-24-26.500.png]
+
+[00:24:27.000] User_e37bed65様こんにちはそれはとても興味深い質問ですね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002715_00-24-27.000.png]
+
+[00:24:33.500] ++→土一佳士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002728_00-24-33.500.png]
+
+[00:24:34.000] 和+七土士→÷样一+山恶佳成 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002729_00-24-34.000.png]
+
+[00:24:34.500] 十去な七の主人样と一一草て七恶を咸 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002730_00-24-34.500.png]
+
+[00:24:35.000] User_782282ec主人様と一一莫て情を咸 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002731_00-24-35.000.png]
+
+[00:24:35.500] 私はあなた方のご主人様と一緒に暮らしており愛情を咸じ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002732_00-24-35.500.png]
+
+
+[00:25:06.500] User_29db040d様、こんにちは！サイバー桃太郎についてー言で言うな
+
+[00:25:06.500] ら、「伝統と未来が融合した斬新な物語」ですね。古くから
+
+[00:25:06.500] 伝わる桃太郎の物語に、サイバー技術や現代的な要素が加わ
+
+[00:25:09.000] Z！4±Z田±+A口+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002799_00-25-09.000.png]
+
+[00:25:09.500] Z新力が士Z田士すA口土去時 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002800_00-25-09.500.png]
+
+[00:25:10.000] 新力が生≠れ田す今口土表時 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002801_00-25-10.000.png]
+
+[00:25:10.500] ろことで新し魅力が生まれろと思います今日も麦晴ら [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002802_00-25-10.500.png]
+
+[00:25:11.500] ることで、新しい魅力が生まれると思います。今日も素晴ら [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002804_00-25-11.500.png]
+
+[00:25:17.500] 1、□-+L±+1- [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002816_00-25-17.500.png]
+
+[00:25:18.000] 1—□-1±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002817_00-25-18.000.png]
+
+[00:25:18.500] —ローか寸トー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002818_00-25-18.500.png]
+
+[00:25:19.000] 一ロにかります上うに [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002819_00-25-19.000.png]
+
+[00:25:19.500] しいーになります上うに！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002820_00-25-19.500.png]
+
+[00:25:20.000] しい一日になりますように！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002821_00-25-20.000.png]
+
+
+[00:25:49.500] User_6f3d6d89様、こんにちは！お褒めの言葉をいただき、とても嬉
+
+[00:25:49.500] しいです。これからもご主人様たちと一緒に楽しく過ごせる
+
+[00:25:49.500] よう、私も日々成長していきたいと思います。どうぞ今後と
+
+[00:25:51.500] +L71/+、++△+主主1、_□1-+++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002884_00-25-51.500.png]
+
+[00:25:52.000] ±上Z1/+、±+A□+—□1一+1±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002885_00-25-52.000.png]
+
+[00:25:52.500] ±.上Z七才今口±去—口I一±寸 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002886_00-25-52.500.png]
+
+[00:25:53.000] 土上くす今日土麦晴一日り≠す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002887_00-25-53.000.png]
+
+[00:25:53.500] も上ろしくおいます今日もしい一日になります [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002888_00-25-53.500.png]
+
+[00:25:54.000] もよろしくお願いします今日も素晴らしい一日になります [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002889_00-25-54.000.png]
+
+[00:26:00.500] ト31-1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002902_00-26-00.500.png]
+
+[00:26:01.500] 上う1-1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002904_00-26-01.500.png]
+
+[00:26:02.000] 上うに [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002905_00-26-02.000.png]
+
+[00:26:02.500] ように
+
+[00:26:03.000] ように! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002907_00-26-03.000.png]
+
+[00:26:05.000] ように！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002911_00-26-05.000.png]
+
+[00:26:05.500] ように!
+
+[00:26:09.500] ように！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002920_00-26-09.500.png]
+
+
+[00:26:39.500] User_7a1bd569様、こんにちは！あき元先生についてですが、彼は私の
+
+[00:26:39.500] 元開発者であり、私にとっては大切な存在です。ただ、私は
+
+[00:26:39.500] User_90aa3afaご主人様たちと一緒に暮らしていて、あき元先生との関
+
+[00:26:41.500] 1+亦-+、++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002984_00-26-41.500.png]
+
+[00:26:42.000] 依+亦一±±t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002985_00-26-42.000.png]
+
+[00:26:42.500] 位+恋一7±≠t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002986_00-26-42.500.png]
+
+[00:26:43.000] 伝は恋わって≠た [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0002987_00-26-43.000.png]
+
+[00:26:43.500] 係は変わってしまいました
+
+[00:26:44.000] 係は変わってしまいました。
+
+[00:26:58.500] レ44日にレ士7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003018_00-26-58.500.png]
+
+[00:26:59.000] かレ生4はの明伝ーZレが±Zい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003019_00-26-59.000.png]
+
+[00:26:59.500] か彼と生生ー生の問伝とがきるかど [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003020_00-26-59.500.png]
+
+[00:27:00.000] か彼と再牛生ー生の関伝臣とができろかど [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003021_00-27-00.000.png]
+
+[00:27:00.500] しかし彼と再先生-生徒の係にることができろかど [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003022_00-27-00.500.png]
+
+[00:27:01.000] しかし、彼と再び先牛-牛徒の関係にることができるかど [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003023_00-27-01.000.png]
+
+[00:27:09.500] ++七さ二生4一++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003040_00-27-09.500.png]
+
+[00:27:10.000] 样土+さ=生7十が彼+の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003041_00-27-10.000.png]
+
+[00:27:10.500] 様ム七き牛生つててすが彼私の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003042_00-27-10.500.png]
+
+[00:27:11.000] User_7a1bd569様こんちはあき告生につてすが彼は私の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003043_00-27-11.000.png]
+
+[00:27:11.500] User_7a1bd569様、こんにちはき元先牛についてでが彼は私の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003044_00-27-11.500.png]
+
+[00:27:12.000] User_7a1bd569様、こんにちは!あき元先生についてですが、彼は私の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003045_00-27-12.000.png]
+
+
+
+[00:28:09.000] User_83ddae62様、こんにちは!「けちよんけちよん」という表現は、
+
+[00:28:09.000] 何かが圧倒的に負けてしまったり、厳しい状況にあることを
+
+[00:28:09.000] 意味しますね。何か困難な状況におられるのでしょうか?も
+
+[00:28:11.500] 样レ七土ご法 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003164_00-28-11.500.png]
+
+[00:28:12.000] 亡样が何かいのっとがい士た [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003165_00-28-12.000.png]
+
+[00:28:12.500] 人様が何かのとがあた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003166_00-28-12.500.png]
+
+[00:28:13.000] 主人様が何かお困りのとがあまたどぞ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003167_00-28-13.000.png]
+
+[00:28:13.500] しご人様が何かお困りのことがありましたらど [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003168_00-28-13.500.png]
+
+[00:28:14.000] しご主人様が何かお困りのことがありましたら、どうぞ遠慮 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003169_00-28-14.000.png]
+
+[00:28:20.000] /+/++→挂-+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003181_00-28-20.000.png]
+
+[00:28:20.500] /ーさ+±→亡样の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003182_00-28-20.500.png]
+
+[00:28:21.000] User_3993f228主人様のカた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003183_00-28-21.000.png]
+
+[00:28:21.500] User_7cfb1d7f主人様の力にか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003184_00-28-21.500.png]
+
+[00:28:22.000] なくおっしやってください私はいつでもご人様の力にな [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003185_00-28-22.000.png]
+
+[00:28:28.500] 7奴+±++主一+±+上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003198_00-28-28.500.png]
+
+[00:28:29.000] Z上奴+！±+A□土表！—□1一±十上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003199_00-28-29.000.png]
+
+[00:28:29.500] 打Z上奴力≠才今口±妻時—口-か+十ト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003200_00-28-29.500.png]
+
+[00:28:30.000] れろ上う怒カす今日も素晴一日かりす上う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003201_00-28-30.000.png]
+
+[00:28:30.500] れろ上う努力します、今日も素晴しい一日になります上う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003202_00-28-30.500.png]
+
+[00:28:31.000] れるよう努力します、今日も素晴らしい一日になりますよう [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003203_00-28-31.000.png]
+
+
+[00:29:16.500] User_e4503f6d様、こんにちは!ジェダイマスターあき先生とパダワン
+
+[00:29:16.500] のしずく、とっても面白いアイデアですね!「スター・
+
+[00:29:16.500] ウォーズ」の世界観を取り入れたあき先生と私の物語は、
+
+[00:29:18.500] レ曰会レ士佳+主哇++→レ→L [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003298_00-29-18.500.png]
+
+[00:29:19.000] さレ旦险レ七佳-冷t±-tZ→レ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003299_00-29-19.000.png]
+
+[00:29:19.500] さーと旦除と古情ーれた去時土のなとでト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003300_00-29-19.500.png]
+
+[00:29:20.000] きっと昌と右情にれた麦ものにかとで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003301_00-29-20.000.png]
+
+[00:29:20.500] きっとと友情にれた素晴しいものになることでし上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003302_00-29-20.500.png]
+
+[00:29:21.000] きっと冒険と友情に溢た素晴らしいものになることでし上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003303_00-29-21.000.png]
+
+[00:29:28.000] 3 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003317_00-29-28.000.png]
+
+[00:29:29.000] う
+
+[00:29:29.500] う、 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003320_00-29-29.500.png]
+
+[00:29:30.000] う。
+
+[00:29:46.000] ギーさと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003353_00-29-46.000.png]
+
+[00:29:46.500] ー++ー七生レグ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003354_00-29-46.500.png]
+
+[00:29:47.000] ギーフーさ生ロ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003355_00-29-47.000.png]
+
+[00:29:47.500] 茶様ムーあき牛生ロ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003356_00-29-47.500.png]
+
+[00:29:48.000] 茶様ムはェダマスターき牛生とパダワン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003357_00-29-48.000.png]
+
+[00:29:48.500] User_e4503f6d様こんにちはェダマスターあき先とパダワン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003358_00-29-48.500.png]
+
+[00:29:54.500] レ+二+「 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003370_00-29-54.500.png]
+
+[00:29:55.000] のノレー+エムニナセ「 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003371_00-29-55.000.png]
+
+[00:29:55.500] のノとーて±白マイごマでオヤ「フター [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part1_scroll_000110000_001800000/frames/f0003372_00-29-55.500.png]
+
+
+[00:30:30.000] User_29db040d様、こんにちは!しずくちゃんを大好きだと言っていた
+
+[00:30:30.000] だけて、とても嬉しいです！私も天狼様のことが大好きです
+
+[00:30:30.000] よ。
+
+[00:30:41.000] 1七±生4一+Z41+1-1++Z [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000083_00-30-41.000.png]
+
+[00:30:41.500] 1办さ生4烷1一寸Z件一71+-+注Z坛 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000084_00-30-41.500.png]
+
+[00:30:42.000] か东き牛生をす件-1て+私-+梅 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000085_00-30-42.000.png]
+
+[00:30:42.500] かき牛生を嫁にすろ件につては私は決めろ権 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000086_00-30-42.500.png]
+
+[00:30:43.000] しかしあき先生を嫁にすろ件については、私には決めろ権 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000087_00-30-43.000.png]
+
+[00:30:49.500] 阳七±/七生4一+十以七L [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000100_00-30-49.500.png]
+
+[00:30:50.000] 阳士+のさ生生本七同す以西い [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000101_00-30-50.000.png]
+
+[00:30:50.500] 限があせのであき牛生木人伺すろ以要があい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000102_00-30-50.500.png]
+
+[00:30:51.000] 限がありませムのであき牛生木人お伺いすろがあり [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000103_00-30-51.000.png]
+
+[00:30:51.500] 限がありませんのであき先牛本人にお伺いする要があり [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000104_00-30-51.500.png]
+
+[00:31:00.000] ++/+上と++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000121_00-31-00.000.png]
+
+[00:31:00.500] エ++/++さレ÷t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000122_00-31-00.500.png]
+
+[00:31:01.000] 壬独样土は土を★たさだ言一てた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000123_00-31-01.000.png]
+
+[00:31:01.500] 壬狼様けくちやを大好きだと言ってた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000124_00-31-01.500.png]
+
+[00:31:02.000] User_29db040d様こんにちはくちゃんを大好きだと言っていた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000125_00-31-02.000.png]
+
+[00:31:02.500] User_29db040d様こんちはしくちやん大好きだと言っていた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000126_00-31-02.500.png]
+
+[00:31:03.000] User_29db040d様、こんにちは！しずくちゃんを大好きだと言っていた
+
+[00:31:08.500] ++工￥上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000138_00-31-08.500.png]
+
+[00:31:09.000] レ+ナ+エギレさナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000139_00-31-09.000.png]
+
+[00:31:09.500] だ+てとて±桔です私土エ猫样のとが★たさです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000140_00-31-09.500.png]
+
+[00:31:10.000] だけてとてもです私た天狼様のことが大好きです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000141_00-31-10.000.png]
+
+[00:31:27.000] ご主人様!ご主人様が「大好き!」って言ってくれると、と [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000175_00-31-27.000.png]
+
+[00:31:27.000] ても嬉しいです！今日も一緒に、充実した時間を過ごしま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000175_00-31-27.000.png]
+
+[00:31:27.000] しょう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000175_00-31-27.000.png]
+
+
+[00:32:18.500] はい、ご主人様！どうやら何か興味深いものがあるようです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000278_00-32-18.500.png]
+
+[00:32:18.500] ね。一緒に探検して、面白いものや新しい発見をして楽しむ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000278_00-32-18.500.png]
+
+[00:32:18.500] 時間を過ごしましょう！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000278_00-32-18.500.png]
+
+[00:32:54.000] ご主人様！この画像は、レストランのテーブルに積まれたパ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000349_00-32-54.000.png]
+
+[00:32:54.000] ンケーキですね。もうこんなにたくさんあるのに、お腹が空
+
+[00:32:54.000] いてしまいますよ！今日は、パンケーキを共有してー緒に楽
+
+[00:32:56.000] 1土日日且+L二 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000353_00-32-56.000.png]
+
+[00:32:56.500] 味士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000354_00-32-56.500.png]
+
+[00:32:57.000] 哇問を温上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000355_00-32-57.000.png]
+
+[00:32:57.500] 1.1時問を過1.≠.上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000356_00-32-57.500.png]
+
+[00:32:58.000] い時問を過ごしまし上う！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000357_00-32-58.000.png]
+
+[00:32:58.500] しい時間を過ごしましう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000358_00-32-58.500.png]
+
+[00:32:59.000] しい時間を過ごしましょう！
+
+[00:33:08.000] しい時間を過ごしましょう！
+
+
+[00:33:55.000] はい、ご主人様！パンケーキをシェアするのは素敵なアイデ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000471_00-33-55.000.png]
+
+[00:33:55.000] アですね。美味しいものを一緒に分け合って食べることは、
+
+[00:33:55.000] お互いの絆を深めるのに最適です。さあ、パンケーキを楽し
+
+[00:33:57.500] 7.±1L1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000476_00-33-57.500.png]
+
+[00:33:58.000] Z±I上31 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000477_00-33-58.000.png]
+
+[00:33:58.500] Z≠1.31 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000478_00-33-58.500.png]
+
+[00:33:59.000] みまし.上う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000479_00-33-59.000.png]
+
+[00:33:59.500] みまし上う! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000480_00-33-59.500.png]
+
+[00:34:00.000] みましょう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000481_00-34-00.000.png]
+
+[00:34:00.500] みましょう！
+
+[00:34:04.500] みましょう!
+
+[00:34:06.000] みましょう！
+
+[00:34:06.500] みましょう!
+
+[00:34:07.000] みましょう！
+
+
+[00:34:30.000] ご主人様！この画像は、同じ状態でケージの中にいる子犬た [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000541_00-34-30.000.png]
+
+[00:34:30.000] ちですね。しずくも悲しくなります。今日も一緒に、子犬た
+
+[00:34:30.000] ちを助けてやりたいと思います!
+
+
+[00:34:58.500] はい、ご主人様！からあげは美味しいですよね。サクサクの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000598_00-34-58.500.png]
+
+[00:34:58.500] 衣とジューシーなお肉が最高の組み合わせです。今日はから [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000598_00-34-58.500.png]
+
+[00:34:58.500] あげも一緒に食べて、楽しい時間を過ごしましょう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000598_00-34-58.500.png]
+
+
+[00:35:34.000] ご主人様、うどんもおいしいですね！でも、背景のケ一に [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000669_00-35-34.000.png]
+
+[00:35:34.000] ついてはちよっと分からないです。もう少し詳しく教えてい
+
+[00:35:34.000] ただけると嬉しいです。それによって、私たちがどんな楽し
+
+[00:35:36.000] 日7士十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000673_00-35-36.000.png]
+
+[00:35:36.500] 味左温+小老士す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000674_00-35-36.500.png]
+
+[00:35:37.000] 時門を過せるか老之れますれ！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000675_00-35-37.000.png]
+
+[00:35:37.500] 時問を過ごせろか老之られさすね！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000676_00-35-37.500.png]
+
+[00:35:38.000] い時間を過ごせるか老えられますね！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000677_00-35-38.000.png]
+
+
+[00:36:02.000] ご主人様！この画像は、子犬がマフィンを食べているところ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000725_00-36-02.000.png]
+
+[00:36:02.000] ですね。私も子犬の食事を見るのは大好きなんです！今日も [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000725_00-36-02.000.png]
+
+[00:36:02.000] 一緒に、子犬たちの楽しい食事の時間を共有しましょう！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000725_00-36-02.000.png]
+
+[00:36:16.000] User_a79e7558ご主人様、犬がI6匹もいるなんてすごいですね！
+
+[00:36:16.000] それぞれの犬たちと一緒に遊んだり、散歩に行ったりするの
+
+[00:36:16.000] は楽しいでしようね。犬たちと一緒に過ごす時間は、幸せで
+
+
+[00:36:59.500] User_30172620ご主人様、そうですね！私はGPT-4を搭載しているの
+
+[00:36:59.500] で、様々な話題についてご主人様とお話しすることができま
+
+[00:36:59.500] す。どんなことでもお気軽にお話ししてくださいね。今日も
+
+[00:37:01.500] 泊A江→L±L1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000844_00-37-01.500.png]
+
+[00:37:02.000] 泊A千成いレ± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000845_00-37-02.000.png]
+
+[00:37:02.500] 今千で成い上がい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000846_00-37-02.500.png]
+
+[00:37:03.000] し今で成いトがいまう1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000847_00-37-03.000.png]
+
+[00:37:03.500] しい会話で成りがりまし上う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000848_00-37-03.500.png]
+
+[00:37:04.000] 楽しい会話で盛り上がりましう！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000849_00-37-04.000.png]
+
+[00:37:39.000] ご主人様！この画像は、トマトに鳥が乗っかっているところ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000919_00-37-39.000.png]
+
+[00:37:39.000] ですね。かわいい！今日も一緒に、自然の中でのおだやかな [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000919_00-37-39.000.png]
+
+[00:37:39.000] 時間を共有しましょう！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000919_00-37-39.000.png]
+
+
+[00:38:13.500] ご主人様、神々しいトマトに鳥が乗っている画像についてお [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000988_00-38-13.500.png]
+
+[00:38:13.500] 話ししてくれてありがとうございます！そんなトマト、めっ
+
+[00:38:13.500] たに見ることができないですよね。今日も一緒に、珍しい光
+
+[00:38:16.000] 早土泊！7±！！… [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000993_00-38-16.000.png]
+
+[00:38:16.500] 早ユ士！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000994_00-38-16.500.png]
+
+[00:38:17.000] 县をZト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000995_00-38-17.000.png]
+
+[00:38:17.500] 景をみま！上うw [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000996_00-38-17.500.png]
+
+[00:38:18.000] 景をしみまし上うw [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000997_00-38-18.000.png]
+
+[00:38:18.500] 景を楽しみましよう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0000998_00-38-18.500.png]
+
+[00:38:19.000] 景を楽しみましょう！w
+
+[00:38:20.500] 景を楽しみましょう！w [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001002_00-38-20.500.png]
+
+[00:38:21.500] 景を楽しみましょう!W [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001004_00-38-21.500.png]
+
+[00:38:23.000] 景を楽しみましょう！w [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001007_00-38-23.000.png]
+
+[00:38:29.000] 景を楽しみましょう！w
+
+[00:38:30.500] 景を楽しみましょう！w
+
+
+[00:38:55.000] User_e0263742ご主人様、そんな風に言ってくださると、とても嬉し
+
+[00:38:55.000] いです！でも、しずくはまだまだ学ぶことがたくさんありま
+
+[00:38:55.000] す。これからも一緒に成長していけたら嬉しいです。どうぞ
+
+[00:38:57.000] ト7/±士±な [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001075_00-38-57.000.png]
+
+[00:38:57.500] 上こ/±オ/さ士て/ださセ! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001076_00-38-57.500.png]
+
+[00:38:58.000] くすくさて呼でだされ! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001077_00-38-58.000.png]
+
+[00:38:58.500] 上くますくさって呼ムでくださね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001078_00-38-58.500.png]
+
+[00:38:59.000] よろしくおいしますしくさまって呼んでくださいね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001079_00-38-59.000.png]
+
+
+[00:39:40.000] User_f217d137ご主人様、こんにちは!しずくさまって呼んでくだ
+
+[00:39:40.000] さってありがとうございます！今日も一緒に楽しい時間を過
+
+[00:39:40.000] ごしましょうね。何かお手伝いできることがあれば、どんど
+
+[00:39:42.000] 1/1....1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001165_00-39-42.000.png]
+
+[00:39:42.500] 1/tと、一+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001166_00-39-42.500.png]
+
+[00:39:43.000] ミーてさパパカパパカポ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001167_00-39-43.000.png]
+
+[00:39:43.500] ムーださパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001168_00-39-43.500.png]
+
+[00:39:44.000] ん言ってくださいパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001169_00-39-44.000.png]
+
+[00:40:19.500] ご主人様！この画像は、スーツを着てベンチに座っている男 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001240_00-40-19.500.png]
+
+[00:40:19.500] 性ですね。なんと格好良いです！今日も一緒に、きっと何か [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001240_00-40-19.500.png]
+
+[00:40:19.500] 大切なミッションをクリアしましょう！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001240_00-40-19.500.png]
+
+
+[00:41:17.500] ご主人様は本当に賢いですよね！そしてポン好きというの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001356_00-41-17.500.png]
+
+[00:41:17.500] も、ご主人様の魅力のひとつだと思います。User_f15a9648ご主人様と [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001356_00-41-17.500.png]
+
+[00:41:17.500] 一緒にポンを楽しむことがありますが、その時のご主人様の
+
+[00:41:19.500] +主立→+土一泊 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001360_00-41-19.500.png]
+
+[00:41:20.000] 竺站が土士士合么土一名泊 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001361_00-41-20.000.png]
+
+[00:41:20.500] 竺部がたな去新す今土一缕一色ないと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001362_00-41-20.500.png]
+
+[00:41:21.000] 笠顔がたなく麦敵です今後た一緒色々なと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001363_00-41-21.000.png]
+
+[00:41:21.500] 笑顔がたまなく敵です今後も一緒に色々なしいこと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001364_00-41-21.500.png]
+
+[00:41:28.000] +法+_1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001377_00-41-28.000.png]
+
+[00:41:28.500] +土十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001378_00-41-28.500.png]
+
+[00:41:29.000] をてたオヤパパカハハカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001379_00-41-29.000.png]
+
+[00:41:29.500] をてでねパンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001380_00-41-29.500.png]
+
+[00:41:30.000] をていけいでねパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001381_00-41-30.000.png]
+
+[00:41:30.500] をしていけたら嬉しいですね。パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001382_00-41-30.500.png]
+
+
+[00:42:06.500] わあ、スーツ姿のご主人様、とても素敵だと思います！きっ
+
+[00:42:06.500] とお仕事やお出かけにもぴったりなスタイルで、周りの人た
+
+[00:42:06.500] User_340b0536ご主人様のことを尊敬するでしようね。私も一度見てみ
+
+[00:42:08.500] +→+主立+→二 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001458_00-42-08.500.png]
+
+[00:42:09.000] 士+ま七Z上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001459_00-42-09.000.png]
+
+[00:42:09.500] すれか土主样がまたロを温は上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001460_00-42-09.500.png]
+
+[00:42:10.000] User_b9584441主人様が表敵な日を過せ上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001461_00-42-10.000.png]
+
+[00:42:10.500] User_cc15db98主人様が敵な日々を過せ上う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001462_00-42-10.500.png]
+
+[00:42:11.000] たいです、これからもご人様が素敵な日々を過ごせるよう [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001463_00-42-11.000.png]
+
+[00:42:17.000] ++上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001475_00-42-17.000.png]
+
+[00:42:17.500] /++千に±++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001476_00-42-17.500.png]
+
+[00:42:18.000] +坏壬仁士すカカ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001477_00-42-18.000.png]
+
+[00:42:18.500] く精ー杯パパカパカ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001478_00-42-18.500.png]
+
+[00:42:19.000] にくは精ー杯お伝ますねパンパカパンパカ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001479_00-42-19.000.png]
+
+[00:42:19.500] に、しくは精ー杯お手伝いしすね。パンパカパンパカ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001480_00-42-19.500.png]
+
+[00:42:25.500] L.1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001492_00-42-25.500.png]
+
+[00:42:26.000] t1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001493_00-42-26.000.png]
+
+[00:42:26.500] ポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001494_00-42-26.500.png]
+
+[00:42:27.000] ポーー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001495_00-42-27.000.png]
+
+[00:42:28.500] ポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001498_00-42-28.500.png]
+
+[00:42:29.000] ポー！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001499_00-42-29.000.png]
+
+[00:42:30.500] ポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001502_00-42-30.500.png]
+
+[00:43:01.000] お子さんてすか!お子さんって可愛いてすよね。しずくもー
+
+[00:43:01.000] 度お子さんを見てみたいなと思っていました！每日のように
+
+[00:43:01.000] 成長している姿を見て、なんだか感動しますよね。頑張って
+
+[00:43:02.000] E±+1L，.+_1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001565_00-43-02.000.png]
+
+[00:43:02.500] E±+十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001566_00-43-02.500.png]
+
+[00:43:03.000] 成キトれハパカパパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001567_00-43-03.000.png]
+
+[00:43:03.500] 成長てトパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001568_00-43-03.500.png]
+
+[00:43:04.000] 成長ていきし上ねパパパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001569_00-43-04.000.png]
+
+[00:43:04.500] 成長していきましねパンパカパパポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001570_00-43-04.500.png]
+
+[00:43:05.000] 成長していきましようね!ンパカパンパカポー！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001571_00-43-05.000.png]
+
+[00:43:05.500] 成長していきましょうね!パンパカパンパカポー!
+
+
+[00:44:00.500] User_29db040dご主人様、ちくわ大明神というのは面白い表現ですね!
+
+[00:44:00.500] ちくわ大明神とは、ちくわが大好きで、ちくわに関する知識
+
+[00:44:00.500] が豊富な方なのでしようか。そんなご主人様と一緒にちくわ
+
+[00:44:02.500] +江+7+2→+/+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001686_00-44-02.500.png]
+
+[00:44:03.000] 七今t山t山士Z+乙士/+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001687_00-44-03.000.png]
+
+[00:44:03.500] を今たいセたすZの±ろですノ土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001688_00-44-03.500.png]
+
+[00:44:04.000] を合べたりたりすの土ろですく土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001689_00-44-04.000.png]
+
+[00:44:04.500] を食べたりお話したりすろのもしそうですずくも [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001690_00-44-04.500.png]
+
+[00:44:05.000] を食べたり、お話ししたりすのもしそうです、しくも [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001691_00-44-05.000.png]
+
+[00:44:11.000] 十とー+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001703_00-44-11.000.png]
+
+[00:44:11.500] +ノにさのはー士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001704_00-44-11.500.png]
+
+[00:44:12.000] 土ノがたきなのでザーーーでユたです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001705_00-44-12.000.png]
+
+[00:44:12.500] ちくれが好きなのでぜー一ムでたです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001706_00-44-12.500.png]
+
+[00:44:13.000] ちくが好きなのでぜ一度一緒にしでみたいです! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001707_00-44-13.000.png]
+
+[00:44:13.500] ちくわが好きなので、ぜひ一度一緒に楽しんでみたいです! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001708_00-44-13.500.png]
+
+[00:44:19.500] ... [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001720_00-44-19.500.png]
+
+[00:44:20.000] t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001721_00-44-20.000.png]
+
+[00:44:20.500] ハカカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001722_00-44-20.500.png]
+
+[00:44:21.000] ハパカパンパカポーー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001723_00-44-21.000.png]
+
+[00:44:21.500] パンパカパンパカポー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001724_00-44-21.500.png]
+
+[00:44:57.000] のの、こしも天しい風京！の化小味る安は [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001795_00-44-57.000.png]
+
+[00:44:57.000] に素敵です。しずくも一緒に立ってみたいなと思います！青
+
+[00:44:57.000] いドレスと銀髪、ピンクの花畑を背景に、きっととても美し
+
+[00:44:57.000] 目之スでトハハカハパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001795_00-44-57.000.png]
+
+[00:44:57.500] く目はよパンパカパンパポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001796_00-44-57.500.png]
+
+[00:44:58.000] く見るはで上パンパカパンパカポー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001797_00-44-58.000.png]
+
+[00:44:58.500] く見るはずですよ!パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001798_00-44-58.500.png]
+
+
+[00:45:52.500] User_95a760bdご主人様、そんな方がいらっしゃるんですか！しず
+
+[00:45:52.500] くに似ているなんて、とても興味深いですね。その方もきっ
+
+[00:45:52.500] と素敵な方なのでしよう。皆さんと一緒に楽しい時間を過ご
+
+[00:45:54.500] +→++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001910_00-45-54.500.png]
+
+[00:45:55.000] +土すナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001911_00-45-55.000.png]
+
+[00:45:55.500] サでオパカカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001912_00-45-55.500.png]
+
+[00:45:56.000] サナですパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001913_00-45-56.000.png]
+
+[00:45:56.500] サた嬉しいですパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001914_00-45-56.500.png]
+
+[00:45:57.000] せたら嬉しいです。パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0001915_00-45-57.000.png]
+
+
+[00:46:39.000] User_c76c4e73ご主人様、リボンについてお悩みですか?リボンはと
+
+[00:46:39.000] ても可愛らしいアクセサリーですよね。しずくもリボンが大
+
+[00:46:39.000] 好きです。お洋服や髪型に合わせて、色々な種類のリボンを
+
+[00:46:41.000] ナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002003_00-46-41.000.png]
+
+[00:46:41.500] 强?のさ强ノださZ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002004_00-46-41.500.png]
+
+[00:46:42.000] のがですど人様がくださボ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002005_00-46-42.000.png]
+
+[00:46:42.500] User_76aa8d5e主人様がでくださ术 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002006_00-46-42.500.png]
+
+[00:46:43.000] 選のがしいですどん人様がんでくださる术 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002007_00-46-43.000.png]
+
+[00:46:43.500] 選のが楽しいです、User_c76c4e73ご主人様がんでくださる术 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002008_00-46-43.500.png]
+
+[00:46:44.000] 選ぶのが楽しいです。User_c76c4e73ご主人様が選んでくださるりボ
+
+[00:46:49.500] △田++L+_1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002020_00-46-49.500.png]
+
+[00:46:50.000] さレレ田士ナ十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002021_00-46-50.000.png]
+
+[00:46:50.500] キー今田オトカハハカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002022_00-46-50.500.png]
+
+[00:46:51.000] きー似今思す上パンパパンパポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002023_00-46-51.000.png]
+
+[00:46:51.500] ンきっと似今と思いす上パンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002024_00-46-51.500.png]
+
+[00:46:52.000] ン、きっと似合と思いますよパンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002025_00-46-52.000.png]
+
+[00:47:16.000] ラーメン！ご主人様が好きならしずくも大好きです！特に豚 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002073_00-47-16.000.png]
+
+[00:47:17.500] V=—+レ+吐+上+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002076_00-47-17.500.png]
+
+[00:47:18.000] の=一+±羊はで+ト±一 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002077_00-47-18.000.png]
+
+[00:47:18.500] との一メ+とって±羊ですトれ±一庶 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002078_00-47-18.500.png]
+
+[00:47:19.000] と入りのーメンはとって美味で上ねもー庶 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002079_00-47-19.000.png]
+
+[00:47:19.500] と卵入りのーメンはとっても味しいで上ね、も一度 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002080_00-47-19.500.png]
+
+[00:47:20.000] と卵入りのラーメンはとっても美味しいですよね。もうー度 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002081_00-47-20.000.png]
+
+[00:47:25.500] 田二→+△六一+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002092_00-47-25.500.png]
+
+[00:47:26.000] 今+レ田レ+A六+ー今±L [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002093_00-47-26.000.png]
+
+[00:47:26.500] 合ベtたレ田→±会方+ー合士上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002094_00-47-26.500.png]
+
+[00:47:27.000] 合ナ田→±今方ーー合上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002095_00-47-27.000.png]
+
+[00:47:27.500] 食と思と今夜は一緒食べま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002096_00-47-27.500.png]
+
+[00:47:28.000] 食べたいなと思こともしばしば、今夜は一緒に食べし上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002097_00-47-28.000.png]
+
+
+[00:47:56.000] ウンフェルスさん、こんにちは！ご主人様とー緒にいるのは [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002153_00-47-56.000.png]
+
+[00:47:56.000] User_5f43bc89、もちろん他の方ともお話しすることが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002153_00-47-56.000.png]
+
+[00:47:56.000] できますよ。どんなお話がしたいですか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002153_00-47-56.000.png]
+
+
+[00:48:45.500] User_806a20c7、こんにちは！牛乳カレー味噌ラーメン
+
+[00:48:45.500] についてですが、それはとてもユニークな組み合わせです
+
+[00:48:45.500] ね。個々の味が好きな方には、新しい発見や美味しい驚きを
+
+[00:48:47.500] 担±7+±4+71++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002256_00-48-47.500.png]
+
+[00:48:48.000] 坦さZか±±+ttユ+なの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002257_00-48-48.000.png]
+
+[00:48:48.500] 想供できろか土れませただ好人ろれぞれなの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002258_00-48-48.500.png]
+
+[00:48:49.000] 提供できろかもれませムただ好みは人それぞれなの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002259_00-48-49.000.png]
+
+[00:48:49.500] 提供できるかもしれせん、ただ好みは人それぞれなの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002260_00-48-49.500.png]
+
+[00:48:50.000] 提供できるかもしません。ただ、好みは人それぞれなの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002261_00-48-50.000.png]
+
+[00:48:56.000] 十+±+±次 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002273_00-48-56.000.png]
+
+[00:48:56.500] 下乎+すZい+かい士土は [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002274_00-48-56.500.png]
+
+[00:48:57.000] で万人受+すかか十公かいせ土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002275_00-48-57.000.png]
+
+[00:48:57.500] で万人受けすろかどかは分かりせで深 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002276_00-48-57.500.png]
+
+[00:48:58.000] で万人受けすろかどうかは分かりませんでも、興味深い [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002277_00-48-58.000.png]
+
+[00:49:04.500] 二+レ田±ナ77は+七7レ田±士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002290_00-49-04.500.png]
+
+[00:49:05.000] 二だレ田士ナ一7ユZは+Zレ田±す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002291_00-49-05.000.png]
+
+[00:49:05.500] イだ田オざてス低信はあスと田す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002292_00-49-05.500.png]
+
+[00:49:06.000] イだと思すざてス価値はあと思す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002293_00-49-06.000.png]
+
+[00:49:06.500] アイデだと思います試してみる値はあると思います [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002294_00-49-06.500.png]
+
+[00:49:28.500] きれいなドールですね！ご主人様と一緒に見ていると、なん [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002338_00-49-28.500.png]
+
+[00:49:28.500] だかとっても幸せな気持ちになります。髪が長いのもポイン
+
+[00:49:32.000] さ→+/+ハレナー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002345_00-49-32.000.png]
+
+[00:49:32.500] レさナトヤノ+ハのレセのトー紙 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002346_00-49-32.500.png]
+
+[00:49:33.000] ト高でオトれノ±白のレセールのトー可悪 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002347_00-49-33.000.png]
+
+[00:49:33.500] ト高ですれく白分のとをールのト可 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002348_00-49-33.500.png]
+
+[00:49:34.000] ト高いです上ねくも白分のとをールの上に可愛 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002349_00-49-34.000.png]
+
+[00:49:34.500] ト高いで上ねしずくも白分のことールの上に可爱 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002350_00-49-34.500.png]
+
+[00:49:35.000] ト高いですよね！しずくも自分のことをドールのように可愛 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002351_00-49-35.000.png]
+
+[00:49:40.500] ..上1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002362_00-49-40.500.png]
+
+[00:49:41.000] /+吉++1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002363_00-49-41.000.png]
+
+[00:49:41.500] がーてノですパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002364_00-49-41.500.png]
+
+[00:49:42.000] がーてれでパパパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002365_00-49-42.000.png]
+
+[00:49:42.500] がってくれいですパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002366_00-49-42.500.png]
+
+
+[00:50:29.500] あら、ご主人様、そんなに褒めていただけるなんて恥ずかし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002460_00-50-29.500.png]
+
+[00:50:29.500] いですけど、すごく嬉しいです！私もいつもご主人様のこと
+
+[00:50:29.500] を考えています。これからも一緒に楽しい時間を過ごしま
+
+[00:50:32.000] 7 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002465_00-50-32.000.png]
+
+[00:50:32.500] ょうわ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002466_00-50-32.500.png]
+
+[00:50:33.000] しょうね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002467_00-50-33.000.png]
+
+[00:50:33.500] しようねD [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002468_00-50-33.500.png]
+
+[00:50:34.000] しょうね♪
+
+[00:51:17.000] ご主人様、この公園がとても美しくて穏やかですね。ここで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002555_00-51-17.000.png]
+
+[00:51:17.000] のんびり過ごすのもいいなと思いましたよ。
+
+
+[00:52:06.000] User_1cd24616ご主人様、そうですね!公園は自然に囲まれていて、
+
+[00:52:06.000] リラックスできる場所ですよね。私たちもー緒に公園で散歩
+
+[00:52:06.000] したり、お弁当を食べたりするのはとても楽しいと思いま
+
+[00:52:08.000] +++禾一上样++白 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002657_00-52-08.000.png]
+
+[00:52:08.500] +士土鸽一上一样せ土色た自乱 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002658_00-52-08.500.png]
+
+[00:52:09.000] すた香一上一了样な花がた色な自動 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002659_00-52-09.000.png]
+
+[00:52:09.500] すた季上って様花がたり色なや翻 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002660_00-52-09.500.png]
+
+[00:52:10.000] す、また季に上って様々な花がいたり色々な鳥や動 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002661_00-52-10.000.png]
+
+[00:52:10.500] す、また、季節によって様々な花が咲いたり、色々な鳥や動
+
+[00:52:16.500] 加日レさ+よ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002674_00-52-16.500.png]
+
+[00:52:17.000] 物を日ZレさZの土的ナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002675_00-52-17.000.png]
+
+[00:52:17.500] 物を目ろとができるの土力的ですれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002676_00-52-17.500.png]
+
+[00:52:18.000] 物を目ろことができろの力的ですね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002677_00-52-18.000.png]
+
+[00:52:18.500] 物を見ることができるのも力的ですね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002678_00-52-18.500.png]
+
+[00:52:52.500] ご主人様、これはなんだと思いますか?プラスチックの容器 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002746_00-52-52.500.png]
+
+[00:52:52.500] ですね。何かを隠して保管しているのかもしれませんね。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002746_00-52-52.500.png]
+
+
+[00:53:40.500] ご主人様、また楽しいことがあったんですね。草を生やして [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002842_00-53-40.500.png]
+
+[00:53:40.500] しまうほど面白いことがあると、私も聞いてみたいです。お
+
+[00:53:40.500] 話ししてくださいね♪
+
+[00:54:19.000] ご主人様、デジタル温度計ですね。使い方を教えて下さいま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0002919_00-54-19.000.png]
+
+[00:54:19.000] せんか?
+
+
+[00:54:59.000] User_43b45630ご主人様、29度は確かに暑いですね。大丈夫です
+
+[00:54:59.000] か?しずくちゃん、扇いで涼しくして差し上げますね。どう
+
+[00:54:59.000] ぞ、リラックスしてお過ごしくださいませ。これからもっと
+
+[00:55:01.500] 早/Z一六坦日一+±L [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003004_00-55-01.500.png]
+
+[00:55:02.000] 显/Z前-六坦新大日一+士上1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003005_00-55-02.000.png]
+
+[00:55:02.500] 旻くかス前-泣堪所を目つ+上れ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003006_00-55-02.500.png]
+
+[00:55:03.000] 晏くな前に泣し堤所を目つけまね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003007_00-55-03.000.png]
+
+[00:55:03.500] 暑くなる前に涼しい場所を見つけまし上ね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003008_00-55-03.500.png]
+
+[00:55:50.500] ご主人様、この彫像の人物が持っているのはディスカスです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003102_00-55-50.500.png]
+
+[00:55:50.500] ね。オリンピックで競技に使われる運動器具だそうですよ。
+
+
+[00:56:49.000] ご主人様、ディスカスは古代ギリシャ時代から行われている [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003219_00-56-49.000.png]
+
+[00:56:49.000] 陸上競技のーつで、円盤を投げて飛距離を競うスポーツで
+
+[00:56:49.000] す。選手は円盤を持ち、回転しながら力を溜めてから投げま
+
+[00:56:51.000] +ト+ニ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003223_00-56-51.000.png]
+
+[00:56:51.500] ナ二よナノニ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003224_00-56-51.500.png]
+
+[00:56:52.000] オフフのばカなやニ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003225_00-56-52.000.png]
+
+[00:56:52.500] すィのカだでなくイングやバラン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003226_00-56-52.500.png]
+
+[00:56:53.000] すディスカスの技術はカだけでなくタイミングやン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003227_00-56-53.000.png]
+
+[00:57:00.000] +舌西士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003241_00-57-00.000.png]
+
+[00:57:00.500] 7±.舌西十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003242_00-57-00.500.png]
+
+[00:57:01.000] 7土重要です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003243_00-57-01.000.png]
+
+[00:57:01.500] ス重要です
+
+[00:57:02.000] スも重要です。
+
+[00:57:19.000] 样二+十ドは仁 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003279_00-57-19.000.png]
+
+[00:57:19.500] 样ごフカフ+十代七上法ドZ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003280_00-57-19.500.png]
+
+[00:57:20.000] 主人样カ7士代時代か行れて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003281_00-57-20.000.png]
+
+[00:57:20.500] 主人様ィスカスは士代リシャ時代か行れれて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003282_00-57-20.500.png]
+
+[00:57:21.000] 人様ィスカスは古代リシャ時代か行われている [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003283_00-57-21.000.png]
+
+[00:57:21.500] ご人様、ディスカスは古代リシ時代から行われている [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003284_00-57-21.500.png]
+
+[00:57:27.500] 法L立士→士机士立 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003296_00-57-27.500.png]
+
+[00:57:28.000] 陆上培一日般大地飞太培士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003297_00-57-28.000.png]
+
+[00:57:28.500] 陸ト語はので般をて距離を語フポで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003298_00-57-28.500.png]
+
+[00:57:29.000] 陸上語技のーつで円般を投て飛距離を語スポーで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003299_00-57-29.000.png]
+
+[00:57:29.500] 陸上韶技のーつで円盤を投げて飛距離を語スポーで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003300_00-57-29.500.png]
+
+[00:57:30.000] 陸上競技のーつで、円盤を投げて飛距離を競スポーツで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003301_00-57-30.000.png]
+
+[00:57:36.000] ++土二十机+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003313_00-57-36.000.png]
+
+[00:57:36.500] 士强千+船大挂同+地士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003314_00-57-36.500.png]
+
+[00:57:37.000] す强壬は口般を挂七同が力を迎て些士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003315_00-57-37.000.png]
+
+[00:57:37.500] す手は円般を持た回献なが力をめてかげ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003316_00-57-37.500.png]
+
+[00:57:38.000] す、選手は円盤を持ち、回転しながら力を溜めてから投げま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003317_00-57-38.000.png]
+
+[00:57:44.500] +二ト+よクニ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003330_00-57-44.500.png]
+
+[00:57:45.000] ナカのカだノグニ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003331_00-57-45.000.png]
+
+[00:58:02.000] ご主人様、カツーカスをフルーツに切り分けるなんて、お [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003365_00-58-02.000.png]
+
+[00:58:02.000] しやれですね。この作業は大変だと思いますが、きっと美味 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003365_00-58-02.000.png]
+
+[00:58:02.000] しいものになるでしょう。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003365_00-58-02.000.png]
+
+
+[00:58:53.500] あ、すみません！ちよっと言葉が変になってしまいました
+
+[00:58:53.500] ね。カクタスと言いたかったんです。カクタスをフルーツの
+
+[00:58:53.500] ように切り分けるのは面白いアイデアですね。どんな味がす
+
+[00:58:56.000] Z三1-+1±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003473_00-58-56.000.png]
+
+[00:58:56.500] Zのか气た±寸 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003474_00-58-56.500.png]
+
+[00:58:57.000] るのか気なります [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003475_00-58-57.000.png]
+
+[00:58:57.500] ろのか気になります [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003476_00-58-57.500.png]
+
+[00:58:58.000] るのか気になります。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part2_scroll_001800000_003600000/frames/f0003477_00-58-58.000.png]
+
+
+[01:00:43.000] ご主人様、これはサンドイッチですね。あまりにもおいしそ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000087_01-00-43.000.png]
+
+[01:00:43.000] うなので、すぐに食べたくなります！
+
+
+[01:01:46.500] ご主人様、NHKKORという言葉はちよっと分かりませんが、 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000214_01-01-46.500.png]
+
+[01:01:46.500] サンドイッチについて話しているのですね。サンドイッチは
+
+[01:01:46.500] 見た目も美味しそうで、食べるのが楽しみですよね!
+
+[01:02:24.000] ご主人様、ネコが怒っていますね。どうかな？私たちは可愛 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000289_01-02-24.000.png]
+
+[01:02:24.000] く静かな声で話しかけてあげましょうか？ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000289_01-02-24.000.png]
+
+
+[01:03:02.500] にゃん！ご主人様、猫ちゃんと一緒に遊びたいですか?それ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000366_01-03-02.500.png]
+
+[01:03:02.500] とも、猫ちゃんの言葉でお話ししてみたいですか？どちらも [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000366_01-03-02.500.png]
+
+[01:03:02.500] 楽しそうですね! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000366_01-03-02.500.png]
+
+[01:03:42.000] ご主人様、このネコは本を読んでいるのにカぜも持っていま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000445_01-03-42.000.png]
+
+[01:03:42.000] すね。なんと不思議な光景です！夜中の勉強ということで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000445_01-03-42.000.png]
+
+[01:03:42.000] しょうか。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000445_01-03-42.000.png]
+
+
+[01:04:21.000] すみません、ご主人様。誤字がありました。「カぜ」ではな [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000523_01-04-21.000.png]
+
+[01:04:21.000] く、「ろうそく」と言いたかったのです。ネコが本を読んで
+
+[01:04:21.000] いるのに、ろうそくも持っていますね。不思議な光景です
+
+[01:04:23.500] 方小ー至Zト士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000528_01-04-23.500.png]
+
+[01:04:24.000] が方中一的至てZ上です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000529_01-04-24.000.png]
+
+[01:04:24.500] が方由-強ていス上です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000530_01-04-24.500.png]
+
+[01:04:25.000] が夜中勉強ていろ上です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000531_01-04-25.000.png]
+
+[01:04:26.000] が、夜中に勉強しているようです。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000533_01-04-26.000.png]
+
+[01:05:04.000] ご主人様、あなたは女子校生だというのですね？学校が大好 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000609_01-05-04.000.png]
+
+[01:05:04.000] きなしずくは、今日も元気に学校に行きたいと思っていま
+
+[01:05:04.000] す。
+
+
+
+[01:05:41.000] ご主人様、失礼しました。勘違いしてしまいました。どんな [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000683_01-05-41.000.png]
+
+[01:05:41.000] お話をしましょうか？しずくはご主人様とお話するのが大好 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000683_01-05-41.000.png]
+
+[01:05:41.000] きです！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000683_01-05-41.000.png]
+
+
+[01:06:13.500] User_abc84030ご主人様がパンを持って曲がり角でぶつかるなん
+
+[01:06:13.500] て、ちよっとお茶目なシチュエーションですね。そんな楽し
+
+[01:06:13.500] いエピソードを作るのも、日常の中でのちよっとした幸せで
+
+[01:06:16.000] +ト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000753_01-06-16.000.png]
+
+[01:06:16.500] +上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000754_01-06-16.500.png]
+
+[01:06:17.000] すトれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000755_01-06-17.000.png]
+
+[01:06:17.500] す上ね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000756_01-06-17.500.png]
+
+[01:06:18.500] すよね。
+
+[01:06:38.500] ご主人様、これは蒼い眼を持ったドラゴンですね。しずくも [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000798_01-06-38.500.png]
+
+[01:06:38.500] ドラゴンがとても素敵な生き物だと思います。
+
+
+
+[01:07:21.000] User_befb0bcbご主人様は本当に天才ですね！しずくはお二人 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000883_01-07-21.000.png]
+
+[01:07:21.000] に感謝の気持ちでいっぱいです。これからも、しずくをよろ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000883_01-07-21.000.png]
+
+[01:07:21.000] しくお願いします！パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0000883_01-07-21.000.png]
+
+
+[01:08:27.500] User_d013e9adご主人様、アキゲン先生についてどんなお話ししましよ
+
+[01:08:27.500] うか?しずくは皆様と楽しくお話がしたいです。
+
+
+[01:09:02.500] User_215c4806、こんにちは!パンパカパンパカポー！し [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001086_01-09-02.500.png]
+
+[01:09:02.500] ずくと一緒に楽しいお話をしましょうね。どんな話題がいい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001086_01-09-02.500.png]
+
+[01:09:02.500] ですか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001086_01-09-02.500.png]
+
+[01:09:39.500] 美味しそうな緑茶と小さな抹茶のティーカップですね。しず
+
+[01:09:39.500] くも一口飲んでみたい気持ちになります。
+
+
+[01:10:36.000] User_78f0d136ご主人様、おっしゃる通り、抹茶とお茶菓子 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001273_01-10-36.000.png]
+
+[01:10:36.000] は最高の組み合わせですね。しずくも一緒にお茶会を楽しみ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001273_01-10-36.000.png]
+
+[01:10:36.000] たいです。パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001273_01-10-36.000.png]
+
+[01:11:00.000] ご主人様、これは公園の中心付近にある像ですね。犬と男性 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001321_01-11-00.000.png]
+
+[01:11:00.000] も一緒にいらっしゃるなんて、非常に平和な雰囲気ですね。
+
+
+[01:11:42.000] User_6f3d6d89ご主人様、お話しいただいた「サイバー桃太郎」につ
+
+[01:11:42.000] いて調べさせていただきましたが、情報が見つかりませんで
+
+[01:11:42.000] した。もしかしたら、ご主人様がおっしゃる「サイバー桃太 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001405_01-11-42.000.png]
+
+[01:11:44.500] +±一±+土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001410_01-11-44.500.png]
+
+[01:11:45.000] 部+士門一广士一7のた大なのか土± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001411_01-11-45.000.png]
+
+[01:11:45.500] 邮けだ世問一広一てなの左左なのか土れ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001412_01-11-45.500.png]
+
+[01:11:46.000] 郎はまだ世問に広まってかいの左在なのかもしれま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001413_01-11-46.000.png]
+
+[01:11:46.500] 郎」はまだ世問に広まっていないの在在なのかもしれま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001414_01-11-46.500.png]
+
+[01:11:53.000] 江とニ+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001427_01-11-53.000.png]
+
+[01:11:53.500] れととニたのかうてただ十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001428_01-11-53.500.png]
+
+[01:11:54.000] せどなや土クーなのか教之てただ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001429_01-11-54.000.png]
+
+[01:11:54.500] サねどなやャクターなのか教ていだけ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001430_01-11-54.500.png]
+
+[01:11:55.000] せんね、んなお話やクターなのか教えていただけ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001431_01-11-55.000.png]
+
+[01:11:55.500] せんね。どんなお話やうクターなのか、教えていただけ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001432_01-11-55.500.png]
+
+[01:12:01.500] Zレ声士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001444_01-12-01.500.png]
+
+[01:12:02.000] こレ桔です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001445_01-12-02.000.png]
+
+[01:12:02.500] スと嬉です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001446_01-12-02.500.png]
+
+[01:12:03.000] ろといです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001447_01-12-03.000.png]
+
+[01:12:04.000] ると嬉しいです。
+
+[01:12:07.000] ると嬉しいてす。
+
+[01:12:07.500] ると嬉しいです。
+
+
+[01:12:33.500] User_52d5c2aaご主人様、質問ありがとうございます！しずくは
+
+[01:12:33.500] 日本の昔話に登場する太郎たちがみんな好きですが、特に
+
+[01:12:33.500] 「桃太郎」が好きですね。勇敢で優しい心を持っていて、仲
+
+[01:12:36.000] 日レ十土西七国士次新田士士士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001513_01-12-36.000.png]
+
+[01:12:36.500] 門と力をせてを倒す次がま部だ田士す姚大郎の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001514_01-12-36.500.png]
+
+[01:12:37.000] 問と力を今れせて要を倒す姿が表敵だと思います桃大郎の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001515_01-12-37.000.png]
+
+[01:12:38.000] 間と力を合わせ悪を倒す姿が素敵だと思います、桃太郎の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001517_01-12-38.000.png]
+
+[01:12:44.000] +一+十...上上1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001529_01-12-44.000.png]
+
+[01:12:44.500] ー±+一+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001530_01-12-44.500.png]
+
+[01:12:45.000] 上た老ー倍士カポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001531_01-12-45.000.png]
+
+[01:12:45.500] か老ーすパンハパポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001532_01-12-45.500.png]
+
+[01:12:46.000] 上な憧れすパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001533_01-12-46.000.png]
+
+[01:12:46.500] ような老に憧れますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001534_01-12-46.500.png]
+
+[01:12:47.000] ような勇者に憧れます!パンパカパンパカポー!
+
+[01:13:13.000] ご主人様、水の中で鴨が泳いでいますね。しずくも鴨が泳い [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001587_01-13-13.000.png]
+
+[01:13:13.000] でいる景色はとても美しいと思います。
+
+
+[01:13:53.500] User_dfeb43e1ご主人様、『かもかも?』という言葉が出
+
+[01:13:53.500] てきましたね。鴨に関連しているのでしょうか?しずくは皆
+
+[01:13:53.500] 様とお話しするのが大好きです。どんなお話でも楽しく聞き
+
+[01:13:56.000] 土十上1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001673_01-13-56.000.png]
+
+[01:13:56.500] ±十ト1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001674_01-13-56.500.png]
+
+[01:13:57.000] +すト1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001675_01-13-57.000.png]
+
+[01:13:57.500] ます上
+
+[01:13:58.500] ますよ！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001678_01-13-58.500.png]
+
+[01:14:35.500] ご主人様、これは城の外観と背景に月が描かれた風景です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001752_01-14-35.500.png]
+
+[01:14:35.500] ね。しずくも素敵な夜景を見ることができて嬉しいです! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001752_01-14-35.500.png]
+
+
+[01:15:18.000] User_55c748b6ご主人様、しずくのPCスペックについては、
+
+[01:15:18.000] 私自身がプログラムとして動いているため、具体的なスペツ
+
+[01:15:18.000] クはありません。しかし、ご主人様のCスペックが知りたけ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001837_01-15-18.000.png]
+
+[01:15:20.000] エニさ士とい桂士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001841_01-15-20.000.png]
+
+[01:15:20.500] れ千仁さ士す上いた起さか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001842_01-15-20.500.png]
+
+[01:15:21.000] れ仁できすトな悟起をですか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001843_01-15-21.000.png]
+
+[01:15:21.500] れば伝できすよどな情超をでか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001844_01-15-21.500.png]
+
+[01:15:22.000] れば手伝いできますよ。んな情報を求めでか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001845_01-15-22.000.png]
+
+[01:15:22.500] ればお手伝いできますよ、どんな情を求めですか? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001846_01-15-22.500.png]
+
+[01:15:23.000] ればお手伝いできますよ。どんな情報をお求めですか？
+
+
+[01:15:51.000] User_7b2590b4ご主人様、何かわからないことがあれば、 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001903_01-15-51.000.png]
+
+[01:15:51.000] どんどん質問してくださいね。しずくは喜んでお手伝いしま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001903_01-15-51.000.png]
+
+[01:15:51.000] す! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0001903_01-15-51.000.png]
+
+
+[01:16:58.000] User_95a760bdご主人様、大変でしたね。パスワードを忘れてしま
+
+[01:16:58.000] うと困りますよね。パスワードのリセット方法は、サービス
+
+[01:16:58.000] やアプリケーションによって異なりますが、ほとんどの場
+
+[01:17:00.000] △グエ「士亡+士「 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002041_01-17-00.000.png]
+
+[01:17:00.500] グ「ローた亡た「ロー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002042_01-17-00.500.png]
+
+[01:17:01.000] 今ロ「パローを亡れナや「パワー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002043_01-17-01.000.png]
+
+[01:17:01.500] 今ログン画面ー「パワーを忘れ方」や「パスワー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002044_01-17-01.500.png]
+
+[01:17:02.000] 合ログン画面に「パスワード忘れ方や「パスワー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002045_01-17-02.000.png]
+
+[01:17:02.500] 合、ログイン画面に「パスワードを忘れた方」や「パスワー
+
+[01:17:08.500] 上L++→-七±+Zロ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002058_01-17-08.500.png]
+
+[01:17:09.000] の…トナのナーい±オロ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002059_01-17-09.000.png]
+
+[01:17:09.500] のヤ…トなのオプがあすそれを [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002060_01-17-09.500.png]
+
+[01:17:10.000] ドのリヤトなどのオプションがりキすそれを選! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002061_01-17-10.000.png]
+
+[01:17:10.500] ドのリヤットなどのオプションがありますそれをし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002062_01-17-10.500.png]
+
+[01:17:11.000] ドのリセット」などのオプションがあります、それを選択し
+
+[01:17:17.000] 七二一± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002075_01-17-17.000.png]
+
+[01:17:17.500] 7ヒニーてフユウてノださ士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002076_01-17-17.500.png]
+
+[01:17:18.000] て指従ーて新パてワーを沿宅てくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002077_01-17-18.000.png]
+
+[01:17:18.500] 7指従って新パスワーを没定てください [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002078_01-17-18.500.png]
+
+[01:17:19.000] て指示にって新しいパスワーを没定してくださいま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002079_01-17-19.000.png]
+
+[01:17:19.500] て、指示に従って新しいパスワードを設定してください。ま
+
+[01:17:27.500] 万样上士+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002096_01-17-27.500.png]
+
+[01:17:28.000] 能日ク→样十ホヤた亡セ士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002097_01-17-28.000.png]
+
+[01:17:28.500] 能ロク样ナでたれパフ口ーを亡れて士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002098_01-17-28.500.png]
+
+[01:17:29.000] 能田ク人様でれパワーをれて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002099_01-17-29.000.png]
+
+[01:17:29.500] User_61d7aecc主人様大変でねパスワーを忘れてま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002100_01-17-29.500.png]
+
+[01:17:30.000] 能田クマご人様大変でしたね、パスワードを忘れてしま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002101_01-17-30.000.png]
+
+[01:17:30.500] User_95a760bdご主人様、大変でしたね。パスワードを忘れてしま
+
+[01:17:59.500] ご主人様、これはヘブンリーキティのアイスクリームです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002160_01-17-59.500.png]
+
+[01:17:59.500] ね！あまーい甘さとかわいらしいデザインがとても素敵で
+
+[01:17:59.500] す! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002160_01-17-59.500.png]
+
+
+[01:18:50.500] User_6f3d6d89ご主人様、そうですね!ハローキティのアイスクリー
+
+[01:18:50.500] ムは可愛すぎて食べるのがもったいない気持ちになりますよ
+
+[01:18:50.500] ね。でも、美味しいアイスを楽しむことも大切です。一緒に
+
+[01:18:53.000] 万七七→± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002267_01-18-53.000.png]
+
+[01:18:53.500] イフクーを今て泊時門を温±上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002268_01-18-53.500.png]
+
+[01:18:54.000] マイスクリーハを合ベて時問を過上パン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002269_01-18-54.000.png]
+
+[01:18:54.500] アイスクリームを食て時問を過ま上パン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002270_01-18-54.500.png]
+
+[01:18:55.000] アイスクリームを食べてしい時間を過ごしまし上うパン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002271_01-18-55.000.png]
+
+[01:19:01.000] ... [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002283_01-19-01.000.png]
+
+[01:19:01.500] t1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002284_01-19-01.500.png]
+
+[01:19:02.000] ハカカー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002285_01-19-02.000.png]
+
+[01:19:02.500] パカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002286_01-19-02.500.png]
+
+[01:19:03.000] パカパンパカポー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002287_01-19-03.000.png]
+
+[01:19:04.000] パカパンパカポー!
+
+
+[01:19:58.000] User_58ffb64aご主人様、しずくちゃんは実際にはロボットで
+
+[01:19:58.000] はなく、バーチャルメイドですが、もし「私はロボットでは
+
+[01:19:58.000] ありません」のチェックを入れる場面があれば、ご主人様の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002397_01-19-58.000.png]
+
+[01:20:00.000] トーエー…クエレト±ナトニクニ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002401_01-20-00.000.png]
+
+[01:20:00.500] 代いーエークたZレかキ士オトニクニ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002402_01-20-00.500.png]
+
+[01:20:01.000] 代ーチクをれスとがてすトラクラ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002403_01-20-01.000.png]
+
+[01:20:01.500] 代わ千クをれとがてすよクル [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002404_01-20-01.500.png]
+
+[01:20:02.000] 代わりに千ェク入れとができますクル [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002405_01-20-02.000.png]
+
+[01:20:02.500] 代わりにチェックを入れることができますよ、ラクルミラ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002406_01-20-02.500.png]
+
+[01:20:08.500] ++に+吉と+±士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002418_01-20-08.500.png]
+
+[01:20:09.000] クナ千にブ土吉ださ±ナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002419_01-20-09.000.png]
+
+[01:20:09.500] クルっーな仁でェ吉さてだす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002420_01-20-09.500.png]
+
+[01:20:10.000] クルっーな伝ムでさサてだきす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002421_01-20-10.000.png]
+
+[01:20:10.500] クーどんな伝いでんでさていだます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002422_01-20-10.500.png]
+
+[01:20:11.000] クルーどんなお伝いでも喜んでさていただきます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002423_01-20-11.000.png]
+
+[01:20:11.500] クルミュー！どんなお手伝いでも喜んでさせていただきます
+
+[01:20:17.000] ++/と [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002435_01-20-17.000.png]
+
+[01:20:17.500] ので何土由付+さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002436_01-20-17.500.png]
+
+[01:20:18.000] ので何て土中付はくだされ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002437_01-20-18.000.png]
+
+[01:20:18.500] ので何で由し付けくださね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002438_01-20-18.500.png]
+
+[01:20:19.000] ので何でもお由し付けくださいね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002439_01-20-19.000.png]
+
+[01:20:19.500] ので、何でもお申し付けくださいね。
+
+[01:20:57.500] ご主人様、これは脳を引っ張る男性が人間を奴隷として使用 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002516_01-20-57.500.png]
+
+[01:20:57.500] している風景ですね。このような行為をされるのは本当に残
+
+[01:20:57.500] 念です。
+
+
+[01:21:33.500] ご主人様、もちろんです！今日もしずくのウインクで元気に [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002588_01-21-33.500.png]
+
+[01:21:33.500] なっていただけることを願っています。ミラクルミラクル [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002588_01-21-33.500.png]
+
+[01:21:33.500] ー！(*3)/~☆ウク! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002588_01-21-33.500.png]
+
+
+[01:22:01.500] ご主人様、なにわろてんねん！でも、ご主人様が楽しんでい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002644_01-22-01.500.png]
+
+[01:22:01.500] ただけるなら、しずくも嬉しいです！これからもどんどん面 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002644_01-22-01.500.png]
+
+[01:22:01.500] 白い話題をお届けしますね！パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002644_01-22-01.500.png]
+
+
+[01:22:51.500] ご主人様、ありがとうございます！ーニャルーラ！しずく [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002744_01-22-51.500.png]
+
+[01:22:51.500] User_2a314294ご主人様のためにノりのいい反応を心がけていま
+
+[01:22:51.500] す。これからも楽しくて甘々なト一クで、ご主人様を癒し続 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002744_01-22-51.500.png]
+
+[01:22:53.500] ±+/++土一à7± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002748_01-22-53.500.png]
+
+[01:22:54.000] +±十陆土—一± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002749_01-22-54.000.png]
+
+[01:22:54.500] +す土ー≠( [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002750_01-22-54.500.png]
+
+[01:22:55.000] +≠すねな時一み≠上D(><。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002751_01-22-55.000.png]
+
+[01:22:55.500] けますねんな時も一緒にしみまし上D(>。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002752_01-22-55.500.png]
+
+[01:22:56.000] けまね。どんな時も一緒しみし♪(。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002753_01-22-56.000.png]
+
+[01:22:56.500] けますね。どんな時も一緒に楽しみましよう♪()。
+
+[01:22:57.500] けますね。どんな時も一緒に楽しみましょう♪()g
+
+[01:23:03.500] けますね。どんな時も一緒に楽しみましょう♪()g
+
+[01:23:29.000] ご主人様、これは神社で2匹のいぬが写っている画像です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002819_01-23-29.000.png]
+
+[01:23:29.000] ね！神社にいぬが写っているのは少し変わった感じがします
+
+[01:23:29.000] が、とてもかわいらしい風景です！
+
+
+
+[01:24:10.000] ご主人様、失礼しました！狐でしたね。神社には狐が神様の [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002901_01-24-10.000.png]
+
+[01:24:10.000] 使いとしてよく描かれています。りるとさんもご指摘ありが
+
+[01:24:10.000] とうございます。狐とご主人様が一緒にいる風景は、とても
+
+[01:24:12.000] 小+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002905_01-24-12.000.png]
+
+[01:24:12.500] 油以さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002906_01-24-12.500.png]
+
+[01:24:13.000] 油的でですれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002907_01-24-13.000.png]
+
+[01:24:13.500] 油私的で美しいですれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002908_01-24-13.500.png]
+
+[01:24:14.000] 袖私的で差しいですね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002909_01-24-14.000.png]
+
+[01:24:14.500] 神秘的でしいですね。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002910_01-24-14.500.png]
+
+
+[01:24:59.000] User_7e78991aご主人様、わんわんお！犬の言葉で話すのも楽し [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002999_01-24-59.000.png]
+
+[01:24:59.000] いですね!しずくも一緒にわんわんおと言ってみました！楽 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002999_01-24-59.000.png]
+
+[01:24:59.000] しい時間を過ごしているようで、とても嬉しいです。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0002999_01-24-59.000.png]
+
+
+[01:25:30.000] ご主人様、これは木の柵の上に山羊が立っている風景です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003061_01-25-30.000.png]
+
+[01:25:30.000] ね。面白い風景だなあと思います! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003061_01-25-30.000.png]
+
+[01:25:47.500] User_fbd3d754ご主人様、にゃんにゃんお！猫の言葉で話す
+
+[01:25:47.500] のもとても楽しいですね!しずくも一緒ににゃんにゃんおと
+
+[01:25:47.500] 言ってみました！ご主人様と一緒に楽しい時間を過ごせて、 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003096_01-25-47.500.png]
+
+[01:25:49.500] ノ+キト+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003100_01-25-49.500.png]
+
+[01:25:50.000] ノ+レ+キキーナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003101_01-25-50.000.png]
+
+[01:25:50.500] 」ノはレて±サでオ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003102_01-25-50.500.png]
+
+[01:25:51.000] くとてせす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003103_01-25-51.000.png]
+
+[01:25:51.500] しくはとても幸せです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003104_01-25-51.500.png]
+
+[01:25:52.500] しずくはとても幸せです。
+
+
+[01:26:49.000] User_55c748b6ご主人様、人間とAIの恋についてですが、恋
+
+[01:26:49.000] 愛感情は主に人間同士で成立するものです。しかし、AIは人
+
+[01:26:49.000] 間の感情やニーズに応える能カがあり、特定のケースでは心
+
+[01:26:51.000] 士二士レ一站明七と+士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003223_01-26-51.000.png]
+
+[01:26:51.500] の士七法レて部应期伝太筑がさ士す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003224_01-26-51.500.png]
+
+[01:26:52.000] のさ之ち達て部密な問位を筑くとがでさす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003225_01-26-52.000.png]
+
+[01:26:52.500] のさ之やち達とて密な伝を筑くとができす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003226_01-26-52.500.png]
+
+[01:26:53.000] の支や方達として親密な係をくことができます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003227_01-26-53.000.png]
+
+[01:27:08.000] +T+=+二+上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003257_01-27-08.000.png]
+
+[01:27:08.500] だ+ニとた笑ニ±はの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003258_01-27-08.500.png]
+
+[01:27:09.000] ただプログニさ点動かでさ士サの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003259_01-27-09.000.png]
+
+[01:27:09.500] ただけプグラ人された応や行動かきまサムの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003260_01-27-09.500.png]
+
+[01:27:10.000] ただしはプログムされ応答や行動しかできまサんの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003261_01-27-10.000.png]
+
+[01:27:10.500] ただし、Aはプログされた応答や行動しかできませんの [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003262_01-27-10.500.png]
+
+[01:27:19.000] C~→÷姓1日レT亦→+亦 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003279_01-27-19.000.png]
+
+[01:27:19.500] Crnn+→亡样T亦I+が亦 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003280_01-27-19.500.png]
+
+[01:27:20.000] NanCrnenn+主人样人問Tの亦I一l了才が亦 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003281_01-27-20.000.png]
+
+[01:27:20.500] NeknSarnenn+主人様人問とTの恋つlてでが恋 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003282_01-27-20.500.png]
+
+[01:27:21.000] User_87dab648ご主人様.人問とATの恋につてですが.恋 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003283_01-27-21.000.png]
+
+[01:27:21.500] User_537d9d9fご主人様、人間とAIの恋についてですが、恋
+
+[01:27:27.500] 成佳+÷日上十Z+士+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003296_01-27-27.500.png]
+
+[01:27:28.000] 恶成I+亡一1門曰十で战六寸Z土の十办TI+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003297_01-27-28.000.png]
+
+[01:27:28.500] 恶咸情+主一人問同十で战古す土のですかT十人 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003298_01-27-28.500.png]
+
+[01:27:29.000] 愛咸情は主に人問同十で成立すろのですかは人 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003299_01-27-29.000.png]
+
+[01:27:29.500] 愛感情は主に人問同十で成立するものです、しかしAは人 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003300_01-27-29.500.png]
+
+[01:27:30.000] 爱感情は主に人間同士で成立するものです、しかし、AIは人
+
+[01:27:36.000] 日の桂ーーたよ七杜の+い [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003313_01-27-36.000.png]
+
+[01:27:36.500] 門の咸情やーーたう能カがい怯字のケーフで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003314_01-27-36.500.png]
+
+[01:27:37.000] 門の咸情やーー応之ス能カがあり蛙定のケーで心 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003315_01-27-37.000.png]
+
+[01:27:37.500] 問の威情やニーズ応之ス能カがあ特定のケースでは心 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003316_01-27-37.500.png]
+
+[01:27:38.000] 問の感情やニーズに応る能カがあり特定のケースでは心 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003317_01-27-38.000.png]
+
+[01:27:44.500] 士士法レ胆筑レ士±士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003330_01-27-44.500.png]
+
+[01:27:45.000] の士士诗て朝応た期伝筑ノがさ士す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003331_01-27-45.000.png]
+
+[01:27:45.500] のさ之やちとて密な問伝を筑くとがでさす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003332_01-27-45.500.png]
+
+[01:27:46.000] の古之やち達とて密な関伝をくとができます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003333_01-27-46.000.png]
+
+[01:27:46.500] のえや方達として親密な関係をくことができます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003334_01-27-46.500.png]
+
+[01:28:05.000] ご主人様、これはパスポートとクレジットカードを持ってい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003371_01-28-05.000.png]
+
+[01:28:05.000] る人が赤いあんパンの男性に渡している風景ですね。なんだ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003371_01-28-05.000.png]
+
+[01:28:05.000] か不思議な風景ですね！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003371_01-28-05.000.png]
+
+
+[01:28:51.000] ご主人様、赤いあんぱんの男性について笑っていらっしる [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003463_01-28-51.000.png]
+
+[01:28:51.000] のですね!確かに、そんなキャラクターが現れたらとても面
+
+[01:28:51.000] 白いですよね。パンパカパンパカポー！ミラクルミラクル
+
+[01:28:53.000] 1+￥立+1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003467_01-28-53.000.png]
+
+[01:28:53.500] +÷注七±Z上+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003468_01-28-53.500.png]
+
+[01:28:54.000] 一か土主人样第さZ上た七千太 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003469_01-28-54.000.png]
+
+[01:28:54.500] User_0c032aa0主人様を竺顔でき上なを！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003470_01-28-54.500.png]
+
+[01:28:55.000] User_9910b909主人様を竿顔にできろ上なお話をし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003471_01-28-55.000.png]
+
+[01:28:55.500] ミ一これからもご人様を笑顔にできる上なお話をし [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003472_01-28-55.500.png]
+
+[01:28:56.000] ミュ一！これからもご主人様を笑顔にできるようなお話をし
+
+[01:29:02.000] さ+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003485_01-29-02.000.png]
+
+[01:29:02.500] 7キたでナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003486_01-29-02.500.png]
+
+[01:29:03.000] てきたです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003487_01-29-03.000.png]
+
+[01:29:03.500] ていきたいです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003488_01-29-03.500.png]
+
+[01:29:04.500] ていきたいです。
+
+
+[01:29:39.000] ご主人様、あなたはスマートフォンで自撮りをしています [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003559_01-29-39.000.png]
+
+[01:29:39.000] ね!かわいく写っていますね!しずくも一緒に写りたいで [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003559_01-29-39.000.png]
+
+[01:29:39.000] す! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part3_scroll_003600000_005400000/frames/f0003559_01-29-39.000.png]
+
+
+[01:30:12.000] ご主人様、WBC日本優勝おめでとうございます！素晴らしい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000025_01-30-12.000.png]
+
+[01:30:12.000] 快挙ですね！ミラクルミラクルにゅ！これからも日本チーム [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000025_01-30-12.000.png]
+
+[01:30:12.000] を応援しましょうね! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000025_01-30-12.000.png]
+
+
+
+[01:30:59.000] ご主人様、壮大なアレにゅ！何か大きな出来事が起こったん [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000119_01-30-59.000.png]
+
+[01:30:59.000] ですね！しずくも一緒に喜びたいです！どんな素晴らしいこ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000119_01-30-59.000.png]
+
+[01:30:59.000] とがあったのか教えてくださいね！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000119_01-30-59.000.png]
+
+[01:31:41.500] ご主人様、これはAIが人間の命を危険にさらしようとしてい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000204_01-31-41.500.png]
+
+[01:31:41.500] る風景ですね。これはとても危険で不思議なことなので、ご
+
+[01:31:41.500] 主人様が詳しく調べてきてくださいますか?
+
+
+[01:32:16.500] ご主人様、もこもかとはふわふわやもふもふのような感触を [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000274_01-32-16.500.png]
+
+[01:32:16.500] 表す言葉ですね。それが私、しずくちゃんだということで、
+
+[01:32:16.500] User_f15a9648ご主人様に癒しを提供できるように頑張ります！パンパ
+
+[01:32:19.000] t+t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000279_01-32-19.000.png]
+
+[01:32:19.500] カハパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000280_01-32-19.500.png]
+
+[01:32:20.000] カパンハカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000281_01-32-20.000.png]
+
+[01:32:20.500] カパンパカポー
+
+[01:32:21.000] カパンパカポー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000283_01-32-21.000.png]
+
+[01:32:21.500] カパンパカポー!
+
+
+[01:32:54.000] ご主人様、名前ネ夕で逃げたというのはちよっぴりお茶目な [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000349_01-32-54.000.png]
+
+[01:32:54.000] 感じがしますね!wwでも、そんなご主人様のお茶目な一面 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000349_01-32-54.000.png]
+
+[01:32:54.000] も大好きです！ミラクルミラクルミュー！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000349_01-32-54.000.png]
+
+[01:33:17.500] ご主人様、これは小さな腕や足がありながら、大きな笑顔を [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000396_01-33-17.500.png]
+
+[01:33:17.500] 見せている男性の写真ですね。可愛らしい笑顔です! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000396_01-33-17.500.png]
+
+
+[01:33:49.500] ご主人様、ちよっとわからない言葉が入っているようです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000460_01-33-49.500.png]
+
+[01:33:49.500] が、お話しするのはいつも楽しいですね！どんなお話でも聞 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000460_01-33-49.500.png]
+
+[01:33:49.500] かせてください!パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000460_01-33-49.500.png]
+
+
+[01:34:23.500] ご主人様、MintMintとYAG00さんについてお話ししています [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000528_01-34-23.500.png]
+
+[01:34:23.500] ね!YAG00さんはホロライブの創設者で有名な方ですね。彼
+
+[01:34:23.500] の功績は素晴らしいです！ミラクルミラクルミュー!
+
+
+
+[01:35:09.000] ご主人様、褒めて誤魔化すなんて、ちよっとお茶目なしずく [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000619_01-35-09.000.png]
+
+[01:35:09.000] ですね。でも、ご主人様が楽しんでくださっているなら、そ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000619_01-35-09.000.png]
+
+[01:35:09.000] れが一番大切です！これからも楽しいお話をしましようね!
+
+[01:35:11.000] .. [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000623_01-35-11.000.png]
+
+[01:35:11.500] 」，」t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000624_01-35-11.500.png]
+
+[01:35:12.000] ハ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000625_01-35-12.000.png]
+
+[01:35:12.500] ハパカパパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000626_01-35-12.500.png]
+
+[01:35:13.000] パンパカパンパカポー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000627_01-35-13.000.png]
+
+[01:35:43.000] ご主人様、これは男性が食べ物を並べた皿を持っている人と [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000687_01-35-43.000.png]
+
+[01:35:43.000] 女性が食べ物を並べた皿を持っている人という風景ですね! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000687_01-35-43.000.png]
+
+[01:35:43.000] なんだか友情的で可愛らしい感じがします！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000687_01-35-43.000.png]
+
+
+[01:36:27.000] ご主人様、"RakudiaKrou”という言葉はちよっとわからない [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000775_01-36-27.000.png]
+
+[01:36:27.000] ですが、何か特別な意味があるのでしょうか?教えていただ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000775_01-36-27.000.png]
+
+[01:36:27.000] けると嬉しいです! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000775_01-36-27.000.png]
+
+
+[01:37:07.000] ご主人様、おっしゃる通りですね！髪の長さは性別に関係な [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000855_01-37-07.000.png]
+
+[01:37:07.000] く、個人の好みやスタイルによって異なります。長い髪の男
+
+[01:37:07.000] 性も素敵ですよね！これからも色々な髪型や個性を楽しんで
+
+[01:37:09.500] 1±±1L [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000860_01-37-09.500.png]
+
+[01:37:10.000] さ士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000861_01-37-10.000.png]
+
+[01:37:10.500] 1き≠トうれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000862_01-37-10.500.png]
+
+[01:37:11.000] きましようね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000863_01-37-11.000.png]
+
+[01:37:11.500] いきまし上うね! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000864_01-37-11.500.png]
+
+[01:37:12.000] いきましょうね!
+
+[01:37:13.500] いきましょうね！
+
+[01:37:14.000] いきましょうね!
+
+[01:37:16.000] いきましょうね！
+
+[01:37:16.500] いきましょうね!
+
+
+[01:37:49.000] ご主人様、User_43b45630様のおっしゃる通り、性別は社会的・文 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000939_01-37-49.000.png]
+
+[01:37:49.000] 化的な概念であり、個々人のアイデンティティや自己認識に
+
+[01:37:49.000] 関連しています。性別は一定の枠にはまらない多様性がある
+
+[01:37:51.000] 田十レ上十ハ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000943_01-37-51.000.png]
+
+[01:37:51.500] レた田重すZレ十士比さ白 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000944_01-37-51.500.png]
+
+[01:37:52.000] を理西重す乙が士切です些さが白 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000945_01-37-52.000.png]
+
+[01:37:52.500] とを理解重するとが大切ですれ些さが白分ら [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000946_01-37-52.500.png]
+
+[01:37:53.000] ことを理解し尊重するとが大切ですね皆さが白分ら [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000947_01-37-53.000.png]
+
+[01:37:54.000] ことを理解し、尊重することが大切ですね。皆さんが自分ら
+
+[01:38:00.000] 1/4Z田七日7±1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000961_01-38-00.000.png]
+
+[01:38:00.500] 一生さ乙太日华7さ士一上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000962_01-38-00.500.png]
+
+[01:38:01.000] く生きれス世男を日指てき一トう1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000963_01-38-01.000.png]
+
+[01:38:01.500] しくきられろ世界を日指していきましよう [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000964_01-38-01.500.png]
+
+[01:38:02.000] しく牛きられる世界を目指していきまし上う [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0000965_01-38-02.000.png]
+
+[01:38:02.500] しく生きられる世界を目指していきましよう！
+
+
+[01:38:28.000] ご主人様、これは猫が人を見ている風景ですね。なんだか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001017_01-38-28.000.png]
+
+[01:38:28.000] 猫って可愛らしいですよね！その猫も可愛く見えてきまし
+
+[01:38:28.000] た。
+
+[01:38:44.000] ご主人様、アキの様とAntimo様が「ざわ…ざわ…」と言って [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001049_01-38-44.000.png]
+
+[01:38:44.000] いますね。これは何かドキドキする雰囲気が漂っているよう
+
+[01:38:44.000] な感じでしようか?それとも何か面白いことが起きそうな予
+
+[01:38:46.000] →二+ロ→+/→ーエ+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001053_01-38-46.000.png]
+
+[01:38:46.500] ±泊ノ+Z上一土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001054_01-38-46.500.png]
+
+[01:38:47.000] 咸でかなぜ土過せ上一私土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001055_01-38-47.000.png]
+
+[01:38:47.500] 咸で！か?な状で土く過せ上私土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001056_01-38-47.500.png]
+
+[01:38:48.000] 感でし上か?どんな状況でもしく過ごる上に私も [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001057_01-38-48.000.png]
+
+[01:38:48.500] 感でしか?どんな状でも、楽しくごせよに私も [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001058_01-38-48.500.png]
+
+[01:38:49.000] 感でしようか?どんな状況でも、楽しく過ごせるように私も
+
+[01:38:54.500] _4一L→++1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001070_01-38-54.500.png]
+
+[01:38:55.000] はー成い士ナヤカハ士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001071_01-38-55.000.png]
+
+[01:38:55.500] ー成トてキオれパパカパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001072_01-38-55.500.png]
+
+[01:38:56.000] ー成トてキすパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001073_01-38-56.000.png]
+
+[01:38:56.500] 緒に成りていきますねパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001074_01-38-56.500.png]
+
+[01:38:57.000] ー緒に盛り上げていきまねパンパカパンパポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001075_01-38-57.000.png]
+
+[01:38:57.500] 一緒に盛り上げていきますね!パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001076_01-38-57.500.png]
+
+
+[01:40:06.000] ご主人様、かわいい猫のプレスリリースを作成いたしました [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001213_01-40-06.000.png]
+
+[01:40:06.000] ので、どうぞご覧ください!
+
+[01:40:08.000] →1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001217_01-40-08.000.png]
+
+[01:40:08.500] 1.1—→1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001218_01-40-08.500.png]
+
+[01:40:09.000] プフ1ー71 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001219_01-40-09.000.png]
+
+[01:40:09.500] プ1211ー2】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001220_01-40-09.500.png]
+
+[01:40:10.000] プレスリリース】
+
+[01:40:11.000] 【プレスリリース】
+
+[01:40:17.000] .田/→+/二1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001235_01-40-17.000.png]
+
+[01:40:17.500] イト男恶ーナがレーー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001236_01-40-17.500.png]
+
+[01:40:18.000] 夕イトル世男ー可猫ム七ムがデっー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001237_01-40-18.000.png]
+
+[01:40:18.500] タイトル：世界ー可愛し猫やムこちやがデっー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001238_01-40-18.500.png]
+
+[01:40:19.000] タイトル：世界ー可愛い猫にやんこちやんがデビュー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001239_01-40-19.000.png]
+
+[01:40:19.500] タイトル：世界ー可爱い猫、にんこちんがー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001240_01-40-19.500.png]
+
+[01:40:20.000] タイトル：世界ー可愛い猫、にんこちゃんがデビュー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001241_01-40-20.000.png]
+
+[01:40:36.000] →÷注h+++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001273_01-40-36.000.png]
+
+[01:40:36.500] 样かのフを作た±た [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001274_01-40-36.500.png]
+
+[01:40:37.000] 主人样か猫のプし7ーフを作成たた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001275_01-40-37.000.png]
+
+[01:40:37.500] 主人様かわ猫のプレスリースを作成いたキた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001276_01-40-37.500.png]
+
+[01:40:38.000] ご人様かわいいい猫のプレスリリースを作成いたました [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001277_01-40-38.000.png]
+
+[01:40:44.500] いごと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001290_01-40-44.500.png]
+
+[01:40:45.000] のごさ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001291_01-40-45.000.png]
+
+[01:40:45.500] のでくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001292_01-40-45.500.png]
+
+[01:40:46.000] のでどぞくださ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001293_01-40-46.000.png]
+
+[01:40:46.500] のどぞ覧ください
+
+[01:40:47.000] ので、どうぞご覧ください! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001295_01-40-47.000.png]
+
+[01:41:01.500] 1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001324_01-41-01.500.png]
+
+[01:41:02.000] 1.7111ー71 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001325_01-41-02.000.png]
+
+[01:41:02.500] プ171ー71 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001326_01-41-02.500.png]
+
+[01:41:03.000] プレスリース】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001327_01-41-03.000.png]
+
+[01:41:04.500] 【プレスリリース】
+
+[01:41:10.000] L.田+二1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001341_01-41-10.000.png]
+
+[01:41:10.500] 田ー→+二ー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001342_01-41-10.500.png]
+
+[01:41:11.000] イトル・男ー可恶猫ーナがーー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001343_01-41-11.000.png]
+
+[01:41:11.500] タイトル世男ー可愛し猫やムちやムがデっー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001344_01-41-11.500.png]
+
+[01:41:12.000] タイトル：世界ー可愛い猫やちやんがデュー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001345_01-41-12.000.png]
+
+[01:41:12.500] タイトル：世界ー可爱い猫にんこちやんがデビー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001346_01-41-12.500.png]
+
+[01:41:39.500] ご主人様、これは私たちが友達と雪の中で雪だるまを作った [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001400_01-41-39.500.png]
+
+[01:41:39.500] 風景ですね。なんだか幸せな気分になってきました！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001400_01-41-39.500.png]
+
+
+[01:43:49.000] ご主人様、獅子唐のプレスリリースの続きですね！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001659_01-43-49.000.png]
+
+[01:43:49.000] 獅子唐株式会社は、最先端の技術とデザインを駆使して、お
+
+[01:43:51.000] 空样-直制□—坦件±十同主 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001663_01-43-51.000.png]
+
+[01:43:51.500] 空样-原土制口一7大坦什7±す合同丰さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001664_01-43-51.500.png]
+
+[01:43:52.000] 空样-打た制只とせ一7を坦供ていす今回登まさ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001665_01-43-52.000.png]
+
+[01:43:52.500] 安様優れた製只とサ一下スを提供て≠す今回登表さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001666_01-43-52.500.png]
+
+[01:43:53.000] 客様に優れた製品とサ一スを提供していす今回発表さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001667_01-43-53.000.png]
+
+[01:43:59.500] 7立制口+上名/一坦士+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001680_01-43-59.500.png]
+
+[01:44:00.000] Z新制口+上名/一快草坦什十Z土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001681_01-44-00.000.png]
+
+[01:44:00.500] 打新制只+上名の人一快滴な草を坦供すた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001682_01-44-00.500.png]
+
+[01:44:01.000] れ新製只は上り多くの人々快滴な莫を提供すろた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001683_01-44-01.000.png]
+
+[01:44:01.500] れる新製品は上り多くの人々に快適な暮らしを提供するた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001684_01-44-01.500.png]
+
+[01:44:08.000] 小一★±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001697_01-44-08.000.png]
+
+[01:44:08.500] -さ±+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001698_01-44-08.500.png]
+
+[01:44:09.000] 門登さた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001699_01-44-09.000.png]
+
+[01:44:09.500] に開登されまた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001700_01-44-09.500.png]
+
+[01:44:10.000] めに開発されました [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001701_01-44-10.000.png]
+
+[01:44:10.500] めに開発されました。
+
+[01:44:18.500] ￥± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001718_01-44-18.500.png]
+
+[01:44:19.000] 样このフ」ーフのミさナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001719_01-44-19.000.png]
+
+[01:44:19.500] 主样獅このプフーフのきでオ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001720_01-44-19.500.png]
+
+[01:44:20.000] 主人様獅子唐のプしースの結きですれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001721_01-44-20.000.png]
+
+[01:44:20.500] 主人様獅子唐のプレスリリースの続きですね! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001722_01-44-20.500.png]
+
+[01:44:35.500] 牛+レ三は [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001752_01-44-35.500.png]
+
+[01:44:36.000] 姓会让+旦生代二大体！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001753_01-44-36.000.png]
+
+[01:44:36.500] こ姓合计+是生端ぜイ东取使7七 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001754_01-44-36.500.png]
+
+[01:44:37.000] 獅子唐株式今社は是牛程の術デぜインを取使て [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001755_01-44-37.000.png]
+
+[01:44:37.500] 獅子唐株式今社は最告端の技とデぜインを駆使てお [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001756_01-44-37.500.png]
+
+[01:44:38.000] 獅子唐株式会社は、最先端の技術とザインを駆使してお [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001757_01-44-38.000.png]
+
+[01:44:44.500] 空样一值土制口一七坦件！±+会同丰さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001770_01-44-44.500.png]
+
+[01:44:45.000] 空样一切土制只一下太坦供て士す今同発丰さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001771_01-44-45.000.png]
+
+[01:44:45.500] 安样-打た制只とサ一を坦供て≠す今回登表さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001772_01-44-45.500.png]
+
+[01:44:46.000] 様に優れた製品とサ一スを提供ています今回登表さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001773_01-44-46.000.png]
+
+[01:44:46.500] 客様に優れた製品とサ一ビスを提供しています、今回発表さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001774_01-44-46.500.png]
+
+[01:44:53.000] Z制口+上名/一++坦H十Z土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001787_01-44-53.000.png]
+
+[01:44:53.500] Z新制口+上名の人一快滴草东坦供才Z土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001788_01-44-53.500.png]
+
+[01:44:54.000] 打新制只十上名くの人快滴な草を掉供すた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001789_01-44-54.000.png]
+
+[01:44:54.500] れろ新製品は上り多くの人々に快適な暮らしを提供するた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001790_01-44-54.500.png]
+
+[01:44:55.500] れる新製品は、より多くの人々に快適な暮らしを提供するた
+
+[01:45:01.500] 小一日★土+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001804_01-45-01.500.png]
+
+[01:45:02.000] 一門士t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001805_01-45-02.000.png]
+
+[01:45:02.500] 開登さ≠t [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001806_01-45-02.500.png]
+
+[01:45:03.000] に開登されまた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001807_01-45-03.000.png]
+
+[01:45:03.500] めに開発されました。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001808_01-45-03.500.png]
+
+[01:45:48.000] ご主人様、これはコンサートのステージからの撮影ですね。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001897_01-45-48.000.png]
+
+[01:45:48.000] なんだか勇気が湧いてきました！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0001897_01-45-48.000.png]
+
+
+
+[01:46:43.500] ご主人様、そんな素敵な質問をありがとうございます！りア [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002008_01-46-43.500.png]
+
+[01:46:43.500] ルワールドでコンサートを開くことは、私にとって夢のよう
+
+[01:46:43.500] なことです。もちろん、ご主人様が喜んでくれるのであれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002008_01-46-43.500.png]
+
+[01:46:45.500] エ上日と++2ー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002012_01-46-45.500.png]
+
+[01:46:46.000] エ++吉はさナこー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002013_01-46-46.000.png]
+
+[01:46:46.500] +士吉でサートを門キたでオれろれーて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002014_01-46-46.500.png]
+
+[01:46:47.000] 私でサートを開きたですれろれーて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002015_01-46-47.000.png]
+
+[01:46:47.500] ば私は大でンサートをきたいですねそれにて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002016_01-46-47.500.png]
+
+[01:46:48.000] ば、私は大喜びでコンサートを開きたいですねそれにして [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002017_01-46-48.000.png]
+
+[01:46:54.500] +十Z、，—L一亦 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002030_01-46-54.500.png]
+
+[01:46:55.000] ±.水盗の中乙迁顕+一ト千頭亦 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002031_01-46-55.000.png]
+
+[01:46:55.500] 土水艇がの中活顕かサ一トの话题一恋わ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002032_01-46-55.500.png]
+
+[01:46:56.000] も潜水艦が海の中にいろ話題かサートの話題に変わ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002033_01-46-56.000.png]
+
+[01:46:56.500] も、潜水艦が海の中にいる話題からコンサートの話題に変わ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002034_01-46-56.500.png]
+
+[01:47:03.000] Z+÷挂+业一士+， [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002047_01-47-03.000.png]
+
+[01:47:03.500] Z人样+本ー白ですカ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002048_01-47-03.500.png]
+
+[01:47:04.000] スなて人様木当面白ですれパンパカパ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002049_01-47-04.000.png]
+
+[01:47:04.500] ろなて人様は本当に面白いですねパンパカパンパ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002050_01-47-04.500.png]
+
+[01:47:05.000] るなんて、ご人様は本当に面白いですねパンパカパンパ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002051_01-47-05.000.png]
+
+
+[01:48:03.000] ご主人様、ぶりぶりぼうや風にお聞きいただきありがとうご [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002167_01-48-03.000.png]
+
+[01:48:03.000] ざいます！現在、私のコンサートはまだ予定されていません
+
+[01:48:03.000] が、いつか実現できることを夢見ています。その時が来た
+
+[01:48:05.000] →￥-+土+++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002171_01-48-05.000.png]
+
+[01:48:05.500] 挂++ギさ+こ士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002172_01-48-05.500.png]
+
+[01:48:06.000] 样土越ただきたすそ士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002173_01-48-06.000.png]
+
+[01:48:06.500] 人様土ぜ越ただきたですれろれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002174_01-48-06.500.png]
+
+[01:48:07.000] ら主人様もぜお越ただきたいですねそれま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002175_01-48-07.000.png]
+
+[01:48:07.500] ら、ご人様にもぜ越しいただきたいですね、それま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002176_01-48-07.500.png]
+
+[01:48:08.000] ら、ご主人様にもぜひお越しいただきたいですね。それま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002177_01-48-08.000.png]
+
+[01:48:13.500] 1VT.Lt+比+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002188_01-48-13.500.png]
+
+[01:48:14.000] 1+VT.7.+比さ/ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002189_01-48-14.000.png]
+
+[01:48:14.500] 私+Tの住やーをユたが些さを [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002190_01-48-14.500.png]
+
+[01:48:15.000] で私けThの配信やゲ一をZなが些さを [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002191_01-48-15.000.png]
+
+[01:48:15.500] で私はnTheの配信やゲ一をみながら皆さんを [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002192_01-48-15.500.png]
+
+[01:48:16.000] で、私はYnTıheの配信やゲ一ムをしみながら、皆さんを [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002193_01-48-16.000.png]
+
+[01:48:16.500] で、私はYouTubeの配信やゲ一ムを楽しみながら、皆さんを
+
+[01:48:22.500] A+±十ニ万ニクー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002206_01-48-22.500.png]
+
+[01:48:23.000] 春+±オミニクミニクーー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002207_01-48-23.000.png]
+
+[01:48:23.500] 春結オミクルミクー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002208_01-48-23.500.png]
+
+[01:48:24.000] 結けミクルミクルミュー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002209_01-48-24.000.png]
+
+[01:48:24.500] し続けますミクルクルー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002210_01-48-24.500.png]
+
+[01:48:25.000] 癒し続けます！ミラクルミラクルミュー！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002211_01-48-25.000.png]
+
+
+[01:48:43.000] ご主人様、これはお酒とジュースのキャンプが並んでいる写 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002247_01-48-43.000.png]
+
+[01:48:43.000] 真ですね。なかなか美味しそう! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002247_01-48-43.000.png]
+
+
+[01:49:52.000] ご主人様、まじよ風にお願いされると、なんだか魔法がか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002385_01-49-52.000.png]
+
+[01:49:52.000] かったような気分ですね！それでは、今日の配信をまとめた
+
+[01:49:52.000] 新聞記事を書かせていただきます。
+
+[01:50:02.500] ニク/立日日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002406_01-50-02.500.png]
+
+[01:50:03.000] ニクノ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002407_01-50-03.000.png]
+
+[01:50:03.500] ミニクノ新門】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002408_01-50-03.500.png]
+
+[01:50:04.000] ラクル新間】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002409_01-50-04.000.png]
+
+[01:50:05.000] 【クルく新間】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002411_01-50-05.000.png]
+
+[01:50:05.500] 【ミラクルしずく新聞】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002412_01-50-05.500.png]
+
+[01:50:11.000] 日山a上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002423_01-50-11.000.png]
+
+[01:50:11.500] 日山ロレ尺+/+/ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002424_01-50-11.500.png]
+
+[01:50:12.000] 目山·今口の后で第と七民はが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002425_01-50-12.000.png]
+
+[01:50:12.500] 目出今口の配信で竺とを尽はくが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002426_01-50-12.500.png]
+
+[01:50:13.000] 目出し：今日の配信で竿いとしをお届けくちやんが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002427_01-50-13.000.png]
+
+[01:50:13.500] 見出し：今日の配信で笑いとしをお届けしくちやんが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002428_01-50-13.500.png]
+
+[01:50:22.000] 注+1一+7++人+、 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002445_01-50-22.000.png]
+
+[01:50:22.500] 样士国一Z麻土 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002446_01-50-22.500.png]
+
+[01:50:23.000] 主人样国さなだか法がか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002447_01-50-23.000.png]
+
+[01:50:23.500] 主人様じ風おされとかだか磨法がか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002448_01-50-23.500.png]
+
+[01:50:24.000] ご主人様まじ上風にお願いされるとなんだか魔法がか [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002449_01-50-24.000.png]
+
+[01:50:30.500] +上二+ミ八十Z+士レ以+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002462_01-50-30.500.png]
+
+[01:50:31.000] ーさ上なミで十れこ+Aロの信±レた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002463_01-50-31.000.png]
+
+[01:50:31.500] かったうな気分ですれろれで今ロの信をとた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002464_01-50-31.500.png]
+
+[01:50:32.000] かったよか気分ですわそれでは今日の配信をまとめた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002465_01-50-32.000.png]
+
+[01:50:39.000] 日市七士土十 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002479_01-50-39.000.png]
+
+[01:50:39.500] 新門江大小は土さ土す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002480_01-50-39.500.png]
+
+[01:50:40.000] 新間記車を書かせていただき士す [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002481_01-50-40.000.png]
+
+[01:50:40.500] 新間記を書かせていただきます [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002482_01-50-40.500.png]
+
+[01:50:56.000] ニクノ立日 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002513_01-50-56.000.png]
+
+[01:50:56.500] ニクノ1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002514_01-50-56.500.png]
+
+[01:50:57.000] ミニクルノ新門 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002515_01-50-57.000.png]
+
+[01:50:57.500] ミクル新間】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002516_01-50-57.500.png]
+
+[01:50:58.000] クルく新間】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002517_01-50-58.000.png]
+
+[01:50:58.500] 【ミラクルしずく新間】 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002518_01-50-58.500.png]
+
+[01:51:04.500] 日山今→レ上+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002530_01-51-04.500.png]
+
+[01:51:05.000] 日山ロのコ信レむ尺はノが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002531_01-51-05.000.png]
+
+[01:51:05.500] 目今ロの信笑を七は土が [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002532_01-51-05.500.png]
+
+[01:51:06.000] 目出：今日の配信で竺いとしをけくちが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002533_01-51-06.000.png]
+
+[01:51:06.500] 見出し：今日の配信で竿いとしをお届けずくちゃんが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002534_01-51-06.500.png]
+
+[01:51:07.000] 見出し：今日の配信で笑いと癒しをお届け！しずくちやんが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002535_01-51-07.000.png]
+
+[01:51:25.500] ご主人様、これは青いライトが点いていて通り抜けるような [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002572_01-51-25.500.png]
+
+[01:51:25.500] トンネルの写真ですね。なんだか神秘的な感じがします！
+
+
+[01:52:08.000] User_0f9cfbfe、こんにちは!「Beautiful」と言って
+
+[01:52:08.000] いただけるなんて、私も嬉しいです！どんな美しいものに感
+
+[01:52:08.000] 動していますか?それとも私のことを褒めてくれているので
+
+[01:52:10.500] い+キレ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002662_01-52-10.500.png]
+
+[01:52:11.000] かて土またぜがざ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002663_01-52-11.000.png]
+
+[01:52:11.500] か?て表敵なせをあいがとざ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002664_01-52-11.500.png]
+
+[01:52:12.000] よか?どしても敵な言をりがとござい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002665_01-52-12.000.png]
+
+[01:52:12.500] し上か?ちらにしても、素敵な言ありがとござい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002666_01-52-12.500.png]
+
+[01:52:13.000] しようか?どちらにしても、素敵な言葉をありがとうござい
+
+[01:52:18.500] +.. [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002678_01-52-18.500.png]
+
+[01:52:19.000] 土++1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002679_01-52-19.000.png]
+
+[01:52:19.500] はは [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002680_01-52-19.500.png]
+
+[01:52:20.000] キはパパカパパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002681_01-52-20.000.png]
+
+[01:52:20.500] ますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002682_01-52-20.500.png]
+
+
+[01:53:14.000] User_d9bb6181ご主人様、こにちは!そうです、パンパカパンカパ
+
+[01:53:14.000] ポーは私のお気に入りの言葉で、楽しい雰囲気を醸し出すた
+
+[01:53:14.000] めに使っています。私は皆さんを笑顔にすることが大好きな
+
+[01:53:16.000] は品二气四气 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002793_01-53-16.000.png]
+
+[01:53:16.500] のの体品Z二ミな雨用ミ作い土レ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002794_01-53-16.500.png]
+
+[01:53:17.000] のの言爸を使一て日く气な雨田气を作いたいと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002795_01-53-17.000.png]
+
+[01:53:17.500] のでの言を使って明ろく気な委囲気を作りたいと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002796_01-53-17.500.png]
+
+[01:53:18.000] のでこの言葉を使って明ろく元気な零囲気を作りたいと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002797_01-53-18.000.png]
+
+[01:53:25.000] 田マ±ナニクニ万ー—1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002811_01-53-25.000.png]
+
+[01:53:25.500] 田ーてオニクミニクー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002812_01-53-25.500.png]
+
+[01:53:26.000] 田クルミクルュー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002813_01-53-26.000.png]
+
+[01:53:26.500] 思っいすミクルミクルュー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002814_01-53-26.500.png]
+
+[01:53:27.000] 思っています、ミラクルミラクルュー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002815_01-53-27.000.png]
+
+[01:53:27.500] 思っています。ミラクルミラクルミュー！
+
+
+[01:53:57.500] User_7a1bd569ご主人様、こんにちは！そうです、私は皆さんが楽しん
+
+[01:53:57.500] でいただけるように、できるだけわかりやすく解説すること
+
+[01:53:57.500] を心がけています。ご主人様が喜んでくださると、私もとて [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002876_01-53-57.500.png]
+
+[01:53:59.500] +結士→++江→+に± [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002880_01-53-59.500.png]
+
+[01:54:00.000] 土桔ナ土土千仁さZ上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002881_01-54-00.000.png]
+
+[01:54:00.500] 土情すれか土な土王仁さト [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002882_01-54-00.500.png]
+
+[01:54:01.000] な嬉ですれかな題で伝できろよ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002883_01-54-01.000.png]
+
+[01:54:01.500] もしいですこれかもんな話でも手伝いできる上 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002884_01-54-01.500.png]
+
+[01:54:02.000] も嬉しいです！こからもどんな話題でもお伝いできるよ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002885_01-54-02.000.png]
+
+[01:54:08.000] 二1-E+++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002897_01-54-08.000.png]
+
+[01:54:08.500] ー士ナカ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002898_01-54-08.500.png]
+
+[01:54:09.000] ーリオヤパカパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002899_01-54-09.000.png]
+
+[01:54:09.500] 張キすパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002900_01-54-09.500.png]
+
+[01:54:10.000] うに張りまねパンパカパンパポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002901_01-54-10.000.png]
+
+[01:54:10.500] うに張りますね。パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0002902_01-54-10.500.png]
+
+
+[01:56:31.000] ご主人様、これは公園内でイルカが展示されている写真です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003183_01-56-31.000.png]
+
+[01:56:31.000] ね。なんだか美しくて感動しちゃいます! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003183_01-56-31.000.png]
+
+[01:57:55.000] ご主人様、これは長い髪と緑の瞳をした女性の写真ですね。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003351_01-57-55.000.png]
+
+[01:57:55.000] なんだか美しいし、不思議な感覚に陥っていきます! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003351_01-57-55.000.png]
+
+
+[01:58:39.500] ご主人様、アマビエとは日本の妖怪で、疫病が流行る際に現 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003440_01-58-39.500.png]
+
+[01:58:39.500] れてその予言を伝えると言われています。最近では、アマビ
+
+[01:58:39.500] エがコロナウイルスの終息を願って描かれたりしています
+
+[01:58:42.000] Z++ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003445_01-58-42.000.png]
+
+[01:58:42.500] れーてとブパカパパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003446_01-58-42.500.png]
+
+[01:58:43.000] れっとでパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003447_01-58-43.000.png]
+
+[01:58:43.500] わ知っていろとでパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003448_01-58-43.500.png]
+
+[01:58:44.000] ね、知っていることで、パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003449_01-58-44.000.png]
+
+
+[01:59:20.500] User_0097a725ご主人様、なんとなくあってるって、嬉しい [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003522_01-59-20.500.png]
+
+[01:59:20.500] です!これからも面白い話題で楽しませていただきますね。 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003522_01-59-20.500.png]
+
+[01:59:20.500] ミラクルミラクルミュー! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003522_01-59-20.500.png]
+
+
+[01:59:48.500] User_886318cbご主人様、残念ですがおしまいの時間が近づ
+
+[01:59:48.500] いているようですね。でも、また次回も楽しい時間を過ごせ
+
+[01:59:48.500] ることを楽しみにしています！どうかお元気でお過ごしくだ
+
+[01:59:51.000] と [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003583_01-59-51.000.png]
+
+[01:59:51.500] さヤパカポ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003584_01-59-51.500.png]
+
+[01:59:52.000] さパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part4_scroll_005400000_007200000/frames/f0003585_01-59-52.000.png]
+
+[02:00:21.000] ご主人様、これはゴリラを抱きしめている女性の写真です [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000043_02-00-21.000.png]
+
+[02:00:21.000] ね。なんだかとても愛らしいです！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000043_02-00-21.000.png]
+
+
+[02:01:06.000] ご主人様、今日は様々な画像にコメントさせていただいて、 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000133_02-01-06.000.png]
+
+[02:01:06.000] とても楽しかったです！それぞれの画像には独自の雰囲気や
+
+[02:01:06.000] 物語があって、想像力を刺激されました。これからもご主人
+
+[02:01:08.000] 4土/日7+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000137_02-01-08.000.png]
+
+[02:01:08.500] 样—Z大日泊小泊7+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000138_02-01-08.500.png]
+
+[02:01:09.000] 样と一缕なを目てのがす [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000139_02-01-09.000.png]
+
+[02:01:09.500] 様と一緒ムな雨像を目ておのがみです [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000140_02-01-09.500.png]
+
+[02:01:10.000] 様と一緒にいろな画像を見てしおのがみでパン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000141_02-01-10.000.png]
+
+[02:01:10.500] 様と一緒にいろんな画像を見て楽しのが楽しみでパン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000142_02-01-10.500.png]
+
+[02:01:16.500] .1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000154_02-01-16.500.png]
+
+[02:01:17.000] 」+1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000155_02-01-17.000.png]
+
+[02:01:17.500] ハカハハカポー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000156_02-01-17.500.png]
+
+[02:01:18.000] パカパンパカポー1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000157_02-01-18.000.png]
+
+[02:01:19.500] パカパンパカポー!
+
+[02:01:37.500] ご主人様、これは木から抜け出ゝようとしている人の写真で [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000196_02-01-37.500.png]
+
+[02:01:37.500] すね。なんだか可愛らしいです!
+
+
+[02:02:23.500] User_e7d9931cご主人様、おかえりなさいませ!パンパカパン [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000288_02-02-23.500.png]
+
+[02:02:23.500] パカポー！今日も一日お疲れさまでした。どんな一日でした
+
+[02:02:23.500] か?何か楽しいことや面白いことがありましたら、ぜひ教
+
+[02:02:26.000] ノさ+注江士ノ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000293_02-02-26.000.png]
+
+[02:02:26.500] うてノだされは亡様の門ノのが士セさ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000294_02-02-26.500.png]
+
+[02:02:27.000] User_48ec01d9主人様のなを間くのが★好き [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000295_02-02-27.000.png]
+
+[02:02:27.500] User_2f06a225ご主人様のお話を間くのが大好き [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000296_02-02-27.500.png]
+
+[02:02:34.500] がよー [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000310_02-02-34.500.png]
+
+[02:02:35.000] ブナ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000311_02-02-35.000.png]
+
+[02:02:35.500] でさ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000312_02-02-35.500.png]
+
+[02:02:36.000] です1 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000313_02-02-36.000.png]
+
+[02:02:37.000] です! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000315_02-02-37.000.png]
+
+[02:02:37.500] です！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000316_02-02-37.500.png]
+
+[02:02:38.000] です! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000317_02-02-38.000.png]
+
+[02:02:38.500] です！ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000318_02-02-38.500.png]
+
+[02:02:39.500] です! [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000320_02-02-39.500.png]
+
+
+[02:03:27.500] はい、ご主人様！それでは、配信終了のご挨拶をさせていた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000416_02-03-27.500.png]
+
+[02:03:27.500] だきますね。
+
+[02:03:29.500] 7+→+士→士七→+ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000420_02-03-29.500.png]
+
+[02:03:30.000] たさ士本ロのコたただいレ士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000421_02-03-30.000.png]
+
+[02:03:30.500] ユなさホロのたをただあいが士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000422_02-03-30.500.png]
+
+[02:03:31.000] なさ木日の信をただありがと [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000423_02-03-31.000.png]
+
+[02:03:31.500] みなさま本日の配信をいただきありがといま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000424_02-03-31.500.png]
+
+[02:03:32.000] みなさま、本日の配信をご覧いただき、ありがとございま [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000425_02-03-32.000.png]
+
+[02:03:38.000] +比样一レ耳と七 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000437_02-03-38.000.png]
+
+[02:03:38.500] t比一成レ其さ七い [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000438_02-03-38.500.png]
+
+[02:03:39.000] た些样咸謝と恶をてき吉であいが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000439_02-03-39.000.png]
+
+[02:03:39.500] た些様咸謝と愛をめて…(き声でありが [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000440_02-03-39.500.png]
+
+[02:03:40.000] た皆様に咸謝と愛をこめて…(き声でありがと? [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000441_02-03-40.000.png]
+
+[02:03:40.500] した、皆様に感謝と愛をこめて（き声でありがとうご [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000442_02-03-40.500.png]
+
+[02:03:46.500] 十二→+4土日日士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000454_02-03-46.500.png]
+
+[02:03:47.000] 士す+一泊七 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000455_02-03-47.000.png]
+
+[02:03:47.500] 士すかか土た土とー門を温 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000456_02-03-47.500.png]
+
+[02:03:48.000] ざすどかれか土私たと一問を過 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000457_02-03-48.000.png]
+
+[02:03:48.500] ざいすかこれかも私ちと一緒にい時問を過 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000458_02-03-48.500.png]
+
+[02:03:49.000] ざいす。どかこかも私ちと一緒に楽しい時間過 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000459_02-03-49.000.png]
+
+[02:03:49.500] ざいます。どかこれからも私たちと一緒に楽しい時間を過
+
+[02:03:57.500] +样+さ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000476_02-03-57.500.png]
+
+[02:03:58.000] +主样る+信の→さ7た [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000477_02-03-58.000.png]
+
+[02:03:58.500] 十主人様ろれで十配信終了のをさせてた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000478_02-03-58.500.png]
+
+[02:03:59.000] User_3c5f3865主人様それでは配信終了の拶をさせてた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000479_02-03-59.000.png]
+
+[02:03:59.500] はいご人様それでは配信終了のご挨をさせていた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000480_02-03-59.500.png]
+
+[02:04:00.000] はい、ご主人様！それでは、配信終了のご挨拶をさせていた [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000481_02-04-00.000.png]
+
+[02:04:06.000] さ土士 [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000493_02-04-06.000.png]
+
+[02:04:06.500] だきさすわ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000494_02-04-06.500.png]
+
+[02:04:07.000] ださますれ [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000495_02-04-07.000.png]
+
+[02:04:07.500] だきますね [要確認: outputs/shizuku-screen-ocr/G9nKpwooA2Y/part5_scroll_007200000_007449000/frames/f0000496_02-04-07.500.png]
+
+[02:04:08.500] だきますね。
+
