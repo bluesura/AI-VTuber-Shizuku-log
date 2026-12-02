@@ -50,7 +50,7 @@ GitHubとFandom Wikiの役割、収録範囲、取得・加工履歴の記録方
 
 - 一般視聴者の表示名は `User_XXXXXXXX` 形式の匿名IDを維持します。匿名IDから本人を推定したり、対応表をコミットしたりしません。
 - 収集時は匿名化を既定とし、公開リポジトリへ入れる成果物に `--no-anon` を使いません。`--anon-map` の出力は個人情報として扱い、コミットしません。
-- Cookie、APIキー、トークン、ローカル絶対パス、匿名化前データなどを追加しません。
+- Cookie、APIキー（`WEIR_API_KEY` 等）、トークン、環境変数の秘密値、匿名化前データなどを追加しません。外部APIキーはWindowsのユーザー環境変数等で管理し、チャットやプロンプトに実値を残しません。
 - 公式アカウント等を匿名化しない既存ホワイトリストは、明確な理由なしに拡張しません。
 - 公開向けの文章では、権利者への帰属、非公式であること、AI生成物の不確実性を損なわないようにします。
 
@@ -71,7 +71,8 @@ GitHubとFandom Wikiの役割、収録範囲、取得・加工履歴の記録方
 - 収録済み動画の字幕補完・日本語ASRの再生成: 下記「字幕なし配信・日本語ASRのワークフロー」と `tools/workflows/字幕なし配信の文字起こし.md`
 - Fandom Wikiの現行ソース取得（読み取り専用）: `python tools/skills/shizuku-wiki/scripts/fetch_wiki_pages.py`（既定の主要24ページ＝日本語13＋英語11を `outputs/shizuku-wiki/pages/` へ保存、`--lang ja|en` や `--all` も指定可）
 - Fandom Wikiの調査・振り分け・差分提案・更新: 下記「Fandom Wiki編集スキル」と [スキル本体](tools/skills/shizuku-wiki/SKILL.md)
-- ログの取得: `tools/scripts/download_youtube_subtitles.py` の先頭説明と `--help`
+- ログの取得（YouTube）: `tools/scripts/download_youtube_subtitles.py` の先頭説明と `--help`
+- X（Twitter）ログの収集・補完（Weir / FxTwitter / ブラウザ手動回収、および Codex・Junie Lite の使い分け）: [Xログ定期収集・統合ワークフロー手順書](tools/workflows/x_collection_workflow.md)
 - 既存ログの匿名化: `tools/scripts/anonymize_chat.py <対象ファイル>`。このスクリプトには `--help` がなく、既存ファイルを明示しないとカレントディレクトリ以下の一括処理へフォールバックします。必ず対象を確認して実行してください（ファイルを上書きします）
 - SRTからSBVへの変換: `tools/scripts/srt_to_sbv.py --help`
 - 伏せ字化: `tools/scripts/censor_sbv.py` は入出力パスがコード内に固定された作業用スクリプトです。現状のまま汎用CLIとして実行しません

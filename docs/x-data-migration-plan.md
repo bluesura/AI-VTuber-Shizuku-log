@@ -54,11 +54,11 @@
 
 ### Phase 4：カバレッジ補完とパイプライン追従改修
 - **未収録期間の点検（2023年4月〜11月）**:
-  - 2023年3月（1,513件）に対し4〜11月が各月0〜18件と極端に少ないため、YouTube配信実施日（計49回）の告知ポスト有無や、削除・API制限による欠落状況を調査し、`docs/archive-policy.md` に記録する。未収録ポストが見つかった場合は「WebでID回収 → FxTwitterで確定」の2段階で追記する。
+  - 2023年3月（1,513件）に対し4〜11月が各月0〜18件と極端に少ないため、YouTube配信実施日（計49回）の告知ポスト有無や、削除・API制限による欠落状況を調査し、`docs/archive-policy.md` に記録する。未収録ポストの探索には Weir の `search_x`（`from:` ＋ `since:` / `until:` の月別・週別分割検索）やWeb手動回収を使い、見つかった `post_id` は FxTwitter `status` で確定して追記する。
 - **周辺アカウントの追加と定期収集**:
   - `@cumulo_autumn` の新規収集パイプライン追加（`type=RETWEET` は除外または分離）。
   - `@Nya6y` のアーカイブ断片（Wayback / togetter / 引用RT等）を別枠または出典明記の上で整理。
-  - 定期実行によるID収集 → FxTwitter `status` 確定のワークフローを整備する。
+  - Weir（`Monitors` または REST API による差分ID発見）＋ FxTwitter `status` 確定による定期収集ワークフローを整備する（詳細は `tools/workflows/x_collection_workflow.md`）。
 - **パイプライン改修**:
   - `tools/shizuku-pipeline/scripts/s1_normalize.py`（`process_x()`）および `doctor.py` を新スキーマ（`post_id`、`quote_post_id`、`quality_flags`、`RETWEET` 除外）に対応させる。
   - 今後の定期収集スクリプトでは、`fxtwitter-skill` のページ連結ではなく自前でページ単位のHTTPステータスを検査して `404` 誤判定を防ぐ。
