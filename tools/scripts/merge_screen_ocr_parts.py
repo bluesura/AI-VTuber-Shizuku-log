@@ -17,17 +17,29 @@ from ocr_youtube_overlay import video_info, write_timeline
 REPO_ROOT = Path(__file__).resolve().parents[2]
 TIMESTAMP = re.compile(r"^\[(\d{2}:\d{2}:\d{2}\.\d{3})\]")
 EVENT_LINE = re.compile(r"^(\[\d{2}:\d{2}:\d{2}\.\d{3}\]\s+)(.*)$")
-VIEWER_NAME = re.compile(r"^[\w@.()（）\-]+(?:[ '][\w@.()（）\-]+)*$")
+VIEWER_NAME = re.compile(r"^[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*$")
 DIRECT_ADDRESS = re.compile(
-    r"^(?P<name>[\w@.()（）\-]+(?:[ '][\w@.()（）\-]+)*)(?:、|，|,)\s*"
+    r"^(?P<name>[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*)(?:、|，|,)\s*"
     r"(?=了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい)")
 VIEWER_HONORIFIC = re.compile(
-    r"(?<!\w)(?P<name>[\w@.()（）\-]+(?:[ '][\w@.()（）\-]+)*)"
+    r"(?<!\w)(?P<name>[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*)"
     r"(?<!ご主人)(?<!主人)様(?=[、，,！!]|のご希望)")
+OCR_VIEWER_HANDLE = re.compile(
+    r"(?<![A-Za-z0-9_])(?P<name>[A-Za-z][A-Za-z0-9_~.+-]{2,}"
+    r"(?:\s+[A-Za-z][A-Za-z0-9_~.+-]{2,})*)"
+    r"(?=(?:ご)?(?:主人(?:様|样|樣)|主(?:样|樣)))")
+OCR_VIEWER_AFTER_SELF = re.compile(
+    r"(?:私[、，,]?|[、，,])\s*(?P<name>[A-Za-z][A-Za-z0-9_~+-]{2,}"
+    r"(?:\s+[A-Za-z][A-Za-z0-9_~+-]{2,})*)(?=ご?$)")
+OCR_VIEWER_NAME_WITH_HONORIFIC = re.compile(
+    r"^(?P<name>[A-Za-z][A-Za-z0-9_~.+-]{2,}(?:\s+[A-Za-z][A-Za-z0-9_~.+-]{2,})*)"
+    r"(?:ご)?(?:主人(?:样|樣)|主(?:样|樣))$")
+VIEWER_ADDRESS_TITLES = ("ご主人様", "主人様")
+VIEWER_ADDRESS_FILLERS = ("大好きな", "大切な", "素敵な", "かわいい", "愛しい")
 ENGLISH_HANDLE = re.compile(r"(?<![A-Za-z0-9_])[A-Za-z][A-Za-z0-9_]{2,}master(?![A-Za-z0-9_])")
 NON_VIEWER_PREFIXES = {
     "ご", "お客", "しずくは", "わたしは", "私は", "あなたは", "私たち", "わが", "我が",
-    "本日は", "今日は", "今日も", "大切な", "これからも",
+    "本日は", "今日は", "今日も", "大切な", "大好きな", "素敵な", "かわいい", "愛しい", "これからも",
     "もちろん", "そうですね", "それでは", "あらら", "ありがとうございます",
 }
 
@@ -78,8 +90,7 @@ def anonymize_viewer_names(text: str, hash_name=hash_username) -> tuple[str, int
         if not event:
             continue
         body = re.sub(r"\s+\[要確認:.*\]\s*$", "", event.group(2))
-        name = viewer_name_prefix(body)
-        if name:
+        for name in viewer_name_candidates(body):
             if (not is_non_viewer_prefix(name) and not is_ambiguous_single_name(name)
                     and not (name.startswith("User_") and len(name) == 13)):
                 anonymized = hash_name(name)
@@ -94,11 +105,14 @@ def anonymize_viewer_names(text: str, hash_name=hash_username) -> tuple[str, int
 
     replacements = 0
     for name, anonymized in sorted(aliases.items(), key=lambda item: len(item[0]), reverse=True):
-        if re.fullmatch(r"[A-Za-z0-9_ ]+", name):
+        if re.fullmatch(r"[A-Za-z0-9_~.+\- ]+", name):
             pattern = re.compile(rf"(?<![A-Za-z0-9_]){re.escape(name)}(?![A-Za-z0-9_])")
         else:
+            filler_boundary = "|".join(
+                rf"(?<={re.escape(filler)})" for filler in VIEWER_ADDRESS_FILLERS)
             pattern = re.compile(
-                rf"(?<!\w){re.escape(name)}(?=(?:ご)?主人様|様|[、，,]\s*(?:了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
+                rf"(?:(?<!\w)|{filler_boundary}){re.escape(name)}"
+                rf"(?=(?:ご)?主人様|様|[、，,]\s*(?:了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
         text, count = pattern.subn(lambda _: anonymized, text)
         replacements += count
 
@@ -107,13 +121,13 @@ def anonymize_viewer_names(text: str, hash_name=hash_username) -> tuple[str, int
         if not event:
             continue
         body = re.sub(r"\s+\[要確認:.*\]\s*$", "", event.group(2))
-        name = viewer_name_prefix(body)
-        if (name and not is_non_viewer_prefix(name) and not is_ambiguous_single_name(name)
-                and not (name.startswith("User_") and len(name) == 13)):
-            if hash_name(name) != name:
-                fingerprint = hashlib.sha256(name.encode("utf-8")).hexdigest()[:8]
-                raise ValueError(f"未匿名化表示名が {event.group(1).strip()} に残存 "
-                                 f"(length={len(name)}, fingerprint={fingerprint})")
+        for name in viewer_name_candidates(body):
+            if (not is_non_viewer_prefix(name) and not is_ambiguous_single_name(name)
+                    and not (name.startswith("User_") and len(name) == 13)):
+                if hash_name(name) != name:
+                    fingerprint = hashlib.sha256(name.encode("utf-8")).hexdigest()[:8]
+                    raise ValueError(f"未匿名化表示名が {event.group(1).strip()} に残存 "
+                                     f"(length={len(name)}, fingerprint={fingerprint})")
     for name in ENGLISH_HANDLE.findall(text):
         if hash_name(name) != name:
             fingerprint = hashlib.sha256(name.encode("utf-8")).hexdigest()[:8]
@@ -151,18 +165,50 @@ def viewer_name_prefix(body: str) -> str | None:
     if honorific:
         name = honorific.group("name").strip()
     else:
-        positions = [position for title in ("ご主人様", "主人様")
+        positions = [position for title in VIEWER_ADDRESS_TITLES
                      if (position := body.find(title)) >= 0]
         if positions:
-            name = body[:min(positions)].strip()
+            position = min(positions)
+            title = next(title for title in VIEWER_ADDRESS_TITLES
+                         if body.find(title) == position)
+            prefix = body[:position].strip()
+            if any(delimiter in prefix for delimiter in ("、", "，", ",", "。", "！", "!", "？", "?")):
+                name = re.split(r"[、，,。！？!?]", prefix)[-1].strip()
+            else:
+                suffix = body[position + len(title):]
+                if not (suffix.startswith(("、", "，", ",", "！", "!"))
+                        or re.search(r"[A-Za-z0-9_【】\[\]［］]", prefix)
+                        or (len(prefix) <= 8 and not is_non_viewer_prefix(prefix)
+                            and re.match(r"[ァ-ヶー]", suffix))):
+                    return None
+                name = prefix
         else:
             match = DIRECT_ADDRESS.match(body)
             if not match:
                 return None
             name = match.group("name").strip()
+            ocr_honorific = OCR_VIEWER_NAME_WITH_HONORIFIC.fullmatch(name)
+            if ocr_honorific:
+                name = ocr_honorific.group("name")
+    for filler in VIEWER_ADDRESS_FILLERS:
+        if name.startswith(filler) and len(name) > len(filler):
+            remainder = name[len(filler):].strip()
+            if VIEWER_NAME.fullmatch(remainder):
+                name = remainder
+                break
     if not name or not VIEWER_NAME.fullmatch(name):
         return None
     return name
+
+
+def viewer_name_candidates(body: str) -> set[str]:
+    names = set()
+    name = viewer_name_prefix(body)
+    if name:
+        names.add(name)
+    names.update(match.group("name") for match in OCR_VIEWER_HANDLE.finditer(body))
+    names.update(match.group("name") for match in OCR_VIEWER_AFTER_SELF.finditer(body))
+    return names
 
 
 def sha256(path: Path) -> str:
@@ -340,7 +386,7 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str],
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "source": {
             "path": workdir.resolve().relative_to(REPO_ROOT).as_posix() + "/source.mkv",
-            "acquired_at": "不明（取得時刻の記録なし）",
+            "acquired_at": data.get("source_acquired_at", "不明（取得時刻の記録なし）"),
             "filesystem_modified_at": datetime.fromtimestamp(source_stat.st_mtime).astimezone().isoformat(timespec="seconds"),
             "sha256": sha256(source),
             "size_bytes": source_stat.st_size,

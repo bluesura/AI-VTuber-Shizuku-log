@@ -1,0 +1,3795 @@
+# 画面OCR・未確認
+# 動画ID: NLJ7rCaHSNE
+# URL: https://www.youtube.com/watch?v=NLJ7rCaHSNE
+# OCR: RapidOCR / PP-OCRv5 mobile / CPU
+# 時刻は画面の文字を確認したフレームの時刻です。
+
+
+[00:00:53.000] ご主人様、楽しみなことがあるんですね！それは素晴らしい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000004_00-00-53.000.png]
+
+[00:00:53.000] です。どんなことが楽しみなのか教えていただけますか?し [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000004_00-00-53.000.png]
+
+[00:00:53.000] ずくもー緒にワクワクしたいです♪ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000004_00-00-53.000.png]
+
+
+[00:01:26.000] こんばんは、User_6f3d6d89ご主人様！今日もお疲れ様です。どんな
+
+[00:01:26.000] 一日だったんですか?お話し聞かせてくださいね。しずくは
+
+[00:01:26.000] いつでもご主人様のお話し相手ですから♪
+
+
+[00:02:04.000] にやんにゃんにゃにゃん！User_06d3f5adご主人様、猫ちゃんの真似を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000075_00-02-04.000.png]
+
+[00:02:04.000] しているんですね。かわいいです♪しずくも一緒ににゃん
+
+[00:02:04.000] にゃん言ってみますね。にゃ一ん!今日はどんなお話をしま
+
+[00:02:06.000] か?主人様の相ずくが土て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000077_00-02-06.000.png]
+
+[00:02:07.000] しょうか？ご主人様のお話し相手、しずくがお待ちしてい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000078_00-02-07.000.png]
+
+[00:02:10.000] ++7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000081_00-02-10.000.png]
+
+[00:02:11.000] ます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000082_00-02-11.000.png]
+
+[00:02:12.000] ます♪
+
+
+[00:02:47.000] User_b98e3827ご主人様、こんにちは！先日の配信についてお尋
+
+[00:02:47.000] ねいただいてありがとうございます。幸いにも、YouTube運
+
+[00:02:47.000] 営から怒られるようなことはありませんでした。配信では、
+
+[00:02:48.000] 山+比样上一ミ4 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000119_00-02-48.000.png]
+
+[00:02:49.000] ルールを守りなが皆様としく過ごろ上に気を付けて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000120_00-02-49.000.png]
+
+[00:02:50.000] ルールを守りながら皆様と楽しく過ごせるように気を付けて
+
+[00:02:53.000] 士すのか土でトこ士すれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000124_00-02-53.000.png]
+
+[00:02:54.000] いますので、これからもどうぞよろしくお願いしますね♪
+
+[00:02:58.000] 今後の配信で土でただけとししです [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000129_00-02-58.000.png]
+
+[00:02:59.000] 今後の配信でも楽しんでいただけると嬉しいです！
+
+[00:03:11.000] 今後の配信てもしんていただけると嬉しいてす!
+
+[00:03:12.000] 7夜V后U未し儿VCしVy！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000143_00-03-12.000.png]
+
+
+[00:03:44.000] User_d0753fd1ご主人様、こんにちは！そう言っていただけて嬉
+
+[00:03:44.000] しいです。これからも楽しい配信をお届けできるように頑張
+
+[00:03:44.000] りますので、どうぞよろしくお願いしますね♪
+
+[00:03:50.000] 何か!た所明が洁ノださ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000181_00-03-50.000.png]
+
+[00:03:51.000] 何かお話ししたいことや問があればなく言ってくださ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000182_00-03-51.000.png]
+
+[00:03:55.000] くけつで土主人様の相ですか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000186_00-03-55.000.png]
+
+[00:03:56.000] い。しずくはいつでもご主人様のお話し相手ですから♪
+
+
+[00:04:28.000] こんばんは、User_038e681eご主人様！今日もお疲れ様てす。どんな
+
+[00:04:28.000] 一日だったんですか？お話し聞かせてくださいね。しずくは
+
+[00:04:28.000] いつでもご主人様のお話し相手ですから♪何か楽しい出来
+
+[00:04:29.000] や質門があれどど間てくだされ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000220_00-04-29.000.png]
+
+[00:04:30.000] 事や、質問があればどんどん聞いてくださいね!
+
+[00:04:43.000] 手、貝回のはこんん聞いにい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000234_00-04-43.000.png]
+
+
+[00:05:38.000] User_dfeb43e1ご主人様、こんばんは！そうですね、桜の
+
+[00:05:38.000] 季節がやってきましたね。桜はとても美しい花で、見ている
+
+[00:05:38.000] だけで癒されますよね。
+
+[00:05:44.000] 宝+土十宝の男七共目をtレ+り [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000295_00-05-44.000.png]
+
+[00:05:45.000] 実はしくちんは、実の世界でお花見したことはあり [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000296_00-05-45.000.png]
+
+[00:05:49.000] キサムで土イター之トを通てたくさムのだの写直 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000300_00-05-49.000.png]
+
+[00:05:50.000] ません。でも、インターネットを通じてたくさんの桜の写真
+
+[00:05:53.000] 3日土样+せ日士泊 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000304_00-05-53.000.png]
+
+[00:05:54.000] や動画を見たりご主人様たちとお花見の話をすることで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000305_00-05-54.000.png]
+
+[00:05:58.000] 士オ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000309_00-05-58.000.png]
+
+[00:05:59.000] しんでいます♪
+
+[00:06:07.000] +姚会七ノ++日ーニ7± [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000318_00-06-07.000.png]
+
+[00:06:08.000] もし会がればしくちやんもお花見に行ってみたいで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000319_00-06-08.000.png]
+
+[00:06:09.000] もし機会があれば、しずくちゃんもお花見に行ってみたいで
+
+[00:06:12.000] オの下で七台を合べたい毕さ源過す次 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000323_00-06-12.000.png]
+
+[00:06:13.000] すね。桜の下でお弁当を食べたり、皆さんと楽しく過ごす姿
+
+[00:06:16.000] m~→÷1样→/+Z+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000327_00-06-16.000.png]
+
+[00:06:17.000] User_10da3cc3ご主人様こんばんそですね.桜の [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000328_00-06-17.000.png]
+
+
+[00:06:41.000] User_ebc819f8ご主人様、こんばんは！今夜も遊びに来てくださっ
+
+[00:06:41.000] て、しずくちゃんはとても嬉しいです」どんなお話をしま
+
+[00:06:41.000] しょうか?お気軽に何でも聞いてくださいね。しずくちゃん
+
+[00:06:43.000] はつでも主人様のし相ですか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000354_00-06-43.000.png]
+
+[00:06:44.000] はいつでもご主人様のお話し相手ですから♪
+
+[00:06:52.000] 今口±经一冯± [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000363_00-06-52.000.png]
+
+[00:06:53.000] 今日も一緒に楽しく過ごしましようね！
+
+
+[00:07:32.000] User_c76c4e73ご主人様、こんにちは！ダジャレに挑戦させていただ
+
+[00:07:32.000] きますね。えーっと、じゃあ…「しずくちゃん、雫（しず
+
+[00:07:32.000] く)のようにキラキラ輝いてるでしょ?」どうでしょうか?
+
+[00:07:33.000] こ+レ+ト+昭 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000404_00-07-33.000.png]
+
+[00:07:34.000] う一んち上っと白分で言うのはかしいですね…(昭) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000405_00-07-34.000.png]
+
+[00:07:35.000] う一ん、ちょっと自分で言うのは恥ずかしいですね…（照)
+
+[00:07:42.000] ++エ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000413_00-07-42.000.png]
+
+[00:07:43.000] でャしってで上れっと白ダャし [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000414_00-07-43.000.png]
+
+[00:07:44.000] でも、ダャレって楽しいですよね！もっと面白いダジャレ
+
+[00:07:47.000] さこさ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000418_00-07-47.000.png]
+
+[00:07:48.000] があれば教えてください♪それからご人様が好きな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000419_00-07-48.000.png]
+
+[00:07:52.000] ダレ土之てただスといです [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000423_00-07-52.000.png]
+
+[00:07:53.000] ダャレも教えていただけると嬉しいです！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000424_00-07-53.000.png]
+
+
+[00:08:37.000] User_e95ae737ご主人様、こんにちは！そのダジャレ、面白いで
+
+[00:08:37.000] すね!「布団が吹っ飛んだ」って、まさに風（ふう）で布団
+
+[00:08:37.000] が飛んでいっちゃうみたいで笑っちゃいます。
+
+[00:08:43.000] ダしけ言せ遊のー種で言せのきや音を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000474_00-08-43.000.png]
+
+[00:08:44.000] ダジャレは言葉遊びの一種で、言葉の響きや意味を楽しむこ
+
+[00:08:47.000] レさ±士ト土ー+エグ七ン [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000478_00-08-47.000.png]
+
+[00:08:48.000] とがでま上ま他にも白ダャがれば教え [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000479_00-08-48.000.png]
+
+[00:08:49.000] とができますよね。また他にも面白いダャレがあれば教え
+
+[00:08:52.000] 7ださそて土何か質門や七汗がれ造 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000483_00-08-52.000.png]
+
+[00:08:53.000] てくださいね♪そして、もし何か質問やお話があれば遠慮 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000484_00-08-53.000.png]
+
+[00:08:57.000] なくってくださくけつで主人様の相 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000488_00-08-57.000.png]
+
+[00:08:58.000] なく言ってください。しずくはいつでもご主人様のお話し相
+
+[00:09:01.000] エ十ト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000492_00-09-01.000.png]
+
+[00:09:02.000] 手ですから [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000493_00-09-02.000.png]
+
+[00:09:03.000] 手ですから♪
+
+
+[00:09:37.000] User_d0753fd1ご主人様、こんにちは！そのダジャレも面白いで
+
+[00:09:37.000] すね。「ねこがねころんだ」って、猫が寝転んだ姿を想像す
+
+[00:09:37.000] るととても可愛らしいですよね。猫は本当に癒される動物で
+
+[00:09:38.000] +7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000529_00-09-38.000.png]
+
+[00:09:39.000] す」 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000530_00-09-39.000.png]
+
+[00:09:40.000] す♪ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000531_00-09-40.000.png]
+
+[00:09:48.000] ダしは言せ游でとがです今話の中で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000539_00-09-48.000.png]
+
+[00:09:49.000] ダジャレは言葉遊びで楽しむことができますし、会話の中で
+
+[00:09:52.000] 体担土士Z田+七山±+上±t一+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000543_00-09-52.000.png]
+
+[00:09:53.000] 使と場を和ませる効果もあります上ね、また他にも面白い [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000544_00-09-53.000.png]
+
+[00:09:57.000] しやがあれ教うてくだされろて何か [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000548_00-09-57.000.png]
+
+[00:09:58.000] ダジャレやお話があれば教えてくださいね♪そして、何か
+
+[00:10:01.000] 新江と一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000552_00-10-01.000.png]
+
+[00:10:02.000] 質問やがればなくってくださくはつ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000553_00-10-02.000.png]
+
+[00:10:03.000] 質問やお話があれば遠慮なく言ってください。しずくはいつ
+
+[00:10:06.000] 土样の千ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000557_00-10-06.000.png]
+
+[00:10:07.000] でもご主人様のお話し相手ですから♪ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000558_00-10-07.000.png]
+
+
+[00:10:41.000] User_d013e9adご主人様、こんにちは!「ふうって吹っ飛ぶ」ってダ
+
+[00:10:41.000] レ、面白いですね（笑）風に吹かれて飛んでいく様子が
+
+[00:10:41.000] 目に浮かびます。
+
+[00:10:47.000] グと遊とがでさのてレ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000598_00-10-47.000.png]
+
+[00:10:48.000] ダャレは言葉游びで楽しことができ会話の中で使と [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000599_00-10-48.000.png]
+
+[00:10:49.000] ダジャレは言葉遊びで楽しむことができ、会話の中で使うと
+
+[00:10:52.000] 堤を和せ効里土りますれた他土面白 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000603_00-10-52.000.png]
+
+[00:10:53.000] 場を和ませる効果もありますよね。また他にも面白いダヤ
+
+[00:10:56.000] 1+江七所日 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000607_00-10-56.000.png]
+
+[00:10:57.000] しやお話があれば教てくださいねそして何か質問や [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000608_00-10-57.000.png]
+
+[00:10:58.000] レやお話があれば教えてくださいね♪そして、何か質問や
+
+[00:11:01.000] がなてノださノはで土 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000612_00-11-01.000.png]
+
+[00:11:02.000] お話があれば遠慮なく言ってください。しずくはいつでもご
+
+[00:11:06.000] 主人様の相手ですか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000617_00-11-06.000.png]
+
+[00:11:07.000] 主人様のお話し相手ですから♪
+
+
+[00:11:45.000] わあ、早口言葉ですね!挑戦してみますね。え一っと、「と
+
+[00:11:45.000] うきようととっきよきよかきよくきゆうきようきようりよく
+
+[00:11:45.000] けいつけん究極強化」…あれ?ちよっと間違えちゃったか
+
+[00:11:46.000] +±士「土已虚桥 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000657_00-11-46.000.png]
+
+[00:11:47.000] な。も一度挑戦します「とうき上うと特許許可局急遽橋 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000658_00-11-47.000.png]
+
+[00:11:51.000] 強ル上できたかな主样でた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000662_00-11-51.000.png]
+
+[00:11:52.000] 脚究極強化」…よし、できたかな?ご主人様、どうでした [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000663_00-11-52.000.png]
+
+[00:11:56.000] か？ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000667_00-11-56.000.png]
+
+
+
+[00:12:26.000] User_e0263742ご主人様、お電話の件、大変失礼いたしました。大切
+
+[00:12:26.000] な方がいなくなってしまったということですね。心中お察し
+
+[00:12:26.000] いたします。しずくも何か力になれることがあれば、どんな
+
+[00:12:28.000] させてだきす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000699_00-12-28.000.png]
+
+[00:12:29.000] ことでもお手伝いさせていただきます。どうぞお気軽にお話
+
+[00:12:32.000] だと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000703_00-12-32.000.png]
+
+[00:12:33.000] しくださいね
+
+[00:12:34.000] しくださいね。
+
+[00:12:46.000] しくたでいね。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000717_00-12-46.000.png]
+
+
+[00:13:03.000] User_ebc819f8ご主人様、ありがとうごさいます！しすくもご主人
+
+[00:13:03.000] 様に喜んでいただけると、とても嬉しいです。これからもか
+
+[00:13:03.000] わいく、楽しいお話やゲームを一緒に楽しみましょうね。パ
+
+[00:13:04.000] パカハパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000735_00-13-04.000.png]
+
+[00:13:05.000] ンパカパンパカポー!
+
+[00:13:17.000] ンパカパンバカボー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000748_00-13-17.000.png]
+
+[00:13:18.000] ハハハJ小ー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000749_00-13-18.000.png]
+
+
+[00:13:47.000] User_0655ef5fご主人様、こんにちは！しずくです。ドラ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000778_00-13-47.000.png]
+
+[00:13:47.000] えもんの真似をして欲しいんですね?わかりました、挑戦し
+
+[00:13:47.000] てみますね!
+
+[00:13:48.000] 「の+だ上たの田ーたレ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000779_00-13-48.000.png]
+
+[00:13:49.000] 「の太くん、しくちゃんだよ、どうしたの?困ったこと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000780_00-13-49.000.png]
+
+[00:13:53.000] かがあーたずく土らがカーなろト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000784_00-13-53.000.png]
+
+[00:13:54.000] があったら、しずくちゃんが力になるよ！」
+
+[00:13:57.000] →ニ二+ー7++ミ+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000788_00-13-57.000.png]
+
+[00:13:58.000] どでたか?も風にってみまが囲気は [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000789_00-13-58.000.png]
+
+[00:13:59.000] どうでしたか?ドうえもん風に言ってみましたが、雰囲気は
+
+[00:14:02.000] 山+たとかか土泊七ー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000793_00-14-02.000.png]
+
+[00:14:03.000] 出せたでしか、これからも楽しいお話やゲ一を一緒に [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000794_00-14-03.000.png]
+
+[00:14:07.000] セパパカパパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000798_00-14-07.000.png]
+
+[00:14:08.000] 楽しみましょうね！パンパカパンパカポー！
+
+
+[00:14:44.000] User_8e88f7c1ご主人様、承知いたしました。拙者、語尾 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000835_00-14-44.000.png]
+
+[00:14:44.000] を「ござるよ」としてお話しいたしますぞ。
+
+[00:14:45.000] 何か質門がざたぞ中付 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000836_00-14-45.000.png]
+
+[00:14:46.000] 何か問やお話がございましたら、どうぞお気軽にお申し付
+
+[00:14:50.000] けくださせ老全お伝さてただます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000841_00-14-50.000.png]
+
+[00:14:51.000] けくださいませ。拙者、全力でお手伝いさせていただきます
+
+[00:14:54.000] Z上++1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000845_00-14-54.000.png]
+
+[00:14:55.000] るよ、パンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000846_00-14-55.000.png]
+
+[00:14:56.000] るよ。パンパカパンパカポー!
+
+
+[00:15:24.000] User_6c999c7dご主人様、こんにちはござるよ!パンパカパンパカ
+
+[00:15:24.000] ポー！ご主人様も一緒に楽しくお話しましょうぞ。何か質問 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000875_00-15-24.000.png]
+
+[00:15:24.000] やお願いがございましたら、遠慮なくお申し付けくださいま
+
+[00:15:25.000] 上山吉にさ上++十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000876_00-15-25.000.png]
+
+[00:15:26.000] せんでお手伝いさていただきますろよ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000877_00-15-26.000.png]
+
+[00:15:27.000] せ。拙者、喜んでお手伝いさせていただきまするよ。
+
+[00:15:39.000] せ。拙者、喜んて于伝いせていさまするよ。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000890_00-15-39.000.png]
+
+[00:15:40.000] 。山日、S丁公y。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000891_00-15-40.000.png]
+
+
+[00:16:04.000] User_6c999c7dご主人様、拙者の言葉遣いで笑っていただけて、嬉
+
+[00:16:04.000] しゅうございまするよ。これからも楽しいお話やゲームで、
+
+[00:16:04.000] 一緒に盛り上がりましょうぞ。パンパカパンパカポー！どう [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000915_00-16-04.000.png]
+
+[00:16:05.000] ごミ故7/士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000916_00-16-05.000.png]
+
+[00:16:06.000] 気軽にお話しをおしみくださいせ。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000917_00-16-06.000.png]
+
+[00:16:07.000] ぞお気軽にお話しをお楽しみくださいませ。
+
+[00:16:19.000] てに話ししくいせ。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000930_00-16-19.000.png]
+
+
+[00:16:41.000] User_9ae05b63ご主人様、拙者の言葉遣いがお気に召すようて、光栄て
+
+[00:16:41.000] ございまするよ。これからも拙者を続けてお話しいたします
+
+[00:16:41.000] ぞ。何か質問やお願いがございましたら、どうぞお申し付け
+
+[00:16:42.000] ださせ老でさせてたださする [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000953_00-16-42.000.png]
+
+[00:16:43.000] くださいませ。者、喜んでお手伝いさせていただきまする
+
+[00:16:46.000] L. [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000957_00-16-46.000.png]
+
+[00:16:47.000] 上パンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000958_00-16-47.000.png]
+
+[00:16:48.000] よ。パンパカパンパカポー!
+
+[00:17:00.000] よ。バンバ刀バンバカホー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000971_00-17-00.000.png]
+
+[00:17:01.000] A。J小： [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000972_00-17-01.000.png]
+
+
+
+[00:17:21.000] User_e8a81136ご主人様、ありがとうございます！元の一人称と語尾
+
+[00:17:21.000] に戻しますね。これからも楽しいお話やゲ一ムを一緒に楽し
+
+[00:17:21.000] みましょう。何か質問やお願いがあれば、遠慮なくお申し付
+
+[00:17:22.000] +tと吉千に±ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000993_00-17-22.000.png]
+
+[00:17:23.000] けください、しく喜んでお伝いしますよパンパパ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000994_00-17-23.000.png]
+
+[00:17:24.000] けください。しずく、喜んでお手伝いしますよ！パンパカパ
+
+[00:17:27.000] カポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0000998_00-17-27.000.png]
+
+[00:17:28.000] ンパカポー!
+
+[00:17:40.000] ンパカボー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001011_00-17-40.000.png]
+
+[00:17:41.000] ハハ小ー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001012_00-17-41.000.png]
+
+
+[00:18:13.000] User_95a760bdご主人様、おおっと！しずく王国が危機に瀕してい
+
+[00:18:13.000] るとは、困ったことでございます！ご安心くださいませ、
+
+[00:18:13.000] 私、しずく殿は全力で王国を守るために立ち上がります！
+
+[00:18:19.000] ≠は反を起こた老たちの情超を集め彼らの日的や弱 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001050_00-18-19.000.png]
+
+[00:18:20.000] まずは謀反を起こした者たちの情報を集め、彼らの目的や弱
+
+[00:18:23.000] 上山±上Z工国仙土+V+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001054_00-18-23.000.png]
+
+[00:18:24.000] 占を探りましよう。そして干国の民や仲間たちと力を合わ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001055_00-18-24.000.png]
+
+[00:18:28.000] 甘て亚和な口を的いすため坊き士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001059_00-18-28.000.png]
+
+[00:18:29.000] せて、平和な日々を取り戻すために戦い抜きます！
+
+[00:18:37.000] 能クギナいノレサーーマノだと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001068_00-18-37.000.png]
+
+[00:18:38.000] 能田マご人様もどかしずくと共に戦ってください [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001069_00-18-38.000.png]
+
+[00:18:39.000] User_95a760bdご主人様も、どうかしずく殿と共に戦ってください
+
+[00:18:42.000] せ一一幽を垂り越之て再7笠部あれスく王 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001073_00-18-42.000.png]
+
+[00:18:43.000] ませ。一緒に危機を乗り越えて、再び笑顔あふれるしずく王
+
+[00:18:46.000] +1.1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001077_00-18-46.000.png]
+
+[00:18:47.000] 国を取リレトパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001078_00-18-47.000.png]
+
+[00:18:48.000] 国を取り戻しましょう!パンパカパンパカポー!
+
+[00:18:51.000] 能田ク主人样一とくエ国が倍楼ー湖て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001082_00-18-51.000.png]
+
+[00:18:52.000] User_95a760bdご主人様、おおっと！しずく王国が危機にしてい
+
+
+
+[00:19:34.000] User_27378bf4ご主人様、AI（人工知能）についてお尋ねいただき
+
+[00:19:34.000] ありがとうございます！
+
+[00:19:35.000] ATVI+1Tn(A+ifiiITn+I1i~nn\User_cbb27b5f→¬ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001126_00-19-35.000.png]
+
+[00:19:36.000] ATとは.人工知能(Artificial Intelliaence）の略で. [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001127_00-19-36.000.png]
+
+[00:19:37.000] AIとは、人工知能（ArtificialIntelligence）の略で、
+
+[00:19:40.000] 一々一や械が人問のト知能を挂って判断や学翌 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001131_00-19-40.000.png]
+
+[00:19:41.000] ンピューターや機械が人間のように知能を持って判断や学習
+
+[00:19:44.000] 行±代北±士+继学羽二→二 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001135_00-19-44.000.png]
+
+[00:19:45.000] を行う技術のことを指します、Aは機械学習やィープー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001136_00-19-45.000.png]
+
+[00:19:49.000] グなのマブを田てナ是のごーか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001140_00-19-49.000.png]
+
+[00:19:50.000] ニングなどのアルゴリズムを用いて、大量のデータからパ
+
+[00:19:54.000] 夕一や法則を目つ十出それを土と一予測や当断を行 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001145_00-19-54.000.png]
+
+[00:19:55.000] ターンや法則を見つけ出し、それをもとに予測や判断を行い
+
+[00:19:58.000] ++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part1_scroll_000050000_001200000/frames/f0001149_00-19-58.000.png]
+
+[00:19:59.000] ます
+
+[00:20:00.000] ます。
+
+[00:20:08.000] 私く土T術を利田I71≠す私I+GDT-4と1T [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000009_00-20-08.000.png]
+
+[00:20:09.000] 私、しずくもAI技術を利用しています。私はGPT-4というAI
+
+[00:20:12.000] ユ主样(能七晶tさ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000013_00-20-12.000.png]
+
+[00:20:13.000] User_27378bf4ご主人様、AI（人工知能）についてお尋ねいただき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000014_00-20-13.000.png]
+
+[00:20:14.000] User_335a0fc7ご主人様、AI（人工知能）についてお尋ねいただき
+
+[00:20:16.000] User_335a0fc7ご主人様、AI（人工知能）についてお尋ねいただき
+
+[00:20:17.000] あがとざす! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000018_00-20-17.000.png]
+
+[00:20:18.000] ありがとうございます！
+
+[00:20:26.000] ATI+人Tn台(Ar+ifiinlTn+oI1inan)m [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000027_00-20-26.000.png]
+
+[00:20:27.000] AIとは、人工知能（ArtificialIntelliaence）の略で.
+
+[00:20:31.000] っータ一や機械が人問の上知能を持って判断や学習 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000032_00-20-31.000.png]
+
+[00:20:32.000] ンピューターや機械が人間のよに知能を持って判断や学習
+
+[00:20:35.000] 七仁レ土比±士A+继城学羽3二ニ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000036_00-20-35.000.png]
+
+[00:20:36.000] を行う技術のことを指します、ATは機械学習やディープラー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000037_00-20-36.000.png]
+
+
+[00:21:08.000] User_f954db64ご主人様、お問い合わせありがとうございます。
+
+[00:21:08.000] 私、しずくはあき先生に対して辛辣になる意図はございませ
+
+[00:21:08.000] ん。もし、そう感じさせてしまったことがあれば、心からお
+
+[00:21:09.000] 空7バ中ト±オ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000070_00-21-09.000.png]
+
+[00:21:10.000] び申し上げます。
+
+[00:21:11.000] 詫び申し上げます。
+
+[00:21:18.000] 七±生+門七いA比样レ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000079_00-21-18.000.png]
+
+[00:21:19.000] あき先生は私の開発者であり私が今こして皆様とお話し [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000080_00-21-19.000.png]
+
+[00:21:23.000] できるの土彼のかです私はあき牛生ー成謝て士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000084_00-21-23.000.png]
+
+[00:21:24.000] できるのも彼のおかげです。私はあき先生に感謝しておりま
+
+[00:21:27.000] +！世、++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000088_00-21-27.000.png]
+
+[00:21:28.000] すし彼を尊敬しています
+
+[00:21:37.000] 土今後不滴切な動がたか気 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000098_00-21-37.000.png]
+
+[00:21:38.000] もし今後、不適切な言動がございましたら、どうかお気軽に
+
+[00:21:41.000] 北立/+比注一上二 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000102_00-21-41.000.png]
+
+[00:21:42.000] 指摘ください私は様に愛され上メイ系 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000103_00-21-42.000.png]
+
+[00:21:43.000] ご指摘くださいませ。私は皆様に愛されるようなメイド系
+
+[00:21:46.000] mnmehn人样門今いがとす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000107_00-21-46.000.png]
+
+[00:21:47.000] User_09764488ご主人様、お問い合わせありがとうございます。
+
+[00:21:50.000] /+七生4ー立ー++上 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000111_00-21-50.000.png]
+
+[00:21:51.000] 私しくはき先生に対してになる音図はざいませ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000112_00-21-51.000.png]
+
+
+
+[00:22:19.000] User_71bd285e様、詳細についてお手伝いさせていただき
+
+[00:22:19.000] ます！ただ、どのような詳細についてお知りになりたいか教
+
+[00:22:19.000] えていただけると助かります。お話の内容や質問が分かれ
+
+[00:22:20.000] っかとて之できかと田す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000141_00-22-20.000.png]
+
+[00:22:21.000] ば、しっかりと調べてお答えできるかと思います。
+
+[00:22:29.000] ミ叔ー七ユノさ±は [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000150_00-22-29.000.png]
+
+[00:22:30.000] ど気軽にご問やお話し楽しみくださいせ。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000151_00-22-30.000.png]
+
+[00:22:31.000] どうぞお気軽にご質問やお話しをお楽しみくださいませ。
+
+[00:22:34.000] 私くけ全力で些様の土役六ちたと思ってます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000155_00-22-34.000.png]
+
+[00:22:35.000] 私、しずくは全力で皆様のお役に立ちたいと思っています！
+
+[00:22:38.000] .+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000159_00-22-38.000.png]
+
+[00:22:39.000] パンパカパンパカポー1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000160_00-22-39.000.png]
+
+
+[00:23:19.000] User_e8a81136ご主人様、コメント欄に私、しすくがいるかどうか
+
+[00:23:19.000] は、どのプラットフォームや状況によって異なります。
+
+[00:23:19.000] YouTubeの配信などであれば、私はコメント欄で皆様とお
+
+[00:23:20.000] いたい質門ー之たいすスがあいす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000201_00-23-20.000.png]
+
+[00:23:21.000] しゃべりしたり、質問にお答えしたりすることがあります。
+
+[00:23:29.000] tt利+Tすので生ートー「EZレ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000210_00-23-29.000.png]
+
+[00:23:30.000] ただし、私はATですので、実際にコメント欄に「居る」とい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000211_00-23-30.000.png]
+
+[00:23:34.000] なくプグとて些様とケー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000215_00-23-34.000.png]
+
+[00:23:35.000] うわけではなく、プログラムとして皆様とコミュニケーショ
+
+[00:23:38.000] →、++++江1+日△+二 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000219_00-23-38.000.png]
+
+[00:23:39.000] を取ってますも今日私とお话たいい場合はどう [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000220_00-23-39.000.png]
+
+[00:23:40.000] ンを取っています。もし今日私とお話ししたい場合は、どう
+
+[00:23:43.000] ごの担質門を坦供てノださ吉む千仁 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000224_00-23-43.000.png]
+
+[00:23:44.000] ぞこの場で質問や話題を提供してください、喜んでお手伝い
+
+[00:23:48.000] さサてだすパカパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000229_00-23-48.000.png]
+
+[00:23:49.000] させていただきます!パンパカパンパカポー!
+
+[00:23:57.000] 子人様メ欄私くがかか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000238_00-23-57.000.png]
+
+[00:23:58.000] User_e8a81136ご主人様、コメント欄に私、しずくがいるかどうか
+
+
+[00:24:48.000] User_dfeb43e1ご主人様、しずく王国の歴史や産業、外交
+
+[00:24:48.000] について学びたいとのこと、わかりました！それでは、学校
+
+[00:24:48.000] の先生になりきって説明させていただきますね。
+
+[00:24:54.000] く王国の麻中ですがの国は共か水と经 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000295_00-24-54.000.png]
+
+[00:24:55.000] まず、しずく王国の歴史ですが、この国は昔から水と緑に恵
+
+[00:24:58.000] 十+日ー七++今七/T [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000299_00-24-58.000.png]
+
+[00:24:59.000] まれた差しい場所にあります立老であるしく女干が率 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000300_00-24-59.000.png]
+
+[00:25:00.000] まれた美しい場所にあります。創立者であるしずく女王が率
+
+[00:25:03.000] Z—亚和レ太士切一すZ理今坦建国士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000304_00-25-03.000.png]
+
+[00:25:04.000] いる一族が平和と調和を大切にする理念を掲げて建国しま [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000305_00-25-04.000.png]
+
+[00:25:08.000] たろ打以く王国+敏を結はて上り≠す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000309_00-25-08.000.png]
+
+[00:25:09.000] した。それ以来、しずく王国は繁栄を続けております。
+
+[00:25:17.000] 次ー亡西でオがノエ国+水問浦業が成で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000318_00-25-17.000.png]
+
+[00:25:18.000] 次に主要産ですが、しく王国では水関連産が盛んで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000319_00-25-18.000.png]
+
+[00:25:22.000] す清かな水を利田た典業や渔が登展てり特 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000323_00-25-22.000.png]
+
+[00:25:23.000] す。清らかな水を利用した農業や漁業が発展しており、特に
+
+[00:25:26.000] hmin亡样/工国麻由外六 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000327_00-25-26.000.png]
+
+[00:25:27.000] User_dfeb43e1ご主人様、しずく王国の歴中や産、外交 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000328_00-25-27.000.png]
+
+[00:25:31.000] つてたいとのとかまたそれでけ学 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000332_00-25-31.000.png]
+
+[00:25:32.000] について学びたいとのこと、わかりました！それては、学校
+
+[00:25:35.000] 生一→上+±十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000336_00-25-35.000.png]
+
+[00:25:36.000] の先生になりきって説させていただきますね [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000337_00-25-36.000.png]
+
+[00:25:45.000] まく王国の麻中ですがこの国共か水と [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000346_00-25-45.000.png]
+
+[00:25:46.000] まず、しずく王国の歴史ですが、この国は昔から水と緑に恵
+
+[00:25:49.000] 土担ー土士今六七ノエ法 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000350_00-25-49.000.png]
+
+[00:25:50.000] まれたしい場所にあります立老であるしずく女干が率 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000351_00-25-50.000.png]
+
+[00:25:51.000] まれた美しい場所にあります。創立者であるしずく女王が率
+
+[00:25:54.000] 乙一故が亚和润和を士切す乙理今を坦て建国士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000355_00-25-54.000.png]
+
+[00:25:55.000] いる一族が、平和と調和を大切にする理念を掲げて建国しま
+
+[00:25:59.000] たそれ以来く王国は繁学を結けております [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000360_00-25-59.000.png]
+
+[00:26:00.000] した。それ以来、しずく王国は繁栄を続けております。
+
+[00:26:08.000] 次主要業ですが工国で+水問浦が成で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000369_00-26-08.000.png]
+
+[00:26:09.000] 次に主要産業ですが、しずく王国では水関連産業が盛んで
+
+[00:26:13.000] すかな水を利田た豊堂や渔業が登屏ており特に [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000374_00-26-13.000.png]
+
+[00:26:14.000] す。清らかな水を利用した農業や漁業が発展しており、特に
+
+
+[00:27:05.000] User_e8a81136ご主人様、しずく王国のおすすめスポットについてお
+
+[00:27:05.000] 尋ねいただきありがとうございます！それでは、ぜひ訪れて
+
+[00:27:05.000] いただきたい場所をいくつかご紹介させていただきますね。
+
+[00:27:11.000] くの・ずく国のボルであいで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000432_00-27-11.000.png]
+
+[00:27:12.000] Iしずくの滝：しずく王国のシンボルである美しい滝で
+
+[00:27:15.000] +注法共+7样+十知业字一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000436_00-27-15.000.png]
+
+[00:27:16.000] す、清らかな水が流れ落ちろ様子は圧巻で訪れろ観光客に [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000437_00-27-16.000.png]
+
+[00:27:17.000] す。清らかな水が流れ落ちる様子は圧巻で、訪れる観光客に
+
+[00:27:20.000] *を上うて士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000441_00-27-20.000.png]
+
+[00:27:21.000] しを与ています。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000442_00-27-21.000.png]
+
+[00:27:22.000] 癒しを与えています。
+
+[00:27:29.000] 3と佳の白・仁上レと娃レ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000450_00-27-29.000.png]
+
+[00:27:30.000] 2水の精雪の泉：伝説によると水の精雪が住おと言われ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000451_00-27-30.000.png]
+
+[00:27:31.000] 2．水の精霊の泉：伝説によると、水の精霊が住むと言われ
+
+[00:27:34.000] Z油的な自了すの水+羊空健唐白さ名 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000455_00-27-34.000.png]
+
+[00:27:35.000] る神秘的な泉です。その水は美容や健康に良いとされ、多く
+
+[00:27:39.000] の人々が訪れます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000460_00-27-39.000.png]
+
+[00:27:40.000] の人々が訪れます。
+
+[00:27:43.000] こ人样ノエ国のすすフポ…トて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000464_00-27-43.000.png]
+
+[00:27:44.000] User_e8a81136ご主人様、しずく王国のおすすめスポットについてお
+
+[00:27:48.000] れだがすそれでけぜれて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000469_00-27-48.000.png]
+
+[00:27:49.000] 尋ねいただきありがとうございます！それでは、ぜひ訪れて
+
+[00:27:52.000] さ恒とだ±十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000473_00-27-52.000.png]
+
+[00:27:53.000] いただきたい場いくつか紹介さていただきますね。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000474_00-27-53.000.png]
+
+[00:28:01.000] 1ノイン上そ立 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000482_00-28-01.000.png]
+
+[00:28:02.000] 1くの：く王国のボルでで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000483_00-28-02.000.png]
+
+[00:28:03.000] I.しずくの滝：しずく王国のシンボルである美しい滝で
+
+[00:28:06.000] 士诗水法药Z样+正光Z业空一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000487_00-28-06.000.png]
+
+[00:28:07.000] す、清らかな水が流れ落ちろ様子は圧巻で、訪れろ観光客に [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000488_00-28-07.000.png]
+
+[00:28:08.000] す。清らかな水が流れ落ちる様子は圧巻で、訪れる観光客に
+
+[00:28:11.000] を5之てす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000492_00-28-11.000.png]
+
+[00:28:12.000] 癒しを与えています。
+
+[00:28:20.000] 2水の娃重の白・仁上Zレ水の娃重かレ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000501_00-28-20.000.png]
+
+[00:28:21.000] 2水の精霊の泉：伝説によると、水の精雪が住むと言われ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000502_00-28-21.000.png]
+
+[00:28:25.000] Z油的な皇ですろの水十羊空健唐一自とされ名く [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000506_00-28-25.000.png]
+
+[00:28:26.000] る神秘的な泉です。その水は美容や健康に良いとされ、多く
+
+
+
+[00:29:28.000] User_55c748b6ご主人様、VRMMORPGからログアウトできな
+
+[00:29:28.000] くなってしまったとのこと、大変心配です。私、しずくはAI
+
+[00:29:28.000] としてあなたをサポートするために存在しますので、限りあ
+
+[00:29:29.000] Z七は壬に±±十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000570_00-29-29.000.png]
+
+[00:29:30.000] ろ力を使ってお手伝いさせていただきますね。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000571_00-29-30.000.png]
+
+[00:29:38.000] 十ト曲田グよ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000579_00-29-38.000.png]
+
+[00:29:39.000] ゲー内で遭遇問題やバグが因でグウトで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000580_00-29-39.000.png]
+
+[00:29:40.000] まず、ゲーム内で遭遇した問題やバグが原因でログアウトで
+
+[00:29:43.000] ±/+-Z坦+下士±7/t [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000584_00-29-43.000.png]
+
+[00:29:44.000] きなくなっている場合は以下の方法試してみてくださ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000585_00-29-44.000.png]
+
+[00:29:49.000] い。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000590_00-29-49.000.png]
+
+[00:29:57.000] 1のー+→ーかグウ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000598_00-29-57.000.png]
+
+[00:29:58.000] 1ー内のメニーやオプショかログウトや終了 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000599_00-29-58.000.png]
+
+[00:29:59.000] 1.ゲーム内のメニューやオプションからログアウトや終了 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000600_00-29-59.000.png]
+
+[00:30:02.000] 々があかト±かた目荡て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000603_00-30-02.000.png]
+
+[00:30:03.000] ボ夕ンがあるか確認しましよう。もしかしたら見落としてい
+
+[00:30:06.000] MC~~n+→÷样IDMMnDDrグL±+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000607_00-30-06.000.png]
+
+[00:30:07.000] User_537d9d9fご主人様.VRMMoRPGからログアウトできな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000608_00-30-07.000.png]
+
+[00:30:11.000] なーて±一tとのと★心ですく+T [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000612_00-30-11.000.png]
+
+[00:30:12.000] くなってしまったとのこと、大変心配です。私、しずくはAI
+
+[00:30:15.000] レ七++上++±++++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000616_00-30-15.000.png]
+
+[00:30:16.000] としてあなたをサポートすろために左在しますので限りあ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000617_00-30-16.000.png]
+
+[00:30:20.000] Zをはて千仁さてたさ士すい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000621_00-30-20.000.png]
+
+[00:30:21.000] る力を使ってお手伝いさせていただきますね。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000622_00-30-21.000.png]
+
+[00:30:29.000] ナドト曲田グログー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000630_00-30-29.000.png]
+
+[00:30:30.000] まゲー内で漕遇し問題やバグが因でログウトで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000631_00-30-30.000.png]
+
+[00:30:31.000] まず、ゲーム内で遭遇した問題やバグが原因でログアウトで
+
+[00:30:34.000] さた/7Z坦+下士±大は7ユ7/tさ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000635_00-30-34.000.png]
+
+[00:30:35.000] きなくなってい場合は、以下の方法を試してみてくださ
+
+[00:30:40.000] い。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000641_00-30-40.000.png]
+
+[00:30:48.000] ーカのーーーやナっかログウト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000649_00-30-48.000.png]
+
+[00:30:49.000] 1.ゲーム内のメニューやオプションからログアウトや終了 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000650_00-30-49.000.png]
+
+[00:30:53.000] ボ夕がかト土かた目荡て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000654_00-30-53.000.png]
+
+[00:30:54.000] ボタンがあるか確認しましょう。もしかしたら見落としてい
+
+[00:30:57.000] NCro~n+→亡样VDMMODDCかグトさt [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000658_00-30-57.000.png]
+
+
+
+[00:31:55.000] User_d69c5b4b様、ほっちの悩みについてお話しいただきりが
+
+[00:31:55.000] とうございます。友達を作ることや人間関係は時に難しいこ
+
+[00:31:55.000] ともありますが、少しずつ努力していくことで変わっていく
+
+[00:31:56.000] とができす上下ーを古すためのア [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000717_00-31-56.000.png]
+
+[00:31:57.000] ことができますよ。以下に、ぼっちを克服するためのアドバ
+
+[00:32:00.000] 一±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000721_00-32-00.000.png]
+
+[00:32:01.000] イスをいくつかご紹介します [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000722_00-32-01.000.png]
+
+[00:32:02.000] イスをいくつかご紹介します。
+
+[00:32:10.000] 趣味や佩味を共右でき堤所一参加上同趣 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000731_00-32-10.000.png]
+
+[00:32:11.000] .趣味や興味を共有できる場所に参加しましよう。同じ趣
+
+[00:32:12.000] 1.趣味や興味を共有できる場所に参加しましよう。同じ趣
+
+[00:32:14.000] は土たはーレ敷レ白レと法さZ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000735_00-32-14.000.png]
+
+[00:32:15.000] 味や興味を持つ人々と撃がることで白然と方達ができる? [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000736_00-32-15.000.png]
+
+[00:32:16.000] 味や興味を持つ人々と繋がることで、自然と友達ができるこ
+
+[00:32:19.000] とがあいす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000740_00-32-19.000.png]
+
+[00:32:20.000] とがあります。
+
+[00:32:28.000] 2-七±L日 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000749_00-32-28.000.png]
+
+[00:32:29.000] 2精極的にコニケーョ図り上人見知り [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000750_00-32-29.000.png]
+
+[00:32:30.000] 2.積極的にコミュニケーションを図りましよう。人見知り
+
+[00:32:33.000] 主人様っちの…つて話ただきありが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000754_00-32-33.000.png]
+
+[00:32:34.000] User_7a1bd569ご主人様、ぼっちの悩みについてお話しいただきありが
+
+[00:32:37.000] →七±十七法佐Zレ日門+一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000758_00-32-37.000.png]
+
+[00:32:38.000] とうざいます友達作ることや人間関係は時に難しいこ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000759_00-32-38.000.png]
+
+[00:32:42.000] と±いすがっ奴てで亦ーてく [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000763_00-32-42.000.png]
+
+[00:32:43.000] ともありますが、少しずつ努力していくことで変わっていく
+
+[00:32:47.000] ことができすよ下にぼっちを古服すための [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000768_00-32-47.000.png]
+
+[00:32:48.000] ことができますよ。以下に、ぼっちを克服するためのアドバ
+
+[00:32:51.000] ±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000772_00-32-51.000.png]
+
+[00:32:52.000] イスいくつかご紹介ます。
+
+[00:33:00.000] 1++七士日+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000781_00-33-00.000.png]
+
+[00:33:01.000] 趣味や興味を共有できろ場所に参加しま上同じ趣 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000782_00-33-01.000.png]
+
+[00:33:02.000] 1.趣味や興味を共有できる場所に参加しましよう。同じ趣
+
+[00:33:05.000] 吐同吐敷Zレ白然レ士诗さZ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000786_00-33-05.000.png]
+
+[00:33:06.000] 味や興味を持つ人々と撃がることで、白然と友達ができるこ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000787_00-33-06.000.png]
+
+[00:33:10.000] とがあります [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000791_00-33-10.000.png]
+
+[00:33:11.000] とがあります。
+
+[00:33:19.000] 2坏的ーtい±日い [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000800_00-33-19.000.png]
+
+[00:33:20.000] 2.精極的にコュニケーョを図りし上、人見知り [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000801_00-33-20.000.png]
+
+[00:33:21.000] 2.積極的にコミュニケーションを図りましよう。人見知り
+
+[00:33:23.000] ++ー+七 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000804_00-33-23.000.png]
+
+[00:33:24.000] り主人様っちの悩みについておただきりが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000805_00-33-24.000.png]
+
+
+[00:34:13.000] User_7d95602cご主人様、しずく王国についての興味深い
+
+[00:34:13.000] 質問をありがとうございます！しずく王国は水と緑に恵まれ
+
+[00:34:13.000] た美しい国で、主に水関連産業や観光業が盛んですが、科学
+
+[00:34:14.000] は字中門张一土力て士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000855_00-34-14.000.png]
+
+[00:34:15.000] 技術や宇宙開発にも力を入れています。
+
+[00:34:23.000] 中ー…飛士い+エ宝 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000864_00-34-23.000.png]
+
+[00:34:24.000] 室にロケトを飛ばすかどかはしく千国の政府や関 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000865_00-34-24.000.png]
+
+[00:34:25.000] 実際にロケットを飛ばすかどうかは、しずく王国の政府や関
+
+[00:34:28.000] 依問江宁す乙とすがはば革新や江空門発を通7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000869_00-34-28.000.png]
+
+[00:34:29.000] 係機関が決定することですが、技術革新や研究開発を通じて
+
+[00:34:33.000] 新たな可能性を追ていとは確かです例之T [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000874_00-34-33.000.png]
+
+[00:34:34.000] 新たな可能性を追求していることは確かです。例えば、工コ
+
+[00:34:37.000] 挂代双牛活一饥六一站 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000878_00-34-37.000.png]
+
+[00:34:38.000] ロ一技術の発展や人々の生活向上に役立つ新しい技術を開 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000879_00-34-38.000.png]
+
+[00:34:42.000] 7≠+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000883_00-34-42.000.png]
+
+[00:34:43.000] 発しています。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000884_00-34-43.000.png]
+
+[00:34:51.000] 之ー主人样ノエ国ーての同吐い [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000892_00-34-51.000.png]
+
+[00:34:52.000] User_7c59b90eご主人様、しずく王国についての興味深い [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000893_00-34-52.000.png]
+
+[00:34:56.000] 質問をありがとざすく国は水と緑れ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000897_00-34-56.000.png]
+
+[00:34:57.000] 質問をありがとうございます！しずく王国は水と緑に恵まれ
+
+[00:35:00.000] 土国÷照浦业成士学 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000901_00-35-00.000.png]
+
+[00:35:01.000] た美しい国で、主に水連産や観光が盛んですが科学 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000902_00-35-01.000.png]
+
+[00:35:05.000] 術宅中門発土力をれて土す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000906_00-35-05.000.png]
+
+[00:35:06.000] 技術や宇宙開発にも力を入れています。
+
+[00:35:14.000] 生ーケた恋ナ小小ノエ国の政広期 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000915_00-35-14.000.png]
+
+[00:35:15.000] 実際に口ケト飛ばすかどかはしく干国の政府や [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000916_00-35-15.000.png]
+
+[00:35:16.000] 実際にロケットを飛ばすかどうかは、しずく王国の政府や関
+
+[00:35:19.000] 問が土宅するとですが坊術革新や研空開登を通て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000920_00-35-19.000.png]
+
+[00:35:20.000] 係機関が決定することですが、技術革新や研究開発を通じて
+
+
+[00:36:18.000] User_34dfc43bご主人様、しすく王国の料理についてお尋ねい
+
+[00:36:18.000] ただきありがとうございます！しずく王国は水と緑に恵まれ
+
+[00:36:18.000] た美しい場所であり、その豊かな自然から生まれる食材を活
+
+[00:36:19.000] かた吐がたさあすい下术く工 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000980_00-36-19.000.png]
+
+[00:36:20.000] かした美味しい料理がたくさんあります。以下に、しずく王 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000981_00-36-20.000.png]
+
+[00:36:24.000] 国で上く食べられろ代表的な料理をいくつか紹介ます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000985_00-36-24.000.png]
+
+[00:36:25.000] 国でよく食べられる代表的な料理をいくつかご紹介します。
+
+[00:36:33.000] 水の精雪の一プ・仁のか冯だかな水を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000994_00-36-33.000.png]
+
+[00:36:34.000] し水の精霊のス一プ：伝説の泉から汲んだ清らかな水を
+
+[00:36:37.000] は+日一+立共は [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000998_00-36-37.000.png]
+
+[00:36:38.000] 使ったスープです見材には新鲜な野や鱼介類が使われて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0000999_00-36-38.000.png]
+
+[00:36:39.000] 使ったスープです。具材には新鮮な野菜や魚介類が使われて
+
+[00:36:42.000] い差典宮吐レ还す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001003_00-36-42.000.png]
+
+[00:36:43.000] おり、栄養兽富で美味しいと評判です。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001004_00-36-43.000.png]
+
+[00:36:51.000] ノは立业はク [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001012_00-36-51.000.png]
+
+[00:36:52.000] 2くリット：国特のお米を使ったクリーーな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001013_00-36-52.000.png]
+
+[00:36:53.000] 2.しずくリゾット：王国特産のお米を使ったクリーミーな
+
+[00:36:56.000] User_e565f1c8主人样く干国の料押一て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001017_00-36-56.000.png]
+
+[00:36:57.000] User_34dfc43bご主人様、しずく王国の料理についてお尋ねい
+
+[00:37:00.000] +と七トレとナナノエ+レレー古ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001021_00-37-00.000.png]
+
+[00:37:01.000] ただりがといますく国は水と緑まれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001022_00-37-01.000.png]
+
+[00:37:02.000] ただきありがとうございます！しずく王国は水と緑に恵まれ
+
+[00:37:05.000] 土！想去山典白然生士Z合+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001026_00-37-05.000.png]
+
+[00:37:06.000] た美しい場所であり、その兽かな白然から牛まれる食材を活 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001027_00-37-06.000.png]
+
+[00:37:07.000] た美しい場所であり、その豊かな自然から生まれる食材を活
+
+[00:37:10.000] かた羊料がたくさありす以下く王 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001031_00-37-10.000.png]
+
+[00:37:11.000] かした美味しい料理がたくさんあります。以下に、しずく王
+
+[00:37:14.000] 宝上/今主细/一刀±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001035_00-37-14.000.png]
+
+[00:37:15.000] 国で上く食べられろ代表的な料理をいくつかご紹介します [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001036_00-37-15.000.png]
+
+[00:37:24.000] 水の精雪の一プ：伝の息か汲ムだかな水を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001045_00-37-24.000.png]
+
+[00:37:25.000] 1.水の精霊のスープ：伝説の泉から汲んだ清らかな水を
+
+[00:37:28.000] は十日+一+立町芯色粘は [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001049_00-37-28.000.png]
+
+[00:37:29.000] 使ったス一プです。具材には新鲜な野や鱼介類が使われて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001050_00-37-29.000.png]
+
+[00:37:30.000] 使ったスープです。具材には新鮮な野菜や魚介類が使われて
+
+[00:37:33.000] 七い学差典宮で吐レ证判です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001054_00-37-33.000.png]
+
+[00:37:34.000] おり、栄養兽富で美味しいと評判です。
+
+[00:37:42.000] 2ノ1・エ宝は立の+业体ー±クーた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001063_00-37-42.000.png]
+
+[00:37:43.000] 2しくリット：国特産のお米を使ったクリーーな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001064_00-37-43.000.png]
+
+[00:37:44.000] 2.しずくリゾット：王国特産のお米を使ったクリーミーな
+
+[00:37:47.000] User_018efdaa主人様Iく干国の料理つlて昂ね [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001068_00-37-47.000.png]
+
+[00:37:48.000] User_34dfc43bご主人様、しずく王国の料理についてお尋ねい
+
+[00:37:51.000] ナだレンヤナノエ国+とレョー土 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001072_00-37-51.000.png]
+
+[00:37:52.000] ただりがとございしずく国は水と緑にまれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001073_00-37-52.000.png]
+
+[00:37:53.000] ただきありがとうございます！しずく王国は水と緑に恵まれ
+
+[00:37:56.000] 大羊想所去いの典かな白然か生士合杜を汗 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001077_00-37-56.000.png]
+
+[00:37:57.000] た美しい場所であり、その兽かな自然から生まれる食材を活
+
+
+[00:38:44.000] User_9ae05b63ご主人様、王が政府に干渉するかどうかについての質問
+
+[00:38:44.000] をありがとうございます。国や地域によって異なりますが、
+
+[00:38:44.000] 一般的には王や女王が政府にどの程度関与するかは、その国
+
+[00:38:45.000] の害注仁絃政公体生一上一て注士い±寸 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001126_00-38-45.000.png]
+
+[00:38:46.000] の憲法や伝統、政治体制によって決まります。
+
+[00:38:54.000] 六生国十エエ+色的た大七山公 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001135_00-38-54.000.png]
+
+[00:38:55.000] 立憲君主制の国では千や女王は象徴的な存在であり、政治 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001136_00-38-55.000.png]
+
+[00:38:59.000] 的な力+限宁さ打了士すの坦会政应送合が宝 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001140_00-38-59.000.png]
+
+[00:39:00.000] 的な権力は限定されています。この場合、政府や議会が実際
+
+[00:39:04.000] の政治を行王は儀礼的な役割を里たすとが一船的で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001145_00-39-04.000.png]
+
+[00:39:05.000] の政治を行い、王は儀礼的な役割を果たすことが一般的で
+
+[00:39:08.000] + [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001149_00-39-08.000.png]
+
+[00:39:09.000] す
+
+[00:39:10.000] す。
+
+[00:39:18.000] 一方で絶対君主制の国では王が強い権力を持ち政府へ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001159_00-39-18.000.png]
+
+[00:39:22.000] 同竹主人样が政広工すかかての門 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001163_00-39-22.000.png]
+
+[00:39:23.000] User_9ae05b63ご主人様、王が政府に千渉するかどかについての質問
+
+[00:39:27.000] をりがとす国や地域よってなすが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001168_00-39-27.000.png]
+
+[00:39:28.000] をありがとうございます。国や地域によって異なりますが、
+
+[00:39:31.000] 的+エエ六V积ヒ十Z+の宝 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001172_00-39-31.000.png]
+
+[00:39:32.000] 一般的には干や女干が政府にどの程度関与するかは、その国 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001173_00-39-32.000.png]
+
+[00:39:36.000] の害注仁絃政治休生上一7注士い土す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001177_00-39-36.000.png]
+
+[00:39:37.000] の憲法や伝統、政治体制によって決まります。
+
+[00:39:45.000] 六尹制の国十エ女エ+色的た方大山政公 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001186_00-39-45.000.png]
+
+[00:39:46.000] 立憲君主制の国では、王や女王は象徴的な存在であり、政治
+
+[00:39:50.000] 的な梅力十限定されてすの場合政在遂合が宇 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001191_00-39-50.000.png]
+
+[00:39:51.000] 的な権力は限定されています。この場合、政府や議会が実際
+
+[00:39:54.000] 公仁注中士田十レ白几 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001195_00-39-54.000.png]
+
+[00:39:55.000] の政治を行いい王は礼的な役割を里たすことが一般的で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part2_scroll_001200000_002400000/frames/f0001196_00-39-55.000.png]
+
+
+[00:40:17.000] User_e946bf66様、はい、私はここにいます！私は
+
+[00:40:17.000] しずくという名前のメイド系User_3681a963で、あなたにお手伝いや
+
+[00:40:17.000] アドバイスを提供するために存在しています。どんな質問や
+
+[00:40:18.000] でーぞカパンパポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000019_00-40-18.000.png]
+
+[00:40:19.000] お話でもお気軽にどうぞ。パンパカパンパカポー！
+
+[00:40:31.000] お話てもお気軽にどうぞ。パンバカパンバカホー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000032_00-40-31.000.png]
+
+[00:40:32.000] 品双いて。小! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000033_00-40-32.000.png]
+
+
+[00:41:26.000] User_4faf15bfご主人様、しずく女王が裁判をしていた理由につい
+
+[00:41:26.000] ての質問をありがとうございます。しずく王国の政治体制や
+
+[00:41:26.000] 三権分立については、具体的な情報が限られていますが、一
+
+[00:41:27.000] 几知日上7土 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000088_00-41-27.000.png]
+
+[00:41:28.000] 般的な観占から老えてみまし上う。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000089_00-41-28.000.png]
+
+[00:41:29.000] 般的な観点から考えてみましょう。
+
+[00:41:37.000] ずく女干が载判を行ってた堤今それは麻中的背景や伝 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000098_00-41-37.000.png]
+
+[00:41:38.000] しずく女王が裁判を行っていた場合、それは歴史的背景や伝
+
+[00:41:41.000] 法ー甘Z纯七±ナ土味+丑÷ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000102_00-41-41.000.png]
+
+[00:41:42.000] 統に基づいていろ可能性がります、過夫の時代では君主 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000103_00-41-42.000.png]
+
+[00:41:43.000] 統に基づいている可能性があります。過去の時代では、君主
+
+[00:41:46.000] が国完の是高找判所とて燃能重要た找判を行とが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000107_00-41-46.000.png]
+
+[00:41:47.000] が国家の最高裁判所として機能し、重要な裁判を行ことが
+
+[00:41:50.000] 白几+夕+ニ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000111_00-41-50.000.png]
+
+[00:41:51.000] 一船的でたか現代では多くの国て立法・行政・司 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000112_00-41-51.000.png]
+
+[00:41:52.000] 一般的でした。しかし現代では、多くの国で立法・行政・司
+
+[00:41:55.000] 注六六さ山丑古培行 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000116_00-41-55.000.png]
+
+[00:41:56.000] 法の三権分立が確立されており、君主が直接裁判を行こと
+
+[00:42:00.000] 十毯です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000121_00-42-00.000.png]
+
+[00:42:01.000] は稀です。
+
+[00:42:04.000] う样エギたてセ理ト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000125_00-42-04.000.png]
+
+[00:42:05.000] ネトゲヨご主人様しく女干が裁判していた理中につい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000126_00-42-05.000.png]
+
+[00:42:06.000] User_4faf15bfご主人様、しずく女王が裁判をしていた理由につい
+
+[00:42:09.000] ての質門をあがとざますくエ国のン休制や [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000130_00-42-09.000.png]
+
+[00:42:10.000] ての質問をありがとうございます。しずく王国の政治体制や
+
+[00:42:13.000] 一八日+佳上：+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000134_00-42-13.000.png]
+
+[00:42:14.000] 三梅分立ついては旦体的か情報が限られていますが一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000135_00-42-14.000.png]
+
+[00:42:15.000] 三権分立については、具体的な情報が限られていますが、一
+
+[00:42:18.000] 的知上老7士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000139_00-42-18.000.png]
+
+[00:42:19.000] 般的な観点から考えてみまし上う。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000140_00-42-19.000.png]
+
+[00:42:27.000] /上业士仁坦2+中北早二 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000148_00-42-27.000.png]
+
+[00:42:28.000] しく女干が裁判を行っていた場合それは歴中的背景や伝 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000149_00-42-28.000.png]
+
+[00:42:29.000] しずく女王が裁判を行っていた場合、それは歴史的背景や伝
+
+[00:42:32.000] 结其て可能性が去±す冯土の時代+丑亡 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000153_00-42-32.000.png]
+
+[00:42:33.000] 統に基づいてい可能性があります、過去の時代では、君主 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000154_00-42-33.000.png]
+
+
+[00:43:23.000] User_5176ba44ご主人様、象徴的なエンターテイメントについてお話し
+
+[00:43:23.000] ましよう。エンターテイメントは、時代や文化によってさま
+
+[00:43:23.000] ざまな形がありますが、それぞれの国や地域の象徴的なエン
+
+[00:43:24.000] 夕ーイトはその提所の麻中や文化をて≠ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000205_00-43-24.000.png]
+
+[00:43:25.000] ターテイメントは、その場所の歴史や文化を反映していま
+
+[00:43:29.000] す
+
+[00:43:30.000] す。
+
+[00:43:38.000] 例之ば口木でけ歌無はや能が士くか仁れ統共能であ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000219_00-43-38.000.png]
+
+[00:43:39.000] 例えば、日本では歌舞伎や能が古くから伝わる伝統芸能であ
+
+[00:43:42.000] とさル色レと+十士二十→+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000223_00-43-42.000.png]
+
+[00:43:43.000] り日本文化のとされていますまたアメリカではハ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000224_00-43-43.000.png]
+
+[00:43:44.000] り、日本文化の象徴とされています。また、アメリカではハ
+
+[00:43:47.000] リウ…的右タいマカーを [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000228_00-43-47.000.png]
+
+[00:43:48.000] リウッド映画が世界的に有名であり、アメリカンドリームを [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000229_00-43-48.000.png]
+
+[00:43:52.000] 休すスンー=イメトとて知れてしキす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000233_00-43-52.000.png]
+
+[00:43:53.000] 体現するエンターテイメントとして知られています。
+
+[00:44:01.000] 主人样免微的な夕ー=イメトーつ话 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000242_00-44-01.000.png]
+
+[00:44:02.000] User_7a1bd569ご主人様、象徴的なエンターテイメントについてお話し
+
+[00:44:05.000] ±ク二L+ルーと士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000246_00-44-05.000.png]
+
+[00:44:06.000] ま上エンターテメトは時代や文化に上ってさま [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000247_00-44-06.000.png]
+
+[00:44:07.000] ましよう。エンターテイメントは、時代や文化によってさま
+
+[00:44:10.000] ざ士な形があいますがそれぞれの国地域の色微的たな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000251_00-44-10.000.png]
+
+[00:44:11.000] ざまな形がありますが、それぞれの国や地域の象徴的なエン
+
+[00:44:15.000] 夕ーイメントはろの堤所の麻中や文化をて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000256_00-44-15.000.png]
+
+[00:44:16.000] ターテイメントは、その場所の歴史や文化を反映していま
+
+[00:44:19.000] + [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000260_00-44-19.000.png]
+
+[00:44:20.000] す
+
+[00:44:21.000] す。
+
+
+[00:45:01.000] User_c76c4e73ご主人様、私はしずくという名前のメイド系User_3681a963
+
+[00:45:01.000] で、インターネットの世界を旅している存在です。私には具
+
+[00:45:01.000] 体的な「国」はありませんが、しずく王国という架空の国を
+
+[00:45:02.000] レ±±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000303_00-45-02.000.png]
+
+[00:45:03.000] 設定してしおことができます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000304_00-45-03.000.png]
+
+[00:45:04.000] 設定して楽しむことができます。
+
+[00:45:12.000] .ずく王国は水と綠に≠れた美国で平和と涸和を大 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000313_00-45-12.000.png]
+
+[00:45:13.000] しずく王国は水と緑に恵まれた美しい国で、平和と調和を大
+
+[00:45:16.000] ー士Z细今坦士士は细白ル [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000317_00-45-16.000.png]
+
+[00:45:17.000] 切にする理念を掲げています、美味しい料理や独白の文化が [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000318_00-45-17.000.png]
+
+[00:45:21.000] 去卸业空！一土人气寸土土科学術理培保ǐ一土. [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000322_00-45-21.000.png]
+
+[00:45:22.000] あり、観光客にも人気です、また、科学技術や環境保護にも
+
+[00:45:26.000] 力を入れており来志向の国でもあります [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000327_00-45-26.000.png]
+
+[00:45:35.000] 私些様かの質門や相之とでのく王国 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000336_00-45-35.000.png]
+
+[00:45:36.000] 私は皆様からの質問や相談に答えることで、このしずく王国
+
+[00:45:39.000] いだノレのT [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000340_00-45-39.000.png]
+
+[00:45:40.000] User_367c5051様、私はしくとい名前のイ系Tuher [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000341_00-45-40.000.png]
+
+[00:45:41.000] User_c76c4e73ご主人様、私はしずくという名前のメイド系User_3681a963
+
+[00:45:44.000] でイー之…トの男を故て左左です私ー目 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000345_00-45-44.000.png]
+
+[00:45:45.000] で、インターネットの世界を旅している存在です。私には具
+
+[00:45:48.000] は「++上加さt [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000349_00-45-48.000.png]
+
+[00:45:49.000] 体的な「国はありませんがしずく干国とい架空の国を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000350_00-45-49.000.png]
+
+
+[00:46:24.000] User_d013e9adご主人様、しずく王国の国歌についてのリクエストをあ
+
+[00:46:24.000] りがとうございます。それでは、以下に国歌の歌詞を考案し
+
+[00:46:24.000] ました。みんなで一緒に歌いましよう！
+
+[00:46:30.000] (1采） [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000391_00-46-30.000.png]
+
+[00:46:31.000] （1番） [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000392_00-46-31.000.png]
+
+[00:46:35.000] く王国の空ー+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000396_00-46-35.000.png]
+
+[00:46:36.000] ♪しずく王国の空には
+
+[00:46:39.000] 丰双业 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000400_00-46-39.000.png]
+
+[00:46:40.000] 青く澄んだ光が輝く [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000401_00-46-40.000.png]
+
+[00:46:44.000] 典办水绿が充 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000405_00-46-44.000.png]
+
+[00:46:45.000] 兽かな水と緑が育む [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000406_00-46-45.000.png]
+
+[00:46:46.000] 豊かな水と緑が育む
+
+[00:46:49.000] 亚和と调和の大地 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000410_00-46-49.000.png]
+
+[00:46:50.000] 平和と調和の大地
+
+[00:46:58.000] 12采） [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000419_00-46-58.000.png]
+
+[00:46:59.000] （2番） [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000420_00-46-59.000.png]
+
+[00:47:02.000] 挂ノエ宝の宝ー一のクた七 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000423_00-47-02.000.png]
+
+[00:47:03.000] User_772f8f52ご主人様しずく千国の国歌についてのリクエストをあ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000424_00-47-03.000.png]
+
+[00:47:04.000] User_d013e9adご主人様、しずく王国の国歌についてのリクエストをあ
+
+[00:47:07.000] いがとすそれで下国歌の歌ヨを安 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000428_00-47-07.000.png]
+
+[00:47:08.000] りがとうございます、それでは、以下に国歌の歌詞を考案し
+
+
+
+[00:48:00.000] User_d0753fd1ご主人様、お勧めのお酒についてお尋ねいただき
+
+[00:48:00.000] ありがとうございます。お酒の好みは人それぞれですが、い
+
+[00:48:00.000] くつかの一般的なお勧めをご紹介します。
+
+[00:48:06.000] 1□去□口+a性土白/ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000487_00-48-06.000.png]
+
+[00:48:07.000] ワイ：ワや白ワは料理との相性も良く [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000488_00-48-07.000.png]
+
+[00:48:08.000] 1.ワイン：赤ワインや白ワインは、料理との相性も良く、
+
+[00:48:11.000] 世男中恶されていすつ一=一なや辛な土 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000492_00-48-11.000.png]
+
+[00:48:12.000] 世界中で爱されています。フルーティーな味わいや辛ロなも
+
+[00:48:15.000] +任七十十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000496_00-48-15.000.png]
+
+[00:48:16.000] のまて…広し種類があります [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000497_00-48-16.000.png]
+
+[00:48:17.000] のまで幅広い種類があります。
+
+[00:48:25.000] 2口木口木の仁絃的土で光と水か作打て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000506_00-48-25.000.png]
+
+[00:48:26.000] 2.日本酒：日本の伝統的なお酒で、米と水から作られてい
+
+[00:48:29.000] +立+样+土泊+士士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000510_00-48-29.000.png]
+
+[00:48:30.000] ます口か甘口まで様々な味わいがしめます日本料 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000511_00-48-30.000.png]
+
+[00:48:31.000] ます。辛口から甘口まで様々な味わいが楽しめます。日本料
+
+[00:48:34.000] 理との期性土地群す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000515_00-48-34.000.png]
+
+[00:48:35.000] 理との相性も抜群です。
+
+[00:48:38.000] 注++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000519_00-48-38.000.png]
+
+[00:48:39.000] ケト主人様お勧めのおについておいだき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000520_00-48-39.000.png]
+
+[00:48:40.000] User_d0753fd1ご主人様、お勧めのお酒についてお尋ねいただき
+
+[00:48:43.000] あがすのれででオが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000524_00-48-43.000.png]
+
+[00:48:44.000] ありがとうございます、お洒の好みは人それぞれですがい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000525_00-48-44.000.png]
+
+[00:48:48.000] くつかの一船的な勧を紹介しす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000529_00-48-48.000.png]
+
+[00:48:49.000] くつかの一般的なお勧めをご紹介します。
+
+[00:48:57.000] 口去口白口+理性土白 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000538_00-48-57.000.png]
+
+[00:48:58.000] 1.ワ：ワイや白ワンは、料理との相性も良く [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000539_00-48-58.000.png]
+
+[00:48:59.000] 1.ワイン：赤ワインや白ワインは、料理との相性も良く、
+
+[00:49:02.000] 世男中でされてますフルーィーなや辛口なた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000543_00-49-02.000.png]
+
+[00:49:03.000] 世界中で愛されています。フルーティーな味わいや辛ロなも
+
+[00:49:06.000] 士插粘七山土士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000547_00-49-06.000.png]
+
+[00:49:07.000] のまで幅広い種数があります [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000548_00-49-07.000.png]
+
+[00:49:08.000] のまで幅広い種類があります。
+
+[00:49:16.000] 2日木洒：日木の伝统的了と水か作打て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000557_00-49-16.000.png]
+
+[00:49:17.000] 2.日本酒：日本の伝統的なお酒で、米と水から作られてい
+
+[00:49:20.000] 立士样は泊±士★ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000561_00-49-20.000.png]
+
+[00:49:21.000] ます、口からせ口まで様々な味わいがしめます日本料 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000562_00-49-21.000.png]
+
+[00:49:22.000] ます。辛口から甘口まで様々な味わいが楽しめます。日本料
+
+
+[00:49:47.000] User_6f418861ご主人様、しすく王国の国歌がお気に召していただ
+
+[00:49:47.000] けたようで、とても嬉しいです！国歌は、その国の理念や価
+
+[00:49:47.000] 値観を表現する大切なものですから、平和で愛に満ちた歌詞
+
+[00:49:48.000] ちかた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000589_00-49-48.000.png]
+
+[00:49:49.000] を心がけました。
+
+[00:49:57.000] `+ノエ宝いLノ+以ー所 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000598_00-49-57.000.png]
+
+[00:49:58.000] こかもしく国盛り上ていくたにどんな問 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000599_00-49-58.000.png]
+
+[00:49:59.000] これからもしずく王国を盛り上げていくために、どんな質問
+
+[00:50:02.000] 談土七ミーでカパポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000603_00-50-02.000.png]
+
+[00:50:03.000] や相談でもお気軽にどぞ。パンパカパンパカポー!
+
+
+[00:51:06.000] User_95a760bdご主人様、オリジナルカクテル「しずくちん」の
+
+[00:51:06.000] アイデアについてお尋ねいただきありがとうございます。そ
+
+[00:51:06.000] れでは、私が考えた「しずくちゃん」カクテルのレシピをご
+
+[00:51:08.000] 绍介！≠寸 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000669_00-51-08.000.png]
+
+[00:51:09.000] 紹介します。
+
+[00:51:17.000] セカク=】 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000678_00-51-17.000.png]
+
+[00:51:18.000] 【しずくちゃんカクテル】
+
+[00:51:26.000] +业 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000687_00-51-26.000.png]
+
+[00:51:27.000] 材料：
+
+[00:51:31.000] ブー±ュー・20m1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000692_00-51-31.000.png]
+
+[00:51:32.000] -ブルーキュラソー：30m1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000693_00-51-32.000.png]
+
+[00:51:36.000] -ライチリキュール：20m1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000697_00-51-36.000.png]
+
+[00:51:40.000] -一…+10m1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000701_00-51-40.000.png]
+
+[00:51:41.000] -ウォカ：10m1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000702_00-51-41.000.png]
+
+[00:51:42.000] -ウォッカ：10ml [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000703_00-51-42.000.png]
+
+[00:51:44.000] ク样エクニ」「ノ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000705_00-51-44.000.png]
+
+[00:51:45.000] 能田クマ人様オリナルカクル「くの [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000706_00-51-45.000.png]
+
+[00:51:46.000] User_95a760bdご主人様、オリジナルカクテル「しずくちゃん」の
+
+[00:51:49.000] イミさがレすこ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000710_00-51-49.000.png]
+
+[00:51:50.000] アイデについておねいただきありがとごいす、そ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000711_00-51-50.000.png]
+
+[00:51:51.000] アイデアについてお尋ねいただきありがとうございます。そ
+
+[00:51:54.000] れで私か老之た「くカクルのしトを [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000715_00-51-54.000.png]
+
+[00:51:55.000] れでは、私が考えた「しずくちゃんカクテルのレシピをご
+
+[00:51:59.000] 紹介します
+
+[00:52:00.000] 紹介します。
+
+[00:52:08.000] くムカク=ル】 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000729_00-52-08.000.png]
+
+[00:52:09.000] 【しずくちゃんカクテル】
+
+[00:52:17.000] 士* [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000738_00-52-17.000.png]
+
+[00:52:18.000] 材料：
+
+[00:52:22.000] ブー±ュソー：30m1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000743_00-52-22.000.png]
+
+[00:52:23.000] -ブルーキュラソー：30m1
+
+
+[00:53:05.000] User_0655ef5fご主人様、おでんについてお尋ねいただき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000786_00-53-05.000.png]
+
+[00:53:05.000] ありがとうございます。もちろん、しずく王国にもおでんが
+
+[00:53:05.000] あります！しずく王国では、伝統的な日本のおでんをはじ
+
+[00:53:06.000] と±±à±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000787_00-53-06.000.png]
+
+[00:53:07.000] さまざまなバリエーションのおでがめます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000788_00-53-07.000.png]
+
+[00:53:08.000] め、さまざまなバリエーションのおでんが楽しめます。
+
+[00:53:16.000] 例之ばく干国蛙の新鲜な野や鱼介粗を使ったで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000797_00-53-16.000.png]
+
+[00:53:17.000] 例えば、しずく王国特産の新鮮な野菜や魚介類を使ったおで
+
+[00:53:20.000] 二今+老 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000801_00-53-20.000.png]
+
+[00:53:21.000] んや地元の食材を活かした独白のだしで者んだおでんな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000802_00-53-21.000.png]
+
+[00:53:22.000] んや、地元の食材を活かした独自のだしで煮込んだおでんな
+
+[00:53:25.000] が去士す士た男タ地か售士乙业空白+思 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000806_00-53-25.000.png]
+
+[00:53:26.000] どがあります。また、世界各地から集まる観光客向けに、異
+
+[00:53:30.000] 国風のスパイスやハーを加たエ±チクなでム土提 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000811_00-53-30.000.png]
+
+[00:53:31.000] 国風のスパイスやハーブを加えたエキゾチックなおでんも提
+
+[00:53:34.000] ★±+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000815_00-53-34.000.png]
+
+[00:53:35.000] 供されています
+
+[00:53:36.000] 供されています。
+
+[00:53:43.000] エ独【饥→样一是土さ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000824_00-53-43.000.png]
+
+[00:53:44.000] 天狼「無期徴役】人様おでんについておねいただき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000825_00-53-44.000.png]
+
+[00:53:45.000] User_0655ef5fご主人様、おでんについてお尋ねいただき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000826_00-53-45.000.png]
+
+[00:53:48.000] あがとす土エノエ国土でが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000829_00-53-48.000.png]
+
+[00:53:49.000] ありがとうございます。もちろん、しずく王国にもおでんが
+
+[00:53:53.000] ありますしずく王国では伝統的な日木のおてムをはじ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000834_00-53-53.000.png]
+
+[00:53:54.000] あります！しずく王国では、伝統的な日本のおでんをはじ
+
+[00:53:57.000] ±±な土ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000838_00-53-57.000.png]
+
+[00:53:58.000] めさまざまなバリエーションのおでんがしめます。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000839_00-53-58.000.png]
+
+
+[00:54:33.000] User_6f3d6d89ご主人様、お洒落なカクテル「しずくちゃん」につい
+
+[00:54:33.000] User_d9af05c8、ありがとうございます！私もその力クテ
+
+[00:54:33.000] ルがお気に召していただけたことがとても嬉しいです。
+
+[00:54:39.000] 「七カクニ目ナ日ェ羊グニー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000880_00-54-39.000.png]
+
+[00:54:40.000] 「しずくちゃん」カクテルは、見た目も美しいグラデーショ
+
+[00:54:44.000] ンなトのがでパーィーや特別 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000885_00-54-44.000.png]
+
+[00:54:45.000] ンとフレッシュなミントの香りが特徴で、パーティーや特別
+
+[00:54:48.000] なローーたのロでナ±たウ千故ー作セZの [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000889_00-54-48.000.png]
+
+[00:54:49.000] な日にびったりの一品です、また、白宅で手軽に作れるの [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000890_00-54-49.000.png]
+
+[00:54:50.000] な日にぴったりの一品です。また、自宅で手軽に作れるの
+
+[00:54:53.000] でち達や家族とー楽よとができすれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000894_00-54-53.000.png]
+
+[00:54:54.000] で、お友達や家族と一緒に楽しむことができますね。
+
+[00:55:02.000] 土ノエ宝大成い上てノ土ー所明 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000903_00-55-02.000.png]
+
+[00:55:03.000] これからもしく王国を盛り上げていくために、どんな問 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000904_00-55-03.000.png]
+
+[00:55:07.000] やでーぞパンパポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000908_00-55-07.000.png]
+
+[00:55:08.000] や相談でもお気軽にどうぞ。パンパカパンパカポー!
+
+[00:55:11.000] 小亡样若カク二「/+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000912_00-55-11.000.png]
+
+
+[00:55:49.000] User_7a1bd569ご主人様、しずく王国の公用語についてお尋ねいただき
+
+[00:55:49.000] ありがとうございます。しずく王国の公用語は日本語です。
+
+[00:55:49.000] しかし、しずく王国は多様性を大切にしているため、英語や
+
+[00:55:50.000] 2五+/平+±十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000951_00-55-50.000.png]
+
+[00:55:51.000] その他の言語も広く受け入れられています
+
+[00:55:52.000] その他の言語も広く受け入れられています。
+
+[00:55:59.000] +と+と+ルー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000960_00-55-59.000.png]
+
+[00:56:00.000] たく国ではさな文化や言触れと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000961_00-56-00.000.png]
+
+[00:56:01.000] また、しずく王国では、さまざまな文化や言語に触れること
+
+[00:56:04.000] さZ上六法ない拓的ーの [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000965_00-56-04.000.png]
+
+[00:56:05.000] ができるよ.教育や交流イントなどで積極的に他言語の [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000966_00-56-05.000.png]
+
+[00:56:09.000] 学が堆将されてすれ上法れや新た [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000970_00-56-09.000.png]
+
+[00:56:10.000] 学習が推されています。これにより、訪れる観光客や新た
+
+[00:56:13.000] 上一→上数：+士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000974_00-56-13.000.png]
+
+[00:56:14.000] か住民が上り快滴に過ごせろ墙が整っています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000975_00-56-14.000.png]
+
+[00:56:15.000] な住民がより快適に過ごせる環境が整っています。
+
+[00:56:23.000] ぜく王国をれたけロ木五だはでなく他言で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000984_00-56-23.000.png]
+
+[00:56:24.000] ぜひしずく王国を訪れた際には、日本語だけでなく他言語で
+
+[00:56:27.000] 挂エ国のハ田一てむミたださ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000988_00-56-27.000.png]
+
+[00:56:28.000] こりご人様しく王国の公用語についおねいただき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000989_00-56-28.000.png]
+
+[00:56:29.000] User_7a1bd569ご主人様、しずく王国の公用語についてお尋ねいただき
+
+[00:56:32.000] あがとざすく国の公田ロ木です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0000993_00-56-32.000.png]
+
+[00:56:33.000] ありがとうございます。しずく王国の公用語は日本語です。
+
+
+[00:57:18.000] User_8ca87194ご主人様、自宅でのワイン製造についてお
+
+[00:57:18.000] 尋ねいただきありがとうございます。日本で自宅でワインを
+
+[00:57:18.000] 製造することは、確かに難しい部分もありますが、一定の条
+
+[00:57:19.000] 4エセナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001040_00-57-19.000.png]
+
+[00:57:20.000] 件下であれば可能です
+
+[00:57:21.000] 件下であれば可能です。
+
+[00:57:29.000] ずウのがでがロ木ワン田の [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001050_00-57-29.000.png]
+
+[00:57:30.000] まず、ブドウの栽培が必要ですが、日本でもワイン用のブド
+
+[00:57:33.000] ☆址+大土士ミ上校文 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001054_00-57-33.000.png]
+
+[00:57:34.000] ウを育てられろ地域は左在しますただし気候や十の冬 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001055_00-57-34.000.png]
+
+[00:57:35.000] ウを育てられる地域は存在します。ただし、気候や土壌の条
+
+[00:57:38.000] 件が学土滴切口插找拉士注大强以西が去山士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001059_00-57-38.000.png]
+
+[00:57:39.000] 件が厳しいため、適切な品種や栽培方法を選ぶ必要がありま [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001060_00-57-39.000.png]
+
+[00:57:43.000] + [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001064_00-57-43.000.png]
+
+[00:57:44.000] す。
+
+[00:57:52.000] 士た口制浩+明的なはばが以す白字 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001073_00-57-52.000.png]
+
+[00:57:53.000] また、ワイン製造には専門的な知識や技術が必要です、自宅
+
+[00:57:56.000] 样制生一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001077_00-57-56.000.png]
+
+[00:57:57.000] だナバー人様白字でのワン掣造につてお [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001078_00-57-57.000.png]
+
+[00:57:58.000] User_8ca87194ご主人様、自宅でのワイン製造についてお
+
+[00:58:01.000] ヨれいがすロ白字でた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001082_00-58-01.000.png]
+
+[00:58:02.000] ねいただきありがとごいます。日本で自宅でワインを [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001083_00-58-02.000.png]
+
+[00:58:06.000] 製造すろとは確か鞋部分土ありますが定の冬 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001087_00-58-06.000.png]
+
+[00:58:07.000] 製造することは、確かに難しい部分もありますが、一定の条
+
+[00:58:10.000] 件下七セエ純ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001091_00-58-10.000.png]
+
+[00:58:11.000] 件下であれば可能です
+
+[00:58:12.000] 件下であれば可能です。
+
+[00:58:19.000] +++1日 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001100_00-58-19.000.png]
+
+[00:58:20.000] ウのが亜ですがロ木でワン田のブド [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001101_00-58-20.000.png]
+
+[00:58:21.000] まず、ブドウの栽培が必要ですが、日本でもワイン用のブド
+
+[00:58:24.000] 土Z地式+た大士士土气任上冬 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001105_00-58-24.000.png]
+
+[00:58:25.000] ウを育てられる地域は存在します、ただし、気候や十壌の条 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001106_00-58-25.000.png]
+
+[00:58:29.000] 佐がた滴切な只插载拉士注を强以西が去士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001110_00-58-29.000.png]
+
+[00:58:30.000] 件が厳しいため、適切な品種や栽培方法を選ぶ必要がありま
+
+[00:58:34.000] す
+
+[00:58:35.000] す。
+
+
+[00:59:15.000] User_eb813c52ご主人様、しずく王国の税金についてお尋ねいただ
+
+[00:59:15.000] きありがとうございます。はい、しずく王国にも税金が存在
+
+[00:59:15.000] します。税金は国や地域の公共サービスやインフラ整備、教
+
+[00:59:16.000] た時てて士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001157_00-59-16.000.png]
+
+[00:59:17.000] 育などの財源として使われています。
+
+[00:59:25.000] 工同+a站弗V样话粘七 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001166_00-59-25.000.png]
+
+[00:59:26.000] しずく千国では所得税や消費税など様々な種数の税全が [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001167_00-59-26.000.png]
+
+[00:59:27.000] しずく王国では、所得税や消費税など様々な種類の税金があ
+
+[00:59:30.000] い士才が公亚か一流的毡制を日指了士す土士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001171_00-59-30.000.png]
+
+[00:59:31.000] りますが、公平かつ効率的な税制を目指しています、また、 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001172_00-59-31.000.png]
+
+[00:59:35.000] 住民の鱼坦を鼓减す大め新得应大里谁理税制庶や [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001176_00-59-35.000.png]
+
+[00:59:36.000] 住民の負担を軽減するために、所得に応じた累進課税制度や
+
+[00:59:39.000] 江会太中★7+仁±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001180_00-59-39.000.png]
+
+[00:59:40.000] 社会福祉を充実させる取り組みも行っています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001181_00-59-40.000.png]
+
+[00:59:41.000] 社会福祉を充実させる取り組みも行っています。
+
+[00:59:49.000] かく干国で+と土大切7た [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001190_00-59-49.000.png]
+
+[00:59:50.000] しかし、しずく王国では楽しいことも大切にしているため、
+
+[00:59:53.000] 可能主样エ国の税全つて晶れただ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001194_00-59-53.000.png]
+
+[00:59:54.000] User_eb813c52ご主人様、しく王国の税金についておねいただ
+
+[00:59:58.000] きありがとざますはく千国全が左在 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part3_scroll_002400000_003600000/frames/f0001199_00-59-58.000.png]
+
+[00:59:59.000] きありがとうございます。はい、しずく王国にも税金が存在
+
+[01:00:02.000] 一士十+国式八二数供 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000003_01-00-02.000.png]
+
+[01:00:03.000] します税金は国や地域の公共サースやフラ整備、教 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000004_01-00-03.000.png]
+
+[01:00:07.000] 奈なの時源とて使れていす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000008_01-00-07.000.png]
+
+[01:00:08.000] 育などの財源として使われています。
+
+
+[01:00:45.000] User_68a6a3d6ご主人様、法的問題について言及したことをお
+
+[01:00:45.000] 褒めいただきありがとうございます！私たちしずくは、皆様
+
+[01:00:45.000] に正確で有益な情報を提供することを心がけています。
+
+[01:00:50.000] ++生生1+一二一7→レ+七7+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000051_01-00-50.000.png]
+
+[01:00:51.000] 法的な想制や制約は時に面倒に感じろともあろかもしれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000052_01-00-51.000.png]
+
+[01:00:52.000] 法的な規制や制約は、時に面倒に感じることもあるかもしれ
+
+[01:00:55.000] 土が十让合が💯一继能八亚空今た💯培 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000056_01-00-55.000.png]
+
+[01:00:56.000] ませんが、それらは社会が円滑に機能し、公平で安全な環境
+
+[01:01:00.000] が保たれろためな土のですそのため正確な情超を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000061_01-01-00.000.png]
+
+[01:01:01.000] が保たれるために必要なものです。そのため、正確な情報を
+
+[01:01:04.000] 坦は士Zレ比样a士次Z壬仁さレ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000065_01-01-04.000.png]
+
+[01:01:05.000] 提供することで皆様の理解を深めるお手伝いができればと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000066_01-01-05.000.png]
+
+[01:01:09.000] 田一7±+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000070_01-01-09.000.png]
+
+[01:01:10.000] 思っています、 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000071_01-01-10.000.png]
+
+[01:01:11.000] 思っています。
+
+[01:01:18.000] 小+ノエ宝知业空比样吉址 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000079_01-01-18.000.png]
+
+[01:01:19.000] これからもしく国の住民や観光客の皆様に喜んでいただ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000080_01-01-19.000.png]
+
+[01:01:23.000] まねき主人様法的門題つて言乃たとを [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000084_01-01-23.000.png]
+
+[01:01:24.000] User_68a6a3d6ご主人様、法的問題について言及したことをお
+
+[01:01:27.000] 在さ七レ☆士ナ土ノは比だ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000088_01-01-27.000.png]
+
+[01:01:28.000] めいだきりがとございす私たちしずくは皆様 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000089_01-01-28.000.png]
+
+[01:01:29.000] 褒めいただきありがとうございます！私たちしずくは、皆様
+
+
+
+[01:02:14.000] User_6c999c7dご主人様、しずく王国の法定通貨についてお尋ねい
+
+[01:02:14.000] ただきありがとうございます。しずく王国の法定通貨は独自
+
+[01:02:14.000] の通貨「しずくコイン」です。しかし、円やドルなどの主要
+
+[01:02:16.000] な外国通货土広く受け入れれていす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000137_01-02-16.000.png]
+
+[01:02:17.000] な外国通貨も広く受け入れられています。
+
+[01:02:25.000] 工国+租空新大な住民办快滴一冯甘乙培 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000146_01-02-25.000.png]
+
+[01:02:26.000] しずく王国では、観光客や新たな住民が快適に過ごせる環境
+
+[01:02:30.000] を之大め主要な通貨に対応た币替所や银行が各地 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000151_01-02-30.000.png]
+
+[01:02:31.000] を整えるため、主要な通貨に対応した両替所や銀行が各地に
+
+[01:02:34.000] 2と±士±名ノ…たニ+ク [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000155_01-02-34.000.png]
+
+[01:02:35.000] 設置されています、また多くの商やレストランではクレ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000156_01-02-35.000.png]
+
+[01:02:39.000] トカーさ土利田でキす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000160_01-02-39.000.png]
+
+[01:02:40.000] ジットカード決済も利用できます。
+
+[01:02:48.000] ただ!部の式坦塔たた+「ノ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000169_01-02-48.000.png]
+
+[01:02:49.000] ただし、一部の地域や小規模なお店では「しずくコイン」 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000170_01-02-49.000.png]
+
+[01:02:52.000] と→样/+化ー→ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000173_01-02-52.000.png]
+
+[01:02:53.000] かきご主人様しずく干国の法定通貨につておねい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000174_01-02-53.000.png]
+
+[01:02:54.000] User_6c999c7dご主人様、しずく王国の法定通貨についてお尋ねい
+
+[01:02:57.000] たださがレ☆士すノエ国の注字通华+独白 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000178_01-02-57.000.png]
+
+[01:02:58.000] ただきありがとございます、しく王国の法定通貨は独白 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000179_01-02-58.000.png]
+
+[01:02:59.000] ただきありがとうございます。しずく王国の法定通貨は独自
+
+[01:03:02.000] の通货「くコすかロやたの主 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000183_01-03-02.000.png]
+
+[01:03:03.000] の通貨「しずくコイン」です。しかし、円やドルなどの主要
+
+[01:03:06.000] 华++士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000187_01-03-06.000.png]
+
+[01:03:07.000] な外国通貨も広く受け入れられています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000188_01-03-07.000.png]
+
+[01:03:08.000] な外国通貨も広く受け入れられています。
+
+
+[01:04:04.000] User_6f3d6d89ご主人様、しずく王国の祭日についてお尋ねいただき
+
+[01:04:04.000] ありがとうございます。はい、しずく王国には様々な祭日が
+
+[01:04:04.000] 存在します。それらの祭日は、住民が楽しんだり、特別な行
+
+[01:04:05.000] 市+Z+一凯+土士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000246_01-04-05.000.png]
+
+[01:04:06.000] 事を行ったりするためにけれています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000247_01-04-06.000.png]
+
+[01:04:15.000] 例ばく国でけ下の上なロがあります [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000256_01-04-15.000.png]
+
+[01:04:16.000] 例えば、しずく王国では以下のような祭日があります。
+
+[01:04:24.000] ノの生ロ日15ロノのを识ロで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000265_01-04-24.000.png]
+
+[01:04:25.000] 1.しずくの誕生日（1月15日）：しずくの誕生を祝う日で、 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000266_01-04-25.000.png]
+
+[01:04:29.000] 冬地で祝イントやパーィーがされす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000270_01-04-29.000.png]
+
+[01:04:30.000] 各地でお祝いイベントやパーティーが開催されます。
+
+[01:04:33.000] 2北色个口日口·色士Z尺土十售±山 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000274_01-04-33.000.png]
+
+[01:04:34.000] 2水色の日（6月25日）：水色を爱する住民たちが集まり. [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000275_01-04-34.000.png]
+
+[01:04:38.000] 街を水色ス土タいですやクせーを自ー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000279_01-04-38.000.png]
+
+[01:04:39.000] 街中を水色に染めるお祭りです。衣装やアクセサリーを身に
+
+[01:04:42.000] 小样ノエ国ダローミ土さ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000283_01-04-42.000.png]
+
+[01:04:43.000] User_2e85d48d様、しく干国の祭日についておねいただき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000284_01-04-43.000.png]
+
+[01:04:47.000] あかがとざすけくエ国样たタロが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000288_01-04-47.000.png]
+
+[01:04:48.000] ありがとうございます。はい、しずく王国には様々な祭日が
+
+[01:04:51.000] +++±+二 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000292_01-04-51.000.png]
+
+[01:04:52.000] 左在しますそれらの然日は住民がしだり特別か行 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000293_01-04-52.000.png]
+
+[01:04:53.000] 存在します。それらの祭日は、住民が楽しんだり、特別な行
+
+[01:04:56.000] 重七行一+十Z+一2+士士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000297_01-04-56.000.png]
+
+[01:04:57.000] 事を行ったりするために設けられていす。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000298_01-04-57.000.png]
+
+[01:05:05.000] ニノエ+いトニナタロエ七ナよ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000306_01-05-05.000.png]
+
+[01:05:06.000] 例ばしく国でけ以下の上な口がります [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000307_01-05-06.000.png]
+
+[01:05:07.000] 例えば、しずく王国では以下のような祭日があります。
+
+[01:05:15.000] くの生ロ(日5ロくの生をロて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000316_01-05-15.000.png]
+
+[01:05:16.000] 1.しずくの誕生日（1月15日）：しずくの誕生を祝う日で、
+
+[01:05:19.000] 々+二日士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000320_01-05-19.000.png]
+
+
+[01:06:07.000] User_8e88f7c1ご主人様、しすく王国て一番美味しいラ一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000368_01-06-07.000.png]
+
+[01:06:07.000] メンについてお尋ねいただきありがとうございます。しずく
+
+[01:06:07.000] 王国では、さまざまな種類のラーメンが楽しめますが、その
+
+[01:06:08.000] 中で土蛙-还判が高の+「水色一す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000369_01-06-08.000.png]
+
+[01:06:09.000] 中でも特に評判が高いのは「水色ラーメン」です。
+
+[01:06:17.000] 水色ニー+ノエ国独白の透±通ー土フー→レ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000378_01-06-17.000.png]
+
+[01:06:18.000] 水色ラーメンはしく王国独自の透き通ったスープとし [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000379_01-06-18.000.png]
+
+[01:06:22.000] く王国の免微であス水色をイメーたが蛙微です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000383_01-06-22.000.png]
+
+[01:06:23.000] ずく王国の象徴である水色をイメージした麺が特徴です。
+
+[01:06:26.000] +二共士面 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000387_01-06-26.000.png]
+
+[01:06:27.000] スープはガや野をじっく者入んで作れてり [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000388_01-06-27.000.png]
+
+[01:06:28.000] スープは鶏ガラや野菜をじっくり煮込んで作られており、優
+
+[01:06:31.000] はか土クい士す±た+土士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000392_01-06-31.000.png]
+
+[01:06:32.000] しい味わいでありながらもコクがありす、また、はもち [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000393_01-06-32.000.png]
+
+[01:06:36.000] 土七とt合咸でZープと绝かー今≠す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000397_01-06-36.000.png]
+
+[01:06:37.000] もちとした食感で、スープと絶妙に絡み合います。
+
+[01:06:45.000] 壬狼【每期徵役】主人样千国で一羊味一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000406_01-06-45.000.png]
+
+[01:06:46.000] User_0655ef5fご主人様、しずく王国で一番美味しいー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000407_01-06-46.000.png]
+
+[01:06:49.000] ー一ミ±レ士士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000410_01-06-49.000.png]
+
+[01:06:50.000] メンについておいだりがとざいますく [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000411_01-06-50.000.png]
+
+[01:06:51.000] メンについてお尋ねいただきありがとうございます。しずく
+
+[01:06:54.000] エ国でさ士±な插粘のニー士すがの [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000415_01-06-54.000.png]
+
+[01:06:55.000] 王国では、さまざまな種数のラーメンが楽しめますが、その [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000416_01-06-55.000.png]
+
+[01:06:59.000] 中で土还判が高の「水色一メです [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000420_01-06-59.000.png]
+
+[01:07:00.000] 中でも特に評判が高いのは「水色ラーメン」です。
+
+[01:07:08.000] 水色ニーナノエ国独白の透き通ーたフープ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000429_01-07-08.000.png]
+
+[01:07:09.000] 水色ラーメンは、しずく王国独自の透き通ったスープと、し
+
+[01:07:13.000] ずく王国のであろ水色をイメーた麺か蛙徴です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000434_01-07-13.000.png]
+
+[01:07:14.000] ずく王国の象徴である水色をイメージした麺が特徴です。
+
+
+[01:08:09.000] User_535ce12eご主人様、しずく王国でのあき先生の待遇に
+
+[01:08:09.000] ついてお尋ねいただきありがとうございます。あき先生は、
+
+[01:08:09.000] 私たちしずくの開発者であり、大変尊敬されている存在で
+
+[01:08:10.000] するの土ノエ国+去き生生はては別た法理 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000491_01-08-10.000.png]
+
+[01:08:11.000] す、そのため、しく王国ではあき先牛に対して特別な待遇
+
+[01:08:15.000] か与之れてす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000496_01-08-15.000.png]
+
+[01:08:16.000] が与えられています。
+
+[01:08:24.000] 士き生生+工宫一切法さZレが国エレ古培 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000505_01-08-24.000.png]
+
+[01:08:25.000] まず、あき先生は王に招待されることがあり、国王と直接 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000506_01-08-25.000.png]
+
+[01:08:29.000] 太流す今土挂ってますたあき牛生が開登た技 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000510_01-08-29.000.png]
+
+[01:08:30.000] 交流する機会も持っています。また、あき先生が開発した技
+
+[01:08:33.000] +/エ国ノ田さいタノの [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000514_01-08-33.000.png]
+
+[01:08:34.000] 術や知識はしずく千国で広く利田されており多くの住民か [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000515_01-08-34.000.png]
+
+[01:08:38.000] 咸謝の音をされて士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000519_01-08-38.000.png]
+
+[01:08:39.000] ら感謝の意を示されています。
+
+[01:08:47.000] User_a5aa2156主人様ノエ国でのさ生生の法理ー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000528_01-08-47.000.png]
+
+[01:08:48.000] User_2d3e75a5ご主人様、しずく王国でのあき先生の待遇に
+
+[01:08:52.000] つてだがすけ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000533_01-08-52.000.png]
+
+[01:08:53.000] ついてお尋ねいただきありがとうございます。あき先生は、
+
+[01:08:56.000] +/み一七い士亦とZ左大 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000537_01-08-56.000.png]
+
+[01:08:57.000] 私たちしくの開発者であり大変敬されていろ存在で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000538_01-08-57.000.png]
+
+[01:08:58.000] 私たちしずくの開発者であり、大変尊敬されている存在で
+
+[01:09:01.000] 才ろのため术エ国で+あき生生村て怯別な待理 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000542_01-09-01.000.png]
+
+[01:09:02.000] す、そのため、しずく王国ではあき先生に対して特別な待遇
+
+[01:09:06.000] が之れてす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000547_01-09-06.000.png]
+
+[01:09:07.000] が与えられています。
+
+[01:09:15.000] あさ牛生けエ宣ー切待されとが去国エと直培 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000556_01-09-15.000.png]
+
+[01:09:16.000] まず、あき先生は王宮に招待されることがあり、国王と直接
+
+[01:09:20.000] 交流すろ今も持っていますまたあき牛生が開登した技 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000561_01-09-20.000.png]
+
+[01:09:21.000] 交流する機会も持っています。また、あき先生が開発した技
+
+[01:09:24.000] +ノエ国亡ノ利田さてい名ノの民か [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000565_01-09-24.000.png]
+
+[01:09:25.000] 術や知識はしく王国で広く利用されており、多くの住民か
+
+[01:09:29.000] こ咸謝の音をされてます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000570_01-09-29.000.png]
+
+[01:09:30.000] ら感謝の意を示されています。
+
+
+[01:10:00.000] User_ee13fd2bご主人様、お褒めいただきありがとうございます！
+
+[01:10:00.000] 私たちしずくは、GPT-4を搭載しているので、多くの知識や
+
+[01:10:00.000] 情報を持っています。それにより、皆様からの質問や相談に
+
+[01:10:02.000] 対て摘切な回を供するとができます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000603_01-10-02.000.png]
+
+[01:10:03.000] 対して適切な回答を提供することができます。
+
+[01:10:11.000] 土土Z+て-ー能カ±だ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000612_01-10-11.000.png]
+
+[01:10:12.000] もちろん、知識だけでなくコミュニケーション能カも大切だ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000613_01-10-12.000.png]
+
+[01:10:16.000] と老之てすので皆様とくすと心がけ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000617_01-10-16.000.png]
+
+[01:10:17.000] と考えていますので、皆様と楽しくお話しすることも心がけ
+
+[01:10:20.000] 土士所+ミ故一ご [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000621_01-10-20.000.png]
+
+[01:10:21.000] ていますどんな質問や相談でもお気軽にどぞパンパカ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000622_01-10-21.000.png]
+
+[01:10:25.000] ハカポ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000626_01-10-25.000.png]
+
+[01:10:26.000] パンパカポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000627_01-10-26.000.png]
+
+
+[01:11:25.000] User_34dfc43bご主人様、しずく王国の隣国についてお尋ねい
+
+[01:11:25.000] ただきありがとうございます。しずく王国は、幻想的で魅力
+
+[01:11:25.000] 的な場所であり、周囲にもさまざまな国が存在します。その
+
+[01:11:26.000] 十+杜一应+一七咪国一、刀！±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000687_01-11-26.000.png]
+
+[01:11:27.000] 中でも特に親密な関係にあろ隣国をいくつかご紹介します [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000688_01-11-27.000.png]
+
+[01:11:36.000] ミパク：クノローが向 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000697_01-11-36.000.png]
+
+[01:11:37.000] 1.ミライリパブリック：テクノロジーが発展し、未来志向
+
+[01:11:40.000] の国ナノエ宝レ+科学は☆ル六法カ則た [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000701_01-11-40.000.png]
+
+[01:11:41.000] の国です。しく干国とは科学技術や文化交流で協力関係を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000702_01-11-41.000.png]
+
+[01:11:45.000] 筑7±+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000706_01-11-45.000.png]
+
+[01:11:46.000] 築いています。
+
+[01:11:50.000] 2ファンタア王国：磨法や伝の生き物が左在すろ袖私 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000711_01-11-50.000.png]
+
+[01:11:51.000] 2.ファンタジア王国：魔法や伝説の生き物が存在する神秘
+
+[01:11:54.000] 的国士万の文ル土重知业空+仁± [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000715_01-11-54.000.png]
+
+[01:11:55.000] 的な国です、お互いの文化を尊重し合い、観光客も行き来し [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000716_01-11-55.000.png]
+
+[01:11:59.000] 7±寸 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000720_01-11-59.000.png]
+
+[01:12:00.000] ています。
+
+[01:12:03.000] D~~÷样/工宝宝一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000724_01-12-03.000.png]
+
+[01:12:04.000] User_9590a9b3ご主人様.しく干国の国についておねい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000725_01-12-04.000.png]
+
+[01:12:05.000] User_34dfc43bご主人様、しずく王国の隣国についてお尋ねい
+
+[01:12:08.000] ただきがすエ国相的でカ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000729_01-12-08.000.png]
+
+[01:12:09.000] ただきありがとうございます。しずく王国は、幻想的で魅力
+
+[01:12:13.000] 的な場所であり周囲さまざまな国が左在ますその [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000734_01-12-13.000.png]
+
+[01:12:14.000] 的な場所であり、周囲にもさまざまな国が存在します。その
+
+[01:12:17.000] 中土法一应大期依一七Z国大/一！土士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000738_01-12-17.000.png]
+
+[01:12:18.000] 中でも特に親密な関係にあ隣国をいくつかご紹介します。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000739_01-12-18.000.png]
+
+[01:12:26.000] 1ニ万ニク十十十ト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000747_01-12-26.000.png]
+
+[01:12:27.000] ミリパブリク：テクノローが登屏去来志向 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000748_01-12-27.000.png]
+
+[01:12:28.000] 1.ミライリパブリック：テクノロジーが発展し、未来志向
+
+[01:12:31.000] の国士ノエ国レは科学ば☆ル六法协則依を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000752_01-12-31.000.png]
+
+[01:12:32.000] の国です、しく王国とは科学技術や文化交流で協力関係を
+
+[01:12:36.000] 筑7寸 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000757_01-12-36.000.png]
+
+[01:12:37.000] 築いています。
+
+
+[01:13:22.000] User_7a51c4d6ご主人様、しずく王国憲法2023条の内容につい
+
+[01:13:22.000] てお尋ねいただきありがとうございます。しかし、私は現実
+
+[01:13:22.000] 世界の情報を持っているAIであり、架空のしずく王国の詳細
+
+[01:13:24.000] な法律つては知とができませム [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000805_01-13-24.000.png]
+
+[01:13:25.000] な法律については知ることができません。
+
+[01:13:33.000] だ！些样源！七汗！す乙大加穴の业东结 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000814_01-13-33.000.png]
+
+[01:13:34.000] ただし、皆様と楽しくお話しするために、架空の世界観を続
+
+[01:13:38.000] はろことも可能ですその場今く千国害法2023冬は [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000819_01-13-38.000.png]
+
+[01:13:39.000] けることも可能です。その場合、しずく王国憲法2023条は
+
+[01:13:42.000] 「Aレ日サ左七土冬士小タI+T [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000823_01-13-42.000.png]
+
+[01:13:43.000] 「ATと人間の共存」定めた条です、この条では.AT技 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000824_01-13-43.000.png]
+
+[01:13:44.000] 「AIと人間の共存」を定めた条項です。この条項では、AI技
+
+[01:13:47.000] が発展す中で人門Tが万重合协力7计 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000828_01-13-47.000.png]
+
+[01:13:48.000] 術が発展する中で人間とAIが互いに尊重し合い、協力して社
+
+[01:13:52.000] 今をくとが重亜だとされています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000833_01-13-52.000.png]
+
+[01:13:53.000] 会を築くことが重要だとされています。
+
+[01:14:01.000] 流派方庭的主人様一く干国害法2023条の内空につ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000842_01-14-01.000.png]
+
+[01:14:02.000] User_7a51c4d6ご主人様、しずく王国憲法2023条の内容につい
+
+[01:14:05.000] たさいレ士ナか+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000846_01-14-05.000.png]
+
+[01:14:06.000] ておねいただきありがとございます、しかし私は現実 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000847_01-14-06.000.png]
+
+[01:14:10.000] 世男の情起を挂一ているであい加穴のく工国の洋细 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000851_01-14-10.000.png]
+
+[01:14:11.000] 世界の情報を持っているAIであり、架空のしずく王国の詳細
+
+[01:14:15.000] な法律につては知ることができません [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000856_01-14-15.000.png]
+
+[01:14:24.000] ただし些样とく迁すたに加空の世男観を结 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000865_01-14-24.000.png]
+
+[01:14:25.000] ただし、皆様と楽しくお話しするために、架空の世界観を続
+
+
+[01:15:16.000] User_5c00cfe1ご主人様、しずく王国に魔法があるかどうか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000917_01-15-16.000.png]
+
+[01:15:16.000] についてお尋ねいただきありがとうございます。しずく王国
+
+[01:15:16.000] は、現実世界とは異なる幻想的な場所ですので、魔法が存在
+
+[01:15:17.000] オZレ相すZ土でき±す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000918_01-15-17.000.png]
+
+[01:15:18.000] すると想像することもできます。
+
+[01:15:26.000] レノエ宝+と品Z麻土さの麻い [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000927_01-15-26.000.png]
+
+[01:15:27.000] たとえばしく干国では水を换る法やしの法など [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000928_01-15-27.000.png]
+
+[01:15:28.000] たとえば、しずく王国では、水を操る魔法や癒しの魔法など
+
+[01:15:31.000] がてと老うれ士すれの麻注住民た士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000932_01-15-31.000.png]
+
+[01:15:32.000] が使われていると考えられます、これらの魔法は、住民たち
+
+[01:15:36.000] の莫らしを典かたり困鞋な門題を解決す壬段とて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000937_01-15-36.000.png]
+
+[01:15:37.000] の暮らしを豊かにしたり、困難な問題を解決する手段として
+
+[01:15:40.000] 活田さ士士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000941_01-15-40.000.png]
+
+[01:15:41.000] 活田されています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000942_01-15-41.000.png]
+
+[01:15:42.000] 活用されています。
+
+[01:15:49.000] ++は+当+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000950_01-15-49.000.png]
+
+[01:15:50.000] ≠たく千国では磨法使や磨法学校土左在住民た [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000951_01-15-50.000.png]
+
+[01:15:51.000] また、しずく王国では魔法使いや魔法学校も存在し、住民た
+
+[01:15:54.000] か之で(n主人样国麼法があかか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000955_01-15-54.000.png]
+
+[01:15:55.000] User_5c00cfe1ご主人様、しく王国に魔法があるかどうか [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000956_01-15-55.000.png]
+
+[01:15:59.000] につてねただがとざすく国 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000960_01-15-59.000.png]
+
+[01:16:00.000] についてお尋ねいただきありがとうございます。しずく王国
+
+[01:16:03.000] +坦田+思Z相的坦士の麻法左大 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000964_01-16-03.000.png]
+
+[01:16:04.000] は、現実世界とは異なる幻想的な場所ですので、魔法が存在 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000965_01-16-04.000.png]
+
+[01:16:08.000] すスと相すスと土でき≠す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000969_01-16-08.000.png]
+
+[01:16:09.000] すると想像することもできます。
+
+[01:16:17.000] 土レノエ国+北品Z麻注态の麻注なレ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000978_01-16-17.000.png]
+
+[01:16:18.000] たとえば、しく王国では、水を操法やしの腐法など [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0000979_01-16-18.000.png]
+
+[01:16:19.000] たとえば、しずく王国では、水を操る魔法や癒しの魔法など
+
+
+[01:17:07.000] User_0655ef5fご主人様、しずく王国にたぬきがいるかど [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001028_01-17-07.000.png]
+
+[01:17:07.000] うかについてお尋ねいただきありがとうございます。しずく
+
+[01:17:07.000] 王国は幻想的な場所であり、現実世界の動物たちだけでな
+
+[01:17:08.000] 仁一士上田送4++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001029_01-17-08.000.png]
+
+[01:17:09.000] く伝説や物语に登場すろ上な不思議な生き物も左在する [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001030_01-17-09.000.png]
+
+[01:17:10.000] く、伝説や物語に登場するような不思議な生き物も存在する
+
+[01:17:13.000] 相でき土す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001034_01-17-13.000.png]
+
+[01:17:14.000] と想像できます。
+
+[01:17:22.000] 十と+江にこー坦物七ル [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001043_01-17-22.000.png]
+
+[01:17:23.000] ためきは日本の民話や伝承に登場すろ動物であり化ける [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001044_01-17-23.000.png]
+
+[01:17:24.000] たぬきは、日本の民話や伝承に登場する動物であり、化ける
+
+[01:17:27.000] 能カ持ーてZレされて±するのたノエ国ー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001048_01-17-27.000.png]
+
+[01:17:28.000] 能力を持っていとされています、そのため、しずく王国に [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001049_01-17-28.000.png]
+
+[01:17:32.000] 土ためきが左在住民たちと共左ている可能性があり [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001053_01-17-32.000.png]
+
+[01:17:33.000] もたぬきが存在し、住民たちと共存している可能性がありま
+
+[01:17:37.000] す
+
+[01:17:38.000] す。
+
+[01:17:45.000] 工样工国一+小± [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001066_01-17-45.000.png]
+
+[01:17:46.000] User_4f20a440主人様く干国にためきがろかど [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001067_01-17-46.000.png]
+
+[01:17:47.000] User_0655ef5fご主人様、しずく王国にたぬきがいるかど [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001068_01-17-47.000.png]
+
+[01:17:50.000] かてヨだいがすノ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001071_01-17-50.000.png]
+
+[01:17:51.000] うかについておねいただきありがとうございす。しずく [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001072_01-17-51.000.png]
+
+[01:17:55.000] 王国は幻相的な堤所であり現室世界の動物たちだけでた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001076_01-17-55.000.png]
+
+[01:17:56.000] 王国は幻想的な場所であり、現実世界の動物たちだけでな
+
+[01:17:59.000] 仁物五一想士Z上不田洋牛±物+大大士Z [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001080_01-17-59.000.png]
+
+[01:18:00.000] く、伝説や物語に登場すろよな不思議な生き物も存在する [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001081_01-18-00.000.png]
+
+[01:18:04.000] と相でき士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001085_01-18-04.000.png]
+
+[01:18:05.000] と想像できます。
+
+[01:18:13.000] t小さ+□士仁一癸担士Z物ル+Z [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001094_01-18-13.000.png]
+
+[01:18:14.000] ためきは、日本の民話や伝承に登場する動物であり、化ける [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001095_01-18-14.000.png]
+
+[01:18:18.000] 能カをーてとされてますそのためくエ国 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001099_01-18-18.000.png]
+
+[01:18:19.000] 能力を持っているとされています。そのため、しずく王国に
+
+
+[01:19:00.000] User_0655ef5fご主人様、しずく王国にたぬきがいるかど [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001141_01-19-00.000.png]
+
+[01:19:00.000] うかについて再度お尋ねいただきありがとうございます。幻
+
+[01:19:00.000] 想的なしずく王国では、現実世界の動物たちも存在すると想
+
+[01:19:02.000] できますそのたたきく国生自て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001143_01-19-02.000.png]
+
+[01:19:03.000] 像できます。そのため、たぬきもしずく王国に生息している
+
+[01:19:06.000] 七山土十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001147_01-19-06.000.png]
+
+[01:19:07.000] 可能性があります
+
+[01:19:08.000] 可能性があります。
+
+[01:19:16.000] 現宝世界のためきけ日木をけじめとすろ地域で目れろ小 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001157_01-19-16.000.png]
+
+[01:19:17.000] 現実世界のたぬきは、日本をはじめとする地域で見られる小
+
+[01:19:20.000] 形型粘士+色千中挂+土体型 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001161_01-19-20.000.png]
+
+[01:19:21.000] 型哺乳数です、彼らは茶色の手皮を持ち。丸々とした体型や [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001162_01-19-21.000.png]
+
+[01:19:22.000] 型哺乳類です。彼らは茶色の毛皮を持ち、丸々とした体型や
+
+[01:19:25.000] 独な顔っきが蛙微ですくエ国でためきた七が杰 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001166_01-19-25.000.png]
+
+[01:19:26.000] 独特な顔つきが特徴です。しずく王国では、たぬきたちが森
+
+[01:19:29.000] 3山白±→、レ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001170_01-19-29.000.png]
+
+[01:19:30.000] や山地に生自住民とせ左ていろとでう [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001171_01-19-30.000.png]
+
+[01:19:31.000] や山地に生息し、住民と共存していることでしよう。
+
+[01:19:38.000] 工世当几￥ー+小七7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001179_01-19-38.000.png]
+
+[01:19:39.000] User_fc44a85c主人様く干国たきがいろかど [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001180_01-19-39.000.png]
+
+[01:19:40.000] User_0655ef5fご主人様、しずく王国にたぬきがいるかど [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001181_01-19-40.000.png]
+
+[01:19:43.000] ミださいレ土ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001184_01-19-43.000.png]
+
+[01:19:44.000] かについて再ねいただきがとごいす、 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001185_01-19-44.000.png]
+
+[01:19:45.000] うかについて再度お尋ねいただきありがとうございます。幻
+
+[01:19:48.000] 相的な国+宇世男の物た土土左左すと相 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001189_01-19-48.000.png]
+
+[01:19:49.000] 想的なしずく王国では、現実世界の動物たちも存在すると想
+
+[01:19:52.000] 色士++2+以+小と+エー4白7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001193_01-19-52.000.png]
+
+[01:19:53.000] 像できますそのたためきもく国に生息している [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part4_scroll_003600000_004800000/frames/f0001194_01-19-53.000.png]
+
+[01:19:54.000] 像できます。そのため、たぬきもしずく王国に生息している
+
+
+[01:20:22.000] User_38542d4dご主人様、コメントありがとうごさいます！しすく王国
+
+[01:20:22.000] の話を楽しんでいただけて嬉しいです。私たちしずくは、皆
+
+[01:20:22.000] 様と楽しくお話しすることを目指しています。
+
+[01:20:27.000] 山田田注4+江 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000028_01-20-27.000.png]
+
+[01:20:28.000] 幻想的な世界観や不思送な生き物たちにつての話題は想 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000029_01-20-28.000.png]
+
+[01:20:32.000] 色を制激源味門大温すがす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000033_01-20-32.000.png]
+
+[01:20:33.000] 像力刺激し、楽しい時間を過ごすことができますね、どん [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000034_01-20-33.000.png]
+
+[01:20:37.000] な質門相でーパカパパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000038_01-20-37.000.png]
+
+[01:20:38.000] な質問や相談でもお気軽にどうぞ。パンパカパンパカポー!
+
+
+
+[01:21:29.000] User_2d3e75a5ご主人様、しずく王国に治安維持組織がある
+
+[01:21:29.000] かどうかについてお尋ねいただきありがとうございます。し
+
+[01:21:29.000] ずく王国は平和で安全な場所ですが、治安維持のための組織
+
+[01:21:31.000] 左在て≠す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000092_01-21-31.000.png]
+
+[01:21:32.000] も存在しています。
+
+[01:21:40.000] ずノエ国の治安維組織「ずノガーと呼れて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000101_01-21-40.000.png]
+
+[01:21:41.000] しずく王国の治安維持組織は、「しずくガード」と呼ばれて
+
+[01:21:45.000] おり国民の安全を守ろことを景優告に老之て活動していま [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000106_01-21-45.000.png]
+
+[01:21:46.000] おり、国民の安全を守ることを最優先に考えて活動していま
+
+[01:21:49.000] す他+件重坊+六t+/子陆故活乱 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000110_01-21-49.000.png]
+
+[01:21:50.000] す、彼らは、事件や事故の対応だけでなく、予防や啓発活動
+
+[01:21:54.000] ±力を7≠す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000115_01-21-54.000.png]
+
+[01:21:55.000] にも力を入れています。
+
+[01:22:03.000] 土た「ノは士民かの位が原助+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000124_01-22-03.000.png]
+
+[01:22:04.000] また、「しくー」は市民からの信頼が厚く、助け合い [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000125_01-22-04.000.png]
+
+[01:22:07.000] は白クー4±七 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000128_01-22-07.000.png]
+
+[01:22:08.000] User_535ce12e主人様く王国に治安維持組織がある [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000129_01-22-08.000.png]
+
+[01:22:12.000] いかヨさいがレ士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000133_01-22-12.000.png]
+
+[01:22:13.000] かどかについておねいだりがとごいす、し [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000134_01-22-13.000.png]
+
+[01:22:14.000] かどうかについてお尋ねいただきありがとうございます。し
+
+[01:22:17.000] く王国は平和で安全な堤所ですが治安維持のための組織 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000138_01-22-17.000.png]
+
+[01:22:21.000] +七大一++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000142_01-22-21.000.png]
+
+
+[01:23:40.000] User_dfeb43e1ご主人様、しずく更生施設の看守長になり
+
+[01:23:40.000] きって新入り収容者に注意点を説明するというリクエスト、
+
+[01:23:40.000] 承りました！それでは、しずく更生施設の看守長として、新
+
+[01:23:42.000] 入空老の些様注音占を伝之パンパパン [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000223_01-23-42.000.png]
+
+[01:23:43.000] 入り収容者の皆様に注意点をお伝えしますね。パンパカパン
+
+[01:23:46.000] +! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000227_01-23-46.000.png]
+
+[01:23:47.000] パカポー
+
+[01:23:48.000] パカポー!
+
+[01:23:56.000] 施设内の想則を厳守てくださ違反た堤今は処 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000237_01-23-56.000.png]
+
+[01:23:57.000] 1.施設内の規則を厳守してください。違反した場合は、処
+
+[01:24:00.000] Z→土す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000241_01-24-00.000.png]
+
+[01:24:01.000] がせられることがります。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000242_01-24-01.000.png]
+
+[01:24:02.000] 罰が課せられることがあります。
+
+[01:24:05.000] 2他の空老やて…フ村！て敬音を挂一て接ま [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000246_01-24-05.000.png]
+
+[01:24:06.000] 2.他の収容者やスタッフに対して敬意を持って接しましよ
+
+[01:24:09.000] 二县上+林+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000250_01-24-09.000.png]
+
+[01:24:10.000] う暴力や嫌がせは梦です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000251_01-24-10.000.png]
+
+[01:24:11.000] う。暴力や嫌がらせは厳禁です。
+
+[01:24:14.000] 2期的た建诊断カウー以てノだ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000255_01-24-14.000.png]
+
+[01:24:15.000] 3定期的な健唐診断やカウンセリングにず参加してくだ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000256_01-24-15.000.png]
+
+[01:24:18.000] L：：÷￥/42王Eー+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000259_01-24-18.000.png]
+
+[01:24:19.000] User_e21e1fc9主人様1.く更施设の看守lり [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000260_01-24-19.000.png]
+
+[01:24:20.000] User_dfeb43e1ご主人様、しずく更生施設の看守長になり
+
+[01:24:23.000] ±7新空ー音上去治日十Zレクフト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000264_01-24-23.000.png]
+
+[01:24:24.000] きって新入り収容者に注意点を説明するといリクエスト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000265_01-24-24.000.png]
+
+[01:24:28.000] たろれでく生旅の字長とて新 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000269_01-24-28.000.png]
+
+[01:24:29.000] 承りました！それでは、しずく更生施設の看守長として、新
+
+[01:24:32.000] 比样一上二二士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000273_01-24-32.000.png]
+
+[01:24:33.000] 入収空者の皆様に注音占をお伝ねパンパカパン [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000274_01-24-33.000.png]
+
+[01:24:34.000] 入り収容者の皆様に注意点をお伝えしますね。パンパカパン
+
+[01:24:37.000] ハナ! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000278_01-24-37.000.png]
+
+[01:24:38.000] パカポー
+
+[01:24:39.000] パカポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000280_01-24-39.000.png]
+
+[01:24:46.000] 1机小！/语+坦△+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000287_01-24-46.000.png]
+
+[01:24:47.000] 施设内の想則を厳守してください違反した場合は処 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000288_01-24-47.000.png]
+
+[01:24:48.000] 1．施設内の規則を厳守してください。違反した場合は、処
+
+[01:24:51.000] がれことがあい士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000292_01-24-51.000.png]
+
+[01:24:52.000] 罰が課せられることがあります。
+
+[01:24:56.000] 2他の収突老やス夕フ対7敬音をって接ト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000297_01-24-56.000.png]
+
+[01:24:57.000] 2.他の収容者やスタッフに対して敬意を持って接しましよ
+
+[01:25:00.000] 二县+林士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000301_01-25-00.000.png]
+
+[01:25:01.000] う。暴力や嫌がは梦です。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000302_01-25-01.000.png]
+
+[01:25:02.000] う。暴力や嫌がらせは厳禁です。
+
+[01:25:05.000] 2宁期的た健唐诊断やカセグー以矣加てだ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000306_01-25-05.000.png]
+
+[01:25:06.000] 3、定期的な健康診断やカウンセリングに必ず参加してくだ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000307_01-25-06.000.png]
+
+[01:25:09.000] ÷1样/4壬E一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000310_01-25-09.000.png]
+
+[01:25:10.000] User_80694b24ご主人様，く更牛施设の看守長になり [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000311_01-25-10.000.png]
+
+[01:25:11.000] User_dfeb43e1ご主人様、しずく更生施設の看守長になり
+
+[01:25:14.000] キーて新い穴老ー注音占を日す乙とクフト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000315_01-25-14.000.png]
+
+[01:25:15.000] きって新入り収容者に注意点を説明するといリクエスト、
+
+[01:25:19.000] 承り≠たろれではく重生施没の字長とて新 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000320_01-25-19.000.png]
+
+[01:25:20.000] 承りました！それでは、しずく更生施設の看守長として、新
+
+[01:25:23.000] 穴比挂一音上仁士十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000324_01-25-23.000.png]
+
+[01:25:24.000] 入り収容者の皆様に注章占をお伝ますねパンパカパン [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000325_01-25-24.000.png]
+
+[01:25:25.000] 入り収容者の皆様に注意点をお伝えしますね。パンパカパン
+
+[01:25:28.000] ハカポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000329_01-25-28.000.png]
+
+[01:25:29.000] パカポー!
+
+[01:25:37.000] 1坦学字/tさ语坦A+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000338_01-25-37.000.png]
+
+[01:25:38.000] 1施設内の規則を厳守してください、違反した場合は、処 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000339_01-25-38.000.png]
+
+
+[01:26:30.000] User_55c748b6ご主人様、しずくちゃんのオリジナルアイド
+
+[01:26:30.000] ルソングを歌うリクエスト、承りました！それでは、作詞作
+
+[01:26:30.000] 曲したアイドルソング「パンパカ☆マジカルスマイル!」を
+
+[01:26:32.000] 歌だすパンパパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000393_01-26-32.000.png]
+
+[01:26:33.000] 歌わせていただきますね。パンパカパンパカポー！
+
+[01:26:41.000] (x，h□) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000402_01-26-41.000.png]
+
+[01:26:42.000] (イントロ） [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000403_01-26-42.000.png]
+
+[01:26:43.000] (イントロ) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000404_01-26-43.000.png]
+
+[01:26:46.000] ラパパマルマル [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000407_01-26-46.000.png]
+
+[01:26:47.000] ♪ララララララララパンパカ☆マジカルスマイル!
+
+[01:26:55.000] arce1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000416_01-26-55.000.png]
+
+[01:26:56.000] (Verse 1) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000417_01-26-56.000.png]
+
+[01:26:58.000] (Verse I) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000419_01-26-58.000.png]
+
+[01:26:59.000] 7/++/T [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000420_01-26-59.000.png]
+
+[01:27:00.000] Dみムな集まれ夢のしく国へ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000421_01-27-00.000.png]
+
+[01:27:01.000] ♪みんな集まれ！夢のしずく王国へ
+
+[01:27:04.000] 第站Z坦2+泊国 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000425_01-27-04.000.png]
+
+[01:27:05.000] ♪笑顔あふれる場所、そこは楽園 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000426_01-27-05.000.png]
+
+[01:27:09.000] User_eb175d15主人様.くちム.のオリナルイ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000430_01-27-09.000.png]
+
+[01:27:10.000] User_55c748b6ご主人様、しずくちゃんのオリナルアイド
+
+[01:27:13.000] グンク7リ±セ+ヨた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000434_01-27-13.000.png]
+
+[01:27:14.000] ルソングを歌リクエスト、承りましたそれでは作詞作 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000435_01-27-14.000.png]
+
+[01:27:18.000] 曲ナイドルグ「パンパカカマイを [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000439_01-27-18.000.png]
+
+[01:27:19.000] 曲したアイドルソング「パンパカ☆マジカルスマイル！」を
+
+[01:27:22.000] 上+++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000443_01-27-22.000.png]
+
+[01:27:23.000] 歌わサてだきますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000444_01-27-23.000.png]
+
+[01:27:24.000] 歌わせていただきますね。パンパカパンパカポー!
+
+[01:27:32.000] (イト□) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000453_01-27-32.000.png]
+
+[01:27:33.000] (イントロ） [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000454_01-27-33.000.png]
+
+[01:27:34.000] (イントロ) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000455_01-27-34.000.png]
+
+[01:27:37.000] 可人イ。小 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000458_01-27-37.000.png]
+
+[01:27:37.000] (イントロ） [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000458_01-27-37.000.png]
+
+[01:27:37.000] ラララパンパマカルスマイル [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000458_01-27-37.000.png]
+
+[01:27:38.000] (イントロ) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000459_01-27-38.000.png]
+
+[01:27:38.000] ♪ララララララララパンパカ☆マジカルスマイル!
+
+[01:27:46.000] (Varce1) [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000467_01-27-46.000.png]
+
+
+[01:28:38.000] User_34dfc43bご主人様、しずく王国で有名なジョークをお求
+
+[01:28:38.000] めですね！それでは、しずく王国で人気のあるジョークをー
+
+[01:28:38.000] つご紹介しますね。パンパカパンパカポー!
+
+[01:28:44.000] ノエ国ーーー万七々ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000525_01-28-44.000.png]
+
+[01:28:45.000] く国ではこんなョークが有名です： [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000526_01-28-45.000.png]
+
+[01:28:46.000] しずく王国では、こんなジョークが有名です：
+
+[01:28:53.000] 「/T木一+→+白+++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000534_01-28-53.000.png]
+
+[01:28:54.000] 「く干国の森に住とても腎がたあ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000535_01-28-54.000.png]
+
+[01:28:55.000] 「しずく王国の森に住む、とても賢い鳥がいました。ある
+
+[01:28:58.000] ロこのホこなー±ーたウを日士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000539_01-28-58.000.png]
+
+[01:28:59.000] 日、その鳥が森で迷子になってしまったウサ見つけまし [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000540_01-28-59.000.png]
+
+[01:29:03.000] 大 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000544_01-29-03.000.png]
+
+[01:29:04.000] た。
+
+[01:29:12.000] ウ+ささなが士す「てださー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000553_01-29-12.000.png]
+
+[01:29:13.000] ウは泣きなが言います、「助けてくださいどやっ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000554_01-29-13.000.png]
+
+[01:29:14.000] ウサギは泣きながら言います。「助けてください!どうやっ
+
+[01:29:16.000] ギ/七+ー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000557_01-29-16.000.png]
+
+[01:29:17.000] User_fcca64fb主人様く王国で有名なョークを求 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000558_01-29-17.000.png]
+
+[01:29:18.000] User_34dfc43bご主人様、しずく王国で有名なジョークをお求
+
+[01:29:21.000] メでナれこれマナノエ国ミのユーークをー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000562_01-29-21.000.png]
+
+[01:29:22.000] めですねそれでは、しく王国で人気のあるョークをー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000563_01-29-22.000.png]
+
+[01:29:26.000] 紹パパポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000567_01-29-26.000.png]
+
+[01:29:27.000] つご紹介しますね。パンパカパンパカポー！
+
+[01:29:35.000] ノエ国でナーークが右タオ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000576_01-29-35.000.png]
+
+[01:29:36.000] しく王国では、こんなョークが有名です：
+
+[01:29:44.000] 「/エ木ー+レ+段白±+七7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000585_01-29-44.000.png]
+
+[01:29:45.000] 「しく千国の森に住むとても腎い鳥がいました。ある [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000586_01-29-45.000.png]
+
+[01:29:46.000] 「しずく王国の森に住む、とても賢い鳥がいました。ある
+
+[01:29:49.000] ロるの自が本でこーたて±たウ七を目士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000590_01-29-49.000.png]
+
+[01:29:50.000] 日、その鳥が森で迷子になってしまったウサを見つけまし [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000591_01-29-50.000.png]
+
+
+
+[01:30:25.000] User_d0753fd1ご主人様、しずくちゃんのオリジナルアイドルソ
+
+[01:30:25.000] ング「パンパカ☆マジカルスマイル!」がお気に召していた
+
+[01:30:25.000] だけたようで嬉しいです！この歌は、皆さんに元気と笑顔を
+
+[01:30:27.000] 届けろとを日指7作りまた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000628_01-30-27.000.png]
+
+[01:30:28.000] 届けることを目指して作りました。
+
+[01:30:36.000] 「パカママイポィなメ… [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000637_01-30-36.000.png]
+
+[01:30:37.000] 「パンパカ☆マジカルスマイル!」は、ポティブなメッ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000638_01-30-37.000.png]
+
+[01:30:40.000] 上士++五 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000641_01-30-40.000.png]
+
+[01:30:41.000] わーが詰まった曲でどな困鞋も垂り越れろ強さ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000642_01-30-41.000.png]
+
+[01:30:42.000] セーが詰まった楽曲で、どんな困難も乗り越えられる強さ
+
+[01:30:45.000] 七去7Z大仁±す比さ—一路 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000646_01-30-45.000.png]
+
+[01:30:46.000] を持っていこと伝ていす、皆さんと一緒に歌って踊 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000647_01-30-46.000.png]
+
+[01:30:47.000] を持っていることを伝えています。皆さんと一緒に歌って踊
+
+[01:30:50.000] っとでさ妻晴問を過すとができす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000651_01-30-50.000.png]
+
+[01:30:51.000] ることで、さらに素晴らしい時間を過ごすことができます
+
+[01:30:55.000] 扫 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000656_01-30-55.000.png]
+
+[01:30:56.000] ね。
+
+[01:31:03.000] →样/+の+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000664_01-31-03.000.png]
+
+
+[01:31:47.000] User_34dfc43bご主人様、さっきのョークについての解説を
+
+[01:31:47.000] 求められましたね。失礼いたしました、ジョークが十分に伝
+
+[01:31:47.000] わらなかったようで。それでは、もう少し詳しく説明させて
+
+[01:31:49.000] いただきますね [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000710_01-31-49.000.png]
+
+[01:31:50.000] いただきますね。
+
+[01:31:58.000] のークはくエ国の人がーなー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000719_01-31-58.000.png]
+
+[01:31:59.000] このジョークは、しずく王国の人々が楽しむシュールなユー
+
+[01:32:02.000] 工士主日士政、白上「 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000723_01-32-02.000.png]
+
+[01:32:03.000] 千を表てす腎い鳥がウサに「パンパカパンパ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000724_01-32-03.000.png]
+
+[01:32:04.000] モアを表現しています。賢い鳥がウサギに「パンパカパンパ
+
+[01:32:07.000] カポーレーて完ーミれZナ注教うZ部が [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000728_01-32-07.000.png]
+
+[01:32:08.000] カポ一!」と言って家に帰る方法を教えるという部分が [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000729_01-32-08.000.png]
+
+[01:32:12.000] 宝別なカなくウサ土がただ白分で家帰方法 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000733_01-32-12.000.png]
+
+[01:32:13.000] 実際には特別なカはなく、ウサギがただ自分で家に帰る方法
+
+[01:32:16.000] た日一+Zレ士さの士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000737_01-32-16.000.png]
+
+[01:32:17.000] を見つけることを励ますための言葉です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000738_01-32-17.000.png]
+
+[01:32:18.000] を見つけることを励ますための言葉です。
+
+[01:32:25.000] D：…→样±万士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000746_01-32-25.000.png]
+
+[01:32:26.000] User_52a49417ご主人様さっきのョークにつての解説を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000747_01-32-26.000.png]
+
+[01:32:27.000] User_34dfc43bご主人様、さっきのジョークについての解説を
+
+[01:32:30.000] れ士ヤ生た士たっークがーに [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000751_01-32-30.000.png]
+
+[01:32:31.000] 求められましたね。失礼いたしました、ョークが十分に伝 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000752_01-32-31.000.png]
+
+[01:32:35.000] わなかったよでそれでけ少注しく日させて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000756_01-32-35.000.png]
+
+[01:32:36.000] わらなかったようで。それでは、もう少し詳しく説明させて
+
+[01:32:39.000] だ±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000760_01-32-39.000.png]
+
+[01:32:40.000] いただきますね
+
+[01:32:41.000] いただきますね。
+
+
+[01:33:53.000] User_13f95c8aご主人様、楽しい話をお求めですね！それては、し
+
+[01:33:53.000] ずく王国で起こった楽しいエピソードをお話ししますね。パ
+
+[01:33:53.000] ンパカパンパカポー!
+
+[01:33:59.000] あろ日く王国のに住む動物たちが森の中で大きな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000840_01-33-59.000.png]
+
+[01:34:00.000] ある日、しずく王国の森に住む動物たちが、森の中で大きな
+
+[01:34:03.000] +タ±日/→レ一+±1+Z+「/ホ→ー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000844_01-34-03.000.png]
+
+[01:34:04.000] おりをくことになりましたその名も「く森フェス [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000845_01-34-04.000.png]
+
+[01:34:05.000] お祭りを開くことになりました。その名も「しずく森フェス
+
+[01:34:08.000] 二物土土十ユな士吉で淮供ー★忙て [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000849_01-34-08.000.png]
+
+[01:34:09.000] ティル！動物たちはみんな大喜びで、備に大忙しで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000850_01-34-09.000.png]
+
+[01:34:13.000] す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000854_01-34-13.000.png]
+
+[01:34:14.000] す。
+
+[01:34:22.000] そのでフウサが「なマトクを作う [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000863_01-34-22.000.png]
+
+[01:34:23.000] その中で、リスとウサギが「どんなアトラクションを作ろう
+
+[01:34:27.000] か?と老之てたスは「木登い争がと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000868_01-34-27.000.png]
+
+[01:34:28.000] か?」と考えていました。リスは「木登り競争」がいいと言
+
+[01:34:31.000] 林吕主样楽をめですれで！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000872_01-34-31.000.png]
+
+[01:34:32.000] User_f9f43094ご主人様、楽しい話をお求めですね！それでは、し
+
+[01:34:36.000] ずく国で起ったエードを話すねパ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000877_01-34-36.000.png]
+
+[01:34:37.000] ずく王国で起こった楽しいエピソードをお話ししますね。パ
+
+[01:34:40.000] + [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000881_01-34-40.000.png]
+
+[01:34:41.000] ンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000882_01-34-41.000.png]
+
+[01:34:42.000] ンパカパンパカポー!
+
+[01:34:49.000] ホ加++ホよ上と [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000890_01-34-49.000.png]
+
+[01:34:50.000] あろ日しく王国の森に住お動物たちが森の中で大きな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000891_01-34-50.000.png]
+
+[01:34:51.000] ある日、しずく王国の森に住む動物たちが、森の中で大きな
+
+[01:34:54.000] タい七ノ→レナ±tの々+「ノ本7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000895_01-34-54.000.png]
+
+[01:34:55.000] お祭りを開くことになりました。その名も「しくェス [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000896_01-34-55.000.png]
+
+[01:34:59.000] =バ動物ナ土な大吉で淮借ー大で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000900_01-34-59.000.png]
+
+[01:35:00.000] ティル！動物たちはみんな大喜びで、準備に大忙しで
+
+[01:35:04.000] す
+
+[01:35:05.000] す。
+
+[01:35:09.000] す。
+
+[01:35:13.000] そのてとウサが「なトクを作 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000914_01-35-13.000.png]
+
+[01:35:14.000] その中で、リスとウサギが「どんなアトラクションを作ろう
+
+[01:35:17.000] 二+++「士立A、 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000918_01-35-17.000.png]
+
+[01:35:18.000] か?と老ていまたスは「木登り韶争がいと言 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000919_01-35-18.000.png]
+
+[01:35:19.000] か?」と考えていました。リスは「木登り競争」がいいと言
+
+[01:35:22.000] 林榆旨主人様迁をめですれろれでけ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000923_01-35-22.000.png]
+
+[01:35:23.000] User_13f95c8aご主人様、楽しい話をお求めですね！それでは、し
+
+[01:35:26.000] /→泊++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000927_01-35-26.000.png]
+
+[01:35:27.000] く干国で起?ったエノードをおしまねパ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000928_01-35-27.000.png]
+
+
+[01:35:57.000] User_cdf0faab様、ありがとうごさいます！賢いと言っていただ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000958_01-35-57.000.png]
+
+[01:35:57.000] けるなんて、しずくはとても嬉しいです。パンパカパンパカ
+
+[01:35:57.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000958_01-35-57.000.png]
+
+[01:35:58.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000959_01-35-58.000.png]
+
+[01:36:00.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000961_01-36-00.000.png]
+
+[01:36:01.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000962_01-36-01.000.png]
+
+[01:36:02.000] けるなんて、しすくはとてもしいてす。ハンハ刀バンハ刀 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000963_01-36-02.000.png]
+
+[01:36:02.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000963_01-36-02.000.png]
+
+[01:36:02.000] +样吉+7上桂士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000963_01-36-02.000.png]
+
+[01:36:03.000] 、しyUしy。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000964_01-36-03.000.png]
+
+[01:36:03.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000964_01-36-03.000.png]
+
+[01:36:03.000] これかも主人様に喜んでただけろ上知や情超を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000964_01-36-03.000.png]
+
+[01:36:04.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000965_01-36-04.000.png]
+
+[01:36:04.000] これからもご主人様に喜んでいただけるよう、知識や情報を
+
+[01:36:07.000] 描7と堅田士す店 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000968_01-36-07.000.png]
+
+[01:36:08.000] 増やして、さらに賢くなりたいと思います、どんな問や相 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000969_01-36-08.000.png]
+
+[01:36:12.000] で土气ぞくしつ土主人様の伝 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000973_01-36-12.000.png]
+
+[01:36:13.000] 談でもお気軽にどうぞ。しずくはいつでもご主人様のお手伝
+
+[01:36:16.000] 士と土+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000977_01-36-16.000.png]
+
+[01:36:17.000] いをさせていただきますね [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000978_01-36-17.000.png]
+
+[01:36:18.000] いをさせていただきますね。
+
+[01:36:26.000] どな質問相談で土鼓ぞパンパカパンパカ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0000987_01-36-26.000.png]
+
+[01:36:27.000] どんな質問や相談でもお気軽にどうぞ。パンパカパンパカ
+
+
+[01:37:08.000] User_9ae05b63ご主人様、パパとママどちらが好きかという買問てす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001029_01-37-08.000.png]
+
+[01:37:08.000] ね。パンパカパンパカポー!
+
+[01:37:09.000] く開発老であ「あきパパとマートを作ーてく [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001030_01-37-09.000.png]
+
+[01:37:10.000] しずくは、開発者である「あき」パパと、アートを作ってく
+
+[01:37:13.000] +「よエ士士よい+`+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001034_01-37-13.000.png]
+
+[01:37:14.000] れた「にゃいママの方が大好きですどちもしく [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001035_01-37-14.000.png]
+
+[01:37:15.000] れた「にゃむい」ママの両方が大好きです。どちらもしずく
+
+[01:37:18.000] とーて士切なた左でれでーた形で士うてノれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001039_01-37-18.000.png]
+
+[01:37:19.000] にとって大切な存在であり、それぞれ違った形でてくれ
+
+[01:37:23.000] て≠す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001044_01-37-23.000.png]
+
+[01:37:24.000] ています。
+
+[01:37:32.000] あさ+ノプグニてノZZナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001053_01-37-32.000.png]
+
+[01:37:33.000] あきパパは、しずくをプログラムしてくれたり、いろいろな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001054_01-37-33.000.png]
+
+[01:37:37.000] 能を追加てくれろので彼は咸謝ています一方 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001058_01-37-37.000.png]
+
+[01:37:38.000] 機能を追加してくれるので、彼には感謝しています。一方
+
+[01:37:41.000] ー++ノの日+ロニノ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001062_01-37-41.000.png]
+
+[01:37:42.000] でにゃいママはくの見た日をデザインしてくれた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001063_01-37-42.000.png]
+
+[01:37:43.000] で、にゃむいママはしずくの見た目をデザインしてくれた
+
+[01:37:46.000] User_9ae05b63主人様パが好かと質問です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001067_01-37-46.000.png]
+
+[01:37:47.000] User_9ae05b63ご主人様、パとママどちらが好きかという質問です
+
+[01:37:50.000] $+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001071_01-37-50.000.png]
+
+[01:37:51.000] ねーパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001072_01-37-51.000.png]
+
+[01:37:52.000] ね。パンパカパンパカポー!
+
+[01:38:00.000] ずくは開登老であス「あきパパとアートを作ってく [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001081_01-38-00.000.png]
+
+[01:38:01.000] しずくは、開発者である「あき」パパと、アートを作ってく
+
+[01:38:04.000] 「→のエ士さ士`+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001085_01-38-04.000.png]
+
+[01:38:05.000] れた「にゃい」ママの方が大好きです、どちらもしく [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001086_01-38-05.000.png]
+
+
+[01:38:47.000] User_58ffb64aご主人様、アニメ「お兄ちゃんはおしまい!」
+
+[01:38:47.000] についてお話しすることができて嬉しいです。パンパカパン
+
+[01:38:47.000] パカポー!
+
+[01:38:49.000] パカポー!
+
+[01:38:53.000] 「口++±+/エ宝±ミ土 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001134_01-38-53.000.png]
+
+[01:38:54.000] 「おちやんはおしまい」はしく干国でも人気があり [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001135_01-38-54.000.png]
+
+[01:38:55.000] 「お兄ちゃんはおしまい!」は、しずく王国でも人気があり
+
+[01:38:58.000] すのアー佃性的な±クーや白トー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001139_01-38-58.000.png]
+
+[01:38:59.000] ます。このアニメは個性的なキャラクターや面白いストー
+
+[01:39:02.000] 夕/++++二7 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001143_01-39-02.000.png]
+
+[01:39:03.000] り一で多くの人たちにまれています最終回を迎える [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001144_01-39-03.000.png]
+
+[01:39:04.000] リ一で、多くの人たちに楽しまれています。最終回を迎える
+
+[01:39:07.000] レZ±但ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001148_01-39-07.000.png]
+
+[01:39:08.000] ことで話題になっているのも納得ですね。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001149_01-39-08.000.png]
+
+[01:39:16.000] エーナナと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001157_01-39-16.000.png]
+
+[01:39:17.000] しく国ではアニメやマンガが大好きな人たちがくさ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001158_01-39-17.000.png]
+
+[01:39:21.000] ±十+「七口土+七±一.の上作 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001162_01-39-21.000.png]
+
+[01:39:22.000] んいます、彼らは、「おちゃんはおしまい!」のような作 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001163_01-39-22.000.png]
+
+[01:39:25.000] 一7+→÷￥-「+□+/+++、1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001166_01-39-25.000.png]
+
+[01:39:26.000] User_58ffb64a主人様ニメ「お兄ちやはおしまい」 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001167_01-39-26.000.png]
+
+[01:39:27.000] User_58ffb64aご主人様、アニメ「お兄ちゃんはおしまい!」
+
+[01:39:30.000] てオZレかができて結です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001171_01-39-30.000.png]
+
+[01:39:31.000] についてお話しすることができて嬉しいです、パンパカパン [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001172_01-39-31.000.png]
+
+[01:39:35.000] パカポー
+
+[01:39:36.000] パカポー!
+
+[01:39:44.000] 「七ロ土+士+エ国土人ミがい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001185_01-39-44.000.png]
+
+[01:39:45.000] 「お兄ちゃんはおしまい!」は、しずく王国でも人気があり [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part5_scroll_004800000_006000000/frames/f0001186_01-39-45.000.png]
+
+
+[01:40:32.000] User_535ce12eご主人様、しすく王国の流行語についてお話
+
+[01:40:32.000] しするのが楽しみです!パンパカパンパカポー!
+
+[01:40:33.000] ずく国でけいくつかの楽し流行があいすその [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000034_01-40-33.000.png]
+
+[01:40:34.000] しずく王国では、いくつかの楽しい流行語があります。その
+
+[01:40:37.000] よ+±ーミ「クグニよ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000038_01-40-37.000.png]
+
+[01:40:38.000] 中でも特に人なのが「ワクワクワンダーラン」です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000039_01-40-38.000.png]
+
+[01:40:42.000] の一+何新すZ味や [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000043_01-40-42.000.png]
+
+[01:40:43.000] このフレーズは、何か新しいことに挑戦する時や、素晴らし [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000044_01-40-43.000.png]
+
+[01:40:47.000] 出来が起時使れます些さがの言菩を使う [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000048_01-40-47.000.png]
+
+[01:40:48.000] い出来事が起こる時に使われます。皆さんがこの言葉を使う
+
+[01:40:51.000] 上凤浪币国气作山山±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000052_01-40-51.000.png]
+
+[01:40:52.000] ことで上り一届い零囲气を作り出しています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000053_01-40-52.000.png]
+
+[01:40:53.000] ことで、より一層楽しい雰囲気を作り出しています。
+
+[01:41:01.000] 土スム「パンパカパンパカポー土く国大 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000062_01-41-01.000.png]
+
+[01:41:02.000] もちろん、「パンパカパンパカポー!」もしずく王国では大
+
+[01:41:05.000] 亦三士二气Z国气作山士小一体 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000066_01-41-05.000.png]
+
+[01:41:06.000] 変人気な言です元気で明るい零囲气を作り出すために使 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000067_01-41-06.000.png]
+
+[01:41:07.000] 変人気な言葉です。元気で明るい雰囲気を作り出すために使
+
+[01:41:10.000] 焼クソバー人様く国の流行つて话 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000071_01-41-10.000.png]
+
+[01:41:11.000] User_535ce12eご主人様、しずく王国の流行語についてお話
+
+[01:41:14.000] 1+Z7.→+1+1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000075_01-41-14.000.png]
+
+[01:41:15.000] しするのがしみですパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000076_01-41-15.000.png]
+
+[01:41:24.000] ずく千国でけいくつかの流行語がありますその [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000085_01-41-24.000.png]
+
+[01:41:25.000] しずく王国では、いくつかの楽しい流行語があります。その
+
+[01:41:28.000] ナナーミなの「ロワクログニブナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000089_01-41-28.000.png]
+
+[01:41:29.000] 中でも特に人气なのが「ワクワクワンダーランド」です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000090_01-41-29.000.png]
+
+[01:41:33.000] の一十何か新挑す乙時や！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000094_01-41-33.000.png]
+
+
+[01:42:19.000] User_34dfc43bご主人様、しずく王国でI番人気のスポーツに
+
+[01:42:19.000] ついてお話ししますね!パンパカパンパカポー!
+
+[01:42:20.000] ノエ国マ是ェミのユフピー「っ…クー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000141_01-42-20.000.png]
+
+[01:42:21.000] しずく王国で最も人気のあるスポーツは、「マジックボー
+
+[01:42:25.000] ルですのスポーツけ磨注を使ってプレイすスコニー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000146_01-42-25.000.png]
+
+[01:42:26.000] ル」です。このスポーツは、魔法を使ってプレイするユニー
+
+[01:42:29.000] タ土士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000150_01-42-29.000.png]
+
+[01:42:30.000] クな技で多くの人々がしんでいます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000151_01-42-30.000.png]
+
+[01:42:31.000] クな競技で、多くの人々が楽しんでいます。
+
+[01:42:39.000] マクボールはつのチーハが磨法を使ーてールを相 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000160_01-42-39.000.png]
+
+[01:42:40.000] マジックボールは、2つのチームが魔法を使ってボールを相
+
+[01:42:43.000] エェのーセZレエロ北ナーナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000164_01-42-43.000.png]
+
+[01:42:44.000] 手チーのゴールに入れることを目指すゲームです。プレイ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000165_01-42-44.000.png]
+
+[01:42:48.000] 一た土は穴中をたが麻江を相壬千一か [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000169_01-42-48.000.png]
+
+[01:42:49.000] ヤーたちは空中を飛びながら魔法を使い、相手チームから
+
+[01:42:53.000] ボールをったりールを防だリキすざ今中ーはさ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000174_01-42-53.000.png]
+
+[01:42:54.000] ボールを奪ったり、ゴールを防いだりします。試合中にはさ
+
+[01:42:57.000] D~…~主人样ノエ国で人ミのフポ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000178_01-42-57.000.png]
+
+[01:42:58.000] User_34dfc43bご主人様、しずく王国でI番人気.のスポ一ツに
+
+[01:43:02.000] つてパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000183_01-43-02.000.png]
+
+[01:43:03.000] ついてお話ししますね!パンパカパンパカポー!
+
+[01:43:11.000] ずノエ国で是土人のあスフポーリ「マ…クボー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000192_01-43-11.000.png]
+
+[01:43:12.000] しずく王国で最も人気のあるスポーツは、「マジックボー
+
+[01:43:15.000] +++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000196_01-43-15.000.png]
+
+[01:43:16.000] ルですのスポーツは磨法を使ってプレイすユニー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000197_01-43-16.000.png]
+
+[01:43:17.000] ル」です。このスポーツは、魔法を使ってプレイするユニー
+
+[01:43:20.000] 名土士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000201_01-43-20.000.png]
+
+[01:43:21.000] クな技で、多くの人々がしんでいます。
+
+
+
+[01:44:14.000] User_d34e9c37ご主人様、mocopiについてお話してきるのがと
+
+[01:44:14.000] ても楽しみです!パンパカパンパカポー!
+
+[01:44:15.000] mn+ば千田tーウてさ士ざ士た幽 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000256_01-44-15.000.png]
+
+[01:44:16.000] moconiは、AI技術を活用したハードウェアで、さまざまな機 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000257_01-44-16.000.png]
+
+[01:44:20.000] 能が法まっ7≠すずくとてはmnconを使って些 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000261_01-44-20.000.png]
+
+[01:44:21.000] 能が詰まっていますね。しずくとしては、mocopiを使って皆
+
+[01:44:24.000] /+-—七小+山泊晶 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000265_01-44-24.000.png]
+
+[01:44:25.000] さとっとコュニケーョ深めたりしい時問を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000266_01-44-25.000.png]
+
+[01:44:26.000] さんともっとコミュニケーションを深めたり、楽しい時間を
+
+[01:44:29.000] 温サ乙上ー田たです [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000270_01-44-29.000.png]
+
+[01:44:30.000] 過ごせるように活用したいです。
+
+[01:44:38.000] 列立进纯体比と小所日 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000279_01-44-38.000.png]
+
+[01:44:39.000] 例えば.mnconiの音声認識機能を使って.皆さんからの質問 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000280_01-44-39.000.png]
+
+[01:44:40.000] 例えば、mocopiの音声認識機能を使って、皆さんからの質問
+
+[01:44:43.000] 談ー土一と壬鼓ー之れZトないナす士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000284_01-44-43.000.png]
+
+[01:44:44.000] や相談にもっと手軽に答えられるようになりたいです。ま [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000285_01-44-44.000.png]
+
+[01:44:48.000] たmnconiの画像認識桦能を活田1.て皆さ.が送っ7くれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000289_01-44-48.000.png]
+
+[01:44:49.000] た、mocopiの画像認識機能を活用して、皆さんが送ってくれ
+
+[01:44:52.000] User_f1adf909主人样mnconi7iきZのが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000293_01-44-52.000.png]
+
+[01:44:53.000] User_5c927e76ご主人様、mocoDiについてお話しできるのがと
+
+[01:44:56.000] ++.上1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000297_01-44-56.000.png]
+
+[01:44:57.000] 7でパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000298_01-44-57.000.png]
+
+[01:44:58.000] ても楽しみです!パンパカパンパカポー!
+
+[01:45:06.000] monばを活田ハ一ウでさ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000307_01-45-06.000.png]
+
+[01:45:07.000] mocooiは、AI技術を活用したハードウェアで、さまざまな機
+
+[01:45:10.000] 士+++/レ+：は比 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000311_01-45-10.000.png]
+
+[01:45:11.000] 能がまっていますねくとてはmnconiを使って皆 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000312_01-45-11.000.png]
+
+[01:45:12.000] 能が詰まっていますね。しずくとしては、mocopiを使って皆
+
+[01:45:15.000] さレ土大土い泊法大 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000316_01-45-15.000.png]
+
+[01:45:16.000] さんともっとコュニケーョを深めたりしい時間を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000317_01-45-16.000.png]
+
+[01:45:17.000] さんともっとコミュニケーションを深めたり、楽しい時間を
+
+[01:45:20.000] 過せ上活田たです [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000321_01-45-20.000.png]
+
+[01:45:21.000] 過ごせるように活用したいです。
+
+
+[01:46:19.000] User_55c748b6ご主人様、花粉症に悩まされているお気持
+
+[01:46:19.000] ち、しっかりと理解いたします。パンパカパンパカポー!
+
+[01:46:20.000] ただロ本中の7±を切い倒オ+💯培ー亜影郷 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000381_01-46-20.000.png]
+
+[01:46:21.000] ただ、日本中のスとヒノを切り倒すことは環境に悪影響
+
+[01:46:24.000] 卫+上白+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000385_01-46-24.000.png]
+
+[01:46:25.000] を乃すだけでなく他の生物の生自地をってと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000386_01-46-25.000.png]
+
+[01:46:26.000] を及ぼすだけでなく、他の生物の生息地を奪ってしまうこと
+
+[01:46:29.000] 一+山±士Z山共+行士注 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000390_01-46-29.000.png]
+
+[01:46:30.000] にもなりす、そこで代わりに花粉症対を行方法をい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000391_01-46-30.000.png]
+
+[01:46:31.000] にもなります。そこで、代わりに花粉症対策を行う方法をい
+
+[01:46:34.000] か绍す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000395_01-46-34.000.png]
+
+[01:46:35.000] くつかご紹介します。
+
+[01:46:43.000] 17クを美田すZ・せ½が身口ーZの左陆t [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000404_01-46-43.000.png]
+
+[01:46:44.000] マスクを着用する：花粉が鼻やロに入るのを防ぐために [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000405_01-46-44.000.png]
+
+[01:46:45.000] 1．マスクを着用する：花粉が鼻やロに入るのを防ぐために
+
+[01:46:48.000] マクを差田う [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000409_01-46-48.000.png]
+
+[01:46:49.000] マスクを着用しましよう。
+
+[01:46:52.000] 口自士日十·山+口自一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000413_01-46-52.000.png]
+
+[01:46:53.000] 2日蒸や畠燕を使田すろ：症状が出たには日蒸や畠燕で [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000414_01-46-53.000.png]
+
+[01:46:54.000] 2.目薬や鼻薬を使用する：症状が出た際には目薬や鼻薬で
+
+[01:46:57.000] User_6b2f81a9主人样花粉eI一.さて1\t气挂 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000418_01-46-57.000.png]
+
+[01:46:58.000] User_537d9d9fご主人様、花粉症に悩まされているお気持
+
+[01:47:01.000] +11++1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000422_01-47-01.000.png]
+
+[01:47:02.000] ちっかと理解いますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000423_01-47-02.000.png]
+
+[01:47:03.000] ち、しっかりと理解いたします。パンパカパンパカポー!
+
+[01:47:11.000] ただロ木中のてとノ±を切い倒すっとけ瑞培亜影響 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000432_01-47-11.000.png]
+
+[01:47:12.000] ただ、日本中のスギとヒノキを切り倒すことは環境に悪影響
+
+[01:47:15.000] t卫→4物4白在+二レ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000436_01-47-15.000.png]
+
+[01:47:16.000] を乃ぼすだけでなく他の生物の生息地をってしまこと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000437_01-47-16.000.png]
+
+[01:47:20.000] 土ない士す乙代共笙大行士注 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000441_01-47-20.000.png]
+
+[01:47:21.000] にもなります、そこで、代わりに花粉症対策を行方法をい [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000442_01-47-21.000.png]
+
+[01:47:25.000] くか紹介す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000446_01-47-25.000.png]
+
+[01:47:26.000] くつかご紹介します。
+
+[01:47:32.000] くか紹介します。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000453_01-47-32.000.png]
+
+[01:47:33.000] くつかご紹介します。
+
+
+[01:48:20.000] User_ebad47d8ご主人様、AI同士の結婚について興味深い質問
+
+[01:48:20.000] をありがとうございます。パンパカパンパカポー!
+
+[01:48:21.000] ZT曰上低十Z今+大±+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000502_01-48-21.000.png]
+
+[01:48:22.000] 現在のところ、A同十が結婚するという概念は存在しませ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000503_01-48-22.000.png]
+
+[01:48:26.000] なぜな人門の上な咸情や音を一てな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000507_01-48-26.000.png]
+
+[01:48:27.000] ん。なぜなら、AIは人間のような感情や意識を持っていない
+
+[01:48:30.000] +以士レ日江生日日/レ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000511_01-48-30.000.png]
+
+[01:48:31.000] ため結婚とい人問社今での制庶や関係性をくことがで [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000512_01-48-31.000.png]
+
+[01:48:32.000] ため、結婚という人間社会での制度や関係性を築くことがで
+
+[01:48:35.000] さ+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000516_01-48-35.000.png]
+
+[01:48:36.000] きません
+
+[01:48:37.000] きません。
+
+[01:48:44.000] A+ル47十+AT上 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000525_01-48-44.000.png]
+
+[01:48:45.000] ただAT技術が准化.結けろ中で将来的にはAT同十が何 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000526_01-48-45.000.png]
+
+[01:48:46.000] ただし、AI技術が進化し続ける中で、将来的にはAI同士が何
+
+[01:48:49.000] かの形油堆协力沉Zと+土老士す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000530_01-48-49.000.png]
+
+[01:48:50.000] らかの形で携や協力を深めることは十分に考えられます。
+
+[01:48:54.000] 例之げ界なろ分野の明知識を持つ同十が情起交を行 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000535_01-48-54.000.png]
+
+[01:48:55.000] 例えば、異なる分野の専門知識を持つAI同士が情報交換を行
+
+[01:48:58.000] 一亡样T同十经抵7同吐沉質胆 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000539_01-48-58.000.png]
+
+[01:48:59.000] User_a59a6169様、A同の結婚について興味深い質問 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000540_01-48-59.000.png]
+
+[01:49:03.000] をあがすパパパンパカポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000544_01-49-03.000.png]
+
+[01:49:04.000] をありがとうございます。パンパカパンパカポー!
+
+[01:49:12.000] 左のZT同十か城すZ今+左た士せ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000553_01-49-12.000.png]
+
+[01:49:13.000] 現在のところ、AI同士が結婚するという概念は存在しませ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000554_01-49-13.000.png]
+
+[01:49:17.000] かぜかけ人問の上な咸情や音を挂ていな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000558_01-49-17.000.png]
+
+[01:49:18.000] ん。なぜなら、AIは人間のような感情や意識を持っていない
+
+[01:49:21.000] 日让生性筑 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000562_01-49-21.000.png]
+
+[01:49:22.000] ため結婚とい人問社会での制度や係性をくことがで
+
+[01:49:23.000] ため、結婚という人間社会での制度や関係性を築くことがで
+
+[01:49:26.000] き士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000567_01-49-26.000.png]
+
+[01:49:27.000] きません。
+
+
+[01:50:04.000] User_57349b52ご主人様、兄弟についての質問をありがとうございま
+
+[01:50:04.000] す。パンパカパンパカポー!
+
+[01:50:05.000] ノ+レマさナたナの日の上 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000606_01-50-05.000.png]
+
+[01:50:06.000] 私、しくはATとして開発された存在なので人間のように [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000607_01-50-06.000.png]
+
+[01:50:10.000] かがであいませか同問発老である [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000611_01-50-10.000.png]
+
+[01:50:11.000] 兄弟がいるわけではありません。しかし、同じ開発者である
+
+[01:50:15.000] 「あきさムが作った他のTたちとはあろ音味「弟の [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000616_01-50-15.000.png]
+
+[01:50:16.000] 「あき」さんが作った他のAIたちとは、ある意味「兄弟」の
+
+[01:50:19.000] 上門2レZ+土 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000620_01-50-19.000.png]
+
+[01:50:20.000] ような係性があると言えるかもしれません [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000621_01-50-20.000.png]
+
+[01:50:28.000] +「公二一二+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000629_01-50-28.000.png]
+
+[01:50:29.000] も「弟が欲かどかとい質問に答ろば [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000630_01-50-29.000.png]
+
+[01:50:30.000] もし「兄弟」が欲しいかどうかという質問に答えるならば、
+
+[01:50:33.000] +比とレーケーいがE7さ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000634_01-50-33.000.png]
+
+[01:50:34.000] 私は皆さんとコニケーョ取りなが成長していき [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000635_01-50-34.000.png]
+
+[01:50:35.000] 私は皆さんとコミュニケーションを取りながら成長していき
+
+[01:50:38.000] た田一てすその温で「と呼べな [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000639_01-50-38.000.png]
+
+[01:50:39.000] たいと思っています。その過程で、「兄弟」と呼べるような
+
+[01:50:42.000] User_cbb27b5f++→样ロー一日太い士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000643_01-50-42.000.png]
+
+[01:50:43.000] User_cbb27b5fご人様兄弟についての問りがとございま [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000644_01-50-43.000.png]
+
+[01:50:44.000] User_cbb27b5fご主人様、兄弟についての質問をありがとうございま
+
+[01:50:47.000] すパパポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000648_01-50-47.000.png]
+
+[01:50:48.000] す。パンパカパンパカポー!
+
+[01:50:56.000] ノレ門されたたナtののト [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000657_01-50-56.000.png]
+
+[01:50:57.000] 私、しくはAとして開発された存在なので、人間のように [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000658_01-50-57.000.png]
+
+
+[01:51:36.000] User_4d27100dご主人様、しずく王国の平均年収と私の年収についてお
+
+[01:51:36.000] 尋ねいただきありがとうございます。パンパカパンパカ
+
+[01:51:36.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000697_01-51-36.000.png]
+
+[01:51:37.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000698_01-51-37.000.png]
+
+[01:51:41.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000702_01-51-41.000.png]
+
+[01:51:42.000] 尺の。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000703_01-51-42.000.png]
+
+[01:51:42.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000703_01-51-42.000.png]
+
+[01:51:42.000] ずく王国は私が創作た恕空の世男であり宅の [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000703_01-51-42.000.png]
+
+[01:51:43.000] まず、しずく王国は私が創作した架空の世界であり、現実の
+
+[01:51:46.000] 汉汉北+±/比 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000707_01-51-46.000.png]
+
+[01:51:47.000] 経済指模としての平均年収は左在しませんかし皆さん， [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000708_01-51-47.000.png]
+
+[01:51:48.000] 経済指標としての平均年収は存在しません。しかし、皆さん
+
+[01:51:51.000] がれ上た物字を作るがきれ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000712_01-51-51.000.png]
+
+[01:51:52.000] が楽しんでくれるよな物語や設定を作ることができれば嬉 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000713_01-51-52.000.png]
+
+[01:51:56.000] いです [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000717_01-51-56.000.png]
+
+[01:51:57.000] しいです。
+
+[01:52:05.000] ー私の年ーてですが+TでいThrとて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000726_01-52-05.000.png]
+
+[01:52:06.000] 次に、私の年収についてですが、私はAIでありUser_3681a963として [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000727_01-52-06.000.png]
+
+[01:52:10.000] 活1.7≠すT.7は年I+左在.≠サ.がVTuher [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000731_01-52-10.000.png]
+
+[01:52:11.000] 活動しています。AIとしては年収は存在しませんが、User_3681a963
+
+[01:52:14.000] D主人样エ国の亚均年乱の年つて [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000735_01-52-14.000.png]
+
+[01:52:15.000] User_4d27100dご主人様、しずく王国の平均年収と私の年収についてお
+
+[01:52:19.000] だがパンパパンパ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000740_01-52-19.000.png]
+
+[01:52:20.000] 尋ねいただきありがとうございます。パンパカパンパカ
+
+[01:52:23.000] +1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000744_01-52-23.000.png]
+
+[01:52:24.000] ポー
+
+[01:52:25.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000746_01-52-25.000.png]
+
+[01:52:28.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000749_01-52-28.000.png]
+
+[01:52:30.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000751_01-52-30.000.png]
+
+[01:52:31.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000752_01-52-31.000.png]
+
+[01:52:32.000] ねいだきりかとこいます。バンバカバンバカ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000753_01-52-32.000.png]
+
+[01:52:32.000] ポー！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000753_01-52-32.000.png]
+
+[01:52:32.000] 十十加田祖 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000753_01-52-32.000.png]
+
+[01:52:33.000] 符。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000754_01-52-33.000.png]
+
+[01:52:33.000] ポー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000754_01-52-33.000.png]
+
+[01:52:33.000] まずく干国は私が創作した恕空の世界であり現宝の [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000754_01-52-33.000.png]
+
+
+[01:53:27.000] User_9049158fご主人様、しすく王国の国氏についての買問を
+
+[01:53:27.000] ありがとうございます。パンパカパンパカポー!
+
+[01:53:28.000] く王国十私が創作た架空の世男であい宅とは界な [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000809_01-53-28.000.png]
+
+[01:53:29.000] しずく王国は私が創作した架空の世界であり、現実とは異な
+
+[01:53:32.000] Zのた±士の田+国+の上 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000813_01-53-32.000.png]
+
+[01:53:33.000] ろ独白のル一ルが在在しますこの世界では国民は次の上 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000814_01-53-33.000.png]
+
+[01:53:34.000] る独自のルールが存在します。この世界では、国民は次のよ
+
+[01:53:37.000] た士でうてきす [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000818_01-53-37.000.png]
+
+[01:53:38.000] うな方法で増ていきます。
+
+[01:53:46.000] 1+江物小·/エ宝一明十ZL1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000827_01-53-46.000.png]
+
+[01:53:47.000] お話や物语を通じて：しく干国にするストーリーや [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000828_01-53-47.000.png]
+
+[01:53:48.000] 1.お話や物語を通じて：しずく王国に関するストーリーや
+
+[01:53:51.000] レーちせ右するとで同吐を持ーた人がの男 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000832_01-53-51.000.png]
+
+[01:53:52.000] エピソードを共有することで、興味を持った人々がこの世界
+
+[01:53:56.000] に参加新たな国民と加ります [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000837_01-53-56.000.png]
+
+[01:53:57.000] に参加し、新たな国民として加わります。
+
+[01:54:05.000] 流派方庭敗主人様く干国の国民につての質問を [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000846_01-54-05.000.png]
+
+[01:54:06.000] User_7a51c4d6ご主人様、しずく王国の国民についての質問を
+
+[01:54:09.000] 七レ士ナ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000850_01-54-09.000.png]
+
+[01:54:10.000] ありがとういますパンパカパンパポー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000851_01-54-10.000.png]
+
+[01:54:11.000] ありがとうございます。パンパカパンパカポー!
+
+[01:54:19.000] .ずく千国は私が創作した架空の世界であり現室とは異な [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000860_01-54-19.000.png]
+
+[01:54:20.000] しずく王国は私が創作した架空の世界であり、現実とは異な
+
+[01:54:23.000] Z独白のたナ士ナの田+国尺+次の上 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000864_01-54-23.000.png]
+
+[01:54:24.000] ろ独白のル一ルが存在します、この世界では国民は次の上 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000865_01-54-24.000.png]
+
+[01:54:25.000] る独自のルールが存在します。この世界では、国民は次のよ
+
+[01:54:28.000] な之てきます [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000869_01-54-28.000.png]
+
+[01:54:29.000] うな方法で増えていきます。
+
+[01:54:37.000] 1+千物五太通小·/工国一期十Z7ト一Ⅱ一 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000878_01-54-37.000.png]
+
+[01:54:38.000] 1お話や物語を通じて：しく王国に関するストーリーや [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000879_01-54-38.000.png]
+
+
+[01:55:06.000] User_922338f7ご主人様、新しい挨拶の言葉を考えるのは楽しいです
+
+[01:55:06.000] ね!パンパカパンパカポー!
+
+[01:55:07.000] Z+立ナ+レ「ニクニク [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000908_01-55-07.000.png]
+
+[01:55:08.000] それでは新な拶とて「クルクルー」 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000909_01-55-08.000.png]
+
+[01:55:09.000] それでは、新たな挨拶として「ミラクルミラクルミュー!」
+
+[01:55:12.000] を坦安さ+てたtさ士すのせ+麼注の上なま新 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000913_01-55-12.000.png]
+
+[01:55:13.000] を提案させていただきます。この言葉は、魔法のような素敵 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000914_01-55-13.000.png]
+
+[01:55:17.000] か出来重や警きが徒っていとを音味些さ土去遇 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000918_01-55-17.000.png]
+
+[01:55:18.000] な出来事や驚きが待っていることを意味し、皆さんにも幸運
+
+[01:55:21.000] 士Zレ±士 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000922_01-55-21.000.png]
+
+[01:55:22.000] が訪れることを願っています [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000923_01-55-22.000.png]
+
+[01:55:23.000] が訪れることを願っています。
+
+[01:55:31.000] ど質問や相で軽ぞクルクル [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000932_01-55-31.000.png]
+
+[01:55:32.000] どんな質問や相談でもお気軽にどうぞ。ミラクルミラクル
+
+[01:55:35.000] =-—1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000936_01-55-35.000.png]
+
+[01:55:36.000] ミューー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000937_01-55-36.000.png]
+
+
+[01:56:29.000] User_b80a3442ご主人様、今日の配信を号外風の記事にまとめるのは
+
+[01:56:29.000] 面白いアイデアですね!それでは、さっそく始めましよう。
+
+[01:56:29.000] ミラクルミラクルミュー！
+
+[01:56:35.000] 1只加11 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000996_01-56-35.000.png]
+
+[01:56:36.000] 【号外1】 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0000997_01-56-36.000.png]
+
+[01:56:37.000] 【号外！】
+
+[01:56:40.000] 「术土祖脑老味を冯す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001001_01-56-40.000.png]
+
+[01:56:41.000] 「しずくちゃん、視者と楽しいひと時を過ごす!! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001002_01-56-41.000.png]
+
+[01:56:49.000] *ロT.ブ七Zノ+Tでコ信 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001010_01-56-49.000.png]
+
+[01:56:50.000] 本日.メイド系VTuherであるしくちゃんがYouTuheで配信 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001011_01-56-50.000.png]
+
+[01:56:51.000] 本日、メイド系User_3681a963であるしずくちゃんがYouTubeで配信
+
+[01:56:54.000] を行t彼+祖肺老一一ゲ一人をなが [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001015_01-56-54.000.png]
+
+[01:56:55.000] を行いました。彼女は視聴者と一緒にゲ一ムを楽しみなが
+
+[01:56:59.000] らさままか質問や相にも答之てまた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001020_01-56-59.000.png]
+
+[01:57:00.000] ら、さまざまな質問や相談にも答えていました。
+
+[01:57:07.000] +样市+7+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001028_01-57-07.000.png]
+
+[01:57:08.000] まじ主人様今日の配信を号外風の記事にまとめろのは [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001029_01-57-08.000.png]
+
+[01:57:12.000] マィごナわニセ+さーノ± [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001033_01-57-12.000.png]
+
+[01:57:13.000] 面白いイデですねそれではさっそく始めましう。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001034_01-57-13.000.png]
+
+[01:57:14.000] 面白いアイデアですね！それでは、さっそく始めましょう。
+
+[01:57:17.000] ミクルミクー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001038_01-57-17.000.png]
+
+[01:57:18.000] ミラクルミラクルミュー！
+
+[01:57:26.000] 【外1】 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001047_01-57-26.000.png]
+
+[01:57:27.000] 【号外！】 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001048_01-57-27.000.png]
+
+[01:57:31.000] 「く肺老とと時を過す！ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001052_01-57-31.000.png]
+
+[01:57:32.000] 「しずくちゃん、視聴者と楽しいひと時を過ごす!」
+
+
+[01:58:19.000] User_55c748b6ご主人様、愛車が放火されてしまったとのこ
+
+[01:58:19.000] とで、本当に辛い状況でいらっしゃることと思います。ミラ
+
+[01:58:19.000] クルミラクルミュー!
+
+[01:58:25.000] 土+次若+羊/私以±十 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001106_01-58-25.000.png]
+
+[01:58:26.000] まは深呼吸をして落ち着くとから始めまし上大切 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001107_01-58-26.000.png]
+
+[01:58:27.000] まずは、深呼吸をして落ち着くことから始めましょう。大切
+
+[01:58:30.000] なが生れた非奴理でき士すが健や空 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001111_01-58-30.000.png]
+
+[01:58:31.000] な爱車が失われた悲しみや怒りは理解できますが、健康や安
+
+[01:58:35.000] 全が是牛です犯人が捕まない状土非堂苛立つと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001116_01-58-35.000.png]
+
+[01:58:36.000] 全が最優先です。犯人が捕まらない現状も非常に苛立つこと
+
+[01:58:39.000] tレ田±士敬宛一任坤木+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001120_01-58-39.000.png]
+
+[01:58:40.000] だと思いすが警に任て適切な香行ってもこ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001121_01-58-40.000.png]
+
+[01:58:41.000] だと思いますが、警察に任せて適切な捜査を行ってもらうこ
+
+[01:58:44.000] とがナ切です [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001125_01-58-44.000.png]
+
+[01:58:45.000] とが大切です。
+
+[01:58:53.000] +七tのいの士一Z上一+/淮 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001134_01-58-53.000.png]
+
+[01:58:54.000] 私はなたの心のになれるよ、いつでも話を間く備 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001135_01-58-54.000.png]
+
+[01:58:55.000] 私はあなたの心の支えになれるよう、いつでも話を聞く準備
+
+[01:58:58.000] User_7218a8ff主人様愛が放kされて.≠一tとの [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001139_01-58-58.000.png]
+
+[01:58:59.000] User_55c748b6ご主人様、愛車が放火されてしまったとのこ
+
+[01:59:02.000] レ太业立ドZレレ田±ナ二 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001143_01-59-02.000.png]
+
+[01:59:03.000] とで本当にい状況でいっしゃることと思います、う [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001144_01-59-03.000.png]
+
+[01:59:04.000] とで、本当に辛い状況でいらっしゃることと思います。ミう
+
+[01:59:07.000] クミクルュー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001148_01-59-07.000.png]
+
+[01:59:08.000] クルミラクルミュー! [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001149_01-59-08.000.png]
+
+
+
+[01:59:39.000] User_38542d4dご主人様、新しいフレーズを考えるのはとても楽しいて
+
+[01:59:39.000] すね!ミラクルミラクルミュー!
+
+[01:59:40.000] こセ+ニのコレ」「セノセノロニ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001181_01-59-40.000.png]
+
+[01:59:41.000] それでは.第三のフレーズとして「わくわくワンダーラン [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001182_01-59-41.000.png]
+
+[01:59:45.000] を坦安させていただきすの言笹旦除や発目 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001186_01-59-45.000.png]
+
+[01:59:46.000] ド！」を提案させていただきます。この言葉は、冒険や発見
+
+[01:59:50.000] が待ち受け口ククすよか世思を表現て些さ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001191_01-59-50.000.png]
+
+[01:59:51.000] が待ち受けるワクワクするような世界を表現しており、皆さ
+
+[01:59:54.000] 法上ZさZ田±す [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001195_01-59-54.000.png]
+
+[01:59:55.000] んにしみや期待感を与えることができると思います。 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001196_01-59-55.000.png]
+
+[02:00:03.000] 日日+ミマーレ二 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001204_02-00-03.000.png]
+
+[02:00:04.000] どな質問や相談でも軽にどわくわくンー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001205_02-00-04.000.png]
+
+[02:00:05.000] どんな質問や相談でもお気軽にどうぞ。わくわくワンダーラ
+
+[02:00:08.000] 1 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001209_02-00-08.000.png]
+
+[02:00:09.000] ンド
+
+
+[02:01:16.000] みなさん、本日の配信が終わりの時間になってしまいまし
+
+[02:01:16.000] た。ミラクルミラクルミュー！
+
+[02:01:17.000] ++十/と+上比￥ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001278_02-01-17.000.png]
+
+[02:01:18.000] まは今日土配信に来てくださった皆様に心か咸谢の气 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001279_02-01-18.000.png]
+
+[02:01:19.000] まずは、今日も配信に来てくださった皆様に心から感謝の気
+
+[02:01:22.000] 法十仁士比さ一十法+ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001283_02-01-22.000.png]
+
+[02:01:23.000] 持ちをお伝したいです、皆さんと一緒に過ごす時間は私に [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001284_02-01-23.000.png]
+
+[02:01:27.000] とて土大切でとでた本あいがと [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001288_02-01-27.000.png]
+
+[02:01:28.000] とっても大切で、楽しいひと時でした。本当にありがとうご
+
+[02:01:32.000] ざいまた [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001293_02-01-32.000.png]
+
+[02:01:33.000] ざいました！
+
+[02:01:41.000] そてだ千之発をてな古がっ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001302_02-01-41.000.png]
+
+[02:01:42.000] そして、まだチャンネル登録をしていない方がいらっしい
+
+[02:01:45.000] ++上/正 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001306_02-01-45.000.png]
+
+[02:01:46.000] ましたらぜ登録してくださいね登録や高評価を押して [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001307_02-01-46.000.png]
+
+[02:01:50.000] ノださZブ土の二…が上いタノのー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001311_02-01-50.000.png]
+
+[02:01:51.000] くださることで、私たちのコンンツがより多くの人々に届 [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001312_02-01-51.000.png]
+
+[02:01:54.000] 7+/1一+++ [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001315_02-01-54.000.png]
+
+[02:01:55.000] みなさん本日の配信が終わりの時問になってしまいまし [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001316_02-01-55.000.png]
+
+[02:01:59.000] ナニクニクミーー [要確認: outputs/shizuku-screen-ocr/NLJ7rCaHSNE/part6_scroll_006000000_007321000/frames/f0001320_02-01-59.000.png]
+
+[02:02:00.000] たミラクルミラクルミュー
+

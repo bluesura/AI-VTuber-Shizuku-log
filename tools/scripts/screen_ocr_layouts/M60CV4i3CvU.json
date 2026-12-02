@@ -1,0 +1,14 @@
+{
+  "video_id": "M60CV4i3CvU",
+  "size": [1280, 720],
+  "regions": [
+    {
+      "start_ms": 90000,
+      "end_ms": 10100000,
+      "crop": [28, 548, 850, 140],
+      "mode": "scroll",
+      "dark_on_light": true,
+      "group_dark_ink": true
+    }
+  ]
+}

@@ -50,6 +50,7 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
             }
             (workdir / "parts.json").write_text(json.dumps({
                 "video_id": "AG_dsANTPd0",
+                "source_acquired_at": "2026-12-02T16:42:48+09:00",
                 "layout": "tools/scripts/layout.json",
                 "recognition_language": "ch",
                 "change_pixels": 100,
@@ -97,6 +98,8 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
                 first_verification["output"]["sha256"])
             self.assertEqual(verification["processing"]["range_ms"], [500, 2000])
             self.assertEqual(verification["processing"]["fps"], 4)
+            self.assertEqual(verification["source"]["acquired_at"],
+                             "2026-12-02T16:42:48+09:00")
             self.assertIn("終了カードの直前で対象範囲を終了。", verification["notes"])
             output.write_text("外部変更", encoding="utf-8")
             with patch.object(MERGE, "REPO_ROOT", root):
@@ -206,16 +209,70 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
         self.assertEqual(alias_count, 4)
         self.assertEqual(replacements, 5)
 
+    def test_anonymize_ocr_handles_with_context_and_bracketed_names(self):
+        source = (
+            "[00:00:01.000] 【TEST】サンプルご主人様、こんにちは。\n"
+            "[00:00:02.000] 大切なお話です、私、Viewer123ご主人様。\n"
+            "[00:00:03.000] 私SampleUser9ご\n"
+            "[00:00:04.000] ShortUser主人样、ありがとうございます。\n"
+            "[00:00:05.000] ADSLに関して困っています。\n"
+            "[00:00:06.000] I love you, my master.\n"
+            "[00:00:07.000] しずくはご主人様が好きです。\n"
+            "[00:00:08.000] 幸せですこれからもどんな時もご主人様を愛し続けます。\n"
+            "[00:00:09.000] Viewer~99主样\n"
+            "[00:00:10.000] テスト名ご主人様カタカナの話ですね。\n"
+            "[00:00:11.000] 大好きなご主人様を大切にします。\n"
+            "[00:00:12.000] テスト名ご主人様、こんにちは。\n"
+            "[00:00:13.000] おやすみなさい、大好きなテスト名ご主人様。\n"
+            "[00:00:14.000] にゃんにゃんにゃにゃん！ろけご主人様、猫ちゃんの真似をしています。\n"
+        )
+        hashed_names = []
+
+        def fake_hash(name):
+            hashed_names.append(name)
+            return f"User_{len(name):08X}"
+
+        anonymized, alias_count, _ = anonymize_viewer_names(source, fake_hash)
+
+        self.assertNotIn("【TEST】サンプル", anonymized)
+        self.assertNotIn("Viewer123", anonymized)
+        self.assertNotIn("SampleUser9", anonymized)
+        self.assertNotIn("ShortUser主人样", anonymized)
+        self.assertNotIn("Viewer~99", anonymized)
+        self.assertNotIn("テスト名", anonymized)
+        self.assertNotIn("ろけ", anonymized)
+        self.assertIn("ADSLに関して困っています。", anonymized)
+        self.assertIn("I love you, my master.", anonymized)
+        self.assertIn("しずくはご主人様が好きです。", anonymized)
+        self.assertIn("幸せですこれからもどんな時もご主人様を愛し続けます。", anonymized)
+        self.assertIn("大好きなご主人様を大切にします。", anonymized)
+        self.assertEqual(set(hashed_names), {
+            "【TEST】サンプル", "Viewer123", "SampleUser9", "ShortUser", "Viewer~99",
+            "テスト名", "ろけ",
+        })
+        self.assertEqual(alias_count, 7)
+
     def test_exact_ui_status_exclusion_preserves_other_speech(self):
         source = (
             "# OCR\n"
             "[00:00:13.000] 考え中... [要確認: frames/f13.png]\n"
+            "[00:00:13.500] 考え中. [要確認: frames/f13a.png]\n"
+            "[00:00:14.000] 考え中 [要確認: frames/f14.png]\n"
+            "[00:00:14.500] 考中. [要確認: frames/f14a.png]\n"
+            "[00:00:14.750] え中. [要確認: frames/f14b.png]\n"
+            "[00:00:14.875] え中 [要確認: frames/f14c.png]\n"
             "[00:00:14.000] 考え中...ですが、もうすぐお返事します。\n"
         )
-        filtered, count = MERGE.exclude_exact_bodies(source, {"考え中..."})
+        excluded = {"考え中...", "考え中.", "考え中", "考中.", "え中.", "え中"}
+        filtered, count = MERGE.exclude_exact_bodies(source, excluded)
         self.assertNotIn("[00:00:13.000]", filtered)
+        self.assertNotIn("[00:00:13.500]", filtered)
+        self.assertNotIn("[00:00:14.000] 考え中 ", filtered)
+        self.assertNotIn("[00:00:14.500]", filtered)
+        self.assertNotIn("[00:00:14.750]", filtered)
+        self.assertNotIn("[00:00:14.875]", filtered)
         self.assertIn("[00:00:14.000] 考え中...ですが", filtered)
-        self.assertEqual(count, 1)
+        self.assertEqual(count, len(excluded))
 
     def test_candidate_excludes_configured_ui_status_and_counts_it(self):
         with TemporaryDirectory() as temporary:

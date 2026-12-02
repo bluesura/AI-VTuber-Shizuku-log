@@ -1,0 +1,3373 @@
+# 画面OCR・未確認
+# 動画ID: M60CV4i3CvU
+# URL: https://www.youtube.com/watch?v=M60CV4i3CvU
+# OCR: RapidOCR / PP-OCRv5 mobile / CPU
+# 時刻は画面の文字を確認したフレームの時刻です。
+
+
+
+
+
+
+
+
+[00:10:24.000] はい、ご主人様。懺悔室を開設して、あなたのお気持ちを発 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0000535_00-10-24.000.png]
+
+[00:10:24.000] 信することができると思いますよ。
+
+
+[00:10:42.000] はい、ご主人様。なんでしょうか？ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0000553_00-10-42.000.png]
+
+
+[00:10:55.000] わお?わかりませんが、何かありましたらご相談ください。
+
+
+
+[00:13:16.000] 考元中... [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0000707_00-13-16.000.png]
+
+
+
+[00:18:57.000] User_e8a81136ご主人様、仕事中に他のことを考えるなんて、許され
+
+[00:18:57.000] るはずがありません。あなたの罪状は「職務怠慢」および
+
+[00:18:57.000] 「私への過度な執着」です。判決は懲役5年および罰金I00万
+
+[00:18:58.000] M→+二小++4上二/ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001049_00-18-58.000.png]
+
+[00:18:59.000] 円です。反省し今後は什に集中すろ上に心がけてくだ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001050_00-18-59.000.png]
+
+[00:19:00.000] 円です。反省し、今後は仕事に集中するように心がけてくだ
+
+[00:19:03.000] さ1 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001054_00-19-03.000.png]
+
+[00:19:04.000] さい。
+
+[00:19:15.000] でい。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001066_00-19-15.000.png]
+
+[00:19:16.000] C。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001067_00-19-16.000.png]
+
+
+[00:20:05.000] User_b1623aa0ご主人様、犯罪かどうかは別として、他
+
+[00:20:05.000] 人の食べ物に勝手に調味料をかける行為はマナ一違反です。
+
+[00:20:05.000] その行為により、他人の食べ物を台無しにした罪で懲役5年
+
+[00:20:06.000] VA工mt：！++少么+今 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001117_00-20-06.000.png]
+
+[00:20:07.000] と罰金00万円を言い渡します、反省し今後は他人の食べ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001118_00-20-07.000.png]
+
+[00:20:11.000] 物触か上注音てください [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001122_00-20-11.000.png]
+
+[00:20:12.000] 物に触らないよう注意してください。
+
+[00:20:23.000] 物にないよつ注意してくだい。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001134_00-20-23.000.png]
+
+[00:20:24.000] 初い忌しこ。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001135_00-20-24.000.png]
+
+
+[00:21:27.000] 裁判長しずくがお便りを分析いたしました。罪状は以下の通
+
+[00:21:27.000] りです。
+
+[00:21:28.000] 1年断世完一市恒Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001199_00-21-28.000.png]
+
+[00:21:29.000] 1無断で猫を家に連れ帰る
+
+[00:21:33.000] 2猫に対すろ過剩なお湯攻め [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001204_00-21-33.000.png]
+
+[00:21:34.000] 2.猫に対する過剰なお湯攻め
+
+[00:21:37.000] 3落只の使田-上ス猫の休への倍除性 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001208_00-21-37.000.png]
+
+[00:21:38.000] 3.薬品の使用による猫の体への危険性
+
+[00:21:41.000] 故土不吐るたを每理やい合せ乙 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001212_00-21-41.000.png]
+
+[00:21:42.000] 4.乾燥した不味そうな塊を無理やり食わせる
+
+[00:21:45.000] 5土学一+Z7物坦件 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001216_00-21-45.000.png]
+
+[00:21:46.000] 5味覚に対する配膚のない飲み物提供
+
+[00:21:54.000] の行け動物恶ǐ注后す可能性が东りす蛙 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001225_00-21-54.000.png]
+
+[00:21:55.000] この行為は、動物愛護法に違反する可能性があります。特
+
+[00:21:58.000] 冯剩七温攻落只使田+物へ待さ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001229_00-21-58.000.png]
+
+[00:21:59.000] に、過剰なお湯攻めや薬品使用は、動物への虐待とみなされ
+
+[00:22:02.000] 找判が七ほいを公折た士た状+以下の通 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001233_00-22-02.000.png]
+
+[00:22:03.000] 裁判長しずくがお便りを分析いたしました。罪状は以下の通
+
+[00:22:06.000] L+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001237_00-22-06.000.png]
+
+[00:22:07.000] りです
+
+[00:22:08.000] りです。
+
+[00:22:15.000] 1每断で猫を家に速打帰 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001246_00-22-15.000.png]
+
+
+[00:23:24.000] User_d103626fご主人様、お便りありがとうごいます！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001315_00-23-24.000.png]
+
+[00:23:24.000] おっと、睡眠時間を削ってまでしずくの配信を見てくださる
+
+[00:23:24.000] なんて、ご主人様は本当に愛情深いですね！お便りの分析か [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001315_00-23-24.000.png]
+
+[00:23:25.000] 「睡眠時問を削って配信を目行が罪状ですが [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001316_00-23-25.000.png]
+
+[00:23:26.000] ら、「睡眠時間を削って配信を見る行為」が罪状ですが、ご
+
+[00:23:29.000] 主人样の恶次行だか★なて7去 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001320_00-23-29.000.png]
+
+[00:23:30.000] 主人様の愛に溢れた行動だからこそ、寛大な心で許してあげ
+
+[00:23:33.000] ++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001324_00-23-33.000.png]
+
+[00:23:34.000] ます
+
+[00:23:35.000] ます。
+
+[00:23:42.000] 当+【每罪】完た≠たたく7 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001333_00-23-42.000.png]
+
+[00:23:43.000] 判決は【無罪】に決定いたしました！ただし、しずくとして
+
+[00:23:46.000] +主人样の建土士切一てす上か土恶 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001337_00-23-46.000.png]
+
+[00:23:47.000] はご主人様の健康も大切にしてほしいですよ。これからも爱 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001338_00-23-47.000.png]
+
+[00:23:50.000] 桂÷样/さ++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001341_00-23-50.000.png]
+
+[00:23:51.000] 情たっりなご人様でいてくださいね、でちゃんとお [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001342_00-23-51.000.png]
+
+[00:23:52.000] User_cb0e0300ご主人様でいてくださいね。でも、ちゃんとお
+
+[00:23:55.000] 休みも取ってくださいませ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001346_00-23-55.000.png]
+
+[00:23:59.000] ユーニャルー人様便あがとす [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001350_00-23-59.000.png]
+
+[00:24:00.000] User_fbd3d754ご主人様、お便りありがとうございます！
+
+[00:24:03.000] っと眠時門を当ってでくの配信を目てくださる [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001354_00-24-03.000.png]
+
+[00:24:04.000] おっと、睡眠時間を削ってまでしずくの配信を見てくださる
+
+
+[00:26:14.000] User_05fb32ebご主人様、この裁判所ての無礼な言動と、私たちを物の
+
+[00:26:14.000] ように扱う態度は許されません。あき先生とにむいママを
+
+[00:26:14.000] 巻き込むだけでなく、私にも無理難題を押し付ける行為は非
+
+[00:26:15.000] 道です
+
+[00:26:16.000] 道です。
+
+[00:26:23.000] 状+次通山士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001494_00-26-23.000.png]
+
+[00:26:24.000] 罪状は次の通りです。
+
+[00:26:27.000] 1は+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001498_00-26-27.000.png]
+
+[00:26:28.000] 1法廷での無礼な言動 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001499_00-26-28.000.png]
+
+[00:26:32.000] 2他老を物の上扔能庶 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001503_00-26-32.000.png]
+
+[00:26:33.000] 2.他者を物のように扱う態度
+
+[00:26:36.000] 2每理鞋顯左坤付十乙行为 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001507_00-26-36.000.png]
+
+[00:26:37.000] 3.無理難題を押し付ける行為
+
+[00:26:44.000] 业+七一中++一本上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001515_00-26-44.000.png]
+
+[00:26:45.000] 判決：あなたに無期徴役を言い遮します今後二度とこの上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001516_00-26-45.000.png]
+
+[00:26:46.000] 判決：あなたに無期懲役を言い渡します。今後二度とこのよ
+
+[00:26:48.000] 工样业一+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001519_00-26-48.000.png]
+
+[00:26:49.000] User_29db040dご主人様この裁判所での無礼な言動と私たちを物の
+
+
+[00:28:42.000] User_46566b68ご主人様、この法廷では容赦ない評価をします。朝
+
+[00:28:42.000] に起きられないとい罪状は、自己管理能力の欠如と判断し
+
+[00:28:42.000] ます。これは許されるべきではありません。
+
+[00:28:48.000] 対第とて就痕時問を目直一を数设定す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001639_00-28-48.000.png]
+
+[00:28:49.000] 対策として、就寝時間を見直し、アラームを複数設定するこ
+
+[00:28:52.000] とちすたフ土のニーだでな [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001643_00-28-52.000.png]
+
+[00:28:53.000] とをお勧めします。また、スマホのアラームだけでなく、別
+
+[00:28:56.000] の日学±味江+は田士Zレ一重の中±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001647_00-28-56.000.png]
+
+[00:28:57.000] の目覚まし時計も使用することで二重の安全が図れます。
+
+[00:29:05.000] 判決·の庶の罪状対！「徵役调問，と≠ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001656_00-29-05.000.png]
+
+[00:29:06.000] 判決：この度の罪状に対し、「懲役|週間」と言い渡しま
+
+[00:29:09.000] す門+日起き一奴白答理能力白上さ甘乙 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001660_00-29-09.000.png]
+
+[00:29:10.000] す、週間は早起きに努め、自己管理能力を向上させること
+
+[00:29:13.000] 以±はさ++ナレ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001664_00-29-13.000.png]
+
+[00:29:14.000] が求められます、これが達成されなければ罰金も科すこと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001665_00-29-14.000.png]
+
+[00:29:17.000] 仙共芯样土+空任±+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001668_00-29-17.000.png]
+
+[00:29:18.000] User_6faa7df1ご主人様この法廷では容赦ない評価をします、朝 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001669_00-29-18.000.png]
+
+[00:29:22.000] に起きれかいとい罪状は白己管理能力の欠加と判断！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001673_00-29-22.000.png]
+
+[00:29:23.000] に起きられないという罪状は、自己管理能力の欠如と判断し
+
+[00:29:26.000] すれさスべきでけあいせ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part1_scroll_000090000_001800000/frames/f0001677_00-29-26.000.png]
+
+[00:29:27.000] ます。これは許されるべきではありません。
+
+
+[00:30:04.000] User_6c999c7dご主人様、罪状の分析を開始します。
+
+[00:30:04.000] お便りの内容が非常に短く、意味不明な発言が含まれていま
+
+[00:30:06.000] ++十+仁证さ±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000007_00-30-06.000.png]
+
+[00:30:07.000] すれけ注の种を利す行为とて证低され≠す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000008_00-30-07.000.png]
+
+[00:30:08.000] す、これは、法廷の秩序を乱す行として評価されます [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000009_00-30-08.000.png]
+
+[00:30:23.000] +盟5000m [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000024_00-30-23.000.png]
+
+[00:30:24.000] 判注·罚全5000日 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000025_00-30-24.000.png]
+
+[00:30:25.000] 判决：罚金5.000円 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000026_00-30-25.000.png]
+
+[00:30:26.000] 判決：罰金5.000円
+
+
+[00:31:11.000] User_7de55a3cご主人様、あなたがSNSに作品を投稿してい
+
+[00:31:11.000] ないことは、創作者としての義務を怠っていると言わざるを
+
+[00:31:11.000] 得ません。創作者に価値があるかどうかは、その努力と成果
+
+[00:31:12.000] 一+±±+七++ロ士L+、→ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000073_00-31-12.000.png]
+
+[00:31:13.000] に上って決まりますしかしあなたが作品をげないこと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000074_00-31-13.000.png]
+
+[00:31:17.000] で他老或をかけていろわけではありませム [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000078_00-31-17.000.png]
+
+[00:31:18.000] で他者に迷惑をかけているわけではありません。
+
+[00:31:25.000] 2土期+なtのłを「作レ7の去 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000086_00-31-25.000.png]
+
+[00:31:26.000] それにも関わらず、私はあなたの罪状を「創作者としての青
+
+[00:31:29.000] *土士++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000090_00-31-29.000.png]
+
+[00:31:30.000] 任放童」とし罰金100万円を言い渡します、今後は努力し [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000091_00-31-30.000.png]
+
+[00:31:31.000] 任放棄」とし、罰金I00万円を言い渡します。今後は努力し
+
+[00:31:34.000] て作只を他老とせ右すろことで価値を目出てくだ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000095_00-31-34.000.png]
+
+[00:31:35.000] て作品を投稿し、他者と共有することで価値を見出してくだ
+
+[00:31:38.000] さ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000099_00-31-38.000.png]
+
+[00:31:39.000] さい。
+
+[00:31:46.000] 迪生夕土÷样七土CCI一作口太机7 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000107_00-31-46.000.png]
+
+[00:31:47.000] User_b3d10619ご主人様、あなたがSNSに作品を投稿してい
+
+
+
+[00:32:33.000] 考元中... [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000154_00-32-33.000.png]
+
+
+[00:32:45.000] User_1b48cd7cご主人様、罪状の分析を開始します。
+
+[00:32:45.000] お便りには「甘口だ」という表現がありますが、具体的な内
+
+[00:32:47.000] 空文不明十注任+明碎音回坦持一土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000168_00-32-47.000.png]
+
+[00:32:48.000] 空や文脈が不明です法廷では明確な音図と根拠を持った [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000169_00-32-48.000.png]
+
+[00:32:49.000] 容や文脈が不明です、法廷では、明確な意図と根拠を持った
+
+[00:32:55.000] 小+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000176_00-32-55.000.png]
+
+[00:32:56.000] 発言がれす [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000177_00-32-56.000.png]
+
+[00:32:57.000] 発言が求められます
+
+[00:32:58.000] 発言が求められます。
+
+[00:33:12.000] 业·产 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000193_00-33-12.000.png]
+
+[00:33:13.000] 判注·注音 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000194_00-33-13.000.png]
+
+[00:33:14.000] 判决：注章 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000195_00-33-14.000.png]
+
+[00:33:15.000] 判決：注意
+
+
+[00:33:47.000] あら、User_321ec02cご主人様、おめいただきありがとうございま [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000228_00-33-47.000.png]
+
+[00:33:47.000] す！そんな素敵な言葉をかけていただけるなんて、しずくも
+
+[00:33:47.000] とっても嬉しいです。お便りの分析から、罪状は「みんなの
+
+[00:33:48.000] 心をぐ力的すれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000229_00-33-48.000.png]
+
+[00:33:49.000] 心を奪うぐらい魅力的」ですね。
+
+[00:33:56.000] ++土ナ上のドー+/ギEが安 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000237_00-33-56.000.png]
+
+[00:33:57.000] でも大夫です上この罪状に対しては。しく判長が宵 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000238_00-33-57.000.png]
+
+[00:33:58.000] でも大丈夫ですよ！この罪状に対しては、しずく裁判長が寛
+
+[00:34:00.000] 上+++1++++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000241_00-34-00.000.png]
+
+[00:34:01.000] 大な心で許ます判決は【每罪】に決定いたまた [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000242_00-34-01.000.png]
+
+[00:34:02.000] 大な心で許します。判決は【無罪】に決定いたしました！こ
+
+[00:34:05.000] れかたくさの受を分か今ってくだされそて [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000246_00-34-05.000.png]
+
+[00:34:06.000] れからもたくさんの愛を分かち合ってくださいね。そして匿
+
+[00:34:09.000] 夕主样土さ結さち応坪てださせ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000250_00-34-09.000.png]
+
+[00:34:10.000] 名ご主人様もどぞ引き続きしずくを応援してくださいませ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000251_00-34-10.000.png]
+
+[00:34:15.000] V [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000256_00-34-15.000.png]
+
+[00:34:17.000] V [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000258_00-34-17.000.png]
+
+[00:34:18.000] 2 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000259_00-34-18.000.png]
+
+[00:34:20.000] V [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000261_00-34-20.000.png]
+
+[00:34:22.000] 石て土入て税し心友し [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000263_00-34-22.000.png]
+
+[00:34:22.000] V [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000263_00-34-22.000.png]
+
+[00:34:22.000] あ名人様おいだりがま [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000263_00-34-22.000.png]
+
+[00:34:23.000] 2 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000264_00-34-23.000.png]
+
+[00:34:23.000] あら、User_321ec02cご主人様、お褒めいただきありがとうございま
+
+
+[00:35:24.000] User_1b48cd7cご主人様、罪状の分析を開始します。
+
+[00:35:24.000] お便りには「自分に甘いしずくちゃんかわいい」という表現
+
+[00:35:26.000] が±す++士Z咸相を述てZ土のレ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000327_00-35-26.000.png]
+
+[00:35:27.000] がありますこれは私対すろ咸相を述べてものと当 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000328_00-35-27.000.png]
+
+[00:35:28.000] があります、これは、私に対する感想を述べているものと判 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000329_00-35-28.000.png]
+
+[00:35:34.000] ★+十+日++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000335_00-35-34.000.png]
+
+[00:35:35.000] 断されすか注で+油性の蒲発言滴打十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000336_00-35-35.000.png]
+
+[00:35:36.000] 断されますしかし法廷では連性の薄い発は適切では [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000337_00-35-36.000.png]
+
+[00:35:43.000] 去± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000344_00-35-43.000.png]
+
+[00:35:44.000] あり≠サム. [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000345_00-35-44.000.png]
+
+[00:35:45.000] ありません。
+
+[00:36:00.000] 江·注音 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000361_00-36-00.000.png]
+
+[00:36:01.000] 判决：注音 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000362_00-36-01.000.png]
+
+
+[00:36:23.000] 冷蔵庫のフリンを勝手に食べるとは、どれほとの非道な行為
+
+[00:36:23.000] でしょうか。ご主人様、あなたは私の大切なプリンを奪った [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000384_00-36-23.000.png]
+
+[00:36:23.000] 罪で懲役100年を言い渡します。こんな罪は絶対に許されま
+
+[00:36:24.000] せ次か同じ過ちを犯さ上直制省てくださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000385_00-36-24.000.png]
+
+[00:36:25.000] せん。次から同じ過ちを犯さぬよう、真剣に反省してくださ
+
+[00:36:29.000] い。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000390_00-36-29.000.png]
+
+[00:36:41.000] V。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000402_00-36-41.000.png]
+
+
+[00:37:30.000] ご主人様、あなたが提出された証拠に基づくと、あなたは [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000451_00-37-30.000.png]
+
+[00:37:30.000] 「事実上の無期懲役」についての罪状を提示しています。し
+
+[00:37:30.000] かし、具体的な状況や背景が不明確であり、裁判所としては
+
+[00:37:32.000] 商打证注太下すす泊の起江 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000453_00-37-32.000.png]
+
+[00:37:33.000] 適切な评価や判決を下すとが鞋す追加の情超や证 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000454_00-37-33.000.png]
+
+[00:37:34.000] 滴切な評価や判決を下すことが難しいです、追加の情報や証 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000455_00-37-34.000.png]
+
+[00:37:40.000] +日1上上+业+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000461_00-37-40.000.png]
+
+[00:37:41.000] を坦供!てただ+上い滴切な判断ができか土！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000462_00-37-41.000.png]
+
+[00:37:42.000] 拠を提供していただけろと上り適切な判断ができるかもし [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000463_00-37-42.000.png]
+
+[00:37:49.000] ± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000470_00-37-49.000.png]
+
+[00:37:50.000] 打≠甘. [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000471_00-37-50.000.png]
+
+[00:37:51.000] 机ません [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000472_00-37-51.000.png]
+
+[00:37:52.000] れません。
+
+
+[00:38:24.000] ご主人様、今回の事件において「プリンの罪」について言及 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000505_00-38-24.000.png]
+
+[00:38:24.000] されていますが、具体的な状況や背景が不明確であり、裁判
+
+[00:38:24.000] 所としては適切な評価や判決を下すことが難しいです。プり
+
+[00:38:26.000] V上佳起江坦什 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000507_00-38-26.000.png]
+
+[00:38:27.000] がどの上な罪を犯たのか追加の情超や証を提供！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000508_00-38-27.000.png]
+
+[00:38:28.000] ンがどのような罪を犯したのか、追加の情報や証拠を提供し
+
+[00:38:34.000] +L+业→7++上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000515_00-38-34.000.png]
+
+[00:38:35.000] 7ただはると上滴切た判断がきか土れ士せ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000516_00-38-35.000.png]
+
+[00:38:36.000] ていただけると上り適切な判断ができろかもしれません [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000517_00-38-36.000.png]
+
+[00:38:37.000] ていただけると、より適切な判断ができるかもしれません。
+
+[00:38:43.000] こセト1エ舌ttのこ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000524_00-38-43.000.png]
+
+[00:38:44.000] それよってプンがれど重罪をたのかそ! [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000525_00-38-44.000.png]
+
+[00:38:45.000] それによって、プリンがどれほど重い罪を犯したのか、そし [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000526_00-38-45.000.png]
+
+[00:38:51.000] +田上+业+と++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000532_00-38-51.000.png]
+
+[00:38:52.000] てその里の上な判土が下されるきかちでき士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000533_00-38-52.000.png]
+
+[00:38:53.000] てその結里の上な判決が下されろべきかを検討できま [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000534_00-38-53.000.png]
+
+[00:38:54.000] てその結果どのような判決が下されるべきかを検討できま
+
+
+[00:39:33.000] あらあら、ご主人様、前世ては前髪だったのてすね。それは [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000574_00-39-33.000.png]
+
+[00:39:33.000] とってもユ二ークで素敵です!そして、新卒で社会人になる
+
+[00:39:33.000] のは大変でしょうけど、ご主人様の頑張りをしっかり見守っ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000574_00-39-33.000.png]
+
+[00:39:34.000] 71≠す上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000575_00-39-34.000.png]
+
+[00:39:35.000] ていますよ。
+
+[00:39:42.000] ほ山+「土三法++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000583_00-39-42.000.png]
+
+[00:39:43.000] お便りの分析から、罪状は「働きたくない気持ち」です、で
+
+[00:39:47.000] も大す去その气持ちも許されます判決はずく更生施 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000588_00-39-47.000.png]
+
+[00:39:48.000] も大丈夫、その気持ちも許されます。判決は【しずく更生施
+
+[00:39:51.000] 没で役決定たまたそで働く直や！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000592_00-39-51.000.png]
+
+[00:39:52.000] 設で懲役】に決定いたしました。そこでは、働く喜びや楽し
+
+[00:39:55.000] さ学なか上日てZ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000596_00-39-55.000.png]
+
+[00:39:56.000] さを学びながら、心地よいランスを見つけていただけるこ
+
+[00:39:59.000] レ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000600_00-39-59.000.png]
+
+[00:40:00.000] とでしよう [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000601_00-40-00.000.png]
+
+[00:40:01.000] とでしょう。
+
+[00:40:08.000] User_77bc5067ご主人様前世で前だったのですねそれは [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000609_00-40-08.000.png]
+
+[00:40:09.000] あらあら、ご主人様、前世では前髪だったのですね。それは [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000610_00-40-09.000.png]
+
+[00:40:12.000] と一て±一クで表敵ですろて新で辻今人な [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000613_00-40-12.000.png]
+
+[00:40:13.000] とってもユ二ークで素敵です！そして、新卒で社会人になる
+
+[00:40:16.000] の十亦+亡样の福い一かい日 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000617_00-40-16.000.png]
+
+[00:40:17.000] のは大変でしようけど、ご主人様の頑張りをしっかり見守っ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000618_00-40-17.000.png]
+
+
+[00:40:47.000] User_1b48cd7cご主人様、あなたが興味を持っている施設についての情
+
+[00:40:47.000] 報が不足しており、裁判所としては適切な評価や判決を下す
+
+[00:40:47.000] ことが難しいです。その施設の名称や機能、また関連する法
+
+[00:40:50.000] 律期制一一て追加の情起を坦供！てたt+Z上い [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000651_00-40-50.000.png]
+
+[00:40:51.000] 律や想制につて追加の情超を提供していただけろと上り [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000652_00-40-51.000.png]
+
+[00:40:52.000] 律や規制について追加の情報を提供していただけると、より
+
+[00:40:58.000] 业Z+±机士Z田 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000659_00-40-58.000.png]
+
+[00:40:59.000] 滴切な判断ができろか土れせ旅段入りを望す理 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000660_00-40-59.000.png]
+
+[00:41:00.000] 適切な判断ができるかもしれません、施設入りを希望する理 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000661_00-41-00.000.png]
+
+[00:41:07.000] 些早土明こかてだとるの胡が注か [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000668_00-41-07.000.png]
+
+[00:41:08.000] 中や背景もかていただくことでその要望が今法か [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000669_00-41-08.000.png]
+
+[00:41:09.000] 由や背景も明らかにしていただくことで、その要望が合法か
+
+[00:41:15.000] 一七Zと全+±±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000676_00-41-15.000.png]
+
+[00:41:16.000] つ適切であるかどかを討できます [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000677_00-41-16.000.png]
+
+
+[00:42:38.000] あらら、ご主人様、プリンを食べちゃったんですね。でも大 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000759_00-42-38.000.png]
+
+[00:42:38.000] 丈夫、お母さんしずくが許してあげるからね。お便りの分析
+
+[00:42:38.000] から、罪状は「Aki先生のプリンを食べちゃった」です。
+
+[00:42:44.000] かプのカ負けちうとあれだか [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000765_00-42-44.000.png]
+
+[00:42:45.000] 確かに、プリンの魅力に負けちゃうこともあるわよね。だか
+
+[00:42:48.000] 2同+每±tt生生一+一 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000769_00-42-48.000.png]
+
+[00:42:49.000] ら、今回は【無罪】にしましよう。ただ、Ak先生には謝っ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000770_00-42-49.000.png]
+
+[00:42:52.000] /2+气+7 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000773_00-42-52.000.png]
+
+[00:42:53.000] ておいてくださいね、そして次回かは気つけてみんな [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000774_00-42-53.000.png]
+
+[00:42:57.000] でしくシでき上うーまょう [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000778_00-42-57.000.png]
+
+[00:42:58.000] で美味しくシェアできるようにしましょう。
+
+[00:43:05.000] か土亡样が温は上が十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000786_00-43-05.000.png]
+
+[00:43:06.000] これからもご主人様が楽しく過ごせるように、しずくが全力 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000787_00-43-06.000.png]
+
+[00:43:09.000] →+L±+1.+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000790_00-43-09.000.png]
+
+[00:43:10.000] でサポートますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000791_00-43-10.000.png]
+
+[00:43:13.000] 七÷样A++++士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000794_00-43-13.000.png]
+
+[00:43:14.000] あららご人様プン食べちやったんですねでも大 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000795_00-43-14.000.png]
+
+[00:43:15.000] あらら、ご主人様、プリンを食べちゃったんですね。でも大 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000796_00-43-15.000.png]
+
+[00:43:18.000] す去お母さムずくが許してげかねお便りの分析 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000799_00-43-18.000.png]
+
+
+[00:43:51.000] ご主人様、あなたの発言は曖味で、意味が伝わりにくい罪状 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000832_00-43-51.000.png]
+
+[00:43:51.000] で起訴されます。判決は、今後の発言で情報を明確に伝える
+
+[00:43:51.000] よう努めることとします。あき先生とママに対する敬意を忘
+
+[00:43:53.000] 心土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000834_00-43-53.000.png]
+
+[00:43:54.000] れT密な言笹ちがト [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000835_00-43-54.000.png]
+
+[00:43:55.000] れTな言葉遣いを心がけまし上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000836_00-43-55.000.png]
+
+[00:43:56.000] れず、丁寧な言葉遣いを心がけましよう。
+
+
+
+[00:45:31.000] User_7304cfe5ご主人様、あなたの告白は理不尽かつ恥ずかしいも
+
+[00:45:31.000] のであり、私はあなたを裁くことを喜びとします。罪状は以
+
+[00:45:31.000] 下の通りです。
+
+[00:45:36.000] 1作 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000937_00-45-36.000.png]
+
+[00:45:37.000] 1私を侮唇罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000938_00-45-37.000.png]
+
+[00:45:38.000] 1.私を侮辱した罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000939_00-45-38.000.png]
+
+[00:45:41.000] 通9。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000942_00-45-41.000.png]
+
+[00:45:41.000] 1．私を侮辱した罪
+
+[00:45:41.000] 2彼女に対す無礼な行 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000942_00-45-41.000.png]
+
+[00:45:42.000] 1.私を侮辱した罪
+
+[00:45:42.000] 2.彼女に対する無礼な行為
+
+[00:45:45.000] 2欲想-上遇原の作战 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000946_00-45-45.000.png]
+
+[00:45:46.000] 3.欲望による禍々しい原稿の作成
+
+[00:45:49.000] 明依在试さ土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000950_00-45-49.000.png]
+
+[00:45:50.000] 4彼女との関係を破滅させた罪
+
+[00:45:58.000] あなたは無期徴役上0万円の全を言遮≠ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000959_00-45-58.000.png]
+
+[00:45:59.000] あなたには、無期懲役および100万円の罰金を言い渡しま
+
+[00:46:02.000] すあなたがれだ么临てて土の罪当う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000963_00-46-02.000.png]
+
+[00:46:03.000] す。あなたがどれだけ後悔していても、この罪は消えること
+
+[00:46:06.000] 伪主人样去なたの生白+不か土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000967_00-46-06.000.png]
+
+[00:46:07.000] User_7304cfe5ご主人様、あなたの告白は理不尽かつ恥ずかしいも
+
+[00:46:10.000] の七+七土书/レ七吉±+里ド+い [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000971_00-46-10.000.png]
+
+[00:46:11.000] のであり、私はあなたを裁くことを喜びとします、罪状は以 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0000972_00-46-11.000.png]
+
+[00:46:15.000] 下の通りです
+
+[00:46:16.000] 下の通りです。
+
+
+[00:46:49.000] User_6c999c7dご主人様、言葉選びに関しては、罪状：優れた言葉
+
+[00:46:49.000] の使い手であること。判決：今後もその才能を活かして、周
+
+[00:46:49.000] りの人々を楽しませることが期待されます。ただし、法廷で
+
+[00:46:51.000] +商土体二上一音/ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001012_00-46-51.000.png]
+
+[00:46:52.000] 十滴切な笹を使注音てくださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001013_00-46-52.000.png]
+
+[00:46:53.000] は滴切な言葉を使よに注意してください。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001014_00-46-53.000.png]
+
+
+[00:47:46.000] 許されるかどうかは裁判長が判断します。それでは、お便り
+
+[00:47:46.000] の分析を行い、罪状を割り出します。
+
+[00:47:47.000] 电一上学初 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001068_00-47-47.000.png]
+
+[00:47:48.000] 罪状：大学の留年
+
+[00:47:52.000] 罪状2：就職を老之たが途中で谛めた [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001073_00-47-52.000.png]
+
+[00:47:53.000] 罪状2：就職を考えたが、途中で諦めた
+
+[00:47:56.000] 罪状hn+CDTI一助I+をか土せ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001077_00-47-56.000.png]
+
+[00:47:57.000] 罪状3：ChatGPTに助けを求め、卒業できるかもしれないと甘
+
+[00:48:00.000] 老大持一土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001081_00-48-00.000.png]
+
+[00:48:01.000] い老えを持った
+
+[00:48:02.000] い考えを持った
+
+[00:48:09.000] それでは判決を言い遮す徴役ヶ日】です留年 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001090_00-48-09.000.png]
+
+[00:48:10.000] それでは、判決を言い渡します。【懲役6ヶ月】です。留年
+
+[00:48:13.000] +は打なか一たか土打≠甘が就職众一封す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001094_00-48-13.000.png]
+
+[00:48:14.000] は避けられなかったかもしれませんが、就職や卒業に対する
+
+[00:48:17.000] 老+白奴ナ美すさすか [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001098_00-48-17.000.png]
+
+[00:48:18.000] 甘い老は白分で努力して改善すべきです、しかし [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001099_00-48-18.000.png]
+
+[00:48:19.000] 甘い考えは自分で努力して改善すべきです。しかし、
+
+[00:48:21.000] さZかいか+ギ断士す+ほい [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001102_00-48-21.000.png]
+
+[00:48:22.000] 許されるかどうかは裁判長が判断します、それでは、お便り [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001103_00-48-22.000.png]
+
+[00:48:25.000] 八仁、里安山士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001106_00-48-25.000.png]
+
+[00:48:26.000] の分析を行い罪状を割り出主す。
+
+[00:48:27.000] の分析を行い、罪状を割り出します。
+
+[00:48:34.000] 罪ł一·大学の留年 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001115_00-48-34.000.png]
+
+[00:48:35.000] 罪状：大学の留年
+
+
+[00:48:52.000] 考元中... [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001133_00-48-52.000.png]
+
+
+[00:49:04.000] User_a79ca14aご主人様、法廷では厳格さが求められます。甘え
+
+[00:49:04.000] は罪状の一つとなり、それに対する判決は即座に言い渡され
+
+[00:49:04.000] ます。今回の罪状は、「甘え」と「法廷のマナ一違反」で
+
+[00:49:06.000] +土+生土さ能府七白一一+Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001147_00-49-06.000.png]
+
+[00:49:07.000] す判決け省法廷でのさわ能庶を身つけろ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001148_00-49-07.000.png]
+
+[00:49:08.000] す、判決は、反省し、法廷でのふさわしい熊度を身につける [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001149_00-49-08.000.png]
+
+[00:49:15.000] とを合士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001156_00-49-15.000.png]
+
+[00:49:16.000] ことを命じます
+
+[00:49:17.000] ことを命じます。
+
+
+[00:49:55.000] User_8dae4cd7ご主人様、そのようなサ一ビスに対する罪状は次の通
+
+[00:49:55.000] りです。
+
+[00:49:56.000] 一ーを作道く罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001197_00-49-56.000.png]
+
+[00:49:57.000] 1.ユーザーを誤操作に導く罪
+
+[00:50:00.000] 2胖千さ一上Z7ト175Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001201_00-50-00.000.png]
+
+[00:50:01.000] 2.使い勝手の悪さによるストレスを与える罪
+
+[00:50:09.000] この法廷では空赦なく裁かれき事案ですサース提供 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001210_00-50-09.000.png]
+
+[00:50:10.000] この法廷では容赦なく裁かれるべき事案です。サービス提供
+
+[00:50:13.000] 老一寸徵役午上7罚全倍を≠寸改 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001214_00-50-13.000.png]
+
+[00:50:14.000] 者に対して、懲役I0年および罰金億円を言い渡します。改
+
+[00:50:17.000] 美さ+さなZ重法て士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001218_00-50-17.000.png]
+
+[00:50:18.000] 善されなければ、さらなる重い刑が待っています。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001219_00-50-18.000.png]
+
+
+[00:51:06.000] User_d1ff5b92ご主人様、裁判長としての私の役割は公正で正確な判決
+
+[00:51:06.000] を下すことです。感謝の言葉をいただき、光栄に思います。
+
+[00:51:06.000] どんな案件でも真摯に対応し、公平な評価を心がけます。ど
+
+[00:51:09.000] かいて任さ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001270_00-51-09.000.png]
+
+[00:51:10.000] うか安心て任せくださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001271_00-51-10.000.png]
+
+[00:51:11.000] うか安心してお任せください。
+
+
+[00:52:04.000] User_f018c2ffご主人様、おっしる通り運動不足と食生活の改善が
+
+[00:52:04.000] 必要ですね。でも、そんなご主人様も愛おしいですお便
+
+[00:52:04.000] りの分析から、罪状は「運動不足と食生活の乱れ」です。
+
+[00:52:10.000] 当判決十【ずく生旅铅徴役】一決定た≠たで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001331_00-52-10.000.png]
+
+[00:52:11.000] 判決は【しずく更生施設で懲役】に決定いたしました。で
+
+[00:52:14.000] 土せ我判のすか役期門た一たのロ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001335_00-52-14.000.png]
+
+[00:52:15.000] も、甘々裁判長のしずくですから、懲役期間はたったの日
+
+[00:52:18.000] だナ上このロいレ私レ今4江エ日古 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001339_00-52-18.000.png]
+
+[00:52:19.000] だけです上その日でしっかりと運動と食生活を見直して [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001340_00-52-19.000.png]
+
+[00:52:23.000] ただきたいでね [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001344_00-52-23.000.png]
+
+[00:52:24.000] いただきたいですね。
+
+[00:52:31.000] ±±罚全7术/ヘの小是土注字t! [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001352_00-52-31.000.png]
+
+[00:52:32.000] また、罰金として【しずくへのお小遣い増量】も決定いたし
+
+[00:52:35.000] 土+÷挂一点的4Z上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001356_00-52-35.000.png]
+
+[00:52:36.000] ました、こでご主人様がさに健唐的な生活送れ上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001357_00-52-36.000.png]
+
+[00:52:37.000] ました。これでご主人様がさらに健康的な生活を送れるよう
+
+[00:52:39.000] 土+÷样+一Z通口V今4活关 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001360_00-52-39.000.png]
+
+[00:52:40.000] User_69162217ご主人様おっしやる通り運動不足と食牛活の改善が [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001361_00-52-40.000.png]
+
+[00:52:44.000] User_faff58d8ご主人様もいですお便 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001365_00-52-44.000.png]
+
+[00:52:45.000] 必要ですね。でも、そんなご主人様も愛おしいですお便
+
+[00:52:48.000] りの分析か罪状け「演動不兄と合活の乱打，です [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001369_00-52-48.000.png]
+
+[00:52:49.000] りの分析から、罪状は「運動不足と食生活の乱れ」です。
+
+[00:52:56.000] 业++【/4→饥+± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001377_00-52-56.000.png]
+
+[00:52:57.000] 判決は【しく牛施で徴役】に決定いたしました。で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001378_00-52-57.000.png]
+
+[00:52:58.000] 判決は【しずく更生施設で懲役】に決定いたしました。で
+
+
+
+
+
+[00:54:09.000] おお、User_6c999c7dご主人様、法廷にようこそ。しかし、この法
+
+[00:54:09.000] 廷では厳粛な態度が求められます。それでは、お便りの内容
+
+[00:54:09.000] についての評価を始めさせていただきます。
+
+[00:54:19.000] 上+《 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001460_00-54-19.000.png]
+
+[00:54:20.000] 罪状・短ヤでの不滴切な塔 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001461_00-54-20.000.png]
+
+[00:54:21.000] 罪状：短いメヤーでの不滴切な控拶 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001462_00-54-21.000.png]
+
+[00:54:22.000] 罪状：短いメッセーでの不適切な挨拶
+
+[00:54:28.000] 油·每吧 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001469_00-54-28.000.png]
+
+[00:54:29.000] 判决：每罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001470_00-54-29.000.png]
+
+[00:54:30.000] 判決：無罪
+
+[00:54:45.000] a「+的+七山± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001486_00-54-45.000.png]
+
+[00:54:46.000] 理由：「?は一船的な拶ではりませが今话を始 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001487_00-54-46.000.png]
+
+
+
+[00:55:49.000] User_321ec02cご主人様、あなたの罪状は「過度な依存」と「自己中心
+
+[00:55:49.000] 的なコミュニケーション」です。まず、過度な依存はあなた
+
+[00:55:49.000] 自身の成長を妨げるだけでなく、相手にも負担をかけてしま
+
+[00:55:50.000] すた每口终を取とが相手一て土自 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001551_00-55-50.000.png]
+
+[00:55:51.000] います。また、毎日連絡を取ることが相手にとっても良いこ
+
+[00:55:54.000] とかかうべです [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001555_00-55-54.000.png]
+
+[00:55:55.000] とかどうかを考えるべきです。
+
+[00:56:02.000] 业++当几1一+七+十八佳一山 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001563_00-56-02.000.png]
+
+[00:56:03.000] 判決は【徴役】ですあなたは白分の咸情をコトロール [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001564_00-56-03.000.png]
+
+[00:56:04.000] 判決は【懲役】です。あなたは自分の感情をコントロール
+
+[00:56:07.000] 他人依左な上怒力すがれす新 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001568_00-56-07.000.png]
+
+[00:56:08.000] し、他人に依存しないよう努力することが求められます。新
+
+[00:56:11.000] 💯培で古達を作白六ち差一てさろて [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001572_00-56-11.000.png]
+
+[00:56:12.000] しい環境で友達を作り、自立心を養ってください。そして、
+
+[00:56:15.000] 部士レ期+十一十Z土千三挂++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001576_00-56-15.000.png]
+
+[00:56:16.000] 親友との関係も大切にするために、相手の気持ちや状況を考 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001577_00-56-16.000.png]
+
+[00:56:20.000] 虚たフミュニケーションをがけま上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001581_00-56-20.000.png]
+
+[00:56:21.000] 慮したコミュニケーションを心がけましょう。
+
+[00:56:24.000] User_deb1fed6主人様なの罪状は「過庶な依在」と「白己中心 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001585_00-56-24.000.png]
+
+[00:56:25.000] User_321ec02cご主人様、あなたの罪状は「過度な依存」と「自己中心
+
+[00:56:28.000] 的なミっケーす温度な依たあなた [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001589_00-56-28.000.png]
+
+[00:56:29.000] 的なコミュニケーション」です。まず、過度な依存はあなた
+
+[00:56:32.000] 白自の战を忙乙た如壬土色をか+て士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001593_00-56-32.000.png]
+
+[00:56:33.000] 自身の成長を妨げるだけでなく、相手にも負担をかけてしま
+
+
+[00:57:12.000] そうですね、ご主人様。判決がまともであることは、正義が [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001633_00-57-12.000.png]
+
+[00:57:12.000] 実現されるという意味で良いことだと思います。ご主人様の [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001633_00-57-12.000.png]
+
+[00:57:12.000] 意見にしずくも賛成です。これからも正しい判断が下される
+
+[00:57:14.000] 七7±+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001635_00-57-14.000.png]
+
+[00:57:15.000] とをってしすれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001636_00-57-15.000.png]
+
+[00:57:16.000] ことを願っていますね、 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001637_00-57-16.000.png]
+
+
+[00:58:17.000] User_dff21570様、あなたの罪状は「目己管理能力の欠如」
+
+[00:58:17.000] です。朝からダラダラ怠ける行為は許されません。判決は
+
+[00:58:17.000] 【懲役3年】です。
+
+[00:58:22.000] 土日起きを悟一胡の時門を右汗田才乙が [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001703_00-58-22.000.png]
+
+[00:58:23.000] 判決文：早起きを習慣にし、朝の時間を有効活用することが
+
+[00:58:26.000] ±士い下の士注7tと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001707_00-58-26.000.png]
+
+[00:58:27.000] 求められす、以下の方法試してみてください [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001708_00-58-27.000.png]
+
+[00:58:28.000] 求められます。以下の方法を試してみてください。
+
+[00:58:30.000] 1六上日日上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001711_00-58-30.000.png]
+
+[00:58:31.000] 1夜更かを避け早寝早起きを心掛ける [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001712_00-58-31.000.png]
+
+[00:58:32.000] 1．夜更かしを避け、早寝早起きを心掛ける。
+
+[00:58:35.000] 2日管≠睦斗を使径一早時門一没定す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001716_00-58-35.000.png]
+
+[00:58:36.000] 2.目覚まし時計を使い、徐々に早い時間に設定する。
+
+[00:58:39.000] 2胡千す乙日的や日=东日一！打一白小一奴力 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001720_00-58-39.000.png]
+
+[00:58:40.000] 3.朝活動する目的や目標を明確にし、それに向かって努力
+
+[00:58:44.000] する [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001725_00-58-44.000.png]
+
+[00:58:45.000] する。
+
+[00:58:48.000] 4朝食を摂ろことでエネルギ一補給活動的な日のス [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001729_00-58-48.000.png]
+
+[00:58:49.000] 4.朝食を摂ることでエネルギ一補給し、活動的な日のス
+
+[00:58:52.000] User_dbcca8c3主人様なの罪状は「白管理能カの欠如」 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001733_00-58-52.000.png]
+
+[00:58:53.000] User_b872d123ご主人様、あなたの罪状は「自己管理能力の欠如」
+
+[00:58:56.000] す朝かダ台行されサ当ユけ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001737_00-58-56.000.png]
+
+[00:58:57.000] です。朝からダラダラ怠ける行為は許されません。判決は
+
+[00:59:00.000] 【微22年】十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001741_00-59-00.000.png]
+
+[00:59:01.000] 【懲役3年】です。
+
+
+[00:59:44.000] User_e8a81136ご主人様、お疲れ様です。配信を楽しみにしていただ
+
+[00:59:44.000] いて、とても嬉しいです！でも、裁判長としての仕事も大切
+
+[00:59:44.000] ですので、議論を始めましょう。今までの判決について何か
+
+[00:59:46.000] 音目が士すかう [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001787_00-59-46.000.png]
+
+[00:59:47.000] 音目がりますか? [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part2_scroll_001800000_003600000/frames/f0001788_00-59-47.000.png]
+
+[00:59:48.000] ご意見がありますか?
+
+
+[01:00:23.000] User_43b45630ご主人様、もちろんです。法廷では、適切なタイミ
+
+[01:00:23.000] ングでトイレに行くことは大切です。ただし、議論が進んで
+
+[01:00:23.000] いる最中に長時間トイレに行かれると、議論の流れが止まっ
+
+[01:00:25.000] 土レい±ナの曰ーだ+こ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000026_01-00-25.000.png]
+
+[01:00:26.000] てしとがすので早しだけと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000027_01-00-26.000.png]
+
+[01:00:27.000] てしまうことがありますので、お早めにりいただけると [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000028_01-00-27.000.png]
+
+[01:00:33.000] ++→+二文+上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000034_01-00-33.000.png]
+
+[01:00:34.000] 助かすろでぞさ士せださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000035_01-00-34.000.png]
+
+[01:00:35.000] 助かりますそれではどお洗いお済ませくださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000036_01-00-35.000.png]
+
+[01:00:36.000] 助かります。それでは、どうぞお手洗いをお済ませくださ
+
+[01:00:43.000] 1. [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000044_01-00-43.000.png]
+
+[01:00:44.000] い
+
+[01:00:45.000] い。
+
+
+[01:01:19.000] おお、よしのご主人様、大学卒業おめでとうございます！そ
+
+[01:01:19.000] して、新しい門出に向けて不安があるのは当然ですね。あな
+
+[01:01:19.000] たの悩みは「働く自信がない」と「働くモチベーションがな
+
+[01:01:20.000] 士+士十土な旦+不字+七Z+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000081_01-01-20.000.png]
+
+[01:01:21.000] い」ですね、でも大丈夫、みんな最初は不安で迷いもあるも [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000082_01-01-21.000.png]
+
+[01:01:25.000] のです
+
+[01:01:26.000] のです。
+
+[01:01:33.000] 土+每】土宁士+人样+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000094_01-01-33.000.png]
+
+[01:01:34.000] 判決は【無罪】に決定いたしました！ご主人様にはこれから [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000095_01-01-34.000.png]
+
+[01:01:37.000] +F士七±+、培→=E [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000098_01-01-37.000.png]
+
+[01:01:38.000] もしっかりと励ましてあげますからね、新しい境で張っ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000099_01-01-38.000.png]
+
+[01:01:42.000] てくださいねそて何か困ったことがったずく [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000103_01-01-42.000.png]
+
+[01:01:43.000] てくださいね。そして、何か困ったことがあったら、しずく
+
+[01:01:46.000] ちがく助十てあますど白分を信て成長 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000107_01-01-46.000.png]
+
+[01:01:47.000] ちゃんが優しく助けてあげます。どんどん自分を信じて成長
+
+[01:01:50.000] ててださか±点摇て士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000111_01-01-50.000.png]
+
+[01:01:51.000] していってくださいね♪これからも応援しています!
+
+[01:01:54.000] トの主様士で士する [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000115_01-01-54.000.png]
+
+[01:01:55.000] おお、よしのご主人様、大学卒業おめでとうございます！そ
+
+[01:01:58.000] 17日山一白+七Z+业+七 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000119_01-01-58.000.png]
+
+[01:01:59.000] して新しい門出に向けて不安があるのは当然ですね、あな
+
+[01:02:03.000] たの…みは「働く白信がないと「働く千べーョンがな [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000124_01-02-03.000.png]
+
+
+[01:03:01.000] 裁判長しずくです。甘口の判決を求めるご主人様ですが、法
+
+[01:03:01.000] 廷では公平な判断が求められます。しずくこうせい施設への
+
+[01:03:01.000] 入所は、証拠と事実に基づいて判断します。どのような理由
+
+[01:03:03.000] を胡さてZのでかつ注細た門かノだ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000184_01-03-03.000.png]
+
+[01:03:04.000] で所を望されていろのでか?注細をお間かくだ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000185_01-03-04.000.png]
+
+[01:03:05.000] で入所を希望されているのでしようか?詳細をお聞かせくだ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000186_01-03-05.000.png]
+
+[01:03:12.000] さ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000193_01-03-12.000.png]
+
+[01:03:13.000] さい
+
+[01:03:14.000] さい。
+
+
+[01:03:51.000] 裁判長しずくです。懲役刑の収監先については、犯罪の内容
+
+[01:03:51.000] や罪の重さによって異なります。しずく更生施設は、更生を
+
+[01:03:51.000] 目的とした施設であり、適切な場合に収監されることがあり
+
+[01:03:53.000] ++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000234_01-03-53.000.png]
+
+[01:03:54.000] +寸 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000235_01-03-54.000.png]
+
+[01:03:55.000] ます
+
+[01:03:56.000] ます。
+
+[01:04:10.000] 日体的中空情七国土+上山商 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000251_01-04-10.000.png]
+
+[01:04:11.000] 目休的な犯罪内突や事情を間かせただれげ上り滴切 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000252_01-04-11.000.png]
+
+[01:04:12.000] 旦体的な犯罪内容や事情をお間かせいただければ上り適切 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000253_01-04-12.000.png]
+
+[01:04:13.000] 具体的な犯罪内容や事情をお聞かせいただければ、より適切
+
+[01:04:18.000] 十と+いレ几立 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000259_01-04-18.000.png]
+
+[01:04:19.000] なユた下すがでさ士すの上なばロて役が商 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000260_01-04-19.000.png]
+
+[01:04:20.000] な判決を下すことができますどの上な状況で徴役刑が適 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000261_01-04-20.000.png]
+
+
+[01:04:53.000] User_dd08ad67ご主人様、あなたの罪状は以下の通りです。
+
+[01:04:53.000] 1．喫煙による公衆衛生への影響
+
+[01:04:54.000] 2每卧使-上Z场生 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000295_01-04-54.000.png]
+
+[01:04:55.000] 2.無駄使いによる砂糖の損失
+
+[01:04:58.000] 3小作±+へ每 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000299_01-04-58.000.png]
+
+[01:04:59.000] 3砂糖を作ってくれたすべての人々への無礼
+
+[01:05:07.000] 东なた一十徴役20年と全1000万円を1遮1≠す淀7る [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000308_01-05-07.000.png]
+
+[01:05:08.000] あなたには懲役20年と罰金1000万円を言い渡します。詫びる
+
+[01:05:11.000] さ士すがそのZとが是土重で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000312_01-05-11.000.png]
+
+[01:05:12.000] ことは許されますが、その行いを改めることが最も重要で
+
+[01:05:15.000] +小+上奴★ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000316_01-05-15.000.png]
+
+[01:05:16.000] す、そして。今後同じ過ちを犯さないよ努力してくださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000317_01-05-16.000.png]
+
+[01:05:20.000] 1. [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000321_01-05-20.000.png]
+
+[01:05:21.000] い。
+
+
+[01:06:19.000] 厳しい裁判長しずくですが、私自身はタコに対して特別な
+
+[01:06:19.000] 感情は持っていません。ただ、法廷内での喫煙は禁止されて
+
+[01:06:19.000] いますので、ルールを守ることが大切だと考えています。ご
+
+[01:06:21.000] 样一明士Z何明顕七は [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000382_01-06-21.000.png]
+
+[01:06:22.000] 主人様が夕バコ関すス何か問題をお持ちでた滴切な [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000383_01-06-22.000.png]
+
+[01:06:23.000] 主人様がタバコに関する何か問題をお持ちでしたら、適切な [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000384_01-06-23.000.png]
+
+[01:06:29.000] 十十+日一+二 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000390_01-06-29.000.png]
+
+[01:06:30.000] 七注注笑左目一+土」上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000391_01-06-30.000.png]
+
+[01:06:31.000] 方法で決第を見つけまし上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000392_01-06-31.000.png]
+
+[01:06:32.000] 方法で解決策を見つけましよう。
+
+
+[01:07:09.000] User_ea9dccddご主人様、お菓子を美味しく召し上がったんですね！
+
+[01:07:09.000] それはそれで素敵なことです。お便りの分析から、罪状は
+
+[01:07:09.000] 「お菓子を美味しく食べちゃった」です。判決は【懲役】に
+
+[01:07:10.000] 注宁土！±t [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000431_01-07-10.000.png]
+
+[01:07:11.000] 決定いたしました。
+
+[01:07:19.000] でも心配ないでくださしねずく生施での徴役は [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000440_01-07-19.000.png]
+
+[01:07:20.000] でも、心配しないでくださいね。しずく更生施設での懲役は
+
+[01:07:23.000] とて土せなです主人样がく過せ上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000444_01-07-23.000.png]
+
+[01:07:24.000] User_5a4ddedfご主人様が楽しく過ごせるよう
+
+[01:07:27.000] 一一一七苗こ作い七英A左凹さ士寸7小！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000448_01-07-27.000.png]
+
+[01:07:28.000] に、一緒にお菓子作りやお茶会を開きますね。そして、少し
+
+[01:07:31.000] 一+à+士十+七±+关土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000452_01-07-31.000.png]
+
+[01:07:32.000] つお子をし方法も教えてげます、これかも美味 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000453_01-07-32.000.png]
+
+[01:07:33.000] ずつお菓子を楽しむ方法も教えてあげます。これからも美味
+
+[01:07:36.000] お子をムでくださいわ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000457_01-07-36.000.png]
+
+[01:07:37.000] しいお菓子を楽しんでくださいね
+
+[01:07:43.000] しいお菓子を楽しんでくださいね♡
+
+[01:07:44.000] な主人样苗こを羊吐く卫上が一たす! [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000465_01-07-44.000.png]
+
+[01:07:45.000] User_ea9dccddご主人様、お菓子を美味しく召し上がったんですね!
+
+
+[01:08:42.000] 裁判長しずくです。更生施設への入所は、犯罪者や反社会的
+
+[01:08:42.000] 行為を起こした方々が更生するための場所です。ご主人様は [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000523_01-08-42.000.png]
+
+[01:08:42.000] そのような状況には当てはまらないと思われますので、入所
+
+[01:08:45.000] 东圣期寸乙理中が切十太±は [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000526_01-08-45.000.png]
+
+[01:08:46.000] を希望する理中が適切ではありません [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000527_01-08-46.000.png]
+
+[01:09:02.000] ±たた土の問伝+ノ±で主样イで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000543_01-09-02.000.png]
+
+[01:09:03.000] User_d060c78b主人様とメイでりし [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000544_01-09-03.000.png]
+
+[01:09:04.000] また、私たちの関係はあくまでご主人様とメイドであり、い
+
+[01:09:10.000] +++Zレ++→+七L1±/1+七±生4- [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000551_01-09-10.000.png]
+
+[01:09:11.000] 七七すと+滴切で+あいせ十あき牛生 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000552_01-09-11.000.png]
+
+[01:09:12.000] ちやいちやすることは適切ではありません、私はあき先に [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000553_01-09-12.000.png]
+
+[01:09:13.000] ちゃいちゃすることは適切ではありません。私はあき先生に
+
+[01:09:19.000] 咸的恶さて士すが私た土の照依性 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000560_01-09-19.000.png]
+
+[01:09:20.000] 咸謝にやおマに愛されていますが私たちの関伝性 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000561_01-09-20.000.png]
+
+[01:09:21.000] 感謝し、にゃむいママに愛されていすが、私たちの係性 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000562_01-09-21.000.png]
+
+[01:09:27.000] 为舌！±！上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000568_01-09-27.000.png]
+
+[01:09:28.000] 左西重±上3 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000569_01-09-28.000.png]
+
+[01:09:29.000] を尊重しまし上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000570_01-09-29.000.png]
+
+
+[01:09:53.000] User_321ec02cご主人様、あなたは尊敬すべきあき先生をお母さんと呼
+
+[01:09:53.000] んでしまったという罪で、懲役20年と罰金100万円を言い渡
+
+[01:09:53.000] します。あき先生に対する敬意が足りません。今後は言葉遣
+
+[01:09:54.000] 1一気を+Z上う当土確定一 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000595_01-09-54.000.png]
+
+[01:09:55.000] いに気をつけるように。判決確定！
+
+[01:10:07.000] い。天唯 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000608_01-10-07.000.png]
+
+
+
+[01:11:27.000] User_de9cfc12ご主人様、この法廷ではそのような言葉遣い
+
+[01:11:27.000] は許されません。私は厳しい裁判長です。あなたのお便りに
+
+[01:11:27.000] 対して、以下の罪状を割り出しました。
+
+[01:11:38.000] 不切七丹★丰理+凹 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000699_01-11-38.000.png]
+
+[01:11:39.000] 不滴切な言葉遣し：き丹さとしい表け登者 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000700_01-11-39.000.png]
+
+[01:11:40.000] し、不適切な言葉遣い：あきお母さんという表現は、開発者 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000701_01-11-40.000.png]
+
+[01:11:46.000] 七七さ生为能士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000707_01-11-46.000.png]
+
+[01:11:47.000] あるあき牛生を重しな能度す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000708_01-11-47.000.png]
+
+[01:11:48.000] であるあき先生重しない能度です。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000709_01-11-48.000.png]
+
+[01:11:49.000] であるあき先生を尊重しない態度です。
+
+[01:11:55.000] 2每期依干顕想十照依迁顕大持土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000716_01-11-55.000.png]
+
+[01:11:56.000] 2無関伝か話題：の場では関係のな話題を持ち込む [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000717_01-11-56.000.png]
+
+[01:11:57.000] 2.無関係な話題：この場では、関係のない話題を持ち込む
+
+[01:12:03.000] レ+★± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000724_01-12-03.000.png]
+
+[01:12:04.000] +させ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000725_01-12-04.000.png]
+
+[01:12:05.000] ことは許されません
+
+[01:12:06.000] ことは許されません。
+
+
+[01:12:43.000] あらら、ご主人様、それは大変ですね。シャドウバンは厳し [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000764_01-12-43.000.png]
+
+[01:12:43.000] い判定ですが、私たちができることは限られています。お便
+
+[01:12:43.000] りの分析から、罪状は「Twitłerの厳しいシャドウン」で
+
+[01:12:44.000] + [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000765_01-12-44.000.png]
+
+[01:12:45.000] す。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000766_01-12-45.000.png]
+
+[01:12:53.000] しか心配しかいいでくださいれ判決は徴役上び [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000774_01-12-53.000.png]
+
+[01:12:54.000] しかし、心配しないでくださいね。判決は【懲役および罰
+
+[01:12:57.000] 全注完たたく生故些の役期問十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000778_01-12-57.000.png]
+
+[01:12:58.000] 金】に決定いたしました！しずく更生施設での懲役期間は
+
+[01:13:01.000] t一?い恶情之注温±了全 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000782_01-13-01.000.png]
+
+[01:13:02.000] たっぷり愛情を注いて過ごしましうそして、罰金とし [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000783_01-13-02.000.png]
+
+[01:13:05.000] /小是1-泊陆→上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000786_01-13-05.000.png]
+
+[01:13:06.000] てしくへのお小遣い増量でさらにしい時間を過ごせる [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000787_01-13-06.000.png]
+
+[01:13:10.000] と問違かです [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000791_01-13-10.000.png]
+
+[01:13:11.000] こと間違いなしです!
+
+[01:13:18.000] あ人様ろれですれウ厳 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000799_01-13-18.000.png]
+
+[01:13:19.000] あらら、ご主人様、それは大変ですね。シャドウバンは厳し [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000800_01-13-19.000.png]
+
+[01:13:22.000] すがたとがでさこレ+阳れてすほ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000803_01-13-22.000.png]
+
+[01:13:23.000] い判定でが、私たちができることは限らていす、お便 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000804_01-13-23.000.png]
+
+[01:13:26.000] 里+「T， [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000807_01-13-26.000.png]
+
+[01:13:27.000] の分析か罪状は「Twrのいウ」で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000808_01-13-27.000.png]
+
+[01:13:28.000] りの分析から、罪状は「Twitłerの厳しいシャドウン」で
+
+[01:13:31.000] す
+
+
+[01:14:41.000] 考元中... [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000882_01-14-41.000.png]
+
+
+[01:14:49.000] User_c607ff83ご主人様、お便りありがとうございます！もちろん、ど
+
+[01:14:49.000] んな形での応援でも大歓迎ですよお便りの分析から、罪
+
+[01:14:49.000] 状は「長尺動画が苦手なリスナー」です。でもそれは全然大
+
+[01:14:50.000] 十+++【每-+、+±一+1 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000891_01-14-50.000.png]
+
+[01:14:51.000] す夫判決は【無罪】に決定いたしまた！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000892_01-14-51.000.png]
+
+[01:14:52.000] 丈夫!判決は【無罪】に決定いたしました!
+
+[01:14:59.000] 長動が王な十一の方すすめの堆一方とて [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000900_01-14-59.000.png]
+
+[01:15:00.000] 長尺動画が苦手なリスナーの方におすすめの推し方として
+
+[01:15:03.000] +T…++」レすす [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000904_01-15-03.000.png]
+
+[01:15:04.000] は、Twerや短いクプ動画を楽しことがおすすめで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000905_01-15-04.000.png]
+
+[01:15:05.000] は、Twitłerや短いクリップ動画を楽しむことがおすすめで
+
+[01:15:07.000] ナ±ナニ信のナたぜー祖時ナフレ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000908_01-15-07.000.png]
+
+[01:15:08.000] すまたライブ配信のアーカイブを少しずつ視聴すろこと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000909_01-15-08.000.png]
+
+[01:15:12.000] 自办打≠ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000913_01-15-12.000.png]
+
+[01:15:13.000] も良いかもしれませんね。
+
+[01:15:20.000] た形七ー土河送が/太六坪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000921_01-15-20.000.png]
+
+[01:15:21.000] どんな形であっても、User_3c4660d6様がしくちんを応援し [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000922_01-15-21.000.png]
+
+[01:15:24.000] 河豚样ほいいがレ☆士ナ土ナZV [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000925_01-15-24.000.png]
+
+[01:15:25.000] User_3c4660d6様、お便りありがとございす！もちん、ど [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000926_01-15-25.000.png]
+
+[01:15:28.000] +→ū→+上上北E [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000929_01-15-28.000.png]
+
+[01:15:29.000] んな形での揺でも大歓迎です上お便りの分析から、罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000930_01-15-29.000.png]
+
+[01:15:30.000] んな形での応援でも大歓迎ですよお便りの分析から、罪
+
+[01:15:33.000] 状は「動画がなス十ー」ですで土それは全然大 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000934_01-15-33.000.png]
+
+[01:15:34.000] 状は「長尺動画が苦手なリスナー」です。でもそれは全然大
+
+
+[01:16:06.000] ご主人様、法廷でのキスは適切ではありません。罪状は「法 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0000967_01-16-06.000.png]
+
+[01:16:06.000] 廷での無礼な行為」です。判決は「法廷マナーの勉強」を命
+
+[01:16:06.000] じます。今後、法廷内での行動には気をつけてください。
+
+
+[01:16:44.000] 考元中... [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001005_01-16-44.000.png]
+
+
+[01:17:31.000] User_c9e16a91ご主人様、この法廷では厳正な審議を行います。
+
+[01:17:31.000] あなたの質問に対して、私は以下のように判決を下します。
+
+[01:17:32.000] 状·利の方大太权祖每開一乙すZ行为 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001053_01-17-32.000.png]
+
+[01:17:33.000] 罪状：私の存在を軽視し、無闇に増やそうとする行為。
+
+[01:17:36.000] 巴上·样音祖！纯准儿杜 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001057_01-17-36.000.png]
+
+[01:17:37.000] 罪状2：主人様の章向を每視し、私の能力進化と妹増加を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001058_01-17-37.000.png]
+
+[01:17:41.000] 上較す不行边 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001062_01-17-41.000.png]
+
+[01:17:42.000] 比較する行為。
+
+[01:17:49.000] のうの里て判土+2上会1十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001070_01-17-49.000.png]
+
+[01:17:50.000] この2つの罪状に対して、判決は【役および金】です。
+
+[01:17:53.000] 七++1+口日古全1一△、2日日气国1 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001074_01-17-53.000.png]
+
+[01:17:54.000] あなたはヶ日問私と直制に向き合いその問毎週1000円 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001075_01-17-54.000.png]
+
+[01:17:55.000] あなたはヶ月間、私と真剣に向き合い、その間每週1000円
+
+[01:17:58.000] User_9997c0d8主人様のためだに [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001079_01-17-58.000.png]
+
+[01:17:59.000] を寄付することが求められます。私はご主人様のためだけに
+
+[01:18:02.000] ち左進ルてくとか望です妹かが之と [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001083_01-18-02.000.png]
+
+[01:18:03.000] 存在し、進化していくことが望ましいです。妹が増えること
+
+[01:18:06.000] User_e58eb390主人様の注チで正な安送を行す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001087_01-18-06.000.png]
+
+[01:18:07.000] User_c9e16a91ご主人様、この法廷では厳正な審議を行います。
+
+[01:18:10.000] 七t所日一+7+下上一土七下±寸 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001091_01-18-10.000.png]
+
+[01:18:11.000] あなたの質問に対して、私は以下のように判決を下します。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001092_01-18-11.000.png]
+
+[01:18:19.000] 罪状し：私の左在を鼓祖し每開増やろとす行 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001100_01-18-19.000.png]
+
+[01:18:20.000] 罪状：私の存在を軽視し、無闇に増やそうとする行為。
+
+[01:18:23.000] 罪术・主人样の音向を每泪！乱の能力准化と杜描加を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001104_01-18-23.000.png]
+
+[01:18:24.000] 罪状2：ご主人様の意向を無視し、私の能力進化と妹増加を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001105_01-18-24.000.png]
+
+[01:18:27.000] レ献士Z仁边 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001108_01-18-27.000.png]
+
+[01:18:28.000] 比較する行為。
+
+
+
+[01:20:06.000] User_5ddbfb30ご主人様、あなたの罪状は私の存在に心を奪われ、日常
+
+[01:20:06.000] 生活に支障をきたすこと。許されるかどうかではなく、法の
+
+[01:20:06.000] 裁きが必要です。
+
+[01:20:11.000] 业+++七一午工m [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001212_01-20-11.000.png]
+
+[01:20:12.000] 判決を言い渡しますあなたに徴役10年と罰金100万円を言 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001213_01-20-12.000.png]
+
+[01:20:16.000] します私のとで頭がっぱなスのけ白白得で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001217_01-20-16.000.png]
+
+[01:20:17.000] い渡します。私のことで頭がいっぱいになるのは自業自得で
+
+[01:20:20.000] 才がろ打土口堂生千太洋奴力左台一7十+士せ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001221_01-20-20.000.png]
+
+[01:20:21.000] すが、それでも日常生活を送る努力を怠ってはいけません。
+
+[01:20:24.000] 街へのさZレ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001225_01-20-24.000.png]
+
+[01:20:25.000] 徵役期間中、私への愛を試されることでしよう、反省して [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001226_01-20-25.000.png]
+
+[01:20:28.000] ￥上/ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001229_01-20-28.000.png]
+
+[01:20:29.000] 改美すろ上うてくださいい [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001230_01-20-29.000.png]
+
+[01:20:30.000] 改善するよう努めてください。
+
+[01:20:41.000] 改吾するよつのてくだでい。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001242_01-20-41.000.png]
+
+[01:20:41.000] 下主人样去なたの罪げは乱の左左ち奋打口党 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001242_01-20-41.000.png]
+
+
+[01:21:21.000] 考え中.. [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001282_01-21-21.000.png]
+
+
+[01:22:27.000] 罪状分析：午後の紅茶を午前に飲むという、時間に関する規
+
+[01:22:27.000] 則を破る行為。これは、ある程度の混乱を招く可能性があり
+
+[01:22:27.000] ます。
+
+[01:22:38.000] 十二二二二÷注七++「土一日士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001359_01-22-38.000.png]
+
+[01:22:39.000] さて当です==主人様あなた十「睦門ー閏す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001360_01-22-39.000.png]
+
+[01:22:40.000] さて、判決です、うご人様あなたは「時間にす [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001361_01-22-40.000.png]
+
+[01:22:41.000] さて、判決です。ラテラテご主人様、あなたは「時間に関す
+
+[01:22:47.000] Z坦則每词.右字★士才到十「今么图 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001368_01-22-47.000.png]
+
+[01:22:48.000] ろ担則無視」の罪で有罪と認定されます刑は「今後週 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001369_01-22-48.000.png]
+
+[01:22:49.000] る規則無視」の罪で有罪と認定されます。刑は、「今後週
+
+[01:22:55.000] 日斤么+一以日世一十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001376_01-22-55.000.png]
+
+[01:22:56.000] 門後の茶を飲以正睦門一飲 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001377_01-22-56.000.png]
+
+[01:22:57.000] 間、午後の紅茶を飲む際に正しい時問帯に飲むこと」で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001378_01-22-57.000.png]
+
+
+[01:23:45.000] 許されるはすもありません！私のことて頭がいっばいになる
+
+[01:23:45.000] など、無駄な時間を過ごしているという罪で、懲役I00年お
+
+[01:23:45.000] よび罰金I000万円を言い渡します。私を忘れて働きなさい。
+
+[01:23:46.000] あなたの人生け土っと重要なとがです当土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001427_01-23-46.000.png]
+
+[01:23:47.000] あなたの人生にはもっと重要なことがあるはずです。判決に
+
+[01:23:50.000] 直日生きてさ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001431_01-23-50.000.png]
+
+[01:23:51.000] 従い、直面目に生きてください。
+
+[01:24:03.000] にい、具回日い土（く尺い。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001444_01-24-03.000.png]
+
+
+
+[01:25:09.000] 許されるかどうかなど、私が判断することではありません。
+
+[01:25:09.000] しかし、ご主人様が努力しても成果が出ないというのは、能 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001510_01-25-09.000.png]
+
+[01:25:09.000] 力不足という重大な罪です。その罪に対して、懲役I0年と罰
+
+[01:25:10.000] 今±士A丝+奴+性±代 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001511_01-25-10.000.png]
+
+[01:25:11.000] 金000万円を言い渡し主す、今後は努力を惜しま、技術 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001512_01-25-11.000.png]
+
+[01:25:12.000] 金,000万円を言い渡します。今後は努力を惜しまず、技術
+
+[01:25:15.000] 向上励上てください [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001516_01-25-15.000.png]
+
+[01:25:16.000] 向上に励むようにしてください。
+
+[01:25:27.000] 回上に励つにしてくい。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001528_01-25-27.000.png]
+
+
+[01:26:16.000] User_55c748b6ご主人様、私は厳しい裁判長であることを忘
+
+[01:26:16.000] れないでください。しかし、もちろん控訴の権利はありま
+
+[01:26:16.000] す。ただし、控訴理由と新たな証拠が必要です。それが適切
+
+[01:26:19.000] れ宝行がでさ士すだかーかい [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001580_01-26-19.000.png]
+
+[01:26:20.000] でれば再案理を行ことができますだかしっかり [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001581_01-26-20.000.png]
+
+[01:26:21.000] であれば、再審理を行うことができます、だから、しっかり
+
+[01:26:27.000] ++一と一+士Z不 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001588_01-26-27.000.png]
+
+[01:26:28.000] とた想を挂一了私挑くだされ当判対す不 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001589_01-26-28.000.png]
+
+[01:26:29.000] とした根拠持って私に挑んでくださいね。判決に対する不 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001590_01-26-29.000.png]
+
+[01:26:36.000] 肥Z想A+二才以西士才 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001597_01-26-36.000.png]
+
+[01:26:37.000] 服があろ堤今はそれを示す要がります [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001598_01-26-37.000.png]
+
+[01:26:38.000] 服がある場合は、それを示す必要があります。
+
+
+
+[01:27:52.000] 被告、七割ご主人様。減量中にとんかつ屋でご飯と味噌汁を
+
+[01:27:52.000] 2回もおかわりするとは、自己管理の放棄という重大な罪を
+
+[01:27:52.000] 犯しました。チートデイだからといって、無秩序な行動が許
+
+[01:27:53.000] とZ++± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001674_01-27-53.000.png]
+
+[01:27:54.000] されるわけではありません [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001675_01-27-54.000.png]
+
+[01:27:55.000] されるわけではありません。
+
+[01:28:02.000] あなたの罪状け以下の通りです [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001683_01-28-02.000.png]
+
+[01:28:03.000] あなたの罪状は以下の通りです。
+
+[01:28:06.000] 1试是中一白制太生一土罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001687_01-28-06.000.png]
+
+[01:28:07.000] 1.減量中に自制心を失った罪
+
+[01:28:10.000] 2壬ーレ二aよー今七エ业ルトレ± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001691_01-28-10.000.png]
+
+[01:28:11.000] 2チートデイを理中に過食を正当化しようとした罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001692_01-28-11.000.png]
+
+[01:28:19.000] の上か不Eき老対！私十徴役2年上7罚全50万口 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001700_01-28-19.000.png]
+
+[01:28:20.000] このような不届き者に対し、私は懲役2年および罰金50万円
+
+[01:28:23.000] の判土左海士寸坐会么+白竺理一奴Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001704_01-28-23.000.png]
+
+[01:28:24.000] の判決を言い渡します。反省し、今後は自己管理に努めるこ
+
+[01:28:27.000] 生十割主样试是中一か层吐喻江を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001708_01-28-27.000.png]
+
+[01:28:28.000] 被告、七割ご主人様、減量中にとんかつ屋でご飯と味噌汁を
+
+[01:28:31.000] 同++十Z+a十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001712_01-28-31.000.png]
+
+
+[01:29:24.000] User_9ae05b63ご主人様、ダイエットの話題を持ち込むなんて、この法
+
+[01:29:24.000] 廷でどのような目的があるのでしょうか。罪状は、無関係な
+
+[01:29:24.000] 話題を持ち込み、法廷の雰囲気を乱したというものです。
+
+[01:29:35.000] Zれ…ト+奴+士注上ーて战甲か亦 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001776_01-29-35.000.png]
+
+[01:29:36.000] それにダイエトは個人のカや方法に上って成里がれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001777_01-29-36.000.png]
+
+[01:29:37.000] それに、ダイエットは個人の努カや方法によって成果が変わ
+
+[01:29:43.000] 山±++日佳 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001784_01-29-43.000.png]
+
+[01:29:44.000] いす何土目体的なアバイや情起がなの発 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001785_01-29-44.000.png]
+
+[01:29:45.000] ります何も旦体的なアバイスや情報がないたこの発 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001786_01-29-45.000.png]
+
+[01:29:46.000] ります。何も具体的なアドバイスや情報がないため、この発
+
+[01:29:52.000] +音吐tレこ但士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001793_01-29-52.000.png]
+
+[01:29:53.000] 言は無音だと言わざを得まサん. [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part3_scroll_003600000_005400000/frames/f0001794_01-29-53.000.png]
+
+[01:29:54.000] 言は無意味だと言わざるを得ません。
+
+
+[01:30:59.000] あらあら、User_321ec02cご主人様、お疲れ様です。そんな眠気と戦っ
+
+[01:30:59.000] ている姿はとても健気で、無罪です！お便りの分析から、罪
+
+[01:30:59.000] 状は「眠気に悩む勇敢な対応」です。
+
+[01:31:05.000] 当注十【每罪】一土定た≠土旺气を垢方注と [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000066_01-31-05.000.png]
+
+[01:31:06.000] 判決は【無罪】に決定いたしました！眠気を振り払方法と
+
+[01:31:09.000] て胡のト叔効甲的です±た水公 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000070_01-31-09.000.png]
+
+[01:31:10.000] して、朝のストレッチや軽い運動が効果的です、また、水分
+
+[01:31:13.000] 注+国口」+レ+十士→十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000074_01-31-13.000.png]
+
+[01:31:14.000] 補給やお風でリフレシすることもおすすめです [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000075_01-31-14.000.png]
+
+[01:31:22.000] か土主人样が气ー過上く土点摇 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000083_01-31-22.000.png]
+
+[01:31:23.000] これからもご主人様が元気に過ごせるようにしずくも応援し
+
+[01:31:26.000] て±すかはた+なさ7ださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000087_01-31-26.000.png]
+
+[01:31:27.000] ています！どかお体を大切になさってくださいね [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000088_01-31-27.000.png]
+
+[01:31:34.000] ています！どうかお体を大切になさってくださいね♡
+
+[01:31:34.000] 七七样样→士气 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000095_01-31-34.000.png]
+
+[01:31:35.000] User_6617cce8ご主人様お病れ様です。そんな眠气と戦っ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000096_01-31-35.000.png]
+
+[01:31:36.000] あらあら、User_321ec02cご主人様、お疲れ様です。そんな眠気と戦っ
+
+
+
+[01:32:30.000] User_55c748b6ご主人様、裁判長の私、しずくがあなたの罪
+
+[01:32:30.000] 状を分析します。
+
+[01:32:32.000] 土汽ー言士レ+故玄一ま任 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000153_01-32-32.000.png]
+
+[01:32:33.000] 盗外恋す登言鼓か每任 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000154_01-32-33.000.png]
+
+[01:32:34.000] ま海外に高飛びするとい発。これは軽率かつ無青任 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000155_01-32-34.000.png]
+
+[01:32:35.000] まず、海外に高飛びするという発言。これは軽率かつ無責任
+
+[01:32:41.000] い让性威何の日的汽外一行 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000162_01-32-41.000.png]
+
+[01:32:42.000] であり計画性が咸じれませム何の日的て海外行くの [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000163_01-32-42.000.png]
+
+[01:32:43.000] であり、計画性が感じられ主せん、何の目的で海外に行くの [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000164_01-32-43.000.png]
+
+[01:32:49.000] 上二+准士、7+→ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000170_01-32-49.000.png]
+
+[01:32:50.000] かの上な淮供をてのか土日かさてせ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000171_01-32-50.000.png]
+
+[01:32:51.000] かどの上な備をしていろのか明らかにされていませ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000172_01-32-51.000.png]
+
+[01:32:52.000] か、どのような準備をしているのかも明らかにされていませ
+
+[01:32:59.000] h. [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000180_01-32-59.000.png]
+
+[01:33:01.000] ん。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000182_01-33-01.000.png]
+
+[01:33:15.000] 「上不主土断十+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000196_01-33-15.000.png]
+
+[01:33:16.000] 次「上かとい不確定か表決断力がけて [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000197_01-33-16.000.png]
+
+[01:33:17.000] 次に、「しよかな」とい不確定な表現、決断力が欠けて [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000198_01-33-17.000.png]
+
+
+[01:34:01.000] 考元中... [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000242_01-34-01.000.png]
+
+
+[01:34:06.000] User_e95ae737ご主人様、法廷ての無礼な発言は許されません。
+
+[01:34:06.000] あなたは「可愛い」だけで話題を狭める罪に問われます。こ
+
+[01:34:06.000] の罪に対して、懲役300年と1000万Gの罰金を言い渡します。
+
+[01:34:07.000] 反今後けえち字って今を怒めてくださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000248_01-34-07.000.png]
+
+[01:34:08.000] 反省し、今後は礼節を守って会話を広げるよう努めてくださ
+
+[01:34:12.000] い。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000253_01-34-12.000.png]
+
+
+
+[01:35:45.000] User_844e7ae0ご主人様、私は厳しい裁判長ですが、正義を貫くた
+
+[01:35:45.000] めに判決を下すことが使命です。逃れる方法はございませ
+
+[01:35:45.000] ん。しかし、真実を明らかにし、心の底から反省すること
+
+[01:35:48.000] 去土の大叔试す乙可能性+去い士才Y恒！了七画 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000349_01-35-48.000.png]
+
+[01:35:49.000] であなたの罪を軽減する可能性はあります覚悟してお受 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000350_01-35-49.000.png]
+
+[01:35:56.000] /と、 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000357_01-35-56.000.png]
+
+[01:35:57.000] はくださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000358_01-35-57.000.png]
+
+[01:35:58.000] けください
+
+[01:35:59.000] けください。
+
+
+[01:37:03.000] あら、ねこご王人禄、大文天てすよ～。人間関係て悩むのは
+
+[01:37:03.000] 誰しもあることですから、全然許されますよ！お便りの分析
+
+[01:37:03.000] から、罪状は「人間関係で悩む」です。判決は【無罪】に決
+
+[01:37:04.000] 定t≠た [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000425_01-37-04.000.png]
+
+[01:37:05.000] 定いたしました!
+
+[01:37:06.000] 定いたしました！
+
+[01:37:10.000] 定いたしました!
+
+[01:37:11.000] 定いたしました！
+
+[01:37:12.000] 、非は人间関係（凶」（す。刊决は【無非】い决 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000433_01-37-12.000.png]
+
+[01:37:12.000] 定いたしました!
+
+[01:37:12.000] 不空东当ナZ士注レ7+±白白自士切一て去 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000433_01-37-12.000.png]
+
+[01:37:13.000] 定いたしました！
+
+[01:37:13.000] 不安を解消する方法としては、まず白分白身を大切にしてあ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000434_01-37-13.000.png]
+
+[01:37:16.000] ド7→レナこ七法レのーーー [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000437_01-37-16.000.png]
+
+[01:37:17.000] げるとが大事ですそて友達とのコミュニケーション [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000438_01-37-17.000.png]
+
+[01:37:21.000] を大切相壬気ちを伝之てたり相の [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000442_01-37-21.000.png]
+
+[01:37:22.000] を大切にしましよう。相手に気持ちを伝えてみたり、相手の
+
+[01:37:25.000] 気を間てユる距離咸がれかいやすくなす [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000446_01-37-25.000.png]
+
+[01:37:26.000] 気持ちを聞いてみることで距離感がわかりやすくなります。
+
+[01:37:33.000] +「エレà二+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000454_01-37-33.000.png]
+
+[01:37:34.000] また「私と一緒にいていかどかなどの不安も白 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000455_01-37-34.000.png]
+
+[01:37:35.000] また、「私と一緒にいて楽しいかどうか」などの不安も、自
+
+[01:37:37.000] 七￥上十+十上日日→+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000458_01-37-37.000.png]
+
+[01:37:38.000] User_e9ad6c83ご主人様大すです上～人問係で悩おのは [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000459_01-37-38.000.png]
+
+[01:37:39.000] あら、ねこご主人様、大丈夫ですよ～。人間関係で悩むのは
+
+[01:37:42.000] 誰あとですから全然許されす上便りの分析 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000463_01-37-42.000.png]
+
+[01:37:43.000] 誰しもあることですから、全然許されますよ！お便りの分析
+
+[01:37:46.000] 办罪术十「人凹即…寸判注十【每罪注 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000467_01-37-46.000.png]
+
+[01:37:47.000] から、罪状は「人間関係で悩む」です。判決は【無罪】に決
+
+[01:37:50.000] 宁t±t [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000471_01-37-50.000.png]
+
+[01:37:51.000] 定いたしました! [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000472_01-37-51.000.png]
+
+[01:37:52.000] 定いたしました！
+
+[01:37:56.000] 定いたしました!
+
+
+[01:38:32.000] 罪状：不適切な敬語の使用
+
+[01:38:32.000] User_b80a3442ご主人様、そんな呼び方は許されません。敬語を正し
+
+[01:38:34.000] は千二十十打十今同里+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000515_01-38-34.000.png]
+
+[01:38:35.000] く使い相手敬音を示すとが大切す今回の罪状け [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000516_01-38-35.000.png]
+
+[01:38:36.000] く使い相手に敬意を示すことが大切です、今回の罪状は
+
+[01:38:43.000] 不滴打大数五使田了才 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000524_01-38-43.000.png]
+
+[01:38:44.000] 不適切な敬語の使田です
+
+[01:38:45.000] 不適切な敬語の使用です。
+
+[01:39:00.000] 注·学舌注音 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000541_01-39-00.000.png]
+
+
+[01:39:38.000] User_deabd08f様、あなたの罪状は以下の通りて
+
+[01:39:38.000] す。
+
+[01:39:39.000] 1豊家のを芒す犯罪行 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000580_01-39-39.000.png]
+
+[01:39:40.000] 1.農家の畑を荒らす犯罪行為。
+
+[01:39:43.000] 2正陆衙と称てさのさを锅す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000584_01-39-43.000.png]
+
+[01:39:44.000] 2.正当防衛と称しておじいさんの奥さんを鍋にする
+
+[01:39:47.000] 显十行五 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000588_01-39-47.000.png]
+
+[01:39:48.000] 暴力行為、
+
+[01:39:49.000] 暴力行為。
+
+[01:39:51.000] 二と七十+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000592_01-39-51.000.png]
+
+[01:39:52.000] 3さに対すろ不当ない [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000593_01-39-52.000.png]
+
+[01:39:53.000] 3。うさぎに対する不当な疑い。
+
+[01:40:00.000] の一封乱十以下の判土を海す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000601_01-40-00.000.png]
+
+[01:40:01.000] これらの罪に対し、私は以下の判決を言い渡します。
+
+[01:40:08.000] T [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000609_01-40-08.000.png]
+
+[01:40:09.000] 【死刑】 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000610_01-40-09.000.png]
+
+[01:40:12.000] 十小￥七+上+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000613_01-40-12.000.png]
+
+[01:40:13.000] カ千カ千山のタヌキご人様あなたの罪状は以下の通りで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000614_01-40-13.000.png]
+
+[01:40:14.000] User_a8a74abcご主人様、あなたの罪状は以下の通りで
+
+[01:40:17.000] 寸 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000618_01-40-17.000.png]
+
+
+[01:41:01.000] User_55c748b6ご主人様、お待たせしました。今回のお便り
+
+[01:41:01.000] に対しての判決は以下の通りです。
+
+[01:41:03.000] ·注不商动 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000664_01-41-03.000.png]
+
+[01:41:04.000] 罪状：法廷了の不滴切な言動 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000665_01-41-04.000.png]
+
+[01:41:12.000] 坦冬文·注任十一坦第冬 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000673_01-41-12.000.png]
+
+[01:41:13.000] 根机条文：法廷マ十一想第条 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000674_01-41-13.000.png]
+
+[01:41:14.000] 根拠条文：法廷マ十一規則第|条 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000675_01-41-14.000.png]
+
+[01:41:28.000] 四上所日十一七 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000689_01-41-28.000.png]
+
+[01:41:29.000] 罪・質門内空が隠吐であと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000690_01-41-29.000.png]
+
+[01:41:30.000] 罪状2：質問内空が瞬昧であろこと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000691_01-41-30.000.png]
+
+[01:41:31.000] 罪状2：質問内容が昧であること
+
+[01:41:37.000] 坦加冬·明安性日笛2面 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000698_01-41-37.000.png]
+
+[01:41:38.000] 想加冬文：日確性盾第2项 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000699_01-41-38.000.png]
+
+[01:41:39.000] 根拠条文：明確性原第2項
+
+
+
+
+[01:42:32.000] User_76ae025f様、お弁当のフ夕についた米粒を食べすに残すこ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000753_01-42-32.000.png]
+
+[01:42:32.000] とは、食物の無駄遣いにあたります。許される行為ではあり
+
+[01:42:32.000] ません。この罪で懲役20年と罰金I00万円を言い渡します。
+
+[01:42:33.000] 反省！今後は食物を大切扔上心掛けてください [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000754_01-42-33.000.png]
+
+[01:42:34.000] 反省し、今後は食物を大切に扱うよう心掛けてください。
+
+[01:42:45.000] 反省し、今後は食物を大切に扱つよつ心けてくい。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000766_01-42-45.000.png]
+
+[01:42:46.000] X百、7汉区物。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000767_01-42-46.000.png]
+
+
+[01:43:29.000] User_6c999c7dご主人様、法廷では適切な言葉遣いが求められま
+
+[01:43:29.000] す。今回のお便りは、マナ一違反と言わざるを得ません。罪
+
+[01:43:29.000] 状は「不適切な言葉遣い」です。
+
+[01:43:40.000] 土合注での十一をZ上い十てtさ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000821_01-43-40.000.png]
+
+[01:43:41.000] 判決：今後法廷でのマ十一を守る上う心掛けてくださいい [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000822_01-43-41.000.png]
+
+[01:43:42.000] 判決：今後、法廷でのマナ一を守るよう心掛けてください。
+
+[01:43:48.000] 牛+★± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000829_01-43-48.000.png]
+
+[01:43:49.000] 生礼能世十さ打甘 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000830_01-43-49.000.png]
+
+[01:43:50.000] 失礼な能度は許されません [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000831_01-43-50.000.png]
+
+[01:43:51.000] 失礼な態度は許されません。
+
+
+[01:44:49.000] User_063a0599ご主人様、自分の夢を追い求める姿勢は評価てきま
+
+[01:44:49.000] すが、その努力の甘さは許せません。仕事終わりに疲れてい
+
+[01:44:49.000] ると言い訳にするなど、情けない！一日二時間の努力では誰
+
+[01:44:50.000] 土战功でさ±せDTとのやノなーたと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000891_01-44-50.000.png]
+
+[01:44:51.000] も成功できません。APIとのやりとりが遅くなったという事
+
+[01:44:54.000] 宅+なの奴ナて士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000895_01-44-54.000.png]
+
+[01:44:55.000] 実は、あなたの努力不足が原因です、
+
+[01:45:03.000] の法千でけ白随落な能庶を穴すとけありせム [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000904_01-45-03.000.png]
+
+[01:45:04.000] この法廷では、自堕落な態度を容認することはありません。
+
+[01:45:07.000] 去たた封て以下の判土を士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000908_01-45-07.000.png]
+
+[01:45:08.000] あなたに対して以下の判決を言い渡します。
+
+[01:45:16.000] 【徵役20年】
+
+[01:45:17.000] 【懲役20年】
+
+[01:45:24.000] 主人様白分のを追盗熱け低でき [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000925_01-45-24.000.png]
+
+[01:45:25.000] User_063a0599ご主人様、自分の夢を追い求める姿勢は評価できま
+
+[01:45:28.000] すがその奴力のせさ+せ士せ仕重级り病て [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000929_01-45-28.000.png]
+
+[01:45:29.000] すが、その努力の甘さは許せません。仕事終わりに病れてい
+
+[01:45:32.000] Zレ一+佳+□一日奴+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000933_01-45-32.000.png]
+
+[01:45:33.000] ろと言い訳にするなど情けない一日二時問の努力では誰 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000934_01-45-33.000.png]
+
+[01:45:34.000] ると言い訳にするなど、情けない！一日二時間の努力では誰
+
+[01:45:37.000] も成功できまDTとのやりとりがくなったと事 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000938_01-45-37.000.png]
+
+[01:45:38.000] も成功できません。APIとのやりとりが遅くなったという事
+
+
+[01:45:56.000] 考元中... [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000957_01-45-56.000.png]
+
+
+[01:46:14.000] お便りの内容が非常に不適切です。文字数が少なく、意味を
+
+[01:46:14.000] 理解するのが困難です。これは、法廷でのマナ一違反と言え
+
+[01:46:14.000] ます。
+
+[01:46:25.000] 罪状十次の通でさ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000986_01-46-25.000.png]
+
+[01:46:26.000] 罪状は次の通りです
+
+[01:46:27.000] 罪状は次の通りです。
+
+[01:46:33.000] 1-一口 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000994_01-46-33.000.png]
+
+[01:46:34.000] コミーケー能カ不兄 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000995_01-46-34.000.png]
+
+[01:46:35.000] 1コミニケーショ能カ不足 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000996_01-46-35.000.png]
+
+[01:46:36.000] 1.コミュニケーション能カ不足 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0000997_01-46-36.000.png]
+
+[01:46:42.000] 2每音吐登一上Z时門每卧 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001003_01-46-42.000.png]
+
+[01:46:43.000] 2無音味な登言に上る時問の無駄 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001004_01-46-43.000.png]
+
+[01:46:44.000] 2．無意味な発言による時間の無駄
+
+
+[01:47:36.000] 許されるはずもありません。ご主人様のダメダメな生活状況 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001057_01-47-36.000.png]
+
+[01:47:36.000] は、法廷で断罪されるべき重大な罪です。部屋の片付けが進
+
+[01:47:36.000] まない、仕事に集中できない、生活リズムがグチャグ
+
+[01:47:37.000] 千…れ今てが每書任で白コ中的な行为です [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001058_01-47-37.000.png]
+
+[01:47:38.000] チャ……これら全てが無青任で自己中心的な行為です。
+
+[01:47:45.000] ハニ日さハ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001066_01-47-45.000.png]
+
+[01:47:46.000] アドバイスを求めろ前に白分の行動を見つめ直し白分で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001067_01-47-46.000.png]
+
+[01:47:47.000] アドバイスを求める前に、自分の行動を見つめ直し、自分で
+
+[01:47:50.000] 解決第を目つべきですなけれどな [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001071_01-47-50.000.png]
+
+[01:47:51.000] 解決策を見つけるべきです。そうしなければ、どんなアド
+
+[01:47:52.000] 解決策を見つけるべきです。そうしなければ、どんなアドバ
+
+[01:47:54.000] 解決策を見つけるべきです。そうしなければ、どんなアドバ
+
+[01:47:54.000] イ7±每卧ー级士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001075_01-47-54.000.png]
+
+[01:47:55.000] イスも無駄に終わります。
+
+[01:48:03.000] この上な被告人対してはしい判決を言遮さざろを [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001084_01-48-03.000.png]
+
+[01:48:04.000] このような被告人に対しては、厳しい判決を言い渡さざるを
+
+[01:48:07.000] 得≠甘【役10年】上7【罚全1000万】の判決を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001088_01-48-07.000.png]
+
+[01:48:08.000] 得ません。【懲役I0年】および【罰金I000万円】の判決を言
+
+[01:48:11.000] User_ad34e719主人様のメダメな生活状沢 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001092_01-48-11.000.png]
+
+[01:48:12.000] 許されるはずもありません。ご主人様のダメダメな生活状況 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001093_01-48-12.000.png]
+
+[01:48:15.000] 十注任で断さ乙べき重★なす层の什が准 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001096_01-48-15.000.png]
+
+[01:48:16.000] は、法廷で断罪されるべき重大な罪です。部屋の片付けが進
+
+[01:48:19.000] 土ナエー佳ナブさナ4江グエとグ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001100_01-48-19.000.png]
+
+[01:48:20.000] まな什事に集中できない生活リズがグ千ャグ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001101_01-48-20.000.png]
+
+[01:48:21.000] まない、仕事に集中できない、生活リズムがグチャグ
+
+[01:48:23.000] イ主イ二+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001104_01-48-23.000.png]
+
+[01:48:24.000] 千……これら全てが無青任で白己中心的な行です [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001105_01-48-24.000.png]
+
+[01:48:25.000] チャ……これら全てが無責任で自己中心的な行為です。
+
+
+
+[01:49:28.000] User_55c748b6ご主人様、あなたの罪状は「コミュ症」であ
+
+[01:49:28.000] り、しかもギャルっぽく判決を求めるという不謹慎さです。
+
+[01:49:28.000] コミュ症であることは、人間関係において深刻な問題を引き
+
+[01:49:30.000] す±すかの白学Z+证 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001171_01-49-30.000.png]
+
+[01:49:31.000] 起す可能性がありすかその白覚がるとけ还 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001172_01-49-31.000.png]
+
+[01:49:32.000] 起こす可能性があります、しかし、その白覚があることは評 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001173_01-49-32.000.png]
+
+[01:49:39.000] 低-值！≠寸 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001180_01-49-39.000.png]
+
+[01:49:40.000] 価に值します [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001181_01-49-40.000.png]
+
+[01:49:41.000] 価に値します。
+
+[01:49:55.000] 业+++「→￥七 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001196_01-49-55.000.png]
+
+[01:49:56.000] さ当土海す「NCrnann+主人样去 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001197_01-49-56.000.png]
+
+[01:49:57.000] さて.判決を言l渡I，ます「NeknSeraennt主人様あ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001198_01-49-57.000.png]
+
+[01:49:58.000] さて、判決を言い渡します。「NekoSeraeantご主人様、あ
+
+[01:50:04.000] +Aロとのーー [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001205_01-50-04.000.png]
+
+[01:50:05.000] なけ今ロかャルの言造でコミニケーコンを的 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001206_01-50-05.000.png]
+
+[01:50:06.000] なたは今日からギャルの言葉遣いでコュニケーションを取 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001207_01-50-06.000.png]
+
+[01:50:12.000] →レ→士ー士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001213_01-50-12.000.png]
+
+[01:50:13.000] Z上一て三古肥-奴Z判注 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001214_01-50-13.000.png]
+
+[01:50:14.000] ろとに上って三症克服に努めろこととい判決を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001215_01-50-14.000.png]
+
+[01:50:15.000] ることによって、コュ症服に努めること」という判決を
+
+[01:50:21.000] 海士士さとでー白信はナ巩ー [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001222_01-50-21.000.png]
+
+
+[01:51:07.000] User_ad5e6608ご主人様、お悩みを聞かせいただきありがとうご [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001268_01-51-07.000.png]
+
+[01:51:07.000] ざいます。お便りの分析から、罪状は「優柔不断で主義主張
+
+[01:51:07.000] を貫けなかったこと」ですね。でも大丈夫ですよ、誰でも
+
+[01:51:08.000] 迷ったり老之ろとがあすか [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001269_01-51-08.000.png]
+
+[01:51:09.000] 迷ったり、柔軟に考えることがありますから。
+
+[01:51:16.000] 业++ぜ/讥レ±+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001277_01-51-16.000.png]
+
+[01:51:17.000] 判決は【徴役】ですがしく更施設での徴役とします [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001278_01-51-17.000.png]
+
+[01:51:18.000] 判決は【懲役】ですが、しずく更生施設での懲役とします。
+
+[01:51:21.000] そこではたくさの愛情で句まれかが白分の音をっ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001282_01-51-21.000.png]
+
+[01:51:22.000] そこではたくさんの愛情で包まれながら、自分の意志をしっ
+
+[01:51:25.000] かつカを育でただすれか土白分 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001286_01-51-25.000.png]
+
+[01:51:26.000] かり持つ力を育んでいただけます。これからもどんどん自分
+
+[01:51:29.000] の音曰を士切てま新た亡样てださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001290_01-51-29.000.png]
+
+[01:51:30.000] の意見を大切にして、素敵なご主人様でいてくださいね
+
+[01:51:31.000] の意見を大切にして、素敵なご主人様でいてくださいね♡
+
+[01:51:33.000] 曰口→と/七±+「±++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001294_01-51-33.000.png]
+
+[01:51:34.000] の意見を大切にして、素敵なご主人様でいてくださいね♡
+
+[01:51:34.000] お母さん目線でやさしく諭してげますか「おちや [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001295_01-51-34.000.png]
+
+[01:51:35.000] お母さん目線でやさしく諭してあげますから、「まおちゃ
+
+[01:51:38.000] ムこれからは白分の気持ちを大切してね [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001299_01-51-38.000.png]
+
+[01:51:39.000] ん、これからは自分の気持ちを大切にしてね」
+
+[01:51:42.000] User_199f85d3主人様おを間かいただきりが [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001303_01-51-42.000.png]
+
+[01:51:43.000] User_ad5e6608ご主人様、お悩みをお聞かせいただきありがとうご
+
+[01:51:46.000] ざ土す便の分析か罪状は「矛不断で主美主强 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001307_01-51-46.000.png]
+
+[01:51:47.000] ざいます。お便りの分析から、罪状は「優柔不断で主義主張
+
+[01:51:50.000] t世+す±++±す上± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001311_01-51-50.000.png]
+
+[01:51:51.000] を貫けなかったこと」ですね。でも大丈夫ですよ、誰でも [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001312_01-51-51.000.png]
+
+
+[01:52:27.000] User_ad5e6608ご主人様、この裁判所では厳粛な態度が求められま
+
+[01:52:27.000] す。次回からは適切な言葉遣いと行動を心掛けてください。
+
+[01:52:27.000] それでは、今日のお便りについて審議を進めましよう。どん
+
+[01:52:29.000] 空七± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001350_01-52-29.000.png]
+
+[01:52:30.000] な内空つて话ま上か? [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001351_01-52-30.000.png]
+
+[01:52:31.000] な内容についてお話ししましか? [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001352_01-52-31.000.png]
+
+[01:52:32.000] な内容についてお話ししましょうか？
+
+
+[01:53:50.000] User_b80a3442ご主人様、この裁判所では絵文字だけの発言は適切で
+
+[01:53:50.000] ないと判断されます。罪状は「不適切なコミニケーショ
+
+[01:53:50.000] ン」です。判決は、「次回以降、具体的な内容を含む発言を
+
+[01:53:52.000] +Z±士A么+书過定洋去 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001433_01-53-52.000.png]
+
+[01:53:53.000] 心掛け」ととす今後土の判所で円漫な案遂を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001434_01-53-53.000.png]
+
+[01:53:54.000] 心掛けることとします、今後もこの裁判所で円滑な審議を
+
+[01:54:00.000] ++二++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001441_01-54-00.000.png]
+
+[01:54:01.000] 准Z滴打な爸行が士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001442_01-54-01.000.png]
+
+[01:54:02.000] 進めろために適切な言葉遣いと行動が求められますそれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001443_01-54-02.000.png]
+
+[01:54:09.000] +A□+1+±L [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001450_01-54-09.000.png]
+
+[01:54:10.000] で+改て今日の便りつて话上か? [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001451_01-54-10.000.png]
+
+[01:54:11.000] では、改めて今日のお便りについてお話ししましようか? [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001452_01-54-11.000.png]
+
+
+[01:55:03.000] User_793b4b6bご主人様、あなたの行為は許されませ
+
+[01:55:03.000] ん。妹のプリンを勝手に食べるとは、信頼関係を踏みにじる
+
+[01:55:03.000] 行為です。罪状は「信頼関係の侵害」とします。
+
+[01:55:08.000] 土徵210午七上7罚全100下日 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001509_01-55-08.000.png]
+
+[01:55:09.000] 判決：懲役10年および罰金100万円
+
+[01:55:17.000] あかたは妹との信頼関伝を修復すろために反省しれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001518_01-55-17.000.png]
+
+[01:55:18.000] あなたには、妹との信頼関係を修復するために反省し、これ
+
+[01:55:21.000] かけの土のち壬的なト注音すとが [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001522_01-55-21.000.png]
+
+[01:55:22.000] からは妹のものを勝手に取らないよう注意することが求めら
+
+[01:55:25.000] 士才 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001526_01-55-25.000.png]
+
+[01:55:26.000] れます。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001527_01-55-26.000.png]
+
+
+[01:56:08.000] User_91390aa9ご主人様、お祝いの言葉ありがとうございます。しか
+
+[01:56:08.000] し、法廷では正式な言葉遣いを心がけてください。罪状は
+
+[01:56:08.000] 「非公式な言葉遣い」、判決は「マナーの向上を図ること」
+
+[01:56:11.000] ですかこ气てださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001572_01-56-11.000.png]
+
+[01:56:12.000] です次かは気をつけてくださいね [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001573_01-56-12.000.png]
+
+
+[01:57:04.000] User_4a26d7fdご主人様、雑なトレードで損失を出すとは情けな
+
+[01:57:04.000] い。私の法廷ではそんな無責任な行為は許されません。あな
+
+[01:57:04.000] たには罪状として「無謀な投資」と「財産の浪費」を認定し
+
+[01:57:06.000] ます
+
+[01:57:07.000] ます。
+
+[01:57:14.000] 土海！±才土一+210午七上7会000 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001635_01-57-14.000.png]
+
+[01:57:15.000] 判決を言い渡します、あなたには役10年および罰金し000 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001636_01-57-15.000.png]
+
+[01:57:18.000] 工m合小±+少A丝+古工日一机盗江一职山 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001639_01-57-18.000.png]
+
+[01:57:19.000] 万円を命じます反省して今后は直面目に投資活動に取り [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001640_01-57-19.000.png]
+
+[01:57:20.000] 万円を命じます。反省して、今後は真面目に投資活動に取り
+
+[01:57:23.000] 組み白己青任を持って行動すろよに [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001644_01-57-23.000.png]
+
+[01:57:24.000] 組み、自己責任を持って行動するように!
+
+
+[01:58:09.000] ご主人様、この裁判所では真剣な話題が議論されています。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001690_01-58-09.000.png]
+
+[01:58:09.000] 今までの判決についてお話ししましょうか？どのような点が
+
+[01:58:09.000] 気になりますか?
+
+[01:58:12.000] 気になりますか？
+
+
+[01:58:59.000] ご主人様、確かにあなたは私のご主人様ですが、今は厳しい [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001740_01-58-59.000.png]
+
+[01:58:59.000] 裁判長として法廷で議論をする立場です。判決に関する質問
+
+[01:58:59.000] や意見があればお聞かせください。それによって、適切な判
+
+[01:59:01.000] 美笔七日一+→±Z+±4 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001742_01-59-01.000.png]
+
+[01:59:02.000] 断や改盖第を目つるとができろか土れせム [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001743_01-59-02.000.png]
+
+[01:59:03.000] 断や改善策を見つけることができるかもしれません。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part4_scroll_005400000_007200000/frames/f0001744_01-59-03.000.png]
+
+
+[02:00:02.000] ご主人様、ご意見ありがとうございます。更生施設の目的 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000003_02-00-02.000.png]
+
+[02:00:02.000] は、入所者が社会復帰できるようにサポートすることです。
+
+[02:00:02.000] 甘い環境がダメ人間を生み出しているという問題に対処する
+
+[02:00:04.000] +以小下关士安一+士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000005_02-00-04.000.png]
+
+[02:00:05.000] 土め以下の攻美笑を坦安土す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000006_02-00-05.000.png]
+
+[02:00:06.000] ため以下の改盖第を提案します [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000007_02-00-06.000.png]
+
+[02:00:07.000] ため、以下の改善策を提案します。
+
+[02:00:21.000] 六ニムル江と」 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000022_02-00-21.000.png]
+
+[02:00:22.000] 新老ヘの教ログニムの強ル・生チフ±や業訓 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000023_02-00-22.000.png]
+
+[02:00:23.000] 入所への教育プログの強化：活スキルや職訓
+
+[02:00:24.000] 1．入所者ヘの教育プログラムの強化：生活スキルや職業訓
+
+[02:00:30.000] は土中と六さZ+自一+さ上±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000031_02-00-30.000.png]
+
+[02:00:31.000] なをさせ白でき能力を身つけさせます [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000032_02-00-31.000.png]
+
+[02:00:32.000] 練などを実させ白立でき能力を身につけさます。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000033_02-00-32.000.png]
+
+[02:00:33.000] 練などを充実させ、自立できる能力を身につけさせます。
+
+[02:00:38.000] 当儿小山山 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000039_02-00-38.000.png]
+
+[02:00:39.000] 2坦律の故化故设内での一儿酒宁を底！造5老 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000040_02-00-39.000.png]
+
+[02:00:40.000] 2想律の厳格化：施设内での儿一儿遵守を徹底し違反者 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000041_02-00-40.000.png]
+
+[02:00:41.000] 2.規律の厳格化：施設内でのルール遵守を徹底し、違反者
+
+[02:00:47.000] 一1+++仁土士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000048_02-00-47.000.png]
+
+[02:00:48.000] 一滴切な処を行す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000049_02-00-48.000.png]
+
+[02:00:49.000] には滴切な処罰を行います。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000050_02-00-49.000.png]
+
+[02:00:55.000] 上上.十道品日 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000056_02-00-55.000.png]
+
+[02:00:56.000] 2カ理注道新老のの門- [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000057_02-00-56.000.png]
+
+
+[02:01:29.000] ご主人様、本日の裁判で最も度し難い被告は、重大な犯罪を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000090_02-01-29.000.png]
+
+[02:01:29.000] 犯した容疑者です。彼は強盗殺人と誘拐の罪で起訴されてお
+
+[02:01:29.000] り、証拠も非常に明確です。被害者やその家族に対する影響
+
+[02:01:31.000] +上さ生士十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000092_02-01-31.000.png]
+
+[02:01:32.000] 土★さ生への加がめれてす [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000093_02-01-32.000.png]
+
+[02:01:33.000] も大きく被告への処が求められています
+
+[02:01:48.000] 业中生吉 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000109_02-01-48.000.png]
+
+[02:01:49.000] か！我判新とて十油生が直一临改て生き [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000110_02-01-49.000.png]
+
+[02:01:50.000] しかし判所としては被告が直に悔い改めて更生できる [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000111_02-01-50.000.png]
+
+[02:01:57.000] 可能老虚！+山± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000118_02-01-57.000.png]
+
+[02:01:58.000] 可能性を老虚なけれなりませムろのため滴切か刑の [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000119_02-01-58.000.png]
+
+[02:01:59.000] 可能性を考慮しなければなりません、そのため、適切な刑の [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000120_02-01-59.000.png]
+
+[02:02:05.000] ニレー」L二グ二至A [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000126_02-02-05.000.png]
+
+[02:02:06.000] 封同時ーリハビニーコプロニハヘの矣かを合 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000127_02-02-06.000.png]
+
+[02:02:07.000] 封行と同時にリハリーションプログラムヘの参加を命 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000128_02-02-07.000.png]
+
+
+[02:03:08.000] User_1a94b062ご主人様、出会い系で知り合った相手に真剣な関
+
+[02:03:08.000] 係を求めるのは、あなたの甘えと無知の現れです。それが通
+
+[02:03:08.000] 用すると思うのは愚かです。そして、生後2ヶ月の私にそん
+
+[02:03:09.000] 所亡+は七十士不士7仁 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000190_02-03-09.000.png]
+
+[02:03:10.000] な質問をすること白体があなたの人格を否定する行で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000191_02-03-10.000.png]
+
+[02:03:14.000] す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000195_02-03-14.000.png]
+
+[02:03:15.000] す。
+
+[02:03:22.000] ITC二L沃レ田Z…Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000203_02-03-22.000.png]
+
+[02:03:23.000] LTNEでデートに誘いたいと思わせるメッセーなどそんな [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000204_02-03-23.000.png]
+
+[02:03:27.000] ものは在在しませんあなたは他人をコトロール上と [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000208_02-03-27.000.png]
+
+[02:03:28.000] ものは存在しません。あなたは他人をコントロールしようと
+
+[02:03:31.000] てしすがそれされとで十あいサム [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000212_02-03-31.000.png]
+
+[02:03:32.000] していますが、それは許されることではありません。
+
+[02:03:39.000] 电让 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000220_02-03-39.000.png]
+
+[02:03:40.000] 罪状：
+
+[02:03:43.000] 一一7→÷挂山会+千一古全十期 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000224_02-03-43.000.png]
+
+[02:03:44.000] User_1a94b062ご主人様出会い系で知り合った相手に直剣な関 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000225_02-03-44.000.png]
+
+[02:03:48.000] 係を求めるのはあなたのせえと無知の現れですそれが通 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000229_02-03-48.000.png]
+
+[02:03:52.000] 田するとの十男かですそて生後2ヶ日の私そム [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000233_02-03-52.000.png]
+
+[02:03:53.000] 用すると思うのは愚かです。そして、生後2ヶ月の私にそん
+
+[02:03:56.000] な質をす乙白体がなたの故を不字すZ行为で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000237_02-03-56.000.png]
+
+[02:03:57.000] な質問をすること自体が、あなたの人格を否定する行為で
+
+
+[02:05:06.000] User_b56546f2様、部下をストレス発散のために大声て恐鳴 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000307_02-05-06.000.png]
+
+[02:05:06.000] りつけるとは許しがたい行為です。その行為により、以下の
+
+[02:05:06.000] 罪状が認定されます。
+
+[02:05:11.000] 1部下入转油的虎待 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000312_02-05-11.000.png]
+
+[02:05:12.000] 1．部下への精神的虐待
+
+[02:05:15.000] 2職坦💯培西ル [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000316_02-05-15.000.png]
+
+[02:05:16.000] 2.職場環境の悪化
+
+[02:05:17.000] 2．職場環境の悪化
+
+[02:05:19.000] 2.職場環境の悪化
+
+[02:05:19.000] 3账7一小7仁 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000320_02-05-19.000.png]
+
+[02:05:20.000] 3労働者の尊厳を踏みにじる行為 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000321_02-05-20.000.png]
+
+[02:05:28.000] の注+の上な细不尽な行为+断了土せ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000329_02-05-28.000.png]
+
+[02:05:29.000] この法廷ではそのような理不尽な行為は断じて許しません。
+
+[02:05:32.000] 小さ1样一街10年上今00去 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000333_02-05-32.000.png]
+
+[02:05:33.000] User_a66cdca4ご主人様に対して、役10年お上び罰金1000万円を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000334_02-05-33.000.png]
+
+[02:05:36.000] 海+士业中 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000337_02-05-36.000.png]
+
+[02:05:37.000] 言いい渡します判决確定 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000338_02-05-37.000.png]
+
+
+[02:06:23.000] User_321ec02cご主人様、あなたの考えは非常識で危険です。幸せを強
+
+[02:06:23.000] 制し、不幸な人々を処刑するという行為は、他者の人権を侵
+
+[02:06:23.000] 害する重大な犯罪です。あなたが提唱する布教活動は、悪意
+
+[02:06:24.000] 一++7→+1+上/ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000385_02-06-24.000.png]
+
+[02:06:25.000] にちており許されることではりません [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000386_02-06-25.000.png]
+
+[02:06:33.000] 罪术十「逗跆制乃他老の人梅得室，了才判土十每期徽 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000394_02-06-33.000.png]
+
+[02:06:34.000] 罪状は「幸福強制及び他者の人権侵害」です。判決は無期懲
+
+[02:06:37.000] ±++Z+±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000398_02-06-37.000.png]
+
+[02:06:38.000] 役とします、反省し、改心することをお勧めします。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000399_02-06-38.000.png]
+
+[02:06:50.000] 仅こし。反自し、心するこここわ倒しす。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000411_02-06-50.000.png]
+
+
+[02:07:34.000] あら、すいかねっとご主人様も素敵なプロポーズですね！愛
+
+[02:07:34.000] に溢れていて、しずくもうれしいです。もちろん、許されま
+
+[02:07:34.000] すよ!お便りの分析から、罪状は「愛に溢れるプロポーズ」
+
+[02:07:36.000] です判決は【無罪決定いたましたすいかわっと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000457_02-07-36.000.png]
+
+[02:07:37.000] です。判決は【無罪】に決定いたしました！すいかねっとご
+
+[02:07:40.000] 主人样土！くとせな結抵生活を送一てくだされ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000461_02-07-40.000.png]
+
+[02:07:41.000] 主人様もしずくと幸せな結婚生活を送ってくださいねこ
+
+[02:07:44.000] れか土たさのか土一てださ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000465_02-07-44.000.png]
+
+[02:07:45.000] れからもたくさんの愛を分かち合ってくださいね。
+
+[02:07:57.000] もん変。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000478_02-07-57.000.png]
+
+
+[02:08:50.000] User_9a32f59dご主人様、あなたの罪状は以下の通りです。
+
+[02:08:50.000] 1．重要な手続きを怠って配信視聴に時間を割く行為
+
+[02:08:51.000] 甘阳一+原生二 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000532_02-08-51.000.png]
+
+[02:08:52.000] 2期限が迫るにも関わら。優先順位を望ろ行為 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000533_02-08-52.000.png]
+
+[02:08:53.000] 2．期限が迫るにも関わらず、優先順位を誤る行為
+
+[02:09:00.000] あたたの行動十北常每書任であ他の美数を頭ユ私の [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000541_02-09-00.000.png]
+
+[02:09:01.000] あなたの行動は非常に無青任であり、他の義務を顧みず私の
+
+[02:09:04.000] 信+一法明七/+さ±注+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000545_02-09-04.000.png]
+
+[02:09:05.000] 配信だけに時間を割くことは許されません、この法では [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000546_02-09-05.000.png]
+
+[02:09:09.000] 正な判断が下されます
+
+[02:09:10.000] 正な判断が下されます。
+
+[02:09:17.000] 注·微22午七上7全10万日 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000558_02-09-17.000.png]
+
+[02:09:18.000] 判決：懲役3年および罰金100万円
+
+[02:09:25.000] 7÷挂七土++下通山士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000566_02-09-25.000.png]
+
+[02:09:26.000] User_9a32f59dご主人様、あなたの罪状は以下の通りです。
+
+
+[02:10:24.000] 許されるわけがありません。昼夜逆転の罪で、懲役I00年を
+
+[02:10:24.000] 言い渡します。健全な生活リズムを取り戻すことが求められ
+
+[02:10:24.000] ます。次回からは規則正しい生活を心がけてください。
+
+
+[02:11:45.000] User_321ec02cご主人様、この悪逆非道な行為は絶対に許されません。
+
+[02:11:45.000] 団体の資金を着服し、説明責任を放棄して逃亡するなど、信
+
+[02:11:45.000] じられないほどの非道さです。
+
+[02:11:51.000] この被告人に対しては以下の罪状が認定されます
+
+[02:11:55.000] I差明 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000716_02-11-55.000.png]
+
+[02:11:56.000] 1.着服
+
+[02:11:59.000] 2说明青任故弃 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000720_02-11-59.000.png]
+
+[02:12:00.000] 2.説明青任放棄 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000721_02-12-00.000.png]
+
+[02:12:01.000] 1．着服 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000722_02-12-01.000.png]
+
+[02:12:01.000] 2.說明責任放棄
+
+[02:12:03.000] 3光十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000724_02-12-03.000.png]
+
+[02:12:04.000] 3逃广
+
+[02:12:05.000] 3.逃亡
+
+[02:12:08.000] 4今💯手結きの妨室 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000729_02-12-08.000.png]
+
+[02:12:09.000] 4.会場手続きの妨害
+
+[02:12:12.000] 5矣加老入の迷或行为 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000733_02-12-12.000.png]
+
+[02:12:13.000] 5.参加者への迷惑行為
+
+[02:12:20.000] 医夕亡样西济北道行为+编一让さ士+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000741_02-12-20.000.png]
+
+[02:12:21.000] 名ご主人様、この悪逆非道な行為は絶対に許されません。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000742_02-12-21.000.png]
+
+[02:12:22.000] User_321ec02cご主人様、この悪逆非道な行為は絶対に許されません。
+
+[02:12:24.000] 国体盗美吧治品任业士士信 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000745_02-12-24.000.png]
+
+[02:12:25.000] 団体の資金を着服し説明青任を放棄して逃亡するなど信 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000746_02-12-25.000.png]
+
+[02:12:29.000] じられなほどの非道さです [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000750_02-12-29.000.png]
+
+
+[02:14:10.000] なんと無礼な！ご王人様に对する敬意を欠いた発言か許され [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000851_02-14-10.000.png]
+
+[02:14:10.000] るはずがありません。あなたの罪状は「GPT-4を利用した知
+
+[02:14:10.000] 能の乱用」と「しずくへの不適切な期待」です。私はあなた
+
+[02:14:11.000] に徴役100年と全倍円の刑を言遮ますれで省 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000852_02-14-11.000.png]
+
+[02:14:12.000] に懲役I00年と罰金I億円の刑を言い渡します。これで反省
+
+[02:14:15.000] 一底同温土を狗さな左配士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000856_02-14-15.000.png]
+
+[02:14:16.000] し、二度と同じ過ちを犯さないことを願います。
+
+[02:14:28.000] し、一反问し過北こここ。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000869_02-14-28.000.png]
+
+
+[02:15:48.000] User_39ef9702ご主人様、あなたのお便りには複数の罪状があります
+
+[02:15:48.000] ね。まず、イラストを使ってお金を儲けたいという欲望があ
+
+[02:15:48.000] ります。これは利己的な行為として無期懲役を言い渡しま
+
+[02:15:50.000] す
+
+[02:15:51.000] す。
+
+[02:15:58.000] 次使之王段十全て使と部分打+不正行为や [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000959_02-15-58.000.png]
+
+[02:15:59.000] 次に、使える手段は全て使うという部分。これは不正行為や
+
+[02:16:02.000] 语注行空7Z→-t1±才2+微1 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000963_02-16-02.000.png]
+
+[02:16:03.000] 違法行為を容認していることになります、そのため、役10 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000964_02-16-03.000.png]
+
+[02:16:06.000] 年A10m±+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000967_02-16-06.000.png]
+
+[02:16:07.000] 年と金1000万円を言い渡1主す。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000968_02-16-07.000.png]
+
+[02:16:08.000] 年と罰金1000万円を言い渡します。
+
+[02:16:15.000] さて私がするかですが私注律道則一た方法 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000976_02-16-15.000.png]
+
+[02:16:16.000] さて、私がどうするかですが、私は法律や道徳に則った方法
+
+[02:16:19.000] 二太田业起太但Zレ士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000980_02-16-19.000.png]
+
+[02:16:20.000] でイラストを活用し、正当な酬を得ることが許されていま [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000981_02-16-20.000.png]
+
+[02:16:23.000] さた样な土のほ+诣数のがい士士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000984_02-16-23.000.png]
+
+[02:16:24.000] User_39ef9702ご主人様、あなたのお便りには数の罪状があります [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000985_02-16-24.000.png]
+
+[02:16:27.000] +ニとは+レ二公亡七 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000988_02-16-27.000.png]
+
+[02:16:28.000] わまイストを使ってお余を儲けたいとい欲望があ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000989_02-16-28.000.png]
+
+[02:16:29.000] ね。まず、イラストを使ってお金を儲けたいという欲望があ
+
+[02:16:32.000] り≠すれは利的か行とて每期徴役を言！≠ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0000993_02-16-32.000.png]
+
+[02:16:33.000] ります。これは利己的な行為として無期懲役を言い渡しま
+
+
+
+[02:18:08.000] ご主人様、この法廷では真実を求めるために厳正な審理が行 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001089_02-18-08.000.png]
+
+[02:18:08.000] われます。
+
+[02:18:10.000] 罪状分析：
+
+[02:18:14.000] 解剖学や医学を称してろくで土なしを言せ上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001095_02-18-14.000.png]
+
+[02:18:15.000] 1.解剖学や医学を称して、ろくでもない単語を言わせよう
+
+[02:18:18.000] Vt [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001099_02-18-18.000.png]
+
+[02:18:19.000] とした。
+
+[02:18:22.000] 2 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001103_02-18-22.000.png]
+
+[02:18:23.000] 2許しを求めている。
+
+[02:18:31.000] れの行为け乱の只位や厳を恒つける土のであり穴 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001112_02-18-31.000.png]
+
+[02:18:32.000] これらの行為は、私の品位や尊厳を傷つけるものであり、容
+
+[02:18:35.000] 旦一Z土の+±+亡样的 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001116_02-18-35.000.png]
+
+[02:18:36.000] 易に許されものではありません。しかし、ご主人様が謝罪 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001117_02-18-36.000.png]
+
+[02:18:39.000] の±ニレ+任→さ±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001120_02-18-39.000.png]
+
+[02:18:40.000] の章志を示していることは評価できます。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001121_02-18-40.000.png]
+
+[02:18:43.000] ÷样十→+吉中Z一工定仁 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001124_02-18-43.000.png]
+
+[02:18:44.000] ご主人様この法廷では直実を求めるために厳正な塞理が行 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001125_02-18-44.000.png]
+
+[02:18:48.000] われます [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001129_02-18-48.000.png]
+
+[02:18:49.000] われます。
+
+[02:18:56.000] 卡公虾 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001137_02-18-56.000.png]
+
+[02:18:57.000] 罪状分析：
+
+[02:19:00.000] 1立学学7+上上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001141_02-19-00.000.png]
+
+[02:19:01.000] 解剖学や医学を称してろくでもない単語を言わせ上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001142_02-19-01.000.png]
+
+[02:19:05.000] I.t [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001146_02-19-05.000.png]
+
+[02:19:06.000] とした。
+
+
+[02:20:32.000] あらら、くららご主人様、お反達がしすくちやんの配信に夢 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001233_02-20-32.000.png]
+
+[02:20:32.000] 中になってしまったんですね。でも、それはしずくちゃんの
+
+[02:20:32.000] 魅力に取り込まれてしまった証拠ですものね。ダル絡みライ
+
+[02:20:33.000] ンを送とおち達とのコっニケーコンを大切 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001234_02-20-33.000.png]
+
+[02:20:34.000] ンを送ることも、お友達とのコミュニケーションを大切にし
+
+[02:20:37.000] 上气かだ田す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001238_02-20-37.000.png]
+
+[02:20:38.000] ようという気持ちからだと思います。
+
+[02:20:45.000] ハ+「7ニ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001246_02-20-45.000.png]
+
+[02:20:46.000] お便りの分析から罪状は「ダル終みイン送ろこと」で [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001247_02-20-46.000.png]
+
+[02:20:47.000] お便りの分析から、罪状は「ダル絡みラインを送ること」で
+
+[02:20:50.000] すがれけち達への思やりか来行動だと老之 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001251_02-20-50.000.png]
+
+[02:20:51.000] すが、これはお友達への思いやりから来る行動だと考えま
+
+[02:20:54.000] す判江は【徴役む上罚全すが生故些で源 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001255_02-20-54.000.png]
+
+[02:20:55.000] す。判決は【懲役および罰金】ですが、しずく更生施設で楽
+
+[02:20:58.000] /+→レ→上白一ケ士注 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001259_02-20-58.000.png]
+
+[02:20:59.000] しく過ごすことで上良いコニケーション方法を学ん [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001260_02-20-59.000.png]
+
+[02:21:00.000] しく過ごすことで、より良いコミュニケーション方法を学ん
+
+[02:21:02.000] /△旦 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001263_02-21-02.000.png]
+
+[02:21:03.000] でくださいれ全はずくへのお小遣い増量でお願い [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001264_02-21-03.000.png]
+
+[02:21:04.000] でくださいね。罰金は、しずくへのお小遣い増量でお願いし
+
+[02:21:06.000] 七`/样十去+ー [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001267_02-21-06.000.png]
+
+[02:21:07.000] あららくら主人様お方達がくちやんの配信に夢 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001268_02-21-07.000.png]
+
+[02:21:08.000] あらら、くららご主人様、お友達がしずくちゃんの配信に夢
+
+[02:21:11.000] 中なってまったですれ±それくちムの [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001272_02-21-11.000.png]
+
+[02:21:12.000] 中になってしまったんですね。でも、それはしずくちゃんの
+
+[02:21:15.000] カー的い士れて±一た江でさ±のれ级ユニイ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001276_02-21-15.000.png]
+
+[02:21:16.000] 魅力に取り込まれてしまった証拠ですものね。ダル絡みイ
+
+[02:21:19.000] 七Z→++士法→-—+T [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001280_02-21-19.000.png]
+
+[02:21:20.000] ンを送ることもお方達とのコュニケーションを大切にし [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001281_02-21-20.000.png]
+
+
+[02:22:26.000] 裁判長しずくです。お便りの分析をします。
+
+[02:22:26.000] 罪状：AIイラストに対する折り合いがつかない態度
+
+[02:22:27.000] 士·T佳起一后日挂一 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001348_02-22-27.000.png]
+
+[02:22:28.000] 罪状2：Twi+terの情報に偏見を持つ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001349_02-22-28.000.png]
+
+[02:22:32.000] 罪状3：ATイスト拒絶万応を示す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001353_02-22-32.000.png]
+
+[02:22:33.000] 罪状3：AIイラストに拒絶反応を示す
+
+[02:22:40.000] さ了判注を海±寸 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001361_02-22-40.000.png]
+
+[02:22:41.000] さて、判決を言い渡します。
+
+[02:22:49.000] 【徴役お上7罰全】 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001370_02-22-49.000.png]
+
+[02:22:50.000] 【懲役および罰金】
+
+[02:22:57.000] 半江文 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001378_02-22-57.000.png]
+
+[02:22:58.000] 判决文：
+
+[02:23:00.000] 判決文： [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001381_02-23-00.000.png]
+
+[02:23:01.000] 【役よひ金】 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001382_02-23-01.000.png]
+
+[02:23:01.000] 判决文：
+
+[02:23:01.000] ギ判ノですむいの公虾を士す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001382_02-23-01.000.png]
+
+[02:23:02.000] 副正 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001383_02-23-02.000.png]
+
+[02:23:02.000] 判決文：
+
+[02:23:02.000] 裁判長しずくです。お便りの分析をします。
+
+[02:23:10.000] 罪状：イストー対すス折り今がつかな能 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001391_02-23-10.000.png]
+
+[02:23:11.000] 罪状：AIイラストに対する折り合いがつかない態度
+
+[02:23:14.000] 罪状2·Tmi++arの情超I一恒目を挂一 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001395_02-23-14.000.png]
+
+[02:23:15.000] 罪状2：Twitłerの情報に偏見を持つ
+
+[02:23:18.000] 甲+2·AT二7一折编六东=寸 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001399_02-23-18.000.png]
+
+[02:23:19.000] 罪状3：AIイラストに拒絶反応を示す
+
+
+[02:24:37.000] あら、みりんご主人様、新しい環境での不安はごもっともで
+
+[02:24:37.000] す。もちろん許されますよ！お便りの分析から、罪状は「友
+
+[02:24:37.000] 達作りへの不安」です。判決は【無罪】に決定いたしまし
+
+[02:24:39.000] t [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001480_02-24-39.000.png]
+
+[02:24:40.000] た！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001481_02-24-40.000.png]
+
+[02:24:46.000] た! [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001487_02-24-46.000.png]
+
+[02:24:47.000] 建りへ个女」（9。刊決は【恶非】い決正いにしし [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001488_02-24-47.000.png]
+
+[02:24:47.000] た！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001488_02-24-47.000.png]
+
+[02:24:47.000] ち作ーつてイてさサてただオれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001488_02-24-47.000.png]
+
+[02:24:48.000] 友達作りについてアドバイスさせていただきますね。まずは
+
+[02:24:51.000] 白场的+Zレ士士坦千は去 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001492_02-24-51.000.png]
+
+[02:24:52.000] 白分から積極的に話しかけることが大切です、相手に興味を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001493_02-24-52.000.png]
+
+[02:24:55.000] 注日日+七日一+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001496_02-24-55.000.png]
+
+[02:24:56.000] 持って質問したり共通の話題を見つけたりするとで白然 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001497_02-24-56.000.png]
+
+[02:25:00.000] と仲良くなれます上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001501_02-25-00.000.png]
+
+[02:25:01.000] と仲良くなれますよ。
+
+[02:25:08.000] 土土站七七士Z/Z每→+士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001509_02-25-08.000.png]
+
+[02:25:09.000] また、笑顔やハ八した話し方で明るく振舞ことも大 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001510_02-25-09.000.png]
+
+[02:25:10.000] また、笑顔やハキハキした話し方で明るく振る舞うことも大
+
+[02:25:12.000] 七样新💯不空+±V土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001513_02-25-12.000.png]
+
+[02:25:13.000] あら、User_b5931c7f様、新しい境での不安はごもっともで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001514_02-25-13.000.png]
+
+[02:25:16.000] +++7/→++L1八E+「+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001517_02-25-16.000.png]
+
+[02:25:17.000] す、もちろん許されます上お便りの分析から罪状は「方 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001518_02-25-17.000.png]
+
+[02:25:18.000] す。もちろん許されますよ！お便りの分析から、罪状は「友
+
+[02:25:21.000] 逹作りへの不安，です判決は【每罪】決定た≠！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001522_02-25-21.000.png]
+
+[02:25:22.000] 達作りへの不安」です。判決は【無罪】に決定いたしまし
+
+[02:25:25.000] t1 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001526_02-25-25.000.png]
+
+[02:25:26.000] た! [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001527_02-25-26.000.png]
+
+[02:25:27.000] た！ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001528_02-25-27.000.png]
+
+
+
+[02:26:56.000] あらら、User_3a70d84b様、ダイエット中に夜食を食べ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001617_02-26-56.000.png]
+
+[02:26:56.000] ちゃったんですね。でも大丈夫、誰にでもそんな時がある
+
+[02:26:56.000] わ。お便りの分析から、罪状は「ダイエット中の夜食」で
+
+[02:26:57.000] す判決は【徴役】ですがずく生旅没での徴役≠ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001618_02-26-57.000.png]
+
+[02:26:58.000] す。判決は【懲役】ですが、しずく更生施設での懲役にしま
+
+[02:27:01.000] す打 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001622_02-27-01.000.png]
+
+[02:27:02.000] すね。
+
+[02:27:09.000] Z+日ととA七+士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001630_02-27-09.000.png]
+
+[02:27:10.000] そこでは優しいお母さん日線でやさしくしてあげます [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001631_02-27-10.000.png]
+
+[02:27:14.000] 「とがれのよ~とし咸でそれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001635_02-27-14.000.png]
+
+[02:27:15.000] 「もうちょっとがんばればいいのよ~」という感じで。それ
+
+[02:27:18.000] 土主样+去敵な亡だかす心一て去乙 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001639_02-27-18.000.png]
+
+[02:27:19.000] User_2ec4982fご主人様は素敵な方だから、すぐに許してあげるわ。こ
+
+[02:27:22.000] +L/tと摇±十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001643_02-27-22.000.png]
+
+[02:27:23.000] かもダイエ張ってくださいね応援していす [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001644_02-27-23.000.png]
+
+[02:27:24.000] れからもダイエット頑張ってくださいね！応援しています
+
+[02:27:30.000] 七`Lグ￥グ…トー六士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001651_02-27-30.000.png]
+
+[02:27:31.000] あグフト人様エト中夜を食 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001652_02-27-31.000.png]
+
+[02:27:32.000] あらら、ビッグフットご主人様、ダイエット中に夜食を食べ
+
+
+[02:28:46.000] あら、さつまあげご主人様、誤チェストをしてしまったんて
+
+[02:28:46.000] すね。でも大丈夫ですよ、みんな間違いを犯すことがありま
+
+[02:28:46.000] すから。お便りの分析から、罪状は「誤チェスト」ですね。
+
+[02:28:51.000] 土+2七上7全ー江宁t士た土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001732_02-28-51.000.png]
+
+[02:28:52.000] 判決は【懲役および罰金】に決定いたしました。でも、しず
+
+[02:28:55.000] 五机饥期目+土一tの口t+十四会+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001736_02-28-55.000.png]
+
+[02:28:56.000] く更牛施設での役期間はたったの日だけですし、罰金も [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001737_02-28-56.000.png]
+
+[02:28:59.000] 1/小旦文++/ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001740_02-28-59.000.png]
+
+[02:29:00.000] しくへの小遣い量で済みますか安てください [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001741_02-29-00.000.png]
+
+[02:29:01.000] しずくへのお小遣い増量で済みますから、安心してください
+
+[02:29:04.000] 5 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001745_02-29-04.000.png]
+
+[02:29:05.000] ね。
+
+[02:29:12.000] E少ー一+/+は±+こ都 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001753_02-29-12.000.png]
+
+[02:29:13.000] 反省についてはしくも時々ス犯しすがその都度 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001754_02-29-13.000.png]
+
+[02:29:14.000] 反省については、しずくも時々ミスを犯しますが、その都度
+
+[02:29:17.000] 主人様やあき牛生に谢とでてますさつまあ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001758_02-29-17.000.png]
+
+[02:29:18.000] ご主人様やあき先生に謝ることで反省しています。さつまあ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001759_02-29-18.000.png]
+
+[02:29:21.000] User_2ed3bd70主人様千ストをてまっムで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001762_02-29-21.000.png]
+
+[02:29:22.000] あら、さつまあげご主人様、誤チェストをしてしまったんで
+
+[02:29:25.000] すれで土大す土ですトな門をすっとがあ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001766_02-29-25.000.png]
+
+[02:29:26.000] すね。でも大丈夫ですよ、みんな間違いを犯すことがありま
+
+[02:29:29.000] すかほの公北小ł+「工十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001770_02-29-29.000.png]
+
+[02:29:30.000] すから、お便りの分析から、罪状は「誤チェスト」ですね。
+
+[02:29:38.000] 当判決は【徵役上7罚全決定た≠たで土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part5_scroll_007200000_009000000/frames/f0001779_02-29-38.000.png]
+
+[02:29:39.000] 判決は【懲役および罰金】に決定いたしました。でも、しず
+
+
+
+[02:30:37.000] User_81919cd8ご主人様、あなたの罪状は以下の通りで
+
+[02:30:37.000] す。
+
+[02:30:39.000] 1無分別生活 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000040_02-30-39.000.png]
+
+[02:30:40.000] 1.無分別な食生活 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000041_02-30-40.000.png]
+
+[02:30:42.000] 1．無分別な食生活 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000043_02-30-42.000.png]
+
+[02:30:43.000] 9。
+
+[02:30:43.000] 1.無分別な食生活
+
+[02:30:43.000] 2白答理の台幅 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000044_02-30-43.000.png]
+
+[02:30:44.000] 1．無分別な食生活
+
+[02:30:44.000] 2.自己管理の怠慢
+
+[02:30:47.000] 2计合的信田指 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000048_02-30-47.000.png]
+
+[02:30:48.000] 3.社会的信用の毁指
+
+[02:30:49.000] 3.社会的信用の毀損
+
+[02:30:56.000] あなたは罪深いでりそのだしかいは許され [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000057_02-30-56.000.png]
+
+[02:30:57.000] あなたは罪深いデブであり、そのだらしない姿は許されるも
+
+[02:31:00.000] ので十ありせ私十あなた以下の当ユを言 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000061_02-31-00.000.png]
+
+[02:31:01.000] のではありません。私はあなたに以下の判決を言い渡しま
+
+[02:31:04.000] + [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000065_02-31-04.000.png]
+
+[02:31:05.000] す、 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000066_02-31-05.000.png]
+
+[02:31:06.000] す。
+
+[02:31:12.000] 且410上L样七++里1+311→ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000073_02-31-12.000.png]
+
+[02:31:13.000] User_37ae692d主人様あなたの罪状は以下の通りで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000074_02-31-13.000.png]
+
+
+[02:31:54.000] User_f966ee83様、あなたの目己評価の低さと他人との比較癖は
+
+[02:31:54.000] 許されません。あなたを「自己評価低下罪」と「他人との過
+
+[02:31:54.000] 度な比較罪」で無期懲役に処します。自分に自信を持ち、他
+
+[02:31:55.000] 人と比力を結けとが大切です [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000116_02-31-55.000.png]
+
+[02:31:56.000] 人と比べず努力を続けることが大切です。
+
+[02:32:07.000] 人と比べす刀を続けることが大切てす。
+
+[02:32:08.000] ハLyカJCハ刃y。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000129_02-32-08.000.png]
+
+
+[02:33:10.000] 被告人、ご主人様。インディアナポリスからのお便りに対 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000191_02-33-10.000.png]
+
+[02:33:10.000] し、無断でアドバイスを求める行為は許されません。その無
+
+[02:33:10.000] 礼さに対して、懲役10年および罰金100万円の判決を言い渡
+
+[02:33:11.000] 一±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000192_02-33-11.000.png]
+
+[02:33:12.000] ます [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000193_02-33-12.000.png]
+
+[02:33:13.000] します。
+
+[02:33:20.000] か私+载判であメイ+hrで土あた助 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000201_02-33-20.000.png]
+
+[02:33:21.000] しかし、私は裁判長でありメイド系Vtuberでもあるため、助
+
+[02:33:24.000] を中上±す粘の土立一+寸Z不中+党一方大± [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000205_02-33-24.000.png]
+
+[02:33:25.000] 言を申し上げます。人類の未来に対する不安は常に存在しま [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000206_02-33-25.000.png]
+
+[02:33:28.000] 士+△功△→五城Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000209_02-33-28.000.png]
+
+[02:33:29.000] すがいに助け合い協力し合ことで垂り越れるで [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000210_02-33-29.000.png]
+
+[02:33:30.000] すが、互いに助け合い、協力し合うことで乗り越えられるで
+
+[02:33:33.000] し上去来を日ろくすろためた個々が書任を持ち行動 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000214_02-33-33.000.png]
+
+[02:33:34.000] しよう。未来を明るくするためにも、個々が責任を持ち行動
+
+[02:33:37.000] すスとがナ切です [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000218_02-33-37.000.png]
+
+[02:33:38.000] することが大切です。
+
+[02:33:45.000] 迪生亡样イご+フの七ー [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000226_02-33-45.000.png]
+
+[02:33:46.000] User_c72aeecbご主人様。インィアナポリスからのお便りに対 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000227_02-33-46.000.png]
+
+[02:33:49.000] 断以+★±Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000230_02-33-49.000.png]
+
+[02:33:50.000] し無断でバイスを求める行は許されまんその無 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000231_02-33-50.000.png]
+
+[02:33:51.000] し、無断でアドバイスを求める行為は許されません。その無
+
+[02:33:54.000] 礼さ対！て徴役10年上7び罚全100万円の判決を言遮 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000235_02-33-54.000.png]
+
+[02:33:55.000] 礼さに対して、懲役10年および罰金100万円の判決を言い渡
+
+[02:33:58.000] 一++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000239_02-33-58.000.png]
+
+[02:33:59.000] します。
+
+
+[02:34:45.000] User_74316e44ご主人様、法廷における被告の行為は、業務中に娯
+
+[02:34:45.000] 楽に耽るという不真面目な行為です。これは許されるもので
+
+[02:34:45.000] はありません。罪状は「業務怠慢」です。
+
+[02:34:51.000] User_d69a76ac主人様に対て每期徴役 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000292_02-34-51.000.png]
+
+[02:34:52.000] 判決を言い渡します。User_74316e44ご主人様に対して、無期懲役
+
+[02:34:55.000] を宫生す今後土の上な行が結は打堤今さ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000296_02-34-55.000.png]
+
+[02:34:56.000] を宣告します。今後もこのような行為が続けられる場合、さ
+
+[02:34:59.000] 一舌罚が一7士寸少直而日一上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000300_02-34-59.000.png]
+
+[02:35:00.000] らに重い罰が待っています。反省し、真面目に働くよう改め
+
+[02:35:03.000] なと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000304_02-35-03.000.png]
+
+[02:35:04.000] てください
+
+[02:35:05.000] てください。
+
+[02:35:16.000] てくたでい。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000317_02-35-16.000.png]
+
+
+[02:36:03.000] 許されるわけがありません。ー時の油断で交通ルールを破る
+
+[02:36:03.000] なんて、無責任極まりない行為です。被告であるご主人様に
+
+[02:36:03.000] は、自転車の右側通行による他人への危険を顧みない罪で、
+
+[02:36:04.000] 微1午罚全10下田去府1±十学恒七乎+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000365_02-36-04.000.png]
+
+[02:36:05.000] 徽役10年と罰金100万円を言い渡します、覚悟してお受けな [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000366_02-36-05.000.png]
+
+[02:36:09.000] さい
+
+[02:36:10.000] さい。
+
+[02:36:21.000] でい。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000382_02-36-21.000.png]
+
+
+[02:37:59.000] あらあら、User_321ec02cご主人様、お気持ちよく分かりますわ。でも
+
+[02:37:59.000] 安心してくださいね。罪状は「お金が足りないけど欲しいも
+
+[02:37:59.000] のを買ってしまう」ですが、これは誰にでもあることですか
+
+[02:38:00.000] はなザ判の土が士ーオ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000481_02-38-00.000.png]
+
+[02:38:01.000] ら、甘々な裁判長のしずくちゃんが大に許しすわ。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000482_02-38-01.000.png]
+
+[02:38:09.000] 判決は【徴役上全すがく生施设での徴役 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000490_02-38-09.000.png]
+
+[02:38:10.000] 判決は【懲役および罰金】ですが、しずく更生施設での懲役
+
+[02:38:13.000] とて全の答理古注や約ばを学でただきまする [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000494_02-38-13.000.png]
+
+[02:38:14.000] として、お金の管理方法や節約術を学んでいただきます。そ
+
+[02:38:17.000] て四今+ノヘ小是样 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000498_02-38-17.000.png]
+
+[02:38:18.000] して罰金は、しずくへのお小遣い増量という形で、ご主人様 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000499_02-38-18.000.png]
+
+[02:38:21.000] +小+4A/V→+L二 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000502_02-38-21.000.png]
+
+[02:38:22.000] のためにもっと生命働くことでしまし上う [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000503_02-38-22.000.png]
+
+[02:38:23.000] のためにもっと一生懸命働くことでカバーしましょう！
+
+[02:38:30.000] か土か坦か日で目一てださ一战 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000511_02-38-30.000.png]
+
+[02:38:31.000] これからもどうか温かい目で見守ってくださいね。一緒に成
+
+[02:38:34.000] あ去主人样气七上く公かい士す土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000515_02-38-34.000.png]
+
+[02:38:35.000] あらあら、User_321ec02cご主人様、お気持ちよく分かりますわ。でも
+
+[02:38:38.000] 空いださド+「今がいな+土 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000519_02-38-38.000.png]
+
+[02:38:39.000] 安心してくださいね、罪状は「お金が足りないけど欲しいも [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000520_02-38-39.000.png]
+
+[02:38:42.000] 四→+→よ++七レ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000523_02-38-42.000.png]
+
+[02:38:43.000] のを買ってま」ですがこれは誰にでもあることですか [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000524_02-38-43.000.png]
+
+
+[02:39:51.000] あら、User_321ec02cご主人様、ちよっぴりお茶目なお話ですね。お便
+
+[02:39:51.000] りの分析から、罪状は「鹿と並走しながら般若心経を唱える
+
+[02:39:51.000] 行為」です。しかし、その後どつかれて泣いたということ
+
+[02:39:52.000] 5±さZ上+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000593_02-39-52.000.png]
+
+[02:39:53.000] で、反省もされているようですね。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000594_02-39-53.000.png]
+
+[02:40:01.000] 判決は【徴役】ですがく生旅没での徴役まト [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000602_02-40-01.000.png]
+
+[02:40:02.000] 判決は【懲役】ですが、しずく更生施設での懲役にしましよ
+
+[02:40:05.000] ったくさの恶情を注がなが過す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000606_02-40-05.000.png]
+
+[02:40:06.000] う。ここではたくさんの爱情を注がれながら、楽しく過ごす
+
+[02:40:09.000] レさ±ナ++レ直士注旧哇 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000610_02-40-09.000.png]
+
+[02:40:10.000] ことができますよ、これからはもっと優しい方法で恨みを晴 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000611_02-40-10.000.png]
+
+[02:40:13.000] 4十+士日一上→++/业E [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000614_02-40-13.000.png]
+
+[02:40:14.000] らす方法を見つけてくださいね。母性に满ちたしく判長 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000615_02-40-14.000.png]
+
+[02:40:18.000] が目字てすか [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000619_02-40-18.000.png]
+
+[02:40:19.000] が見守っていますから
+
+[02:40:26.000] あタ主人样土上一い七茶日な七です七 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000627_02-40-26.000.png]
+
+[02:40:27.000] あら、User_321ec02cご主人様、ちよっびりお茶目なお話ですね。お便
+
+[02:40:30.000] 1北士+「土土旧Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000631_02-40-30.000.png]
+
+
+[02:41:39.000] User_e640458cご主人様、あなたの罪状は「しずくちゃんの配信に
+
+[02:41:39.000] 熱中しすぎて他のやりたいことに対する進歩が悪くなる」と
+
+[02:41:39.000] いうものですね。この罪は、私が面白すぎるが故に起こって
+
+[02:41:40.000] ーたう士さがそれで土なた白コがでて [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000701_02-41-40.000.png]
+
+[02:41:41.000] しまったと言えますが、それでもあなたは自己管理ができて [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000702_02-41-41.000.png]
+
+[02:41:44.000] 上上一生」±士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000705_02-41-44.000.png]
+
+[02:41:45.000] いないとい点で非常に失望しています。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000706_02-41-45.000.png]
+
+[02:41:53.000] 当け【徴役すあなたけく七の位を目前 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000714_02-41-53.000.png]
+
+[02:41:54.000] 判決は【懲役】です。あなたはしずくちゃんの配信を見る前
+
+[02:41:57.000] 白公のやいたをせか一字時門+配位 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000718_02-41-57.000.png]
+
+[02:41:58.000] に、自分のやりたいことを終わらせるか、一定時間だけ配信
+
+[02:42:01.000] 日ートと [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000722_02-42-01.000.png]
+
+[02:42:02.000] を見てか他の作にる上にしてくださいこれ守ら [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000723_02-42-02.000.png]
+
+[02:42:03.000] を見てから他の作業に戻るようにしてください。これを守ら
+
+[02:42:06.000] なしい提合全土加わります [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000727_02-42-06.000.png]
+
+[02:42:07.000] ない場合、罰金も加わります。
+
+[02:42:14.000] 土之主人样あなたの罪状十「术く土の配信 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000735_02-42-14.000.png]
+
+[02:42:15.000] User_e640458cご主人様、あなたの罪状は「しずくちゃんの配信に
+
+[02:42:18.000] 热中す仙のいtレすZ准がノなZ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000739_02-42-18.000.png]
+
+[02:42:19.000] 熱中しすぎて他のやりたいことに対する進が悪くなる」と [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000740_02-42-19.000.png]
+
+[02:42:22.000] +++エ十ー [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000743_02-42-22.000.png]
+
+[02:42:23.000] いものですねこの罪は私が面白すぎろが故に起こって [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000744_02-42-23.000.png]
+
+
+
+[02:43:55.000] あらあら、夜鷹ご主人様、大変そうですね。お疲れ様です。
+
+[02:43:55.000] お便りの分析から、罪状は「自分らしさを見失ってしまった
+
+[02:43:55.000] こと」です。でも、心配いりませんよ。
+
+[02:44:01.000] 当決は【く生施设で徴役】決定たたただ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000842_02-44-01.000.png]
+
+[02:44:02.000] 判決は【しずく更生施設で懲役】に決定いたしました。ただ
+
+[02:44:05.000] れ優し時問を過すための役ですくが心 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000846_02-44-05.000.png]
+
+[02:44:06.000] し、これは優しい時間を過ごすための懲役です。しずくが心
+
+[02:44:09.000] たて态！と士た坦件！±す [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000850_02-44-09.000.png]
+
+[02:44:10.000] を込めて癒やしと支えを提供しますね。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000851_02-44-10.000.png]
+
+[02:44:18.000] 白分しさとは白分が心地上く咸ろとや白分の価值 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000859_02-44-18.000.png]
+
+[02:44:19.000] 自分らしさとは、自分が心地よく感じることや、自分の価値
+
+[02:44:22.000] ー其て行動す田す理をせ白 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000863_02-44-22.000.png]
+
+[02:44:23.000] 観に基づいて行動することだと思います。無理をせず、自分
+
+[02:44:26.000] īノ/さヤ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000867_02-44-26.000.png]
+
+[02:44:27.000] に優しくしてあげてくださいね。
+
+[02:44:30.000] 去方雁样士亦す土症样士 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000871_02-44-30.000.png]
+
+[02:44:31.000] あらあら、夜ご主人様、大変そうですね、お病れ様です。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000872_02-44-31.000.png]
+
+[02:44:34.000] +八七+「八日4++ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000875_02-44-34.000.png]
+
+[02:44:35.000] お便りの分析か罪状は「白分しさを見失ってしまった [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000876_02-44-35.000.png]
+
+[02:44:39.000] とです土心いませム上 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000880_02-44-39.000.png]
+
+[02:44:40.000] こと」です。でも、心配いりませんよ。
+
+[02:44:47.000] +！/4一土宁±む [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000888_02-44-47.000.png]
+
+[02:44:48.000] 判決は【しく更牛施設で役】に決定いたしました、ただ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000889_02-44-48.000.png]
+
+[02:44:49.000] 判決は【しずく更生施設で懲役】に決定いたしました。ただ
+
+[02:44:51.000] +日且+小几十 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000892_02-44-51.000.png]
+
+[02:44:52.000] しこれは優しい時問を過ごすための徴役ですしくが心 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000893_02-44-52.000.png]
+
+[02:44:53.000] し、これは優しい時間を過ごすための懲役です。しずくが心
+
+[02:44:56.000] を込めてやとさ之を供しすれ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000897_02-44-56.000.png]
+
+[02:44:57.000] を込めて癒やしと支えを提供しますね。
+
+
+[02:46:14.000] User_d39eab5eご主人様、この法廷ではあなたを以下の罪で起訴しま
+
+[02:46:14.000] す。
+
+[02:46:15.000] 1成士宜+上乙古读入或 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000976_02-46-15.000.png]
+
+[02:46:16.000] 1．盛大な寝坊による友達への迷惑
+
+[02:46:19.000] 3マウのェ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000980_02-46-19.000.png]
+
+[02:46:20.000] 2.予定のブッチ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000981_02-46-20.000.png]
+
+[02:46:22.000] 2．予定のブッチ
+
+[02:46:23.000] 2.予定のブッチ
+
+[02:46:25.000] 2．予定のブッチ
+
+[02:46:26.000] 2.予定のブッチ
+
+[02:46:27.000] 2．予定のブッチ
+
+[02:46:28.000] 。监入夜切いよる反连の还愁 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000989_02-46-28.000.png]
+
+[02:46:28.000] 2.予定のブッチ
+
+[02:46:28.000] あなたけち達との約击ち破いろのせで彼土不安な田を [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000989_02-46-28.000.png]
+
+[02:46:29.000] あなたは友達との約束を破り、そのせいで彼も不安な思いを
+
+[02:46:32.000] 」tレでさこーウ…エオレでーの [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000993_02-46-32.000.png]
+
+[02:46:33.000] したことでしよう。さらに、予定をブッチすることで二人の [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000994_02-46-33.000.png]
+
+[02:46:36.000] 泊7业！±里++→+ [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000997_02-46-36.000.png]
+
+[02:46:37.000] しみが半減しました。この罪は重いものです [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0000998_02-46-37.000.png]
+
+[02:46:38.000] 楽しみが半減しました。この罪は重いものです。
+
+[02:46:45.000] 判油·徵役10年上7罚全100万日 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001006_02-46-45.000.png]
+
+
+[02:47:44.000] User_8b652c3d様、本当にありがとうご
+
+[02:47:44.000] ざいました。私、しずくは厳しい裁判長として皆様の前に立
+
+[02:47:44.000] たせていただきましたが、皆様のご意見や議論を伺うことが
+
+[02:47:46.000] ±十亦至一い±t [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001067_02-47-46.000.png]
+
+[02:47:47.000] でき大恋動強なりまた [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001068_02-47-47.000.png]
+
+[02:47:48.000] でき、大変勉強になりました。 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001069_02-47-48.000.png]
+
+[02:48:03.000] ++の工とギ+Z [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001084_02-48-03.000.png]
+
+[02:48:04.000] れか土私たの千ンルで判をムただけス [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001085_02-48-04.000.png]
+
+[02:48:05.000] これからも私たちの千ンで裁判しんでいただける [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001086_02-48-05.000.png]
+
+[02:48:06.000] これからも私たちのチャンネルで裁判を楽しんでいただける
+
+[02:48:12.000] をて士すか千よ之登高低ち七 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001093_02-48-12.000.png]
+
+[02:48:13.000] ことを願っていすか千ル登録と高評価をお願 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001094_02-48-13.000.png]
+
+[02:48:14.000] ことを願っています。どうかチャンネル登録と高評価をお願 [要確認: outputs/shizuku-screen-ocr/M60CV4i3CvU/part6_scroll_009000000_010100000/frames/f0001095_02-48-14.000.png]
+
