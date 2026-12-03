@@ -35,6 +35,17 @@ class BackfillTests(unittest.TestCase):
         self.assertFalse(backfill.scope(spill, 1))
         self.assertTrue(backfill.scope(spill, 2))
 
+    def test_daily_recheck_keeps_completed_week_reusable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            stage = root / "stage3"
+            backfill.write_atomic(stage / "recheck-days.json", b'["2026-02-10"]\n')
+            jobs = [(first, last) for first, last, path in backfill.audit_jobs(root, 3, {"2026-02": 300})
+                    if path.stem == "2026-02"]
+            self.assertEqual(jobs[-3:], [(date(2026, 2, 8), date(2026, 2, 15)),
+                                        (date(2026, 2, 10), date(2026, 2, 11)),
+                                        (date(2026, 2, 1), date(2026, 2, 8))])
+
     def test_stage_merges_fxtwitter_row_after_weir_402(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -117,6 +128,32 @@ class BackfillTests(unittest.TestCase):
             self.assertEqual(calls[0]["cursor"], "second")
             self.assertIn("since:2024-01-08 until:2024-01-14", calls[1]["query"])
             self.assertNotIn("cursor", calls[1])
+
+    def test_latest_refresh_uses_original_search_timestamp(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            args = SimpleNamespace(workdir=Path(tmp))
+            start, end = date(2026, 12, 1), date(2026, 12, 3)
+            path = args.workdir / "stage3" / "2026-12.jsonl"
+            original = {"http": 200, "query": backfill.window_query(start, end, True),
+                        "utc_end": end.isoformat(), "next_cursor": None,
+                        "at_jst": "2026-12-02T01:40:41+09:00"}
+            backfill.record(path, original)
+            backfill.audit_summary(args.workdir, {}, {}, show_months=False)
+            pending = (args.workdir / "pending.tsv").read_text(encoding="utf-8")
+            self.assertIn("3\t2026-12-01T16:40:41+00:00\t2026-12-02T15:00:00+00:00\t0", pending)
+            author = {"username": backfill.HANDLE}
+            posts = [{"id": "101", "createdAt": "2026-12-01T16:30:00Z", "author": author},
+                     {"id": "102", "createdAt": "2026-12-02T10:31:00Z", "author": author}]
+            response = 200, {"x-credits-charged": "3"}, {"data": posts, "meta": {"nextCursor": None}}
+            with patch.dict(backfill.os.environ, {"WEIR_API_KEY": "test"}):
+                with patch.object(backfill, "request_json", return_value=response) as send:
+                    backfill.refresh_latest(args, {"101"})
+            body = json.loads(send.call_args.args[1])
+            self.assertEqual(body["since"], "2026-12-01T16:40:41+00:00")
+            self.assertEqual(body["until"], "2026-12-02T15:00:00+00:00")
+            pages = backfill.read_journal(path)
+            self.assertEqual(backfill.window_pages(pages, start, end), [original])
+            self.assertEqual(set(backfill.discoveries(pages)), {"102"})
 
     def test_fx_checks_both_status_codes(self):
         calls = []

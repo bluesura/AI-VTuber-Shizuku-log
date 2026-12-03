@@ -119,14 +119,17 @@ def parse_search_items(items, start, end):
     return ids, hints, dict(excluded)
 
 
-def search_month(workdir, start, end, headers):
+def search_month(workdir, start, end, headers, refresh_completed=False):
     query = page_query(start, end)
     path = workdir / f"search_{start:%Y-%m}.jsonl"
     pages = [event for event in backfill.read_journal(path)
              if event.get("query") == query and event.get("http") == 200 and "next_cursor" in event]
     cursor = pages[-1]["next_cursor"] if pages else None
     if pages and cursor is None:
-        return pages
+        if not refresh_completed:
+            return pages
+        pages = []
+        cursor = None
     seen_cursors = {event.get("next_cursor") for event in pages if event.get("next_cursor")}
     while True:
         body = {"query": query, "sort": "latest", "limit": 100}
@@ -291,7 +294,7 @@ def run(args):
     windows = list(month_windows(since, until))
     headers = api_headers()
     for start, end in windows:
-        search_month(workdir, start, end, headers)
+        search_month(workdir, start, end, headers, refresh_completed=end == until)
     searched = {pid for start, _ in windows
                 for event in backfill.read_journal(workdir / f"search_{start:%Y-%m}.jsonl")
                 if event.get("http") == 200
