@@ -16,6 +16,21 @@ class ShizukuResearchCollectionTests(unittest.TestCase):
         self.assertEqual(windows[-1], (date(2026, 12, 1), date(2026, 12, 3)))
         self.assertEqual(len(windows), 30)
 
+    def test_completed_latest_month_is_refreshed_instead_of_using_stale_cache(self):
+        start, end = date(2026, 12, 1), date(2026, 12, 3)
+        query = collector.page_query(start, end)
+        cached = {"query": query, "http": 200, "next_cursor": None,
+                  "ids": {"1": "2026-12-01T10:00:00+00:00"}}
+        payload = {"data": [{"id": "2", "createdAt": "2026-12-02T18:00:00Z",
+                             "author": {"username": "ShizukuResearch"}}],
+                   "meta": {"nextCursor": None}}
+        with patch.object(collector.backfill, "read_journal", return_value=[cached]), \
+                patch.object(collector.backfill, "request_json", return_value=(200, {}, payload)) as request, \
+                patch.object(collector.backfill, "record"):
+            pages = collector.search_month(Path("cache"), start, end, {}, refresh_completed=True)
+        request.assert_called_once()
+        self.assertEqual(pages[0]["ids"], {"2": "2026-12-02T18:00:00+00:00"})
+
     def test_parse_search_items_filters_reposts_authors_and_out_of_range(self):
         start, end = date(2026, 12, 1), date(2026, 12, 3)
         own = {"id": "1", "createdAt": "2026-12-02T18:00:00Z",

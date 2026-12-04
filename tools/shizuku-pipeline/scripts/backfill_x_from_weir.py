@@ -5,6 +5,8 @@
   python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit --stage 1
   python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit --stage 2
   python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit --stage 3
+  python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit-search --stage 3
+  python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit-collect --stage 3
   python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit-summary
   python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py search --priority-only
   python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py collect
@@ -22,7 +24,7 @@ import re
 import sys
 import time
 from collections import Counter
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, time as clock_time, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -164,7 +166,7 @@ def request_json(url, data=None, headers=None, record_retry=None):
     request = Request(url, data=data, headers={
         "Accept": "application/json", "User-Agent": "ShizukuArchive-X-backfill/1.0", **(headers or {})
     })
-    for attempt in range(4):
+    for attempt in range(8):
         try:
             response = OPENER.open(request, timeout=60)
         except HTTPError as exc:
@@ -177,7 +179,7 @@ def request_json(url, data=None, headers=None, record_retry=None):
                 payload = json.load(response)
             except (ValueError, UnicodeError):
                 payload = None
-            if status not in {429, 503, 504} or attempt == 3:
+            if status not in {429, 503, 504} or attempt >= (7 if status == 429 else 3):
                 return status, response.headers, payload
             retry_after = response.headers.get("Retry-After")
             if record_retry:
@@ -222,6 +224,7 @@ def window_query(start, end, inclusive_until=False):
 
 def window_pages(events, start, end):
     return [e for e in events if "next_cursor" in e and e["http"] == 200
+            and "refresh_since" not in e
             and e["query"] == window_query(start, end, "utc_end" in e)
             and e.get("utc_end", end.isoformat()) == end.isoformat()]
 
@@ -244,7 +247,7 @@ def page_event(query, status, headers, payload):
     return event
 
 
-def search(args, known, jobs=None):
+def search(args, known, jobs=None, refresh_since=None):
     api_key = os.environ.get("WEIR_API_KEY")
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     staged = jobs is not None
@@ -252,7 +255,11 @@ def search(args, known, jobs=None):
         jobs = [(start, end, args.workdir / "weir.jsonl")
                 for start, end in search_windows(args.since, args.until, args.priority_only)]
     for start, end, path in jobs:
-        pages = window_pages(read_journal(path), start, end)
+        events = read_journal(path)
+        if refresh_since is None:
+            pages = window_pages(events, start, end)
+        else:
+            pages = [e for e in events if e.get("refresh_since") == refresh_since and "next_cursor" in e]
         cursor = pages[-1]["next_cursor"] if pages else None
         if pages and cursor is None:
             continue
@@ -266,10 +273,15 @@ def search(args, known, jobs=None):
             event = page_event(query, status, response_headers, payload)
             if utc_end is not None:
                 event["utc_end"] = utc_end
+            if refresh_since is not None:
+                event["refresh_since"] = refresh_since
             return event
 
         while True:
             body = {"query": query, "sort": "latest", "limit": 20}
+            if refresh_since is not None:
+                cutoff = datetime.combine(AUDIT_END, clock_time.min, tzinfo=JST)
+                body.update(since=refresh_since, until=cutoff.astimezone(timezone.utc).isoformat())
             if cursor:
                 body["cursor"] = cursor
             status, response_headers, payload = request_json(
@@ -304,7 +316,8 @@ def search(args, known, jobs=None):
                     if not pid:
                         raise ValueError("投稿IDを確認できません")
                     created = item["createdAt"]
-                    utc_date = parse_utc(created).astimezone(timezone.utc).date()
+                    created_at = parse_utc(created)
+                    utc_date = created_at.astimezone(timezone.utc).date()
                 except (AttributeError, KeyError, TypeError, ValueError) as exc:
                     record(path, event)
                     raise CollectionError(f"Weir 投稿日時またはIDが不正です: {start}〜{end}") from exc
@@ -316,6 +329,9 @@ def search(args, known, jobs=None):
                     continue
                 if not (start <= utc_date < end):
                     excluded["outside_query_utc"] += 1
+                    continue
+                if refresh_since is not None and not (parse_utc(refresh_since) <= created_at < cutoff):
+                    excluded["outside_refresh"] += 1
                     continue
                 ids[pid] = created
                 parent = post_id(item.get("inReplyToId"))
@@ -606,10 +622,19 @@ def month_key(dt):
     return dt.strftime("%Y-%m")
 
 
+def recheck_days(root, stage):
+    manifest = stage_dir(root, stage) / "recheck-days.json"
+    if not manifest.is_file():
+        return []
+    values = json.loads(manifest.read_text(encoding="utf-8"))
+    return sorted({date.fromisoformat(value) for value in values}, reverse=True)
+
+
 def audit_jobs(root, stage, baseline):
     # Each UTC day belongs to one query window. Adjacent stages share border
     # results by post ID and actual JST timestamp, without another API call.
     ranges = STAGE_RANGES[stage]
+    rechecks = recheck_days(root, stage)
     if stage == 2:
         ranges = ranges[::-1]  # Check the low-activity years before the busy March 2023 queries.
     for first, last in ranges:
@@ -626,10 +651,17 @@ def audit_jobs(root, stage, baseline):
             if end == PRIORITY_START:
                 end -= DAY  # March 31 UTC is in the Stage 1 boundary query.
             span = timedelta(days=7) if baseline.get(month, 0) >= WEEKLY_THRESHOLD else end - start
+            windows = []
             while start < end:
                 stop = min(start + span, end)
-                yield start, stop, path
+                windows.append((start, stop, path))
                 start = stop
+            for begin, stop, monthly_path in reversed(windows) if stage == 3 else windows:
+                yield begin, stop, monthly_path
+                if stop - begin > DAY:
+                    for day in rechecks:
+                        if begin <= day < stop:
+                            yield day, day + DAY, monthly_path
 
 
 def migrate_stage1_cache(root, baseline):
@@ -658,10 +690,23 @@ def audit_pages(root, stage):
             for page in read_journal(path)]
 
 
+def latest_snapshot(events):
+    original = window_pages(events, AUDIT_END - 2 * DAY, AUDIT_END)
+    if not original or original[-1]["next_cursor"] is not None:
+        return None
+    by_refresh = {}
+    for event in events:
+        if "refresh_since" in event and "next_cursor" in event:
+            by_refresh.setdefault(event["refresh_since"], []).append(event)
+    complete = [original, *(pages for pages in by_refresh.values() if pages[-1]["next_cursor"] is None)]
+    return max(parse_utc(pages[0]["at_jst"]) for pages in complete)
+
+
 def audit_summary(root, baseline, target_dates, show_months=True):
     pages = {stage: audit_pages(root, stage) for stage in STAGE_RANGES}
     found = discoveries([page for group in pages.values() for page in group])
     covered = set()
+    pending_days = set()
     pending = ["stage\t検索開始 (UTC)\t検索終端 (UTC、含まない)\t取得済みページ"]
     for stage in STAGE_RANGES:
         for start, end, _ in audit_jobs(root, stage, baseline):
@@ -670,6 +715,15 @@ def audit_summary(root, baseline, target_dates, show_months=True):
                 covered.update(start + i * DAY for i in range((end - start).days))
             else:
                 pending.append(f"{stage}\t{start}\t{end}\t{len(window)}")
+                pending_days.update(start + i * DAY for i in range((end - start).days))
+    covered.difference_update(pending_days)
+    latest = latest_snapshot(pages[3])
+    cutoff = datetime.combine(AUDIT_END, clock_time.min, tzinfo=JST)
+    late_gap = latest is not None and latest < cutoff
+    if late_gap:
+        start = latest.astimezone(timezone.utc).isoformat(timespec="seconds")
+        end = cutoff.astimezone(timezone.utc).isoformat(timespec="seconds")
+        pending.append(f"3\t{start}\t{end}\t0")
 
     lines = ["stage\t月\t検索完了 (JST)\t初回収録数\tWeirで取得した有効ID\t追加済み\t未確定"]
     totals = []
@@ -679,18 +733,24 @@ def audit_summary(root, baseline, target_dates, show_months=True):
         for first, last in ranges:
             for start, end in month_windows(first, last):
                 month = month_key(start)
-                month_ids = {pid for pid, (dt, _) in found.items() if month_key(dt.astimezone(JST)) == month}
+                month_ids = {pid for pid, (dt, _) in found.items()
+                             if month_key(dt.astimezone(JST)) == month and scope(dt, stage)}
                 committed = sum(pid in target_dates and e["state"] == "ready"
                                 for pid, e in fx.items() if pid in month_ids)
                 unresolved = sum(pid not in target_dates and fx.get(pid, {}).get("state") != "retweet"
                                  for pid in month_ids)
                 required = {start - DAY + i * DAY for i in range((end - start).days + 1)}
                 missing = len(required - covered)
-                status = "完了" if not missing else f"未完了（UTC {missing}日分の検索終端未確認）"
+                gaps = [f"UTC {missing}日分の検索終端未確認"] if missing else []
+                late = stage == 3 and end == AUDIT_END and late_gap
+                if late:
+                    stamp = latest.astimezone(JST).strftime("%m-%d %H:%M:%S")
+                    gaps.append(f"{stamp} JST 以降の差分未確認")
+                status = f"未完了（{'、'.join(gaps)}）" if gaps else "完了"
                 lines.append(f"{stage}\t{month}\t{status}\t{baseline.get(month, 0)}"
                              f"\t{len(month_ids)}\t{committed}\t{unresolved}")
                 added += committed
-                complete += not missing
+                complete += not gaps
                 months += 1
         charged = sum(p.get("credits") or 0 for p in pages[stage])
         estimated = sum(p.get("estimated_credits", 0) for p in pages[stage] if p.get("credits") is None)
@@ -707,6 +767,48 @@ def audit_summary(root, baseline, target_dates, show_months=True):
     print("\n".join(totals + [""] + lines if show_months else totals))
 
 
+def search_stage(args, known, baseline):
+    root = args.workdir
+    stage = args.stage
+    jobs = list(audit_jobs(root, stage, baseline))
+    stage_pages = {number: audit_pages(root, number) for number in STAGE_RANGES}
+    previous = [page for pages in stage_pages.values() for page in pages]
+    latest = max(reversed(previous), key=lambda page: page["at_jst"], default=None)
+    if latest and latest["http"] in {429, 503, 504}:
+        received = parse_utc(latest["at_jst"]).timestamp()
+        delay = received + retry_delay(latest.get("retry_after"), received) - time.time()
+        windows = (window_pages(stage_pages[stage], start, end) for start, end, _ in jobs)
+        if delay > 0 and any(not pages or pages[-1]["next_cursor"] is not None for pages in windows):
+            print(f"前回のHTTP {latest['http']}の待機を再開: {delay:.0f}秒", flush=True)
+            time.sleep(delay)
+    search(args, known, jobs)
+
+
+def refresh_latest(args, known):
+    start = AUDIT_END - 2 * DAY
+    path = stage_dir(args.workdir, 3) / f"{month_key(AUDIT_END - DAY)}.jsonl"
+    latest = latest_snapshot(read_journal(path))
+    if latest is None:
+        raise CollectionError("直近月の初回検索を完了してから差分を検索してください")
+    since = latest.astimezone(timezone.utc).isoformat(timespec="seconds")
+    cutoff = datetime.combine(AUDIT_END, clock_time.min, tzinfo=JST)
+    if parse_utc(since) < cutoff:
+        search(args, known, [(start, AUDIT_END, path)], refresh_since=since)
+
+
+def finish_stage(root, stage, collect_new):
+    pages = [page for number in STAGE_RANGES for page in audit_pages(root, number)]
+    found = {pid: (dt, hint) for pid, (dt, hint) in discoveries(pages).items() if scope(dt, stage)}
+    stage_args = argparse.Namespace(workdir=stage_dir(root, stage))
+    try:
+        if collect_new:
+            known, _ = inventory()
+            collect(stage_args, known, found)
+    finally:
+        known, _ = inventory()
+        merge(stage_args, known)
+
+
 def audit(args, known, target_dates):
     root = args.workdir
     snapshot = root / "baseline-months.json"
@@ -719,34 +821,20 @@ def audit(args, known, target_dates):
     if args.step == "audit-summary":
         audit_summary(root, baseline, target_dates)
         return 0
-    stage = args.stage
+    if args.step == "audit-latest":
+        refresh_latest(args, known)
+        return 0
     error = None
+    if args.step != "audit-collect":
+        try:
+            search_stage(args, known, baseline)
+        except (CollectionError, KeyboardInterrupt) as exc:
+            error = exc
+            print(f"Weir検索停止: {exc or '中断'}", file=sys.stderr, flush=True)
     try:
-        jobs = list(audit_jobs(root, stage, baseline))
-        stage_pages = {number: audit_pages(root, number) for number in STAGE_RANGES}
-        previous = [page for pages in stage_pages.values() for page in pages]
-        latest = max(reversed(previous), key=lambda page: page["at_jst"], default=None)
-        if latest and latest["http"] in {429, 503, 504}:
-            received = parse_utc(latest["at_jst"]).timestamp()
-            delay = received + retry_delay(latest.get("retry_after"), received) - time.time()
-            windows = (window_pages(stage_pages[stage], start, end) for start, end, _ in jobs)
-            if delay > 0 and any(not pages or pages[-1]["next_cursor"] is not None for pages in windows):
-                print(f"前回のHTTP {latest['http']}の待機を再開: {delay:.0f}秒", flush=True)
-                time.sleep(delay)
-        search(args, known, jobs)
-    except (CollectionError, KeyboardInterrupt) as exc:
-        error = exc
-        print(f"Weir検索停止: {exc or '中断'}", file=sys.stderr, flush=True)
-    pages = [page for number in STAGE_RANGES for page in audit_pages(root, number)]
-    found = {pid: (dt, hint) for pid, (dt, hint) in discoveries(pages).items() if scope(dt, stage)}
-    stage_args = argparse.Namespace(workdir=stage_dir(root, stage))
-    try:
-        if not isinstance(error, KeyboardInterrupt):
-            known, _ = inventory()
-            collect(stage_args, known, found)
+        if args.step != "audit-search":
+            finish_stage(root, args.stage, not isinstance(error, KeyboardInterrupt))
     finally:
-        known, _ = inventory()
-        merge(stage_args, known)
         _, target_dates = inventory()
         audit_summary(root, baseline, target_dates, show_months=False)
     return 2 if isinstance(error, CreditsExhausted) else int(error is not None)
@@ -754,8 +842,9 @@ def audit(args, known, target_dates):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    audit_steps = {"audit", "audit-search", "audit-collect"}
     parser.add_argument("step", choices=("inventory", "search", "collect", "merge", "summary", "audit",
-                                         "audit-summary"))
+                                         "audit-search", "audit-collect", "audit-summary", "audit-latest"))
     parser.add_argument("--since", type=date.fromisoformat, default=date(2023, 1, 1))
     parser.add_argument("--until", type=date.fromisoformat, default=datetime.now(JST).date() + DAY,
                         help="UTCの検索終端。この日は含みません")
@@ -764,11 +853,11 @@ def main():
     parser.add_argument("--workdir", type=Path,
                         help="検索ページと取得結果の再開記録")
     args = parser.parse_args()
-    if (args.step == "audit") != (args.stage is not None):
-        parser.error("audit には --stage が必要です")
+    if (args.step in audit_steps) != (args.stage is not None):
+        parser.error("audit / audit-search / audit-collect には --stage が必要です")
     if args.since >= args.until:
         parser.error("--since は --until より前にしてください")
-    staged = args.step in {"audit", "audit-summary"}
+    staged = args.step in audit_steps or args.step in {"audit-summary", "audit-latest"}
     args.workdir = (BASE / (args.workdir or (AUDIT_OUTPUT if staged else OUTPUT))).resolve()
     if args.workdir == RAW_X_DIR or RAW_X_DIR in args.workdir.parents:
         parser.error("収録済みXログのフォルダを作業先には指定できません")

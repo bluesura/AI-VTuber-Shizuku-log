@@ -311,7 +311,11 @@ python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit --stage 3
 python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit-summary
 ```
 
-`outputs/x_intake/weir_audit_cache/` に月別の検索結果、ページカーソル、取得日時、APIの課金ヘッダー、FxTwitterの確認結果、集計を保存します。ステージ2は2023年12月〜2025年の低頻度期間を先に、ステージ3は直近の月から確認します。JSTの日付境界を含むUTC日を検索し、境界の日の結果を隣のステージでも参照します。集計の検索完了は、予定した全検索区間でページの終端を確認したことを示します。検索に現れなかった既存投稿や、FxTwitterで確認できなかった投稿は個別に確認が必要です。
+`outputs/x_intake/weir_audit_cache/` に月別の検索結果、ページカーソル、取得日時、APIの課金ヘッダー、FxTwitterの確認結果、集計を保存します。ステージ2は2023年12月〜2025年の低頻度期間を先に、ステージ3は月・週の新しい順に確認します。JSTの日付境界を含むUTC日を検索し、境界の日の結果を隣のステージでも参照します。集計の検索完了は、予定した全検索区間でページの終端を確認したことを示します。検索に現れなかった既存投稿や、FxTwitterで確認できなかった投稿は個別に確認が必要です。
+
+中断時点の検索結果を先に取り込む場合は `audit-collect --stage 3`、Weir検索だけを継続する場合は `audit-search --stage 3` を使います。12月2日の初回検索後に時間が空いた場合は `audit-latest` で前回取得後の差分を検索し、`audit-collect --stage 3` で確定・追記します。
+
+週別検索で収録済み投稿のある日が丸ごと取得できなかった場合は、そのUTC日を対応するステージの `recheck-days.json` に `YYYY-MM-DD` のJSON配列で記録します。同じステージを再開すると指定日の検索を追加し、それまでに完了した検索を再利用します。
 
 ### AI エージェント・環境別の使い分け（Codex / Junie Lite）
 
