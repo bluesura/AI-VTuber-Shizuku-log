@@ -214,6 +214,38 @@ class UpdateTests(unittest.TestCase):
             with self.assertRaises(updater.UpdateError):
                 updater.validate_plan(plan, additions)
 
+    def test_invalid_calendar_date_or_time_is_rejected(self) -> None:
+        for bad_dt in ("2026-02-30", "2026-13-01", "2026-05-01 25:00", "2026-05-01 12:60"):
+            with self.subTest(bad_dt=bad_dt):
+                with self.assertRaises(updater.UpdateError):
+                    updater._entry_from_dict(
+                        {
+                            "video_id": "IIIIIIIIIII",
+                            "kind": "stream",
+                            "published_jst": bad_dt,
+                            "tag": "雑談",
+                            "duration": "10:00",
+                            "title": "不正日時テスト",
+                        }
+                    )
+
+    def test_edit_page_includes_nocreate(self) -> None:
+        captured_params: list[dict] = []
+
+        class StubClient(updater.MediaWikiClient):
+            def _token(self, token_type: str) -> str:
+                return "csrf-token"
+
+            def request(self, params: dict, *, post: bool = False) -> dict:
+                captured_params.append(dict(params))
+                return {"edit": {"result": "Success", "newrevid": 999}}
+
+        client = StubClient()
+        snap = updater.PageSnapshot("動画・配信", 100, "2026-09-01T00:00:00Z", "2026-09-01T00:00:01Z", BASE_SOURCE)
+        new_rev = client.edit_page(snap, BASE_SOURCE + "\n", "test")
+        self.assertEqual(new_rev, 999)
+        self.assertEqual(captured_params[0].get("nocreate"), "1")
+
 
 if __name__ == "__main__":
     unittest.main()

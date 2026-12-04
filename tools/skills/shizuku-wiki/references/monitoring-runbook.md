@@ -145,6 +145,86 @@ Fandomの通常ページは外部の本文取得で402になる場合がある�
 
 **この3つ以外のメンテナンステンプレートを増やさない。** 増やすほど、貼る判断と数える手間が増え、続かなくなる。
 
+### Infoboxテンプレート：`Template:Character`（日英両対応・意味順ソート済み）
+
+`[[しずく]]` / `[[Shizuku]]` で使用するプロフィール用Infobox。`|lang = en` の有無でラベルを日英切替する。
+
+```xml
+<includeonly>
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption-image1"/>
+  </image>
+  <group collapse="open">
+    <header>{{#ifeq:{{{lang|}}}|en|Personal Details|プロフィール}}</header>
+    <data source="gender">
+      <label>{{#ifeq:{{{lang|}}}|en|Gender|性別}}</label>
+    </data>
+    <data source="birthday">
+      <label>{{#ifeq:{{{lang|}}}|en|Birthday|誕生日}}</label>
+    </data>
+    <data source="age">
+      <label>{{#ifeq:{{{lang|}}}|en|Age|年齢}}</label>
+    </data>
+    <data source="zodiac_sign">
+      <label>{{#ifeq:{{{lang|}}}|en|Zodiac Sign|星座}}</label>
+    </data>
+    <data source="height">
+      <label>{{#ifeq:{{{lang|}}}|en|Height|身長}}</label>
+    </data>
+    <data source="weight">
+      <label>{{#ifeq:{{{lang|}}}|en|Weight|体重}}</label>
+    </data>
+    <data source="blood_type">
+      <label>{{#ifeq:{{{lang|}}}|en|Blood Type|血液型}}</label>
+    </data>
+    <data source="fan_name">
+      <label>{{#ifeq:{{{lang|}}}|en|Fan Name|ファンネーム}}</label>
+    </data>
+    <data source="emoji">
+      <label>{{#ifeq:{{{lang|}}}|en|Emoji|ファンマーク}}</label>
+    </data>
+  </group>
+  <group>
+    <header>{{#ifeq:{{{lang|}}}|en|Media|メディア}}</header>
+    <data source="channel">
+      <label>{{#ifeq:{{{lang|}}}|en|Channel|チャンネル}}</label>
+    </data>
+    <data source="social_media">
+      <label>{{#ifeq:{{{lang|}}}|en|Social Media|SNS}}</label>
+    </data>
+    <data source="official_website">
+      <label>{{#ifeq:{{{lang|}}}|en|Official Website|公式サイト}}</label>
+    </data>
+  </group>
+  <group>
+    <header>{{#ifeq:{{{lang|}}}|en|Basic Information|基本情報}}</header>
+    <data source="original_name">
+      <label>{{#ifeq:{{{lang|}}}|en|Original Name|本名}}</label>
+    </data>
+    <data source="nick_name">
+      <label>{{#ifeq:{{{lang|}}}|en|Nickname(s)|ニックネーム}}</label>
+    </data>
+    <data source="affiliation">
+      <label>{{#ifeq:{{{lang|}}}|en|Affiliation|所属}}</label>
+    </data>
+    <data source="debut_date">
+      <label>{{#ifeq:{{{lang|}}}|en|Debut Date|デビュー日}}</label>
+    </data>
+    <data source="retirement_date">
+      <label>{{#ifeq:{{{lang|}}}|en|Retirement Date|引退日}}</label>
+    </data>
+    <data source="character_designer">
+      <label>{{#ifeq:{{{lang|}}}|en|Character Designer|キャラクターデザイナー}}</label>
+    </data>
+  </group>
+</infobox>
+</includeonly>
+```
+
 ---
 
 ## 5. 月次チェック（5分）
@@ -173,13 +253,15 @@ Fandomの通常ページは外部の本文取得で402になる場合がある�
 
 ### 判断は考えずに済むよう、あらかじめ決めておく
 
-| 状態 | その月にやること |
-|---|---|
-| 出典が必要なページ数が前月より増えた | 新規記事を作らず、出典付けを優先 |
-| トップと年表の日付差が14日以上 | トップページの更新を最優先 |
-| 孤立ページが1件以上ある | 内部リンクを足す |
-| 検索されているのに記事がない語がある | 次に作る記事の候補リストに追加 |
-| いずれもなし | 通常の編集に戻る |
+複数条件が同時に成立した場合は、**優先順位の番号が小さいもの（1が最優先）から順に対処**する。
+
+| 優先順位 | 状態 | その月にやること |
+|---:|---|---|
+| 1 | トップと年表の日付差が14日以上 | トップページの更新を最優先 |
+| 2 | 出典が必要なページ数が前月より増えた | 新規記事を作らず、出典付けを優先 |
+| 3 | 孤立ページが1件以上ある | 内部リンクを足す |
+| 4 | 検索されているのに記事がない語がある | 次に作る記事の候補リストに追加 |
+| - | いずれもなし | 通常の編集に戻る |
 
 毎月「何をすべきか考える」時間をなくすことが、継続の鍵である。
 

@@ -145,6 +145,31 @@ class FetchWikiPagesTest(unittest.TestCase):
         self.assertIn("maxlag=5", seen_urls[0])
         self.assertEqual(fwp.DEFAULT_BATCH_SIZE, 50)
 
+    def test_save_outputs_removes_stale_wikitext_for_missing_page(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_dir = Path(tmpdir)
+            stale = out_dir / "消えたページ.wikitext"
+            stale.write_text("old content", encoding="utf-8")
+            snapshot = {
+                "fetched_at_jst": "2026-12-03T12:00:00+09:00",
+                "api_url": fwp.API_URL,
+                "query": {
+                    "pages": [
+                        {
+                            "title": "しずく",
+                            "revisions": [
+                                {"revid": 10, "timestamp": "2026-12-01T00:00:00Z", "slots": {"main": {"content": "ok"}}}
+                            ],
+                        },
+                        {"title": "消えたページ", "missing": True},
+                    ]
+                },
+            }
+            summary = fwp.save_outputs(snapshot, out_dir)
+            self.assertFalse(stale.exists())
+            self.assertTrue((out_dir / "しずく.wikitext").exists())
+            self.assertEqual(summary["removed_stale_files"], ["消えたページ.wikitext"])
+
 
 if __name__ == "__main__":
     unittest.main()

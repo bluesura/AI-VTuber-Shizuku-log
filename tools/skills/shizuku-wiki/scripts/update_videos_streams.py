@@ -265,6 +265,7 @@ class MediaWikiClient:
                 "baserevid": str(snapshot.revid),
                 "basetimestamp": snapshot.timestamp,
                 "starttimestamp": snapshot.server_timestamp,
+                "nocreate": "1",
                 "assert": "user",
             },
             post=True,
@@ -704,6 +705,11 @@ def _entry_from_dict(value: dict[str, Any]) -> VideoEntry:
         raise UpdateError(f"動画種別が不正です: {entry.kind}")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?", entry.published_jst):
         raise UpdateError(f"公開日時が不正です: {entry.published_jst}")
+    fmt = "%Y-%m-%d %H:%M" if " " in entry.published_jst else "%Y-%m-%d"
+    try:
+        dt.datetime.strptime(entry.published_jst, fmt)
+    except ValueError as exc:
+        raise UpdateError(f"公開日時が実在しない日時です: {entry.published_jst}") from exc
     if not entry.title or "\n" in entry.title or "]" in entry.title:
         raise UpdateError(f"タイトルが不正です: {entry.video_id}")
     return entry

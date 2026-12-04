@@ -324,16 +324,26 @@ def save_outputs(
                 f"| {title} | 取得済み | {revid_str} | {ts_str} | {rec['length']} | `{filename}` |"
             )
 
+        written_set = set(written_files)
+        removed_files: list[str] = []
+        for existing in sorted(output_dir.glob("*.wikitext")):
+            if existing.name not in written_set:
+                existing.unlink()
+                removed_files.append(existing.name)
+
         (output_dir / "index.md").write_text(
             "\n".join(index_lines) + "\n",
             encoding="utf-8",
         )
+    else:
+        removed_files = []
 
     return {
         "output_dir": str(output_dir),
         "snapshot_json": str(snapshot_path),
         "page_count": len(records),
         "saved_wikitext_count": len(written_files),
+        "removed_stale_files": removed_files,
         "missing_titles": [r["title"] for r in records if r["missing"]],
     }
 

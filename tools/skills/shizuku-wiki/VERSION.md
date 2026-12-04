@@ -1,3 +1,25 @@
+# v3.3.4
+
+- `scripts/update_videos_streams.py` の `edit_page` ペイロードに `nocreate="1"` を追加し、既存ページ更新時の意図しない新規作成を防止。
+- `scripts/update_videos_streams.py` の `_entry_from_dict` に `datetime.strptime` による実在日時検証を追加し、存在しない日付・時刻を拒否するよう修正。
+- `scripts/fetch_wiki_pages.py` の `save_outputs` で、消失・未作成（`missing`）となったページの古い `.wikitext` ファイルを削除してスナップショットを最新状態と同期。
+- `references/monitoring-runbook.md` §5 の月次チェックに、複数条件が同時成立した場合の優先順位（1〜4）を明記。
+- `SKILL.md` §6 の更新先振り分け表の列崩れを修正し、`references/translation-guide.md` §2 の本人ページ節数を現行の14節へ統一。
+- 配布パッケージから `__pycache__`（`.pyc`）を除外。
+
+# v3.3.3
+
+- `scripts/fetch_wiki_pages.py` を強化し、MediaWiki API 経由でのバッチ取得（`rvlimit=1`・`maxlag` 対応）、`snapshot.json`・`index.md`・個別 `.wikitext` の一括保存、および単体テストを追加。
+- `SKILL.md`・`README.md`・`PROMPT_PATTERNS.md` の作業前ソース取得手順と `references/monitoring-runbook.md`・`references/tone-style-guide.md` の表現を整理。
+
+# v3.3.2
+
+- `scripts/update_videos_streams.py` による `動画・配信` ページ自動照合・差分確認案（`check` / `apply --yes`）およびハッシュ改ざん検知を導入。
+
+# v3.3.1
+
+- `しずく` 本人ページの `クレジット` を独立見出しから Infobox（`{{Character}}`）へ統合し、見出し構成を現行の14節体制へ再整理（`references/page-shizuku.md`・`references/tone-style-guide.md`）。
+
 # v3.3.0
 
 - **GitHub（研究基盤）と Fandom Wiki（公開の入口）の二層構造**を `references/external-wikis-sync.md` に定義し、生ログ・取得メタデータ（取得日時・公式字幕/ASR・AI加工版）・未収録範囲リスト・`ai_hypothesis` と、Wiki側の `observed` 事実・タイムスタンプ逆引き導線の役割分担を明記。

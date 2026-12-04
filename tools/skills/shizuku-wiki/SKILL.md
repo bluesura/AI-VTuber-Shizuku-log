@@ -1,7 +1,7 @@
 ---
 name: shizuku-wiki
 metadata:
-  version: "3.3.3"
+  version: "3.3.4"
 description: >
   AI VTuber「しずく」のFandom Wiki（shizuku.fandom.com）を編集・更新するスキル。
   「しずくのwikiを更新して」「年表に追加して」「wikiの動画・配信ページを更新して」「動画・配信を最新にして」「メディア露出に記事を足して」
@@ -382,8 +382,7 @@ Wikiの更新差分を出し終えたら、そこで終わらせない。**そ�
 
 | 確定したもの | 追記先 |
 |---|---|
-| 新しい訳語・英語表記 | `references/external-wikis-sync.md` | 外部Wiki・百科事典（Virtual YouTuber Wiki・Wikipedia・ピクシブ百科事典・Grokipedia）を更新・照合するとき |
-| `references/translation-guide.md` |
+| 新しい訳語・英語表記 | `references/translation-guide.md`（外部Wiki・百科事典との照合ルールは `references/external-wikis-sync.md`） |
 | 新しい出典パターン・日付の扱い・記法 | `SKILL.md`（§3 共通ルール） |
 | しずくの言葉・トーンに関する判断 | `references/tone-style-guide.md` |
 | 特定ページ固有の手順・分類・タグ | 該当する `references/page-*.md` |
