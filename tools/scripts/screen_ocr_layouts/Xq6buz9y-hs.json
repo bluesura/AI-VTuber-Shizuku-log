@@ -1,0 +1,14 @@
+{
+  "video_id": "Xq6buz9y-hs",
+  "size": [1280, 720],
+  "regions": [
+    {
+      "start_ms": 194000,
+      "end_ms": 42734000,
+      "crop": [30, 572, 830, 135],
+      "mode": "replace",
+      "dark_on_light": true,
+      "group_dark_ink": true
+    }
+  ]
+}

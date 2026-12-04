@@ -17,13 +17,18 @@ from ocr_youtube_overlay import video_info, write_timeline
 REPO_ROOT = Path(__file__).resolve().parents[2]
 TIMESTAMP = re.compile(r"^\[(\d{2}:\d{2}:\d{2}\.\d{3})\]")
 EVENT_LINE = re.compile(r"^(\[\d{2}:\d{2}:\d{2}\.\d{3}\]\s+)(.*)$")
-VIEWER_NAME = re.compile(r"^[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*$")
+VIEWER_NAME_PATTERN = r"[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*"
+VIEWER_NAME = re.compile(rf"^{VIEWER_NAME_PATTERN}$")
 DIRECT_ADDRESS = re.compile(
     r"^(?P<name>[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*)(?:、|，|,)\s*"
     r"(?=了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい)")
 VIEWER_HONORIFIC = re.compile(
     r"(?<!\w)(?P<name>[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*)"
     r"(?<!ご主人)(?<!主人)様(?=[、，,！!]|のご希望)")
+VIEWER_GREETING_PREFIX = re.compile(
+    r"^(?:はじめまして|初めまして|こんばんは|こんにちは|はい|ありがとう|お久しぶりです)[、，,]\s*")
+VIEWER_GREETING_HONORIFIC = re.compile(
+    rf"(?P<name>{VIEWER_NAME_PATTERN})(?:さん|ちゃん)(?=[、，,。！？!?]|$)")
 OCR_VIEWER_HANDLE = re.compile(
     r"(?<![A-Za-z0-9_])(?P<name>[A-Za-z][A-Za-z0-9_~.+-]{2,}"
     r"(?:\s+[A-Za-z][A-Za-z0-9_~.+-]{2,})*)"
@@ -198,7 +203,7 @@ def anonymize_viewer_names(text: str, hash_name=hash_username) -> tuple[str, int
                 rf"(?<={re.escape(filler)})" for filler in VIEWER_ADDRESS_FILLERS)
             pattern = re.compile(
                 rf"(?:(?<!\w)|{filler_boundary}){re.escape(name)}"
-                rf"(?=(?:ご)?主人様|様|[、，,]\s*(?:了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
+                rf"(?=(?:ご)?主人様|様|さん|ちゃん|[、，,]\s*(?:了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
         text, count = pattern.subn(lambda _: anonymized, text)
         replacements += count
 
@@ -235,47 +240,124 @@ def exclude_exact_bodies(text: str, excluded_bodies: set[str]) -> tuple[str, int
     return "".join(kept_lines), excluded_count
 
 
+def exclude_exact_events(text: str, excluded_events: list[dict]) -> tuple[str, int]:
+    excluded = {
+        (item["timestamp_ms"], item["text"])
+        for item in excluded_events
+    }
+    found = set()
+    kept_lines = []
+    for line in text.splitlines(keepends=True):
+        event = EVENT_LINE.match(line.rstrip("\r\n"))
+        if event:
+            timestamp = TIMESTAMP.match(line).group(1)
+            hours, minutes, seconds = timestamp.split(":")
+            whole_seconds, milliseconds = seconds.split(".")
+            timestamp_ms = ((int(hours) * 60 + int(minutes)) * 60
+                            + int(whole_seconds)) * 1000 + int(milliseconds)
+            body = re.sub(r"\s+\[要確認:.*\]\s*$", "", event.group(2)).strip()
+            key = (timestamp_ms, body)
+            if key in excluded:
+                found.add(key)
+                continue
+        kept_lines.append(line)
+    missing = excluded - found
+    if missing:
+        raise ValueError(f"時刻・本文が一致する除外対象が候補本文にありません: {sorted(missing)}")
+    return "".join(kept_lines), len(found)
+
+
+def exclude_time_ranges(text: str, excluded_ranges: list[dict]) -> tuple[str, int]:
+    ranges = []
+    for item in excluded_ranges:
+        start_ms = item["start_ms"]
+        end_ms = item["end_ms"]
+        if (not isinstance(start_ms, int) or isinstance(start_ms, bool)
+                or not isinstance(end_ms, int) or isinstance(end_ms, bool)
+                or start_ms >= end_ms):
+            raise ValueError(f"無効な除外時間範囲: {item}")
+        ranges.append((start_ms, end_ms))
+    if not ranges:
+        return text, 0
+
+    kept_lines = []
+    excluded_count = 0
+    for line in text.splitlines(keepends=True):
+        if EVENT_LINE.match(line.rstrip("\r\n")):
+            timestamp = TIMESTAMP.match(line).group(1)
+            hours, minutes, seconds = timestamp.split(":")
+            whole_seconds, milliseconds = seconds.split(".")
+            timestamp_ms = ((int(hours) * 60 + int(minutes)) * 60
+                            + int(whole_seconds)) * 1000 + int(milliseconds)
+            if any(start_ms <= timestamp_ms < end_ms for start_ms, end_ms in ranges):
+                excluded_count += 1
+                continue
+        kept_lines.append(line)
+    return "".join(kept_lines), excluded_count
+
+
 def is_non_viewer_prefix(name: str) -> bool:
     return any(name.startswith(prefix) for prefix in NON_VIEWER_PREFIXES)
 
 
 def is_ambiguous_single_name(name: str) -> bool:
-    return len(name) == 1 and not name.isascii()
+    return ((len(name) == 1 and not name.isascii())
+            or (name.isascii() and not any(character.isalnum() for character in name)))
+
+
+def viewer_greeting_names(body: str) -> list[str]:
+    greeting = VIEWER_GREETING_PREFIX.match(body)
+    if not greeting:
+        return []
+    names = []
+    position = greeting.end()
+    while greeting_honorific := VIEWER_GREETING_HONORIFIC.match(body, position):
+        names.append(greeting_honorific.group("name").strip())
+        position = greeting_honorific.end()
+        separator = re.match(r"\s*[、，,]\s*", body[position:])
+        if not separator:
+            break
+        position += separator.end()
+    return names
 
 
 def viewer_name_prefix(body: str) -> str | None:
-    honorific = VIEWER_HONORIFIC.search(body)
-    if (honorific and honorific.start() == 0
-            and body[honorific.end():].startswith("のご希望")):
-        honorific = None
-    if honorific:
-        name = honorific.group("name").strip()
+    greeting_names = viewer_greeting_names(body)
+    if greeting_names:
+        name = greeting_names[0]
     else:
-        positions = [position for title in VIEWER_ADDRESS_TITLES
-                     if (position := body.find(title)) >= 0]
-        if positions:
-            position = min(positions)
-            title = next(title for title in VIEWER_ADDRESS_TITLES
-                         if body.find(title) == position)
-            prefix = body[:position].strip()
-            if any(delimiter in prefix for delimiter in ("、", "，", ",", "。", "！", "!", "？", "?")):
-                name = re.split(r"[、，,。！？!?]", prefix)[-1].strip()
-            else:
-                suffix = body[position + len(title):]
-                if not (suffix.startswith(("、", "，", ",", "！", "!"))
-                        or re.search(r"[A-Za-z0-9_【】\[\]［］]", prefix)
-                        or (len(prefix) <= 8 and not is_non_viewer_prefix(prefix)
-                            and re.match(r"[ァ-ヶー]", suffix))):
-                    return None
-                name = prefix
+        honorific = VIEWER_HONORIFIC.search(body)
+        if (honorific and honorific.start() == 0
+                and body[honorific.end():].startswith("のご希望")):
+            honorific = None
+        if honorific:
+            name = honorific.group("name").strip()
         else:
-            match = DIRECT_ADDRESS.match(body)
-            if not match:
-                return None
-            name = match.group("name").strip()
-            ocr_honorific = OCR_VIEWER_NAME_WITH_HONORIFIC.fullmatch(name)
-            if ocr_honorific:
-                name = ocr_honorific.group("name")
+            positions = [position for title in VIEWER_ADDRESS_TITLES
+                         if (position := body.find(title)) >= 0]
+            if positions:
+                position = min(positions)
+                title = next(title for title in VIEWER_ADDRESS_TITLES
+                             if body.find(title) == position)
+                prefix = body[:position].strip()
+                if any(delimiter in prefix for delimiter in ("、", "，", ",", "。", "！", "!", "？", "?")):
+                    name = re.split(r"[、，,。！？!?]", prefix)[-1].strip()
+                else:
+                    suffix = body[position + len(title):]
+                    if not (suffix.startswith(("、", "，", ",", "！", "!"))
+                            or re.search(r"[A-Za-z0-9_【】\[\]［］]", prefix)
+                            or (len(prefix) <= 8 and not is_non_viewer_prefix(prefix)
+                                and re.match(r"[ァ-ヶー]", suffix))):
+                        return None
+                    name = prefix
+            else:
+                match = DIRECT_ADDRESS.match(body)
+                if not match:
+                    return None
+                name = match.group("name").strip()
+                ocr_honorific = OCR_VIEWER_NAME_WITH_HONORIFIC.fullmatch(name)
+                if ocr_honorific:
+                    name = ocr_honorific.group("name")
     for filler in VIEWER_ADDRESS_FILLERS:
         if name.startswith(filler) and len(name) > len(filler):
             remainder = name[len(filler):].strip()
@@ -288,7 +370,7 @@ def viewer_name_prefix(body: str) -> str | None:
 
 
 def viewer_name_candidates(body: str) -> set[str]:
-    names = set()
+    names = set(viewer_greeting_names(body))
     name = viewer_name_prefix(body)
     if name:
         names.add(name)
@@ -383,6 +465,12 @@ def make_candidate(workdir: Path, rebuild: bool = False) -> dict:
     raw_text = raw_candidate.read_text(encoding="utf-8")
     filtered_text, excluded_entries = exclude_exact_bodies(
         raw_text, set(parts_data.get("exclude_exact_text", [])))
+    filtered_text, excluded_range_count = exclude_time_ranges(
+        filtered_text, parts_data.get("exclude_time_ranges", []))
+    excluded_entries += excluded_range_count
+    filtered_text, excluded_event_count = exclude_exact_events(
+        filtered_text, parts_data.get("exclude_exact_events", []))
+    excluded_entries += excluded_event_count
     safe_text, anonymized_aliases, replaced_occurrences = anonymize_viewer_names(filtered_text)
     safe_text = add_manual_uncertainty_annotations(
         safe_text, parts_data.get("manual_uncertain_entries", []))
@@ -504,6 +592,8 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str],
             "min_score": data["min_score"],
             "cache_dir": "outputs/shizuku-screen-ocr/models",
             "exclude_exact_text": data.get("exclude_exact_text", []),
+            "exclude_time_ranges": data.get("exclude_time_ranges", []),
+            "exclude_exact_events": data.get("exclude_exact_events", []),
             "speech_line_filter": data.get("speech_line_filter"),
             "manual_uncertain_entries": data.get("manual_uncertain_entries", []),
             "parts": data["parts"],

@@ -191,6 +191,84 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
         self.assertNotIn("天狼", anonymized)
         self.assertEqual(alias_count, 1)
 
+    def test_anonymize_does_not_treat_punctuation_as_viewer_name(self):
+        source = (
+            "[00:00:01.000] .ご主人様、こんにちは。\n"
+            "[00:00:02.000] 可愛くなったかは...ご主人様の目にかかっていますね。\n"
+        )
+        anonymized, alias_count, replacement_count = anonymize_viewer_names(
+            source, lambda name: f"User_{len(name):08X}")
+        self.assertEqual(anonymized, source)
+        self.assertEqual(alias_count, 0)
+        self.assertEqual(replacement_count, 0)
+
+    def test_anonymize_greeting_names_with_san_and_chan_honorifics(self):
+        source = (
+            "[00:00:01.000] はじめまして、ViewerOneさん!\n"
+            "[00:00:02.000] こんばんは、ViewerTwoちゃん!\n"
+            "[00:00:03.000] 皆さんのご希望に沿います。\n"
+        )
+        fake_hash = lambda name: f"User_{len(name):08X}"
+        anonymized, alias_count, replacement_count = anonymize_viewer_names(
+            source, fake_hash)
+        self.assertIn(f"{fake_hash('ViewerOne')}さん!", anonymized)
+        self.assertIn(f"{fake_hash('ViewerTwo')}ちゃん!", anonymized)
+        self.assertIn("皆さんのご希望に沿います。", anonymized)
+        self.assertNotIn("ViewerOne", anonymized)
+        self.assertNotIn("ViewerTwo", anonymized)
+        self.assertEqual(alias_count, 2)
+        self.assertEqual(replacement_count, 2)
+
+    def test_anonymize_all_names_in_multi_viewer_greeting(self):
+        source = "[00:00:01.000] こんばんは、天狼ちゃん、うどんマニアさん、\n"
+        fake_hash = lambda name: f"User_{len(name):08X}"
+        anonymized, alias_count, replacement_count = anonymize_viewer_names(
+            source, fake_hash)
+        self.assertIn(f"{fake_hash('天狼')}ちゃん", anonymized)
+        self.assertIn(f"{fake_hash('うどんマニア')}さん", anonymized)
+        self.assertNotIn("天狼", anonymized)
+        self.assertNotIn("うどんマニア", anonymized)
+        self.assertEqual(alias_count, 2)
+        self.assertEqual(replacement_count, 2)
+
+    def test_exclude_exact_events_requires_matching_time_and_text(self):
+        source = (
+            "[00:03:33.000] … [要確認: frames/f33.png]\n"
+            "[00:03:58.000] え [要確認: frames/f58.png]\n"
+            "[00:04:00.000] 中… [要確認: frames/f60.png]\n"
+            "[00:06:00.000] え [要確認: frames/f360.png]\n"
+        )
+        excluded, count = MERGE.exclude_exact_events(source, [
+            {"timestamp_ms": 213000, "text": "…"},
+            {"timestamp_ms": 238000, "text": "え"},
+            {"timestamp_ms": 240000, "text": "中…"},
+        ])
+        self.assertNotIn("[00:03:33.000]", excluded)
+        self.assertNotIn("[00:03:58.000]", excluded)
+        self.assertNotIn("[00:04:00.000]", excluded)
+        self.assertIn("[00:06:00.000] え", excluded)
+        self.assertEqual(count, 3)
+        with self.assertRaises(ValueError):
+            MERGE.exclude_exact_events(source, [{"timestamp_ms": 1000, "text": "え"}])
+
+    def test_exclude_time_ranges_uses_inclusive_start_and_exclusive_end(self):
+        source = (
+            "[00:00:00.999] 前\n"
+            "[00:00:01.000] 待機開始\n"
+            "[00:00:01.999] 待機継続\n"
+            "[00:00:02.000] 発話再開\n"
+        )
+        excluded, count = MERGE.exclude_time_ranges(source, [
+            {"start_ms": 1000, "end_ms": 2000},
+        ])
+        self.assertIn("[00:00:00.999] 前", excluded)
+        self.assertNotIn("[00:00:01.000]", excluded)
+        self.assertNotIn("[00:00:01.999]", excluded)
+        self.assertIn("[00:00:02.000] 発話再開", excluded)
+        self.assertEqual(count, 2)
+        with self.assertRaises(ValueError):
+            MERGE.exclude_time_ranges(source, [{"start_ms": 2000, "end_ms": 1000}])
+
     def test_anonymize_direct_address_and_leave_single_character_fragment_for_review(self):
         source = (
             "[00:00:01.000] 天狼きみ、了解しました！\n"
@@ -307,11 +385,18 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
                 "layout": "tools/scripts/screen_ocr_layouts/G9nKpwooA2Y.json",
                 "min_score": 0.9,
                 "exclude_exact_text": ["考え中..."],
+                "exclude_exact_events": [{"timestamp_ms": 300, "text": "え"}],
                 "parts": [{
                     "name": "part1", "start_ms": 0, "end_ms": 1000, "status": "complete",
                 }],
             }), encoding="utf-8")
-            rows = [record(100, 1, "考え中..."), record(200, 2, "実際の返答")]
+            rows = [
+                record(100, 1, "考え中..."),
+                record(200, 2, "実際の返答"),
+                record(300, 3, "え"),
+                record(400, 4, "次の返答"),
+                record(500, 5, "え"),
+            ]
             (part_dir / "frames.jsonl").write_text(
                 "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows),
                 encoding="utf-8")
@@ -322,12 +407,15 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
             candidate = (workdir / "merged_candidate.anonymized.screen-ocr.txt").read_text(
                 encoding="utf-8")
             self.assertNotIn("考え中...", candidate)
+            self.assertNotIn("[00:00:00.300]", candidate)
+            self.assertIn("[00:00:00.500] え", candidate)
             self.assertIn("実際の返答", candidate)
-            self.assertEqual(summary["excluded_entries"], 1)
-            self.assertEqual(summary["candidate_entries"], 1)
+            self.assertIn("次の返答", candidate)
+            self.assertEqual(summary["excluded_entries"], 2)
+            self.assertEqual(summary["candidate_entries"], 3)
             with patch.object(MERGE, "REPO_ROOT", root):
                 rebuilt_summary = MERGE.make_candidate(workdir, rebuild=True)
-            self.assertEqual(rebuilt_summary["excluded_entries"], 1)
+            self.assertEqual(rebuilt_summary["excluded_entries"], 2)
             self.assertTrue((workdir / "merged_candidate.anonymized.screen-ocr.superseded.txt").is_file())
             self.assertTrue((workdir / "merge_summary.superseded.json").is_file())
             self.assertTrue((workdir / "merged.frames.superseded.jsonl").is_file())
