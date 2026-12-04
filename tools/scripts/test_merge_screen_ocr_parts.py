@@ -55,6 +55,17 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
                 "recognition_language": "ch",
                 "change_pixels": 100,
                 "min_score": 0.9,
+                "speech_line_filter": {
+                    "anchor_x": [90, 130],
+                    "anchor_rows_y": [[0, 8], [28, 38]],
+                    "min_box_height": 20,
+                    "max_box_height": 45,
+                    "join_same_row": True,
+                },
+                "manual_uncertain_entries": [{
+                    "timestamp_ms": 1000,
+                    "frame": "outputs/review.png",
+                }],
                 "notes": ["終了カードの直前で対象範囲を終了。"],
                 "parts": [part],
             }), encoding="utf-8")
@@ -98,6 +109,17 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
                 first_verification["output"]["sha256"])
             self.assertEqual(verification["processing"]["range_ms"], [500, 2000])
             self.assertEqual(verification["processing"]["fps"], 4)
+            self.assertEqual(verification["processing"]["speech_line_filter"], {
+                "anchor_x": [90, 130],
+                "anchor_rows_y": [[0, 8], [28, 38]],
+                "min_box_height": 20,
+                "max_box_height": 45,
+                "join_same_row": True,
+            })
+            self.assertEqual(verification["processing"]["manual_uncertain_entries"], [{
+                "timestamp_ms": 1000,
+                "frame": "outputs/review.png",
+            }])
             self.assertEqual(verification["source"]["acquired_at"],
                              "2026-12-02T16:42:48+09:00")
             self.assertIn("終了カードの直前で対象範囲を終了。", verification["notes"])
@@ -308,6 +330,81 @@ class MergeScreenOCRPartsTests(unittest.TestCase):
             self.assertEqual(rebuilt_summary["excluded_entries"], 1)
             self.assertTrue((workdir / "merged_candidate.anonymized.screen-ocr.superseded.txt").is_file())
             self.assertTrue((workdir / "merge_summary.superseded.json").is_file())
+            self.assertTrue((workdir / "merged.frames.superseded.jsonl").is_file())
+            self.assertTrue((workdir / "merged_candidate.screen-ocr.superseded.txt").is_file())
+            self.assertTrue((workdir / "merged.frames.jsonl").is_file())
+            self.assertTrue((workdir / "merged_candidate.screen-ocr.txt").is_file())
+
+    def test_candidate_filters_game_ui_but_keeps_split_subtitle_rows(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            workdir = root / "outputs" / "shizuku-screen-ocr" / "rgOIeSzN0rQ"
+            part_dir = workdir / "part1"
+            part_dir.mkdir(parents=True)
+            (workdir / "parts.json").write_text(json.dumps({
+                "video_id": "rgOIeSzN0rQ",
+                "min_score": 0.9,
+                "speech_line_filter": {
+                    "anchor_x": [90, 130],
+                    "anchor_rows_y": [[0, 8], [28, 38]],
+                    "min_box_height": 20,
+                    "max_box_height": 45,
+                    "join_same_row": True,
+                },
+                "manual_uncertain_entries": [{
+                    "timestamp_ms": 200,
+                    "frame": "outputs/review-200.png",
+                }],
+                "parts": [{
+                    "name": "part1", "start_ms": 0, "end_ms": 1000, "status": "complete",
+                }],
+            }), encoding="utf-8")
+            row = record(100, 1, "字幕の先頭")
+            row["lines"] = [
+                {"text": "字幕の先頭", "score": 0.98, "box": [105, 3, 300, 30]},
+                {"text": "同じ行の続き", "score": 0.97, "box": [305, 3, 500, 30]},
+                {"text": "縦長字幕枠", "score": 0.96, "box": [501, 3, 620, 41]},
+                {"text": "字幕の二行目", "score": 0.96, "box": [106, 33, 300, 62]},
+                {"text": "アイテム説明", "score": 0.75, "box": [713, 8, 848, 22]},
+                {"text": "小さなゲームUI", "score": 0.84, "box": [215, 25, 277, 39]},
+                {"text": "□", "score": 0.56, "box": [106, 10, 160, 54]},
+            ]
+            viewer_row = record(200, 2, "")
+            viewer_row["lines"] = [
+                {"text": "天狼", "score": 0.99, "box": [105, 3, 166, 31]},
+                {"text": "【無期懲役】", "score": 0.99, "box": [169, 3, 320, 31]},
+                {"text": "ご主人様、こんにちは", "score": 0.99, "box": [332, 3, 520, 31]},
+            ]
+            source_manifest = part_dir / "frames.jsonl"
+            source_manifest.write_text(
+                "".join(json.dumps(item, ensure_ascii=False) + "\n"
+                       for item in (row, viewer_row)), encoding="utf-8")
+            review_frame = root / "outputs" / "review-200.png"
+            review_frame.parent.mkdir(parents=True, exist_ok=True)
+            review_frame.write_bytes(b"review frame")
+
+            with patch.object(MERGE, "REPO_ROOT", root):
+                summary = MERGE.make_candidate(workdir)
+
+            candidate = (workdir / "merged_candidate.anonymized.screen-ocr.txt").read_text(
+                encoding="utf-8")
+            self.assertIn("字幕の先頭", candidate)
+            self.assertIn("同じ行の続き", candidate)
+            self.assertIn("縦長字幕枠", candidate)
+            self.assertIn("字幕の二行目", candidate)
+            self.assertNotIn("アイテム説明", candidate)
+            self.assertNotIn("小さなゲームUI", candidate)
+            self.assertNotIn("□", candidate)
+            self.assertNotIn("天狼", candidate)
+            self.assertNotIn("無期懲役", candidate)
+            self.assertIn("ご主人様、こんにちは", candidate)
+            self.assertIn("[要確認: outputs/review-200.png]", candidate)
+            self.assertEqual(summary["candidate_entries"], 3)
+            self.assertEqual(summary["anonymized_alias_count"], 1)
+            self.assertEqual(summary["uncertain_entries"], 1)
+            source_rows = [json.loads(line) for line in
+                           source_manifest.read_text(encoding="utf-8").splitlines()]
+            self.assertEqual(source_rows, [row, viewer_row])
 
 
 if __name__ == "__main__":

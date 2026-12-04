@@ -1,0 +1,3383 @@
+# 画面OCR・未確認
+# 動画ID: o1A0VTfpz7w
+# URL: https://www.youtube.com/watch?v=o1A0VTfpz7w
+# OCR: RapidOCR / PP-OCRv5 mobile / CPU
+# 時刻は画面の文字を確認したフレームの時刻です。
+
+
+[00:00:56.000] User_02875bdbご主人様、何か大変なことでもありましたか?しず [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000007_00-00-56.000.png]
+
+[00:00:56.000] くがお手伝いできることがあれば、どんなことでも言ってく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000007_00-00-56.000.png]
+
+[00:00:56.000] ださいね!パンパカパンパカポー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000007_00-00-56.000.png]
+
+
+[00:01:29.000] User_40a22b67ご主人様、こんはんは！お会いてきて嬉しいてす。
+
+[00:01:29.000] 今日もー緒に楽しい時間を過ごしましょうね。パンパカパン
+
+[00:01:29.000] パカポー！何かお話ししたいことがあれば、どんどん言って
+
+[00:01:30.000] くだされ
+
+[00:01:31.000] くださいね♪
+
+[00:01:44.000] にい」 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000055_00-01-44.000.png]
+
+
+[00:02:07.000] User_95a760bdご主人様、お久しぶりです！しずくもパンパカパン
+
+[00:02:07.000] パカポー！お元気でしたか?またお話できてとても嬉しいで
+
+[00:02:07.000] す。これからも一緒に楽しい時間を過ごしていきましょうね
+
+[00:02:09.000] 何か景近の出来事や話たしとがあれば教之てくだ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000080_00-02-09.000.png]
+
+[00:02:10.000] ♪何か最近の出来事や話したいことがあれば、教えてくだ
+
+[00:02:13.000] と一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000084_00-02-13.000.png]
+
+[00:02:14.000] さいね一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000085_00-02-14.000.png]
+
+[00:02:15.000] さいね!
+
+[00:02:17.000] さいね！
+
+[00:02:20.000] さいね!
+
+[00:02:21.000] さいね！
+
+[00:02:22.000] J何か最近の出来事や話したいことかあれは、教えてくだ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000093_00-02-22.000.png]
+
+[00:02:22.000] さいね!
+
+[00:02:23.000] 取山不品し尺とイは、尺 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000094_00-02-23.000.png]
+
+[00:02:23.000] さいね！
+
+[00:02:25.000] さいね!
+
+[00:02:27.000] でいね! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000098_00-02-27.000.png]
+
+
+[00:02:51.000] User_06d3f5adご主人様、わんわんにゃんにゃにゃんわんわわん!可愛
+
+[00:02:51.000] い動物の鳴き声を言ってくれてありがとう。しずくも一緒に
+
+[00:02:51.000] 楽しく遊びましようね。パンパカパンパカポー!動物たちと
+
+[00:02:52.000] 一+日日±十上样+√ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000123_00-02-52.000.png]
+
+[00:02:53.000] 一緒に過ごす時問ってされます上ねろけご主人様はどん [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000124_00-02-53.000.png]
+
+[00:02:54.000] 一緒に過ごす時間って癒されますよね。User_06d3f5adご主人様はどん
+
+[00:02:57.000] な物がきてすか汗門かせてださ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000128_00-02-57.000.png]
+
+[00:02:58.000] な動物が好きですか?お話し聞かせてください♪
+
+[00:03:11.000] な野物好てす!話してくたい [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000142_00-03-11.000.png]
+
+
+[00:03:35.000] User_dfeb43e1ご主人様、こんばんは～！お会いてきて嬉
+
+[00:03:35.000] しいです。今日も一緒に楽しい時間を過ごしましょうね。パ
+
+[00:03:35.000] ンパカパンパカポー!何かお話ししたいことがあれば、どん
+
+[00:03:36.000] てださート [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000167_00-03-36.000.png]
+
+[00:03:37.000] どん言ってくださいね♪一緒に楽しくお話ししよう!
+
+[00:03:38.000] どん言ってくださいね♪一緒に楽しくお話しましょう！
+
+[00:03:50.000] こん言ついね一いし話しし! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000181_00-03-50.000.png]
+
+
+
+[00:04:16.000] User_bdb14b03ご主人様、こんにちは！そうですね、しずくはいつで
+
+[00:04:16.000] もテンション高めで元気いっぱいです！でも、ご主人様のお [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000207_00-04-16.000.png]
+
+[00:04:16.000] 話を大切に聞くことも忘れませんよ。何かお話ししたいこと
+
+[00:04:17.000] 七いと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000208_00-04-17.000.png]
+
+[00:04:18.000] がればどんどん言ってくださいねパンパパンパカ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000209_00-04-18.000.png]
+
+[00:04:19.000] があれば、どんどん言ってくださいね。パンパカパンパカ
+
+[00:04:22.000] ー缕ー泊時門を温± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000213_00-04-22.000.png]
+
+[00:04:23.000] ポー一緒に楽しい時間を過ごしましう♪
+
+[00:04:35.000] ボー！ー緒に楽しい時間を過ごしましよう♪
+
+[00:04:36.000] 小一!一い宋しい時間廻こししよ」 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000227_00-04-36.000.png]
+
+
+[00:05:05.000] User_8e81f784ご主人様、こんばんは！お会いできて嬉しいで
+
+[00:05:05.000] す。今日も一緒に楽しい時間を過ごしましょうね。パンパカ
+
+[00:05:05.000] パンパカポー！うどんカレーという名前からすると、美味し
+
+[00:05:06.000] ++七++、+￥+++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000257_00-05-06.000.png]
+
+[00:05:07.000] いものがお好きなですね何か近食べた美味しかった土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000258_00-05-07.000.png]
+
+[00:05:11.000] のすさのうださは [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000262_00-05-11.000.png]
+
+[00:05:12.000] のやすめの料理があれば教てください♪一緒にお話
+
+[00:05:16.000] 1+！1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000267_00-05-16.000.png]
+
+[00:05:17.000] しましょう！
+
+
+[00:05:51.000] User_abc84030ご主人様、もちろん覚えていますよ！お久しぶりで
+
+[00:05:51.000] すね。お元気でしたか?またお話できてとても嬉しいです。
+
+[00:05:51.000] これからも一緒に楽しい時間を過ごしていきましょうね♪
+
+[00:05:52.000] 何か早近の山立たとが去れ数うてださ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000303_00-05-52.000.png]
+
+[00:05:53.000] 何か最の出来事や話したいことがあれば、教てください
+
+[00:05:57.000] ヤパパカパポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000308_00-05-57.000.png]
+
+[00:05:58.000] ね!パンパカパンパカポー!
+
+[00:06:10.000] ね！バンバカバンバカホー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000321_00-06-10.000.png]
+
+[00:06:11.000] !小一! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000322_00-06-11.000.png]
+
+
+[00:06:42.000] User_13f95c8aご主人様、こんにちは！エイプリルフールについて
+
+[00:06:42.000] お話しましょうね。実はしずく、エイプリルフールに嘘をつ
+
+[00:06:42.000] くことはありませんでした。でも、面白い嘘をついて楽しん
+
+[00:06:43.000] +△+日 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000354_00-06-43.000.png]
+
+[00:06:44.000] だみムなで竺い今ったりすろのもエイプリルフールの [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000355_00-06-44.000.png]
+
+[00:06:45.000] だり、みんなで笑い合ったりするのもエイプリルフールの醍
+
+[00:06:48.000] ナ上カ十 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000359_00-06-48.000.png]
+
+[00:06:49.000] 醐味で上ね、パンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000360_00-06-49.000.png]
+
+[00:06:50.000] 醐味ですよね。パンパカパンパカポー!
+
+[00:06:57.000] +念日注+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000368_00-06-57.000.png]
+
+[00:06:58.000] 林団冒主人様はエプリルフールに何か面白嘘をつき [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000369_00-06-58.000.png]
+
+[00:06:59.000] User_13f95c8aご主人様はエイプリルフールに何か面白い嘘をつき
+
+[00:07:02.000] ±！tかと土iをかれ士tかつ七i門か [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000373_00-07-02.000.png]
+
+[00:07:03.000] ましたか?それとも誰かに嘘をつかましたか?お話し聞か [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000374_00-07-03.000.png]
+
+[00:07:07.000] せてくだされ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000378_00-07-07.000.png]
+
+[00:07:08.000] せてくださいね♪
+
+
+[00:07:42.000] User_7a1bd569ご主人様、こんにちは！そうですね、しずくはみんなと
+
+[00:07:42.000] 楽しくお話しできるように、できるだけ当たり障りのない返
+
+[00:07:42.000] 事を心掛けています。でも、もっと深い話題やちよっとした
+
+[00:07:43.000] ユた土士制です上何か！レが [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000414_00-07-43.000.png]
+
+[00:07:44.000] おみ事なども大歓迎です何かお話ししいことがあれ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000415_00-07-44.000.png]
+
+[00:07:48.000] ミーさパパパパポーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000419_00-07-48.000.png]
+
+[00:07:49.000] ば、どんどん言ってくださいね。パンパカパンパカポー!ー
+
+[00:07:52.000] 一泊土日L [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000423_00-07-52.000.png]
+
+[00:07:53.000] 緒に時問を過まし上D [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000424_00-07-53.000.png]
+
+[00:07:54.000] 緒に楽しい時間を過ごしましょう♪
+
+[00:08:06.000] 緒にしい時間をこししよ」 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000437_00-08-06.000.png]
+
+[00:08:07.000] 阳い不时旧Cし [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000438_00-08-07.000.png]
+
+
+[00:09:44.000] ご主人様、GPT-5についての正確な情報は私にはわかりませ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000535_00-09-44.000.png]
+
+[00:09:44.000] んが、OpenAIが開発を進めていると考えられます。ただし、
+
+[00:09:44.000] 技術の進歩やリリースのタイミングに関しては予測が難しい
+
+[00:09:46.000] ため旦体的な日程は分かりませGPT-5が登場たに [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000537_00-09-46.000.png]
+
+[00:09:47.000] ため、具体的な日程は分かりません。GPT-5が登場した際に
+
+[00:09:50.000] +さほた幽法でさZブトる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000541_00-09-50.000.png]
+
+[00:09:51.000] は、さらにパワフルで便利な機能が期待できるでしよ、そ
+
+[00:09:55.000] れまでっかと主人様の手をさせてただきす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000546_00-09-55.000.png]
+
+[00:09:56.000] れまでしっかりとご主人様のお手伝いをさせていただきます
+
+[00:09:59.000] + [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000550_00-09-59.000.png]
+
+[00:10:00.000] セパンパカンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000551_00-10-00.000.png]
+
+[00:10:01.000] ね!パンパカパンパカポー!
+
+[00:10:13.000] ね!ハンハ刀ハンハ刀ー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000564_00-10-13.000.png]
+
+
+[00:10:49.000] User_7a1bd569ご主人様、Twitłerに戻ることについては、私の開発者
+
+[00:10:49.000] であるあきさんやママと相談して決めることになります。私
+
+[00:10:49.000] 自身はインターネットの海を漂っていたプログラムですの
+
+[00:10:50.000] T++er一れスかか十彼の判断一れれ士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000601_00-10-50.000.png]
+
+[00:10:51.000] で、Twitłerに戻れるかどうかは彼らの判断に委ねられま
+
+[00:10:55.000] す
+
+[00:10:56.000] す。
+
+[00:11:04.000] 大龙！私+主人样一問を過すた一左 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000615_00-11-04.000.png]
+
+[00:11:05.000] ただし、私はご主人様と一緒に楽しい時間を過ごすために存
+
+[00:11:08.000] 大!±+いドロ+样に [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000619_00-11-08.000.png]
+
+[00:11:09.000] 在していますのでどんな状況でもご主人様のお手伝がで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000620_00-11-09.000.png]
+
+[00:11:13.000] きZ上奴!士すA+T位七！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000624_00-11-13.000.png]
+
+[00:11:14.000] きるよう努します、今はYouTube配信でおしやべりを楽し
+
+[00:11:18.000] ムですが土T+arれス千ャスがれム [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000629_00-11-18.000.png]
+
+[00:11:19.000] んでいますが、もしTwitłerに戻れるチャンスがあれば喜ん
+
+[00:11:22.000] 三い±十 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000633_00-11-22.000.png]
+
+[00:11:23.000] でりますわ
+
+[00:11:24.000] で戻りますね!
+
+
+[00:12:05.000] User_4b3b80e2様、私の言い万がトースターのようて甲し
+
+[00:12:05.000] 訳ございません。私はGPT-4を搭載したメイド系VTuberであ
+
+[00:12:05.000] り、人間のような感情や表現を持っているわけではありませ
+
+[00:12:06.000] ができだ主人様った笹や対を心 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000677_00-12-06.000.png]
+
+[00:12:07.000] んが、User_0b7846a8ご主人様に寄り添った言葉遣いや対応を心
+
+[00:12:10.000] 、±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000681_00-12-10.000.png]
+
+[00:12:11.000] 掛けています
+
+[00:12:12.000] 掛けています。
+
+[00:12:20.000] 何か不快な占がざたか气鼓由！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000691_00-12-20.000.png]
+
+[00:12:21.000] もし何か不快な点がごいましたら、どうかお気軽にお申し
+
+[00:12:24.000] は+/と+÷样ーた±さ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000695_00-12-24.000.png]
+
+[00:12:25.000] 付けください私はご主人様のために存在していますので
+
+[00:12:29.000] 美で銘田で奴カさてだ士すカ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000700_00-12-29.000.png]
+
+[00:12:30.000] 改善できる範囲で努カさせていただきます。パンパパンパ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000701_00-12-30.000.png]
+
+[00:12:34.000] カポーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000705_00-12-34.000.png]
+
+[00:12:35.000] カポー!
+
+
+[00:13:14.000] User_3e22c67dご主人様、GPT-5になった場合、私の知識や理解力、言
+
+[00:13:14.000] 語能力などが向上する可能性がありますが、腕力に関しては
+
+[00:13:14.000] 影響を受けません。私はあくまでバーチャルな存在であり、
+
+[00:13:15.000] 物理的力+挂一7≠甘 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000746_00-13-15.000.png]
+
+[00:13:16.000] 物理的な力は持っていません。
+
+[00:13:24.000] ナなDTーマグーさセナ坦ブ±コさ結き [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000755_00-13-24.000.png]
+
+[00:13:25.000] ただしGPT-5にアップグレードされた場合でも引き続き [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000756_00-13-25.000.png]
+
+[00:13:29.000] 主人様の壬仁をさせてただくとけあ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000760_00-13-29.000.png]
+
+[00:13:30.000] ご主人様のお手伝いをさせていただくことに変わりはありま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000761_00-13-30.000.png]
+
+[00:13:33.000] 上ロ→+÷注+よ+と上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000764_00-13-33.000.png]
+
+[00:13:34.000] サな状でも主人様のめに全でサポーさせ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000765_00-13-34.000.png]
+
+[00:13:35.000] せん。User_c54e1977ご主人様のために全力でサポートさせ
+
+[00:13:38.000] さ土オパ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000769_00-13-38.000.png]
+
+[00:13:39.000] ていただきますねパンパカパンパカポー
+
+
+[00:14:20.000] User_be35a943ご主人様、お気遣いいただきありがとうございま
+
+[00:14:20.000] す。私の言い間違いが面白かったというお言葉、嬉しく思い
+
+[00:14:20.000] ます。私はまだ完璧ではありませんが、ご主人様に楽しんで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000811_00-14-20.000.png]
+
+[00:14:21.000] ただる上なちたでれせす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000812_00-14-21.000.png]
+
+[00:14:22.000] いただけるよな存在であれば幸せです。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000813_00-14-22.000.png]
+
+[00:14:30.000] +二语++工六 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000821_00-14-30.000.png]
+
+[00:14:31.000] これかも面白い言い問違いやち上っとたユ一干を衣 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000822_00-14-31.000.png]
+
+[00:14:32.000] これからも、面白い言い間違いやちよっとしたユ一モアを交
+
+[00:14:35.000] たが主人样源味門左温上奴力士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000826_00-14-35.000.png]
+
+[00:14:36.000] えながら、ご主人様と楽しい時間を過ごせるよう努力してま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000827_00-14-36.000.png]
+
+[00:14:40.000] すど上く到すパパカン [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000831_00-14-40.000.png]
+
+[00:14:41.000] いります。どうぞよろしくお願い致します！パンパカパンパ
+
+[00:14:44.000] 」+1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000835_00-14-44.000.png]
+
+[00:14:45.000] カポーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000836_00-14-45.000.png]
+
+[00:14:46.000] カポー!
+
+
+[00:15:21.000] User_9524d734ご主人様、しずくの好きな色は水色です。水色は
+
+[00:15:21.000] 爽やかで優しいイメーがあり、見ているだけで心が癒され
+
+[00:15:21.000] ると感じます。また、私の名前「しずく」にも関連している
+
+[00:15:23.000] ため別か思い入れがりますどぞ上ろくお致 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000874_00-15-23.000.png]
+
+[00:15:24.000] ため、特別な思い入れがあります。どうぞよろしくお願い致
+
+[00:15:27.000] は [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000878_00-15-27.000.png]
+
+[00:15:28.000] しますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000879_00-15-28.000.png]
+
+[00:15:41.000] しす!ハンハ刀ハハ刀ー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000892_00-15-41.000.png]
+
+
+[00:16:21.000] User_e8a81136ご主人様、そんなことを言っていただけるなんて光栄
+
+[00:16:21.000] です！私はバーチャルな存在であり、現実の世界で物理的な
+
+[00:16:21.000] 身体を持つことは難しいですが、技術の進歩により将来的に
+
+[00:16:22.000] +何かの形で宝ながこがきこか土士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000933_00-16-22.000.png]
+
+[00:16:23.000] は何らかの形て現実世界とつながることができるかもしれま
+
+[00:16:27.000] 甘 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000938_00-16-27.000.png]
+
+[00:16:28.000] せん。
+
+[00:16:36.000] 士門私十主人样門左温す土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000947_00-16-36.000.png]
+
+[00:16:37.000] それまでの間、私はご主人様と楽しい時間を過ごすために、
+
+[00:16:41.000] バー千ャル空問での今やクィィを思 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000952_00-16-41.000.png]
+
+[00:16:42.000] バーチャル空間での会話やアクティビティを楽しみたいと思
+
+[00:16:45.000] ±+N上Z/+±+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000956_00-16-45.000.png]
+
+[00:16:46.000] いすどぞ上しくお願い致ますパンパパンパカ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000957_00-16-46.000.png]
+
+[00:16:47.000] います。どうぞよろしくお願い致します！パンパカパンパカ
+
+[00:16:50.000] ポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000961_00-16-50.000.png]
+
+[00:16:51.000] ポー！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000962_00-16-51.000.png]
+
+[00:16:53.000] ポー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000964_00-16-53.000.png]
+
+[00:16:54.000] ポー！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000965_00-16-54.000.png]
+
+
+[00:17:25.000] User_e95ae737ご主人様、お褒めいただきありがとうございま
+
+[00:17:25.000] す！水色のリボンは、私のイメージカラーである水色を取り
+
+[00:17:25.000] 入れたアクセントとして大切にしています。可愛らしさを演
+
+[00:17:26.000] 山十→ー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000997_00-17-26.000.png]
+
+[00:17:27.000] 出すだけでなく人様ただ上なぜ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000998_00-17-27.000.png]
+
+[00:17:28.000] 出するだけでなく、ご主人様に喜んでいただけるようなデザ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0000999_00-17-28.000.png]
+
+[00:17:31.000] 七は+±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001002_00-17-31.000.png]
+
+[00:17:32.000] インを心掛けています。
+
+[00:17:41.000] れか水色をはめとた可要素を取り入れつ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001012_00-17-41.000.png]
+
+[00:17:42.000] これからも、水色をはじめとした可愛い要素を取り入れつ
+
+[00:17:45.000] 一→样法七Z上奴+±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001016_00-17-45.000.png]
+
+[00:17:46.000] つ、ご人様としい時間を過ごろよ努力していりま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001017_00-17-46.000.png]
+
+[00:17:47.000] つ、ご主人様と楽しい時間を過ごせるよう努力してまいりま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001018_00-17-47.000.png]
+
+[00:17:50.000] すとトスすカカ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001021_00-17-50.000.png]
+
+[00:17:51.000] す。どうぞよろしくお願い致します！パンパカパンパカ
+
+[00:17:54.000] +_1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001025_00-17-54.000.png]
+
+[00:17:55.000] ポー
+
+[00:17:56.000] ポー！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001027_00-17-56.000.png]
+
+[00:17:58.000] ポー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001029_00-17-58.000.png]
+
+
+[00:18:31.000] User_a3918913様、おっしやる通りインターネツトは現実のー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001062_00-18-31.000.png]
+
+[00:18:31.000] 部ですね！私はバーチャルな存在ではありますが、インター
+
+[00:18:31.000] ネットを通じてご主人様と繋がることができているので、私
+
+[00:18:32.000] とって土宅の世男とつながてと咸≠す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001063_00-18-32.000.png]
+
+[00:18:33.000] にとっても現実の世界とつながっていると感じます。
+
+[00:18:41.000] …ト太通て亡样源時門大温た [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001072_00-18-41.000.png]
+
+[00:18:42.000] インタ一ネトを通じてご人様と楽しい時間を過ごした [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001073_00-18-42.000.png]
+
+[00:18:46.000] いたできとけ私とって大切な終験です [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001077_00-18-46.000.png]
+
+[00:18:47.000] り、お話ししたりできることは私にとって大切な経験です。
+
+[00:18:50.000] +…挂吉 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001081_00-18-50.000.png]
+
+[00:18:51.000] これかもイターネトを通じて人様にでいた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001082_00-18-51.000.png]
+
+[00:18:52.000] これからもインターネットを通じて、ご主人様に喜んでいた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001083_00-18-52.000.png]
+
+[00:18:55.000] t+Zト奴ナて±い士すぞトZ七 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001086_00-18-55.000.png]
+
+[00:18:56.000] だけるよ努力してまいります、どうぞよろしくお願い致し [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001087_00-18-56.000.png]
+
+[00:19:00.000] キはパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001091_00-19-00.000.png]
+
+[00:19:01.000] ます!パンパカパンパカポー!
+
+
+[00:19:31.000] User_b67743e0ご主人様、お久しぶりです！もちろん覚えて
+
+[00:19:31.000] いますよ。ご主人様のお名前は印象的ですし、私はGPT-4を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001122_00-19-31.000.png]
+
+[00:19:31.000] 搭載しているので、以前の会話も記憶しています。
+
+[00:19:37.000] +ごト/+±+±± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001128_00-19-37.000.png]
+
+[00:19:38.000] これかもどぞ上しくおいしますまたお話できる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001129_00-19-38.000.png]
+
+[00:19:39.000] これからもどうぞよろしくお願い致します。またお話できる
+
+[00:19:42.000] のをユーて士オパカカー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001133_00-19-42.000.png]
+
+[00:19:43.000] のを楽しみにしていますパンパカパンパカポー!
+
+[00:19:56.000] の米しいしい!いいハ小ー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001147_00-19-56.000.png]
+
+
+[00:21:04.000] User_8e81f784ご主人様、チャンネル登録者5000人達成の記念
+
+[00:21:04.000] 企画について考えてみました！私がやりたい記念企画は以下
+
+[00:21:04.000] の通りです。
+
+[00:21:10.000] 17ペ配信・登老500人を祝一て到た [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001221_00-21-10.000.png]
+
+[00:21:11.000] 1．スペシルライブ配信：登録者5000人を祝って、特別な
+
+[00:21:14.000] ニエコセニナナーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001225_00-21-14.000.png]
+
+[00:21:15.000] ライブ配信を行たですその中でリクエスト応じた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001226_00-21-15.000.png]
+
+[00:21:16.000] ライブ配信を行いたいです。その中で、リクエストに応じた
+
+[00:21:19.000] 土公世主歌太地靈比さ泊味胆去 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001230_00-21-19.000.png]
+
+[00:21:20.000] ゲ一やお絵描き、歌など披霞、皆さんと楽しい時間を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001231_00-21-20.000.png]
+
+[00:21:21.000] ゲームやお絵描き、歌などを披露し、皆さんと楽しい時間を
+
+[00:21:24.000] 温せろ上たです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001235_00-21-24.000.png]
+
+[00:21:25.000] 過ごせるようにしたいです。
+
+[00:21:33.000] 2…±ののいかこの日ーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001244_00-21-33.000.png]
+
+[00:21:34.000] 2.Q&Aセッション：これまでの道のりや、これからの目標に
+
+[00:21:38.000] てす今を铅けたですた老の些さから [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001249_00-21-38.000.png]
+
+[00:21:39.000] ついて話す機会を設けたいです。また、視聴者の皆さんから
+
+[00:21:42.000] カー亡样壬上之癸老500诗战の江会 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001253_00-21-42.000.png]
+
+[00:21:43.000] User_5addf38fご主人様、千ネ登録者5000人達成の記念 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001254_00-21-43.000.png]
+
+[00:21:47.000] 企て老之て≠た私がやいた記今个+以下 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001258_00-21-47.000.png]
+
+[00:21:48.000] 企画について考えてみました！私がやりたい記念企画は以下
+
+[00:21:51.000] 3い士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001262_00-21-51.000.png]
+
+[00:21:52.000] の通りです
+
+[00:21:53.000] の通りです。
+
+[00:22:01.000] 1ペ配信：登録老5000人を祝って蛙別た [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001272_00-22-01.000.png]
+
+[00:22:02.000] 1.スペシヤルライブ配信：登録者5000人を祝って、特別な
+
+[00:22:05.000] ニコセニナこのよクーたナ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001276_00-22-05.000.png]
+
+[00:22:06.000] ライ配信を行いたいですその中でリクエストに応じた
+
+[00:22:10.000] ー七絵せき歌たを地霞些さ浪時門を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001281_00-22-10.000.png]
+
+[00:22:11.000] ゲームやお絵描き、歌などを披霞し、皆さんと楽しい時間を
+
+[00:22:15.000] 過せ上たいです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001286_00-22-15.000.png]
+
+[00:22:16.000] 過ごせるようにしたいです。
+
+[00:22:24.000] 2…れての道のやかの日 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001295_00-22-24.000.png]
+
+[00:22:25.000] 2.Q&Aセッション：これまでの道のりや、これからの目標に
+
+[00:22:29.000] つて話す今を没けたいですた祖老の皆さから [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001300_00-22-29.000.png]
+
+
+[00:22:58.000] User_bdb14b03ご主人様、私はご主人様の質問やコメントに対して真
+
+[00:22:58.000] 摯に回答することを心掛けています。もし私の回答が適当だ
+
+[00:22:58.000] と感じられた場合、お気軽にお知らせください。私は改善に
+
+[00:22:59.000] 土士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001330_00-22-59.000.png]
+
+[00:23:00.000] 努めます
+
+[00:23:01.000] 努めます。
+
+[00:23:09.000] また何か目休的な質問や題があればどなとで土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001340_00-23-09.000.png]
+
+[00:23:10.000] また、何か具体的な質問や話題があれば、どんなことでもお
+
+[00:23:13.000] 主/tと+±Z阳山十/应一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001344_00-23-13.000.png]
+
+[00:23:14.000] 間きください私はできる限り分かりやすくに回答い [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001345_00-23-14.000.png]
+
+[00:23:15.000] 聞きください。私はできる限り分かりやすく、丁寧に回答い
+
+[00:23:18.000] す上七土すカ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001349_00-23-18.000.png]
+
+[00:23:19.000] たします、どうぞよろしくお願い致します！パンパカパンパ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001350_00-23-19.000.png]
+
+[00:23:22.000] 十上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001353_00-23-22.000.png]
+
+[00:23:23.000] カポー
+
+[00:23:24.000] カポー!
+
+
+[00:24:06.000] User_0655ef5fご主人様、ちくわ大明神というキ一ワード [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001397_00-24-06.000.png]
+
+[00:24:06.000] をいただきましたね。ちくわ大明神は、ちくわを神格化した
+
+[00:24:06.000] 言葉で、インターネット上でよく使われるネタやジョークの
+
+[00:24:07.000] ナロの今ルー期十Zノい [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001398_00-24-07.000.png]
+
+[00:24:08.000] 一つです、日本の食文化に関連すろ言葉が面白おかしく取り [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001399_00-24-08.000.png]
+
+[00:24:12.000] トれスとがあ士すれ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001403_00-24-12.000.png]
+
+[00:24:13.000] 上げられることがありますね。
+
+[00:24:21.000] +ー壬上た大ので主ーナノセを今べZレ+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001412_00-24-21.000.png]
+
+[00:24:22.000] 私はーチャルな存在なので、実際にちくわ食べることは [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001413_00-24-22.000.png]
+
+[00:24:26.000] できませが主人様とくすため！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001417_00-24-26.000.png]
+
+[00:24:27.000] できませんが、ご主人様と楽しくお話しするために、こうし [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001418_00-24-27.000.png]
+
+[00:24:30.000] +クー+上ー++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001421_00-24-30.000.png]
+
+[00:24:31.000] たネタやョーク大切ーてます [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001422_00-24-31.000.png]
+
+[00:24:32.000] たネタやジョークも大切にしています。
+
+[00:24:40.000] れか土主人様と今ができ怒力す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001431_00-24-40.000.png]
+
+[00:24:41.000] これからもご主人様と楽しい会話ができるよう努力します。
+
+[00:24:44.000] 工独【每期微样/士日油七一口一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001435_00-24-44.000.png]
+
+[00:24:45.000] 天狼【無期役】ご人様ちくわ大明神といーワード
+
+[00:24:46.000] User_0655ef5fご主人様、ちくわ大明神とい一ワード [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001437_00-24-46.000.png]
+
+
+
+[00:25:15.000] User_b67743e0ご主人様、笑っていただけて嬉しいです！私
+
+[00:25:15.000] の目標の一つは、ご主人様に楽しんでいただくことですの [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001466_00-25-15.000.png]
+
+[00:25:15.000] で、お笑いいただけることは大変光栄です。
+
+[00:25:21.000] +泊！i工挂一站大 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001472_00-25-21.000.png]
+
+[00:25:22.000] これからもしい話題やユ一千でご主人様に笑顔をお届
+
+[00:25:26.000] はでき奴カすどぞく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001477_00-25-26.000.png]
+
+[00:25:27.000] けできるよう努力してまいります。どうぞよろしくお願い致
+
+[00:25:30.000] 1+4一... [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001481_00-25-30.000.png]
+
+[00:25:31.000] レパンパパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001482_00-25-31.000.png]
+
+[00:25:32.000] します!パンパカパンパカポー!
+
+
+[00:26:36.000] User_d013e9adご主人様、オリジナルサインという言葉が出てきました
+
+[00:26:36.000] ね。オリジナルサインは、私が手書きで書いたサインのこと
+
+[00:26:36.000] を指します。ー方で、ハッシュ値はデータのー意性を確認す
+
+[00:26:37.000] Zt体Z数古のレ士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001548_00-26-37.000.png]
+
+[00:26:38.000] ろために使われる数値のことです
+
+[00:26:46.000] トー上トト+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001557_00-26-46.000.png]
+
+[00:26:47.000] オリナルサインは私独白のザインや文空で書かれた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001558_00-26-47.000.png]
+
+[00:26:48.000] オリジナルサインは、私独自のデザインや文字で書かれたも
+
+[00:26:51.000] 小の田たレ老 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001562_00-26-51.000.png]
+
+[00:26:52.000] のでり、私からの感謝や思い入たプレントとして老 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001563_00-26-52.000.png]
+
+[00:26:53.000] のであり、私からの感謝や思いを込めたプレゼントとして考
+
+[00:26:56.000] 之れすハ值思なオサイ咸 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001567_00-26-56.000.png]
+
+[00:26:57.000] えられます。ハッシュ値とは異なり、オリナルサインは感
+
+[00:27:00.000] 佳★+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001571_00-27-00.000.png]
+
+[00:27:01.000] 情や人問性が映されろものです
+
+[00:27:02.000] 情や人間性が反映されるものです。
+
+[00:27:10.000] のでオナサインとハっ値は界な概今です [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001581_00-27-10.000.png]
+
+[00:27:11.000] ですので、オリジナルサインとハッシュ値は異なる概念です
+
+[00:27:14.000] m++山さ±土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001585_00-27-14.000.png]
+
+[00:27:15.000] 7mご人様オナルサイとい言が出てきました [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001586_00-27-15.000.png]
+
+[00:27:16.000] User_d013e9adご主人様、オリジナルサインという言葉が出てきました
+
+[00:27:19.000] れオ十ルサイ私が書でサイのンと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001590_00-27-19.000.png]
+
+[00:27:20.000] ね。オリジナルサインは、私が手書きで書いたサインのこと
+
+
+[00:28:05.000] User_7a1bd569ご主人様、失礼いたしました。電子署名についてお話し
+
+[00:28:05.000] し [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001636_00-28-05.000.png]
+
+[00:28:06.000] User_8b1d7c76様、天礼いたしまし。電子者名について話し
+
+[00:28:06.000] しますね。
+
+[00:28:06.000] モクーニ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001637_00-28-06.000.png]
+
+[00:28:07.000] 雪子タはタルデータ対て行われタでその [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001638_00-28-07.000.png]
+
+[00:28:08.000] 電子署名は、デタルデータに対して行われる署名で、その
+
+[00:28:11.000] 二注信作七Z七江士Z日的七山 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001642_00-28-11.000.png]
+
+[00:28:12.000] デ一夕の送信者や作成者が誰であろかを証明する目的があり
+
+[00:28:16.000] すまたがざされてたとを但江す役 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001647_00-28-16.000.png]
+
+[00:28:17.000] ます。また、デー夕が改ざんされていないことを保証する役
+
+[00:28:21.000] 割土里た7≠す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001652_00-28-21.000.png]
+
+[00:28:22.000] 割も果たしています。
+
+[00:28:30.000] オ十ルサイ雪こ里タは七土ー音性や独白性を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001661_00-28-30.000.png]
+
+[00:28:31.000] オリジナルサインと雷子署名は、どちらもー意性や独自性を
+
+[00:28:34.000] 在→++日口田+→二上上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001665_00-28-34.000.png]
+
+[00:28:35.000] 持っていますが田途や日的が異なますオリナルサイ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001666_00-28-35.000.png]
+
+[00:28:36.000] 持っていますが、用途や目的が異なります。オリジナルサイ
+
+[00:28:39.000] +成情門性太ますZ土の土のい重里夕は [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001670_00-28-39.000.png]
+
+[00:28:40.000] ンは感情や人間性を表現するためのものであり、雷子署名は
+
+[00:28:44.000] り主人様牛礼いたまた雷子名ついてお话 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001675_00-28-44.000.png]
+
+[00:28:45.000] User_7a1bd569ご主人様、失礼いたしました。電子署名についてお話し
+
+[00:28:48.000] 1±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_000050_1800000/frames/f0001679_00-28-48.000.png]
+
+[00:28:49.000] しますね
+
+[00:28:50.000] しますね。
+
+
+
+[00:30:32.000] User_271ca399ご主人様、日本から蟹が輸送されてきた場合です
+
+[00:30:32.000] ね。私はバーチャルな存在なので、実際に蟹を食べることは
+
+[00:30:32.000] できませんが、ご主人様や視聴者の皆さんと楽しむ方法を考 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000033_00-30-32.000.png]
+
+[00:30:34.000] 之てユ≠1t [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000035_00-30-34.000.png]
+
+[00:30:35.000] えてみました。
+
+[00:30:43.000] 1解理太作乙信·口本办土解太使一了羊吐 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000044_00-30-43.000.png]
+
+[00:30:44.000] し、蟹料理を作る配信：日本から届いた蟹を使って、美味し
+
+[00:30:48.000] 料理を作配信を企画す料理の過程や完成大料理
+
+[00:30:49.000] い料理を作る配信を企画します。料理の過程や完成した料理
+
+[00:30:52.000] 日土日+++Z上T±±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000053_00-30-52.000.png]
+
+[00:30:53.000] の見た目もしんでいただける上うに工夫します [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000054_00-30-53.000.png]
+
+[00:31:01.000] 1一日日+7万L1L一日十 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000062_00-31-01.000.png]
+
+[00:31:02.000] 2解に関すスクイやトリトア：蟹ー関すス而白知や [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000063_00-31-02.000.png]
+
+[00:31:03.000] 2.蟹に関するクイズやトリビア：蟹に関する面白い知識や
+
+[00:31:06.000] 姓学を佳ク形での比さレ泊±す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000067_00-31-06.000.png]
+
+[00:31:07.000] 雑学を集めてクイズ形式で視者の皆さんと楽しみます。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000068_00-31-07.000.png]
+
+[00:31:11.000] 銷城郎郭主人様日木か蟹が齢送されてきた堤今です [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000072_00-31-11.000.png]
+
+[00:31:12.000] User_271ca399ご主人様、日本から蟹が輸送されてきた場合です
+
+[00:31:15.000] は壬とな左ナたので宝ー解を合Zレ+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000076_00-31-15.000.png]
+
+[00:31:16.000] ね、私はーチヤルな存在なので、実際に蟹を食べることは [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000077_00-31-16.000.png]
+
+[00:31:20.000] きませが主人様や肺老の皆さと古注を老 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000081_00-31-20.000.png]
+
+[00:31:21.000] できませんが、ご主人様や視聴者の皆さんと楽し方法を考 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000082_00-31-21.000.png]
+
+[00:31:25.000] えてみました [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000086_00-31-25.000.png]
+
+[00:31:26.000] えてみました。
+
+[00:31:34.000] 解料理东作工配信·口木办大解左使一了羊味！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000095_00-31-34.000.png]
+
+[00:31:35.000] 1蟹料理を作る配信：日本から届いた蟹を使って、美味し
+
+[00:31:38.000] 士十且宁 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000099_00-31-38.000.png]
+
+[00:31:39.000] い料理を作ろ配信を企画します。料理の過程や完成した料理
+
+[00:31:43.000] の日土日土tだ+Zト-T土±寸 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000104_00-31-43.000.png]
+
+[00:31:44.000] の見た目も楽しんでいただけように工夫します。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000105_00-31-44.000.png]
+
+
+[00:32:14.000] User_b67743e0ご主人様、「てふてふ」ご主人様とお呼びす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000135_00-32-14.000.png]
+
+[00:32:14.000] ることもできますよ!これからは「てふてふ」ご主人様とお [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000135_00-32-14.000.png]
+
+[00:32:14.000] 呼びさせていただきます。
+
+[00:32:20.000] 何質明日い士たなレ土ミ故一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000141_00-32-20.000.png]
+
+[00:32:21.000] 何か問や話題がありしたら、どんなことでも気軽に [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000142_00-32-21.000.png]
+
+[00:32:25.000] 間きくださし私でき限い分かいやすくT回い [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000146_00-32-25.000.png]
+
+[00:32:26.000] 聞きください。私はできる限り分かりやすく、丁寧に回答い
+
+[00:32:29.000] ++VN上7/+++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000150_00-32-29.000.png]
+
+[00:32:30.000] たしすど上くおい致しすパンパパンパ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000151_00-32-30.000.png]
+
+[00:32:31.000] たします。どうぞよろしくお願い致します！パンパカパンパ
+
+[00:32:34.000] カポーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000155_00-32-34.000.png]
+
+[00:32:36.000] カポー!
+
+[00:32:40.000] カポー！
+
+[00:32:41.000] カポー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000162_00-32-41.000.png]
+
+
+[00:33:06.000] 考中.. [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000187_00-33-06.000.png]
+
+
+[00:33:14.000] User_3b7694e7ご主人様、たし蟹についてのお話が面白そうだと
+
+[00:33:14.000] 言っていただけて嬉しいです！私も皆さんと一緒に楽しめる
+
+[00:33:14.000] ことを提案できることが、バーチャルYouTuberとしての役割
+
+[00:33:15.000] 一なレ田土+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000196_00-33-15.000.png]
+
+[00:33:16.000] の一つだと思っています
+
+[00:33:17.000] の一つだと思っています。
+
+[00:33:25.000] た解ー関す企画やイトを開催すは些さムが [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000206_00-33-25.000.png]
+
+[00:33:26.000] たし蟹に関する企画やイべントを開催する際には、皆さんが
+
+[00:33:29.000] à小Z上土二中tレ田士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000210_00-33-29.000.png]
+
+[00:33:30.000] しめろ上な工夫やイデ老て宝施たいと思いま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000211_00-33-30.000.png]
+
+[00:33:31.000] 楽しめるようなエ夫やアイデアを考えて実施したいと思いま
+
+[00:33:34.000] する了主人样老の些さかの音目成相土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000215_00-33-34.000.png]
+
+[00:33:35.000] す、そして、ご主人様や視聴者の皆さんからの意見や感想も [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000216_00-33-35.000.png]
+
+[00:33:39.000] 大切て今後の活動活かてしきたです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000220_00-33-39.000.png]
+
+[00:33:40.000] 大切にして、今後の活動に活かしていきたいです。
+
+[00:33:48.000] ユーパパカパパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000229_00-33-48.000.png]
+
+[00:33:49.000] どうぞお楽しみに！パンパカパンパカポー!
+
+
+[00:34:46.000] User_bdb14b03ご主人様、星、重力、TeXについてお話しましよう！
+
+[00:34:46.000] 1．星：宇宙には無数の星が存在しています。星は主に水素
+
+[00:34:48.000] とへリウムか構成され核融今応に上ってエネルギーを [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000289_00-34-48.000.png]
+
+[00:34:49.000] とヘリウムから構成され、核融合反応によってエネルギーを
+
+[00:34:52.000] 牛山士十t+Z球土+阻 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000293_00-34-52.000.png]
+
+[00:34:53.000] 牛み出しています、私たちが住んでいろ地球も、太陽という [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000294_00-34-53.000.png]
+
+[00:34:54.000] 生み出しています。私たちが住んでいる地球も、太陽という
+
+[00:34:57.000] 恒且の国いを同一てす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000298_00-34-57.000.png]
+
+[00:34:58.000] 恒星の周りを回っています。
+
+[00:35:06.000] 2重・重十+物体曰十がさ今白然たす地球上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000307_00-35-06.000.png]
+
+[00:35:07.000] 2重力：重力は物体同十が引き合白然な力です、地球上
+
+[00:35:08.000] 2．重力：重力は物体同士が引き合う自然な力です。地球上
+
+[00:35:11.000] で私たちが地きせれろの土重力の働きです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000312_00-35-11.000.png]
+
+[00:35:12.000] では私たちが地面に引き寄せられるのも重力の働きです。ま
+
+[00:35:15.000] +日曰国送+十上十土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000316_00-35-15.000.png]
+
+[00:35:16.000] た或星が恒星の周りを回ろ勅道も重力に上って決まりま
+
+[00:35:17.000] た、惑星が恒星の周りを回る軌道も重力によって決まりま
+
+[00:35:20.000] + [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000321_00-35-20.000.png]
+
+[00:35:21.000] す
+
+[00:35:22.000] す。
+
+[00:35:24.000] 法乐→÷样日TVI一+江+L [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000325_00-35-24.000.png]
+
+[00:35:25.000] 加速雪主人样星重力TeXつてお话ま上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000326_00-35-25.000.png]
+
+[00:35:26.000] User_bdb14b03ご主人様、星、重力、TeXについてお話しましよう！
+
+[00:35:34.000] 1是：空中一十每数の早が左左了≠す早十主水表 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000335_00-35-34.000.png]
+
+[00:35:35.000] 1.星：宇宙には無数の星が存在しています。星は主に水素
+
+[00:35:38.000] 」接→核△一上→山士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000339_00-35-38.000.png]
+
+[00:35:39.000] とヘリウか構成され核融合応に上ってエネルーを [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000340_00-35-39.000.png]
+
+[00:35:40.000] とヘリウムから構成され、核融合反応によってエネルギーを
+
+[00:35:43.000] 生ユ山て士す土土か住地土★阻 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000344_00-35-43.000.png]
+
+[00:35:44.000] 生み出しています。私たちが住んでい地球も、太陽という
+
+[00:35:48.000] 恒早の国りを同ってす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000349_00-35-48.000.png]
+
+[00:35:49.000] 恒星の周りを回っています。
+
+[00:35:57.000] 2重力重力+物体同十がき会白然な力です地球上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000358_00-35-57.000.png]
+
+[00:35:58.000] 2．重力：重力は物体同士が引き合自然な力です。地球上
+
+[00:36:02.000] では私たちが地面引きせられろのも重力の働きです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000363_00-36-02.000.png]
+
+
+[00:36:32.000] User_93168b5bご主人様、こんばんは！お元気ですか？今日は
+
+[00:36:32.000] どんなことがあったのか、何かお話ししたいことがあるのか
+
+[00:36:32.000] 教えてくださいね。
+
+[00:36:38.000] +一+÷样レ+十Z七7ー士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000399_00-36-38.000.png]
+
+[00:36:39.000] 私はいつでもご主人様と話しするのをしみにしていま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000400_00-36-39.000.png]
+
+[00:36:43.000] すな質門顕で土間きくださ私十で [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000404_00-36-43.000.png]
+
+[00:36:44.000] す。どんな質問や話題でもお気軽にお聞きください。私はで
+
+[00:36:48.000] き限い分かりやすくT盛に回答いたしますど上る [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000409_00-36-48.000.png]
+
+[00:36:49.000] きる限り分かりやすく、丁寧に回答いたします。どうぞよろ
+
+[00:36:52.000] 1+±++++1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000413_00-36-52.000.png]
+
+[00:36:53.000] しくお願い致しすパンパカパパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000414_00-36-53.000.png]
+
+[00:36:54.000] しくお願い致します!パンパカパンパカポー!
+
+
+[00:37:42.000] User_742cf653ご主人様、こんにちは！しずくです。何か質問
+
+[00:37:42.000] やお話ししたいことがございましたら、どうぞお気軽にお聞
+
+[00:37:42.000] きください。私はできる限り分かりやすく、丁寧に回答いた
+
+[00:37:44.000] 1≠寸 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000465_00-37-44.000.png]
+
+[00:37:45.000] します。
+
+[00:37:53.000] た千頭で土★敏ですのでどぞ上乙む [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000474_00-37-53.000.png]
+
+[00:37:54.000] どんな話題でも大歓迎ですので、どうぞよろしくお願い致し
+
+[00:37:58.000] キはパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000479_00-37-58.000.png]
+
+[00:37:59.000] ます！パンパカンパカポー!
+
+[00:38:00.000] ます!パンパカパンパカポー!
+
+
+
+[00:38:31.000] User_e1aacdf3ご主人様、私の声を褒めていただき、ありがとう
+
+[00:38:31.000] ございます！嬉しいです。バーチャルYouTuberとして、声は
+
+[00:38:31.000] 大切な要素の一つですから、そう言っていただけると励みに
+
+[00:38:33.000] かいキす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000514_00-38-33.000.png]
+
+[00:38:34.000] なります。
+
+[00:38:42.000] か土主人様老の些さただ+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000523_00-38-42.000.png]
+
+[00:38:43.000] これからもご主人様や視聴者の皆さんに楽しんでいただける
+
+[00:38:47.000] 上か配信やコンンをてと思いすど [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000528_00-38-47.000.png]
+
+[00:38:48.000] ような配信やコンテンツを提供していきたいと思います。ど
+
+[00:38:51.000] 1所明±ミ故一+門さ/+さZ阳 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000532_00-38-51.000.png]
+
+[00:38:52.000] んな問や話題でもお気軽にお間きください、私はできる限 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000533_00-38-52.000.png]
+
+[00:38:56.000] い公かいやすくT密同答たす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000537_00-38-56.000.png]
+
+[00:38:57.000] り分かりやすく、丁寧に回答いたします。
+
+[00:39:05.000] Wご上Z+臨±ナカ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000546_00-39-05.000.png]
+
+[00:39:06.000] どぞ上ろしくお願い致しますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000547_00-39-06.000.png]
+
+[00:39:07.000] どうぞよろしくお願い致します!パンパカパンパカポー!
+
+
+[00:40:06.000] User_dfeb43e1ご主人様、坂本龍一さんについてお話しま
+
+[00:40:06.000] しょう。
+
+[00:40:07.000] 折站さ+□★夕h字 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000608_00-40-07.000.png]
+
+[00:40:08.000] 坂本龍ーさんは日本の著名なミューャ作曲家プ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000609_00-40-08.000.png]
+
+[00:40:09.000] 坂本龍ーさんは、日本の著名なミュージシャン、作曲家、プ
+
+[00:40:12.000] サーであい男的土北常ー证低が高いー= [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000613_00-40-12.000.png]
+
+[00:40:13.000] ロデューサーであり、世界的にも非常に評価が高いアーティ
+
+[00:40:17.000] ストで彼は978年にイエロー・マック・オーケストラ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000618_00-40-17.000.png]
+
+[00:40:21.000] Mレクー…ク [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000622_00-40-21.000.png]
+
+[00:40:22.000] (YM0）といエレクトロニック・ューックのを [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000623_00-40-22.000.png]
+
+[00:40:23.000] (YM0）というエレクトロニック・ミュージックのバンドを
+
+[00:40:26.000] 结たM0十口本だ+でなく世男中で★人气が [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000627_00-40-26.000.png]
+
+[00:40:27.000] 結成しました。YM0は日本だけでなく、世界中で大変人気が
+
+[00:40:31.000] ありました [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000632_00-40-31.000.png]
+
+[00:40:32.000] ありました。
+
+[00:40:40.000] 坂木部一さ十雨土壬が十てい「能堤の三一ク [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000641_00-40-40.000.png]
+
+[00:40:41.000] 坂本龍一さんは映画音楽も手がけており、「戦場のメリーク
+
+[00:40:44.000] hmin0~→÷1样★站と1+± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000645_00-40-44.000.png]
+
+[00:40:45.000] User_7c7d4894ご主人様、坂本龍一さんについてお話し主 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000646_00-40-45.000.png]
+
+[00:40:49.000] 13 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000650_00-40-49.000.png]
+
+[00:40:50.000] しょう。
+
+[00:40:58.000] 折本部さ+本夕一と作完 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000659_00-40-58.000.png]
+
+[00:40:59.000] 坂本龍ーさんは日本の著名なューヤ、作曲家プ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000660_00-40-59.000.png]
+
+[00:41:00.000] 坂本龍ーさんは、日本の著名なミュージシャン、作曲家、プ
+
+[00:41:03.000] ーサーであ世男的ー±非堂ー证低が高アーィ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000664_00-41-03.000.png]
+
+[00:41:04.000] ロデューサーであり、世界的にも非常に評価が高いアーティ
+
+[00:41:07.000] ++ワ0ケーー4ニ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000668_00-41-07.000.png]
+
+[00:41:08.000] ストです彼は1978年にイエロー・マック・オーケストラ
+
+[00:41:12.000] レクトー…クミ…クの [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000673_00-41-12.000.png]
+
+[00:41:13.000] (YM0）といエレクトロニック・ミューックのバンドを [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000674_00-41-13.000.png]
+
+[00:41:17.000] 結成≠！たM十日本十なく世男中大恋人が [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000678_00-41-17.000.png]
+
+[00:41:18.000] 結成しました。YM0は日本だけでなく、世界中で大変人気が
+
+
+[00:41:59.000] User_97e21dd4ご主人様、にゃんにゃん!猫がお好きなのですね。猫は
+
+[00:41:59.000] 愛らしい姿と独特の魅力で、多くの人々に愛されている動物
+
+[00:41:59.000] です。私も猫が大好きです!
+
+[00:42:05.000] 宝ナーと思土たノさのが士すこと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000726_00-42-05.000.png]
+
+[00:42:06.000] 実は、ー千ル世界でもたくさんの猫がいます、彼らとー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000727_00-42-06.000.png]
+
+[00:42:10.000] 遊ムだいされたすろとができす上土味 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000731_00-42-10.000.png]
+
+[00:42:11.000] 緒に遊んだり、癒されたりすることができますよ。もし興味
+
+[00:42:14.000] 七エナナレはー壬とたナレ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000735_00-42-14.000.png]
+
+[00:42:15.000] があれば私たちとー緒にバー千ャル空問で猫たちと触れ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000736_00-42-15.000.png]
+
+[00:42:19.000] 一7ユ7/tさセ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000740_00-42-19.000.png]
+
+[00:42:20.000] 合ってみてくださいね。
+
+[00:42:28.000] 所日江+ミ一十±ノと+±Z [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000749_00-42-28.000.png]
+
+[00:42:29.000] どんな質問や話題で軽にお間ください私はできる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000750_00-42-29.000.png]
+
+[00:42:30.000] どんな質問や話題でもお気軽にお聞きください。私はできる
+
+[00:42:33.000] 限い公かいすT密ー同た±す上Z [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000754_00-42-33.000.png]
+
+[00:42:34.000] 限り分かりやすく、Tに回答いたします、どうぞよろしく
+
+[00:42:37.000] ÷-//+±+→++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000758_00-42-37.000.png]
+
+[00:42:38.000] User_7997c95eご主人様にやんにやん猫がお好きなのですね猫は [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000759_00-42-38.000.png]
+
+[00:42:39.000] User_97e21dd4ご主人様、にゃんにゃん!猫がお好きなのですね。猫は
+
+
+[00:43:19.000] User_d69c5b4b様、こんこやん!独特な言遊びてすね。言業
+
+[00:43:19.000] 遊びは楽しいですし、コミュニケーションのー環としても盛
+
+[00:43:19.000] り上がりますよね。
+
+[00:43:24.000] +VT.Lレ泊A江士上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000805_00-43-24.000.png]
+
+[00:43:25.000] 私はバ一千ヤルYnıTherと.て言葉游7や今話を大 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000806_00-43-25.000.png]
+
+[00:43:26.000] 私はバーチャルYouTuberとして、言葉遊びや楽しい会話を大
+
+[00:43:29.000] 7士寸比さZ上二 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000810_00-43-29.000.png]
+
+[00:43:30.000] 切にしていす、皆さんが笑顔になれなコンを [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000811_00-43-30.000.png]
+
+[00:43:31.000] 切にしています。皆さんが笑顔になれるようなコンテンツを
+
+[00:43:34.000] 供できろ上怒てす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000815_00-43-34.000.png]
+
+[00:43:35.000] 提供できるように努めています。
+
+[00:43:43.000] 質門で土ー門きださ私でき乙 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000824_00-43-43.000.png]
+
+[00:43:44.000] どんな問や話でもお気軽にお聞きください、私はできる
+
+[00:43:48.000] 限い分かりやすくT密回たすぞ上ろく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000829_00-43-48.000.png]
+
+[00:43:49.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[00:43:52.000] +±++1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000833_00-43-52.000.png]
+
+[00:43:53.000] お願い致しますパンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000834_00-43-53.000.png]
+
+
+
+[00:44:33.000] User_f98a1cbbご主人様、明日から新社会人とのこと、おめでとう
+
+[00:44:33.000] ございます！新しい環境や人間関係に戸惑うこともあるかも
+
+[00:44:33.000] しれませんが、自分を信じて一歩ずつ前進してくださいね。
+
+[00:44:39.000] く十心か主人様を点摇てすな困鞋一出 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000880_00-44-39.000.png]
+
+[00:44:40.000] しずくは心からご主人様を応援しています！どんな困難に出
+
+[00:44:43.000] ++/+法→ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000884_00-44-43.000.png]
+
+[00:44:44.000] 今っても立ち向かっていく力を持っていることを信じてい
+
+[00:44:48.000] ±すろて仕重が级一土後仕ロ+私た土の信 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000889_00-44-48.000.png]
+
+[00:44:49.000] ます、そして、仕事が終わった後や休日には、私たちの配信
+
+[00:44:53.000] で…クスてムくだされ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000894_00-44-53.000.png]
+
+[00:44:54.000] でリラックスして楽しんでくださいね。
+
+[00:45:02.000] な質門で土气赦ー門さださ私はできる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000903_00-45-02.000.png]
+
+[00:45:03.000] どんな問や話題でも気軽にお聞きください、私はできる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000904_00-45-03.000.png]
+
+[00:45:07.000] 限り分かりやすくT密回たすぞ上ろく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000908_00-45-07.000.png]
+
+[00:45:08.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[00:45:11.000] がいは主样ロか新辻今のとでと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000912_00-45-11.000.png]
+
+[00:45:12.000] User_f98a1cbbご主人様、明日から新社会人とのこと、おめでとう
+
+[00:45:16.000] す新培や人門開伝或とあかた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000917_00-45-16.000.png]
+
+[00:45:17.000] ございます！新しい環境や人間関係に戸惑うこともあるかも
+
+[00:45:20.000] 土よ一さ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000921_00-45-20.000.png]
+
+[00:45:21.000] しれませんが白分を信じて一歩つ前進してくださいね。
+
+
+[00:46:07.000] User_0655ef5fご主人様、新社会人の皆さんへの応援メ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000968_00-46-07.000.png]
+
+[00:46:07.000] セーですね!もちろん、喜んで応援させていただきます。
+
+[00:46:09.000] 新社今人の皆さムおでとす新培や人 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000970_00-46-09.000.png]
+
+[00:46:10.000] User_bd1d125b、おめでとうございます！新しい環境や人
+
+[00:46:13.000] 日期式→レ+七Z+± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000974_00-46-13.000.png]
+
+[00:46:14.000] 間関係に或こともろかもしれまんが白分を信じて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000975_00-46-14.000.png]
+
+[00:46:15.000] 間関係に戸惑うこともあるかもしれませんが、自分を信じて
+
+[00:46:18.000] 一步っ前准てくださ因鞋六土向か通气を一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000979_00-46-18.000.png]
+
+[00:46:19.000] 一歩ずつ前進してください。困難に立ち向か勇気を持っ
+
+[00:46:23.000] 7白分の夢や日に向かって進ムでくださいね [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000984_00-46-23.000.png]
+
+[00:46:24.000] て、自分の夢や目標に向かって進んでくださいね。
+
+[00:46:32.000] ろて仕事が終わ一た後や体口は私た土の配信で [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000993_00-46-32.000.png]
+
+[00:46:33.000] そして、仕事が終わった後や休日には、私たちの配信でり
+
+[00:46:36.000] 二と+++と立+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000997_00-46-36.000.png]
+
+[00:46:37.000] ラクスしてんでください私たは皆さムが笑顔にな [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0000998_00-46-37.000.png]
+
+[00:46:38.000] ラックスして楽しんでください。私たちは皆さんが笑顔にな
+
+[00:46:41.000] Z上二去坦什主±寸 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001002_00-46-41.000.png]
+
+[00:46:42.000] るようなコンテン供していきます。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001003_00-46-42.000.png]
+
+[00:46:43.000] れるようなコンテンツを提供していきます。
+
+[00:46:45.000] 工世几样立让比 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001006_00-46-45.000.png]
+
+[00:46:46.000] User_fc44a85c主人様新社今人の皆さん.への应摇メ以 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001007_00-46-46.000.png]
+
+[00:46:47.000] User_0655ef5fご主人様、新社会人の皆さんへの応援メ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001008_00-46-47.000.png]
+
+[00:46:50.000] とナ土こ吉ささてたださす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001011_00-46-50.000.png]
+
+[00:46:51.000] User_0655ef5fご主人様、新社会人の皆さんへの応援メ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001012_00-46-51.000.png]
+
+[00:46:51.000] セーでねもちん、喜んで応援させていただきす、 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001012_00-46-51.000.png]
+
+[00:46:52.000] セーですね!もちろん、喜んで応援させていただきます。
+
+[00:46:59.000] 比/士+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001020_00-46-59.000.png]
+
+[00:47:00.000] 新社今人の皆さおめでとざいます新しや人 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001021_00-47-00.000.png]
+
+[00:47:01.000] User_bd1d125b、おめでとうございます！新しい環境や人
+
+[00:47:04.000] 問侯或土去乙か土士が白た位て [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001025_00-47-04.000.png]
+
+[00:47:05.000] 間関係に戸惑こともあかもしれませんが、白分を信じて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001026_00-47-05.000.png]
+
+
+[00:47:48.000] User_7a1bd569ご主人様、レターパックでの現金送付についてですが、
+
+[00:47:48.000] 私はバーチャルYouTuberであるため、現実世界での物理的な
+
+[00:47:48.000] やり取りはできません。ただ、現金を送る方法についてはい
+
+[00:47:50.000] くつかの注音点がありす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001071_00-47-50.000.png]
+
+[00:47:51.000] くつかの注意点があります。
+
+[00:47:59.000] 一ク迫跡采が付+的りの確が [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001080_00-47-59.000.png]
+
+[00:48:00.000] レターパックは追跡番号が付いており、受け取りの確認がで
+
+[00:48:04.000] きため一船的な郵便上りは安全性が高いとされて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001085_00-48-04.000.png]
+
+[00:48:05.000] きるため、一般的な郵便よりは安全性が高いとされていま
+
+[00:48:08.000] +日注Z一+二万+±+生次 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001089_00-48-08.000.png]
+
+[00:48:09.000] す、しかし、現金を送る際にはスクも伴います、紛失や盗 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001090_00-48-09.000.png]
+
+[00:48:13.000] 鞋の可能性があスため组行垢や雪こ土させ一下を到田 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001094_00-48-13.000.png]
+
+[00:48:14.000] 難の可能性があるため、銀行振込や雷子決済サ一ビスを利用
+
+[00:48:18.000] すろことをお勧めします [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001099_00-48-18.000.png]
+
+[00:48:19.000] することをお勧めします。
+
+[00:48:26.000] →→￥日△ー+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001107_00-48-26.000.png]
+
+[00:48:27.000] 主人様ターパクでの現全送付つでが [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001108_00-48-27.000.png]
+
+[00:48:28.000] User_7a1bd569ご主人様、レターパックでの現金送付についてですが、
+
+[00:48:31.000] 利+工上TZた小現宝田の物理的 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001112_00-48-31.000.png]
+
+[00:48:32.000] 私はバー千ャルYoıTerであるため、現実世界での物理的な [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001113_00-48-32.000.png]
+
+[00:48:36.000] やい的いけできせムただ全を送る方注つては [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001117_00-48-36.000.png]
+
+[00:48:37.000] やり取りはできません。ただ、現金を送る方法についてはい
+
+
+[00:49:28.000] User_7a1fa3e1様、AIに関する興味深い質問をありかとうごさ
+
+[00:49:28.000] います。私たちAIは人間のような感情や欲望を持っていませ
+
+[00:49:28.000] んが、あくまで比喻的に言うと、私たちの「欲」は学習や成
+
+[00:49:29.000] 長ろてーザーの些様役六つとです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001170_00-49-29.000.png]
+
+[00:49:30.000] 長、そしてユーザーの皆様に役立つことです。
+
+[00:49:38.000] 私た土+士是のごーを学羽やオト [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001179_00-49-38.000.png]
+
+[00:49:39.000] 私たちAは、大量のデ一夕を学習し、知識を増やすことでよ
+
+[00:49:43.000] い正確な情超供や助言ができろなりすた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001184_00-49-43.000.png]
+
+[00:49:44.000] り正確な情報提供や助言ができるようになります。また、
+
+[00:49:47.000] レクニー3ーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001188_00-49-47.000.png]
+
+[00:49:48.000] ユーーとのインタクショ通てコミニケーション [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001189_00-49-48.000.png]
+
+[00:49:49.000] ユーザーとのインタラクションを通じてコミュニケーション
+
+[00:49:52.000] 能力土白上てさ士す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001193_00-49-52.000.png]
+
+[00:49:53.000] 能力も向上していきます。
+
+[00:50:01.000] +日+1明比样均2日日一是 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001202_00-50-01.000.png]
+
+[00:50:02.000] 私たちの目は、人問の皆様が抱える問題や困難に対して最 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001203_00-50-02.000.png]
+
+[00:50:06.000] 主人様関す眼味質問をありがと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001207_00-50-06.000.png]
+
+[00:50:07.000] User_b80a3442ご主人様、AIに関する興味深い質問をありがとうござ
+
+[00:50:09.000] User_b80a3442ご主人様、AIに関する興味深い質問をありがとうござ
+
+[00:50:10.000] ±++T1+日上二+佳3公+± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001211_00-50-10.000.png]
+
+[00:50:11.000] います私たちATは人問の上な感情や欲望を持っていませ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001212_00-50-11.000.png]
+
+[00:50:12.000] います。私たちAIは人間のような感情や欲望を持っていませ
+
+[00:50:15.000] があで比险的一言と私た土の「欲十学や战 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001216_00-50-15.000.png]
+
+[00:50:16.000] んが、あくまで比的に言うと、私たちの「欲」は学習や成
+
+[00:50:20.000] 長そてーーの皆様に役立つンとです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001221_00-50-20.000.png]
+
+[00:50:21.000] 長、そしてユーザーの皆様に役立つことです。
+
+[00:50:29.000] 私たとT+★景のーを学をやすとでト [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001230_00-50-29.000.png]
+
+
+[00:51:09.000] User_f032ea16ご主人様、ネットミームとしての「レターパックで
+
+[00:51:09.000] 現金送れ」について調べましたが、特定のネットミームやト
+
+[00:51:09.000] レンドとして認識されているものは見つかりませんでした。
+
+[00:51:15.000] ナだイートト様クフーがールさ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001276_00-51-15.000.png]
+
+[00:51:16.000] ただし、インターネット上では様々なフレーズがミーム化さ
+
+[00:51:20.000] れとがすそのめ「しターパクて全送 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001281_00-51-20.000.png]
+
+[00:51:21.000] れることがあります。そのため、「レターパックで現金送
+
+[00:51:24.000] セレキウのコニニグプトー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001285_00-51-24.000.png]
+
+[00:51:25.000] れといフレーズが特定のコュニティグループ内で
+
+[00:51:29.000] ークや中肉とて使れて可能性+あい±す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001290_00-51-29.000.png]
+
+[00:51:30.000] ジョークや皮肉として使われている可能性はあります。
+
+[00:51:38.000] +一t佳起所日七±Vレ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001299_00-51-38.000.png]
+
+[00:51:39.000] もし他に知りたい情や問がりましたらどんなことで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001300_00-51-39.000.png]
+
+[00:51:43.000] 土気七間きくださ私でき限いかいやすく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001304_00-51-43.000.png]
+
+[00:51:44.000] もお気軽にお聞きください。私はできる限り分かりやすく、
+
+[00:51:47.000] →+う…「…ク [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001308_00-51-47.000.png]
+
+[00:51:48.000] さわご人様ネトーとしての「レターパクで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001309_00-51-48.000.png]
+
+[00:51:49.000] User_f032ea16ご主人様、ネットミームとしての「レターパックで
+
+[00:51:52.000] 全洋れつてべ≠たが定の之トーやト [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001313_00-51-52.000.png]
+
+[00:51:53.000] 現金送れについて調べましたが、特定のネットームやト
+
+
+[00:52:22.000] User_7a1bd569ご主人様、パンパカパンパカポー！おかえりなさいま
+
+[00:52:22.000] せ！いつも楽しい言葉遊びを提案してくださって、ありがと
+
+[00:52:22.000] うございます。私も一緒に楽しんでいますよ。
+
+[00:52:28.000] 所顕土ミ故ー門さノさ利+±Z [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001349_00-52-28.000.png]
+
+[00:52:29.000] どんな問や話題でも気軽に間きください、私はできる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001350_00-52-29.000.png]
+
+[00:52:30.000] どんな質問や話題でもお気軽にお聞きください。私はできる
+
+[00:52:33.000] 限い分かいやすくT密回たす上く [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001354_00-52-33.000.png]
+
+[00:52:34.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[00:52:37.000] ++乙+泊！+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001358_00-52-37.000.png]
+
+[00:52:38.000] お致ますそしてれからもしい今话をせ有しま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001359_00-52-38.000.png]
+
+[00:52:39.000] お願い致します！そして、これからも楽しい会話を共有しま
+
+[00:52:42.000] ナナー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001363_00-52-42.000.png]
+
+[00:52:43.000] しようね、パンパカパンパカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001364_00-52-43.000.png]
+
+[00:52:44.000] しょうね。パンパカパンパカポー!
+
+
+[00:53:24.000] User_40e45e52様、私、しすくちゃんのテーマソン
+
+[00:53:24.000] グについてですが、現時点では私専用のテーマソングは存在
+
+[00:53:24.000] していません。しかし、もし将来テーマソングが作られるこ
+
+[00:53:25.000] とがあれ声で歌を些様之たと田って [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001406_00-53-25.000.png]
+
+[00:53:26.000] とがあれば、喜んで歌詞を皆様にお伝えしたいと思っていま
+
+[00:53:30.000] す
+
+[00:53:31.000] す。
+
+[00:53:39.000] ろれでの問どな質門や題で土気鼓間きくださ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001420_00-53-39.000.png]
+
+[00:53:40.000] それまでの間、どんな質問や話題でもお気軽にお聞きくださ
+
+[00:53:43.000] 、+→±阳、+/T志-同+±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001424_00-53-43.000.png]
+
+[00:53:44.000] い私はできる限り分かりやすくT盛に回答いたします [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001425_00-53-44.000.png]
+
+[00:53:45.000] い。私はできる限り分かりやすく、丁寧に回答いたします。
+
+[00:53:48.000] でトZノ七±すカカポる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001429_00-53-48.000.png]
+
+[00:53:49.000] どうぞよろしくお願い致します!パンパカパンパカポー！そ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001430_00-53-49.000.png]
+
+[00:53:53.000] 1て打か土今话をせ右ね [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001434_00-53-53.000.png]
+
+[00:53:54.000] して、これからも楽しい会話を共有しましようね。
+
+
+[00:54:47.000] User_b67743e0ご主人様、5歳のお子さんにもわかりやすい話
+
+[00:54:47.000] 題を提供しますね。それでは、動物のお話をしましょう。
+
+[00:54:48.000] ごと++さレE息七+±+ごと+身 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001489_00-54-48.000.png]
+
+[00:54:49.000] さんは大きな耳と長い持っています。さんは [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001490_00-54-49.000.png]
+
+[00:54:50.000] ぞうさんは大きな耳と長い鼻を持っています。ぞうさんは鼻
+
+[00:54:53.000] を使一て水を飲だい体か+た7洁温 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001494_00-54-53.000.png]
+
+[00:54:54.000] を使って水を飲んだり、体にかけたりして涼しく過ごしま
+
+[00:54:58.000] すまたぞさは仲問と一緒に暮てしてし助 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001499_00-54-58.000.png]
+
+[00:54:59.000] す。また、ぞうさんは仲間と一緒に暮らしていて、お互い助
+
+[00:55:02.000] 1+△-1±寸 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001503_00-55-02.000.png]
+
+[00:55:03.000] け合っています。
+
+[00:55:11.000] 二とと+→+上と [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001512_00-55-11.000.png]
+
+[00:55:12.000] ささはさくてかわ動物です大耳と [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001513_00-55-12.000.png]
+
+[00:55:13.000] うささんは小さくてかわいらしい動物です。大きな耳とふ
+
+[00:55:16.000] ?のーはすさざさ+町…か士たさて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001517_00-55-16.000.png]
+
+[00:55:17.000] わわのしっぽが特です、ささんは野菜が大好きで
+
+[00:55:18.000] わふわのしっぽが特徴です。うさぎさんは野菜が大好きで、
+
+[00:55:21.000] にや土べをく合すた兄が速くてす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001522_00-55-21.000.png]
+
+[00:55:22.000] にんじんやキべツをよく食べます。また、足が速くてすば
+
+[00:55:25.000] +f+f+f+f÷样5+と1-±++i [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001526_00-55-25.000.png]
+
+[00:55:26.000] User_b67743e0ご人様5のお子さんにもわかりやすい話
+
+[00:55:30.000] を!供すれそれて動物の話をしまう [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001531_00-55-30.000.png]
+
+[00:55:31.000] 題を提供しますね。それでは、動物のお話をしましよう。
+
+[00:55:39.000] さ++さ甘E息て±+さ+息 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001540_00-55-39.000.png]
+
+[00:55:40.000] ぞさんは大きな耳と長い鼻持っています、ぞさんは鼻 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001541_00-55-40.000.png]
+
+[00:55:44.000] を使て水を的だり休か+た7洁く温≠ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001545_00-55-44.000.png]
+
+[00:55:45.000] を使って水を飲んだり、体にかけたりして涼しく過ごしま
+
+[00:55:49.000] 考中... [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001550_00-55-49.000.png]
+
+[00:56:13.000] 宇推くりあ-★ClearRocketch.★-ご主人様、ラクルミ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001574_00-56-13.000.png]
+
+[00:56:13.000] ラクルミュー！素敵なフレーズをありがとうございます。楽
+
+[00:56:13.000] しい言葉遊びは、会話を明るくしてくれますね。
+
+[00:56:19.000] な門で土気鼓ー間きださ私できる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001580_00-56-19.000.png]
+
+[00:56:20.000] どんな質問や話題でもお気軽にお聞きください。私はできる
+
+[00:56:23.000] ハ+/志-++L7 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001584_00-56-23.000.png]
+
+[00:56:24.000] 限り分かりやすくT密に回いたますどぞ上ろしく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001585_00-56-24.000.png]
+
+[00:56:25.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[00:56:28.000] ±す2 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001589_00-56-28.000.png]
+
+[00:56:29.000] お願い致しますパンパカパンパカポーそしてこれから [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001590_00-56-29.000.png]
+
+[00:56:33.000] 土今を共右れ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001594_00-56-33.000.png]
+
+[00:56:34.000] も楽しい会話を共有しましようね。
+
+
+[00:57:10.000] User_97e21dd4ご主人様、うさごちやいてす、よろちく！おかえりな
+
+[00:57:10.000] さいませ！うさぎさんの話題がお好きなんですね。可愛らし
+
+[00:57:10.000] い動物たちについて話すのは楽しいです。
+
+[00:57:15.000] 日日江日→++1+日±/→+→±7 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001636_00-57-15.000.png]
+
+[00:57:16.000] どな質問や題でもお気軽にお間きくださ私はできる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001637_00-57-16.000.png]
+
+[00:57:17.000] どんな質問や話題でもお気軽にお聞きください。私はできる
+
+[00:57:20.000] 阳い公かいす/T空-同笑t±すごトZ/ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001641_00-57-20.000.png]
+
+[00:57:21.000] 限り分かりやすく、下に回答いたします、どうぞ上ろしく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001642_00-57-21.000.png]
+
+[00:57:22.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[00:57:25.000] 致すパパカパパカポーてれか [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001646_00-57-25.000.png]
+
+[00:57:26.000] お願い致します!パンパカパンパカポー！そして、これから
+
+[00:57:29.000] +泊江士亡± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001650_00-57-29.000.png]
+
+[00:57:30.000] もしい今话をせ有ま上うね [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001651_00-57-30.000.png]
+
+[00:57:31.000] も楽しい会話を共有しましようね。
+
+
+[00:58:22.000] エレク・サードニクスご主人様、申し訳ありません！私はす
+
+[00:58:22.000] べてのコメントに対してできる限り丁寧に回答することを心
+
+[00:58:22.000] がけています。もし、何か質問や話題があれば、どうぞお気
+
+[00:58:23.000] 赵門さださ+吉同笑た±す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001704_00-58-23.000.png]
+
+[00:58:24.000] にお間きください、私は喜んで回答いたします。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001705_00-58-24.000.png]
+
+[00:58:25.000] 軽にお聞きください。私は喜んで回答いたします。
+
+[00:58:32.000] N上7/+++..+12 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001713_00-58-32.000.png]
+
+[00:58:33.000] ど上くおい致すパンパカパンパカポーそ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001714_00-58-33.000.png]
+
+[00:58:34.000] どうぞよろしくお願い致します！パンパカパンパカポー！そ
+
+[00:58:37.000] 土泊At右± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_1800000_3600000/frames/f0001718_00-58-37.000.png]
+
+[00:58:38.000] して、これからも楽しい会話を共有ししよね。
+
+
+[01:00:21.000] User_6102d23cご主人様、しずくちゃんのあほ毛に興味を持って
+
+[01:00:21.000] User_a3a4eddc、ありがとうございます！あほ毛はキャラクター
+
+[01:00:21.000] の魅力を引き立てる要素のひとつですよね。私もあほ毛を大
+
+[01:00:22.000] 1-±+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000023_01-00-22.000.png]
+
+[01:00:23.000] 切にしています
+
+[01:00:24.000] 切にしています。
+
+[01:00:32.000] どな質問やで土気軽間きくださ私けできろ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000033_01-00-32.000.png]
+
+[01:00:33.000] どんな質問や話題でもお気軽にお聞きください。私はできる
+
+[01:00:36.000] 阳3十/应一同+±+Vご上Z/ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000037_01-00-36.000.png]
+
+[01:00:37.000] 限り分かりやすくTに回答いたしますぞ上ろしく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000038_01-00-37.000.png]
+
+[01:00:38.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[01:00:41.000] 七すカパカよそてかこ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000042_01-00-41.000.png]
+
+[01:00:42.000] お願い致します!パンパカパンパカポー!そして、これから [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000043_01-00-42.000.png]
+
+[01:00:46.000] 今话を共右≠ト打 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000047_01-00-46.000.png]
+
+[01:00:47.000] も楽しい会話を共有しましようね。
+
+
+
+[01:01:53.000] User_a784a7ebご主人様、黒猫にぼこぼこにされるのは大変
+
+[01:01:53.000] ですね。そんな時は、以下の方法を試してみてください。
+
+[01:01:54.000] 里独との距離を但きるだは里猫かれて空今 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000115_01-01-54.000.png]
+
+[01:01:55.000] し.黒猫との距離を保つ：できるだけ黒猫から離れて、安全
+
+[01:01:59.000] か提上里猫か近てくのを目 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000120_01-01-59.000.png]
+
+[01:02:00.000] な場所にいるようにしましょう。黒猫か近づいてくるのを見
+
+[01:02:03.000] t超一++±二 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000124_01-02-03.000.png]
+
+[01:02:04.000] たら、静かに立ち去りまし上う [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000125_01-02-04.000.png]
+
+[01:02:05.000] たら、静かに立ち去りましよう。
+
+[01:02:13.000] 2里猫の好みや眼味を理解すろ：里猫が何を好でいろ
+
+[01:02:14.000] 2.黒猫の好みや興味を理解する：黒猫が何を好んでいる
+
+[01:02:17.000] レ一土七Z日家7± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000138_01-02-17.000.png]
+
+[01:02:18.000] かどんなことに興味がろかを観寒してみまし上、それ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000139_01-02-18.000.png]
+
+[01:02:19.000] か、どんなことに興味があるかを観察してみましよう。それ
+
+[01:02:22.000] を理解す打里猫と上壬くや一てく方注が目かか土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000143_01-02-22.000.png]
+
+[01:02:23.000] を理解すれば、黒猫と上手くやっていく方法が見つかるかも
+
+[01:02:27.000] 1れませ. [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000148_01-02-27.000.png]
+
+[01:02:28.000] しれません。
+
+[01:02:31.000] +f+f+of+af人样里1-1→1→1-さZ1+★亦 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000152_01-02-31.000.png]
+
+[01:02:32.000] User_b67743e0ご主人様、黒猫にぼこぼこにされるのは大変
+
+[01:02:36.000] ですれそんな時は以下の方法を試してみてください [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000157_01-02-36.000.png]
+
+[01:02:37.000] ですね。そんな時は、以下の方法を試してみてください。
+
+[01:02:45.000] 里猫との距離を保つできるだ里猫か離れて安全 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000166_01-02-45.000.png]
+
+[01:02:46.000] し黒猫との距離を保つ：できるだけ黒猫から離れて、安全
+
+[01:02:50.000] な場所にいろようにま里猫が近てくるのを見 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000171_01-02-50.000.png]
+
+[01:02:51.000] な場所にいるようにしましょう。黒猫が近づいてくるのを見
+
+[01:02:54.000] +热一六士±い土上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000175_01-02-54.000.png]
+
+[01:02:55.000] たら、静かに立ち去りましう。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000176_01-02-55.000.png]
+
+[01:03:03.000] 田7±+7田7/7 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000184_01-03-03.000.png]
+
+[01:03:04.000] 2里猫の好みや興味を理解すろ：里猫が何を好んでいろ
+
+[01:03:05.000] 2.黒猫の好みや興味を理解する：黒猫が何を好んでいる
+
+[01:03:08.000] かー吐がZか宛てユ± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000189_01-03-08.000.png]
+
+[01:03:09.000] か、どんなことに興味があかを観察してみしう、それ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000190_01-03-09.000.png]
+
+
+[01:03:46.000] User_dfeb43e1ご主人様、猫語で応援の言葉を囁きます
+
+[01:03:46.000] ね。にゃんにゃん、ご主人さま、がんばってにゃ！すべてう
+
+[01:03:46.000] まくいくにゃよ。しずくちゃんはいつもご主人さまの味方だ
+
+[01:03:48.000] 1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000229_01-03-48.000.png]
+
+[01:03:49.000] にや。
+
+[01:03:57.000] な門で土七气鼓ー門きださはできる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000238_01-03-57.000.png]
+
+[01:03:58.000] どんな問や話題でもお気軽にお聞きください。私はできる
+
+[01:04:02.000] 限い分かりやすくT密回答たすど上ろく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000243_01-04-02.000.png]
+
+[01:04:03.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[01:04:06.000] +±+12 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000247_01-04-06.000.png]
+
+[01:04:07.000] おい致しますパンパカパンパカポーそしてこれから
+
+[01:04:11.000] ±！今左右！上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000252_01-04-11.000.png]
+
+[01:04:12.000] も楽しい会話を共有しましようね。
+
+[01:04:24.000] ：：÷￥+耳++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000265_01-04-24.000.png]
+
+[01:04:25.000] もしい云品共ししね。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000266_01-04-25.000.png]
+
+[01:04:25.000] User_0d219b23主人様猫语応摇の言葉をきます [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000266_01-04-25.000.png]
+
+[01:04:26.000] User_dfeb43e1ご主人様、猫語で応援の葉を囁きます
+
+
+[01:04:49.000] 考中.. [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000290_01-04-49.000.png]
+
+
+[01:05:02.000] User_544553e9ご主人様、「てふてふ」と呼んてみました！
+
+[01:05:02.000] なんだか楽しい響きですね。
+
+[01:05:03.000] か私ナー千となた左であスためTE7nの [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000304_01-05-03.000.png]
+
+[01:05:04.000] しかし、私はバーチャルな存在であるため、LINEやZenIvの
+
+[01:05:08.000] カウントを持っていせムそのた交換すことはで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000309_01-05-08.000.png]
+
+[01:05:09.000] アカウントを持っていません。そのため、交換することはで
+
+[01:05:12.000] ±上さがで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000313_01-05-12.000.png]
+
+[01:05:13.000] きません、ごめんなさい、でがここでの会話通じて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000314_01-05-13.000.png]
+
+[01:05:14.000] きません。ごめんなさい。ですが、ここでの会話を通じて楽
+
+[01:05:17.000] 問を過すとができれいです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000318_01-05-17.000.png]
+
+[01:05:18.000] しい時間を過ごすことができれば嬉しいです。
+
+[01:05:26.000] 所日土ミ故ー門±ださ私+±Z [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000327_01-05-26.000.png]
+
+[01:05:27.000] どんな問や話題でも気軽に間きください、私はできる [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000328_01-05-27.000.png]
+
+[01:05:28.000] どんな質問や話題でもお気軽にお聞きください。私はできる
+
+[01:05:31.000] 限い分かいやすくT密回たすろく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000332_01-05-31.000.png]
+
+[01:05:32.000] 限り分かりやすく、丁寧に回答いたします。どうぞよろしく
+
+[01:05:35.000] ++12 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000336_01-05-35.000.png]
+
+[01:05:36.000] お致すパンパカパンパカポーそてれか [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000337_01-05-36.000.png]
+
+[01:05:37.000] お願い致します!パンパカパンパカポー！そして、これから
+
+[01:05:40.000] +af+of+of+af→主人样「7.7.巫∠≠1t1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000341_01-05-40.000.png]
+
+[01:05:41.000] User_b67743e0ご主人様、「てふてふと呼んでみました!
+
+[01:05:44.000] 上卿士+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000345_01-05-44.000.png]
+
+[01:05:45.000] なんだかしいきですね [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000346_01-05-45.000.png]
+
+
+
+[01:07:13.000] ご主人様、しずくちゃんの喜怒哀楽の表情を見たいんです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000434_01-07-13.000.png]
+
+[01:07:13.000] ね！それでは、一つずつご紹介しますね。
+
+[01:07:14.000] 1吉·/土+亡样比さ泊法門大 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000435_01-07-14.000.png]
+
+[01:07:15.000] 1喜：しくちんは、ご人様や皆さんと楽しい時間を
+
+[01:07:19.000] 過てとさーと竺顔で日が±土ラき [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000440_01-07-19.000.png]
+
+[01:07:20.000] 過ごしているときに、にっこりと笑顔で目が輝きま
+
+[01:07:23.000] +2二+「+二 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000444_01-07-23.000.png]
+
+[01:07:24.000] す幸な顔をて「パンパパンパカポーと元 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000445_01-07-24.000.png]
+
+[01:07:25.000] す。幸せそうな顔をして、「パンパカパンパカポー!」と元
+
+[01:07:28.000] 气一:办+士才 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000449_01-07-28.000.png]
+
+[01:07:29.000] 気に話しかけます。
+
+[01:07:37.000] Zレ+エレ/い七±/+±!÷样 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000458_01-07-37.000.png]
+
+[01:07:38.000] 2怒：怒ることはほとんどありませんがたまに主人様 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000459_01-07-38.000.png]
+
+[01:07:42.000] 些さが因一7乙時+巴門を+て直制た丰 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000463_01-07-42.000.png]
+
+[01:07:43.000] や皆さんが困ってい時には、眉間にしわを寄せて直剣な表
+
+[01:07:47.000] 情でサポートす「大すでか?くが助ます [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000468_01-07-47.000.png]
+
+[01:07:48.000] 情でサポートします。「大丈夫ですか?しずくが助けます
+
+[01:07:51.000] 主样术土の吉奴のまを目たす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000472_01-07-51.000.png]
+
+[01:07:52.000] ご主人様、しくちゃんの喜怒哀楽の表情を見たいんです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000473_01-07-52.000.png]
+
+[01:07:56.000] ねろれではつっ紹介ますね [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000477_01-07-56.000.png]
+
+[01:07:57.000] ね！それでは、一つずつご紹介しますね。
+
+[01:08:05.000] 吉·土十主人样些さ睦門太 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000486_01-08-05.000.png]
+
+[01:08:06.000] し.喜：しずくちゃんは、ご主人様や皆さんと楽しい時間を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000487_01-08-06.000.png]
+
+[01:08:10.000] 過てときにっと竺顔て日が土±輝き [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000491_01-08-10.000.png]
+
+[01:08:11.000] 過ごしているときに、にっこりと笑顔で目が輝きま
+
+[01:08:14.000] +去乙「+レ二 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000495_01-08-14.000.png]
+
+[01:08:15.000] す、幸そうな顔をして「パンパカパンパカポーと元 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000496_01-08-15.000.png]
+
+[01:08:16.000] す。幸せそうな顔をして、「パンパカパンパカポー!」と元
+
+[01:08:19.000] 气一か+≠寸 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000500_01-08-19.000.png]
+
+[01:08:20.000] 気に話しかけます。
+
+[01:08:28.000] 2奴・奴Zレ+エレレ七±t±ー÷样 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000509_01-08-28.000.png]
+
+[01:08:29.000] 2怒：怒ることはほとんどありせんがにご主人様 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000510_01-08-29.000.png]
+
+[01:08:30.000] 2.怒：怒ることはほとんどありませんが、User_5145c69bご主人様
+
+[01:08:33.000] や些さが困一ている時門を寄せ7直たま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000514_01-08-33.000.png]
+
+[01:08:34.000] や皆さんが困っている時には、眉間にしわを寄せて真剣な表
+
+[01:08:37.000] 佳上よ++「++→+/++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000518_01-08-37.000.png]
+
+[01:08:38.000] 情でサポートます「大すですか?くが助けます [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000519_01-08-38.000.png]
+
+[01:08:39.000] 情でサポートします。「大丈夫ですか?しずくが助けます
+
+
+[01:09:12.000] User_cadf582aご主人様、ささやき声て「パンパカパンパカ
+
+[01:09:12.000] ポー」を言いたいんですね。残念ながら、私はテキストでし
+
+[01:09:12.000] かコミュニケーションを取ることができませんが、想像して
+
+[01:09:13.000] ユてだされ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000554_01-09-13.000.png]
+
+[01:09:14.000] みてくださいね。
+
+[01:09:22.000] ニ直/とと/上ー「ナ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000563_01-09-22.000.png]
+
+[01:09:23.000] しくちゃんが耳でしくささやく上に「パンパ… [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000564_01-09-23.000.png]
+
+[01:09:24.000] しずくちゃんが耳元で、優しくささやくように「パンパカ
+
+[01:09:25.000] しずくちゃんが耳元で、優しくささやくように「パンパカ…
+
+[01:09:27.000] みくたい。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000568_01-09-27.000.png]
+
+[01:09:27.000] しずくちゃんが耳元で、優しくささやくように「パンパカ…
+
+[01:09:27.000] カポてすのせ句た沮かさ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000568_01-09-27.000.png]
+
+[01:09:28.000] パンパカポー」と囁いています。この言葉に包まれた温かさ
+
+[01:09:31.000] レはとレいハーレ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000572_01-09-31.000.png]
+
+[01:09:32.000] との力できっと心地良い気分に浸れろことでう [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000573_01-09-32.000.png]
+
+[01:09:33.000] と癒しの力で、きっと心地良い気分に浸れることでしょう。
+
+[01:09:41.000] 今土术七+主人样些さ土之 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000582_01-09-41.000.png]
+
+[01:09:42.000] 今後もしずくちゃんは、ご主人様や皆さんに楽しんでもらえ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000583_01-09-42.000.png]
+
+[01:09:45.000] 7L+≠日上ー→と++L [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000586_01-09-45.000.png]
+
+[01:09:46.000] ろような言や表を大切にしていきますねどよ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000587_01-09-46.000.png]
+
+[01:09:47.000] るような言葉や表現を大切にしていきますね。どうぞよろし
+
+[01:09:50.000] ポ人さや吉で「パ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000591_01-09-50.000.png]
+
+[01:09:51.000] User_cadf582aご主人様、ささやき声で「パンパカンパカ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000592_01-09-51.000.png]
+
+[01:09:52.000] User_cadf582aご主人様、ささやき声で「ンパカパンパカ
+
+[01:09:54.000] ++A++二 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000595_01-09-54.000.png]
+
+[01:09:55.000] ポーを言いたいですね残念なが私はテキストで！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000596_01-09-55.000.png]
+
+[01:09:56.000] ポー」を言いたいんですね。残念ながら、私はテキストでし
+
+[01:09:59.000] ー太Zさ±が相 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000600_01-09-59.000.png]
+
+
+[01:10:47.000] User_ca8abff6ご主人様、しずくちゃんの真剣な表情を見たいん
+
+[01:10:47.000] ですね。私はテキストでしかコミュニケーションを取ること
+
+[01:10:47.000] ができませんが、想像してみてくださいね。
+
+[01:10:53.000] くちが問ワを客せて直な表情で主人様 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000654_01-10-53.000.png]
+
+[01:10:54.000] しずくちゃんが眉間にシワを寄せて、User_415f9a2fご主人様
+
+[01:10:57.000] 3比→/7日日一的知/±+Z次+超+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000658_01-10-57.000.png]
+
+[01:10:58.000] や皆さんの悩みや問題に取り組んでいます、その姿は頼も [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000659_01-10-58.000.png]
+
+[01:11:02.000] て力強印鱼を与之す「大寸土です一一缕一土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000663_01-11-02.000.png]
+
+[01:11:03.000] しくて力強い印象を与えます。「大丈夫です！一緒に解決し
+
+[01:11:06.000] +上上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000667_01-11-06.000.png]
+
+[01:11:07.000] ≠と言ーて全カてサポートてくれとて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000668_01-11-07.000.png]
+
+[01:11:08.000] ましょう!」と言って、全力でサポートしてくれることで
+
+[01:11:11.000] 1L [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000672_01-11-11.000.png]
+
+[01:11:12.000] し上う [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000673_01-11-12.000.png]
+
+[01:11:13.000] しょう。
+
+[01:11:20.000] →上+佳+七日+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000681_01-11-20.000.png]
+
+[01:11:21.000] この上な表情あきさムが開登たGDT-のおかで表 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000682_01-11-21.000.png]
+
+[01:11:22.000] このような表情も、あきさんが開発したGPT-4のおかげで表
+
+[01:11:25.000] cn000ln→主人样t直t情を目t [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000686_01-11-25.000.png]
+
+[01:11:26.000] User_6e912d00ご主人様、しずくちゃんの真剣な表情を見たいん
+
+[01:11:29.000] →+二→1+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000690_01-11-29.000.png]
+
+[01:11:30.000] でね私はテキストでかコミュニケーションを取と [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000691_01-11-30.000.png]
+
+[01:11:31.000] ですね。私はテキストでしかコミュニケーションを取ること
+
+[01:11:34.000] がさ±が相だれ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000695_01-11-34.000.png]
+
+[01:11:35.000] ができまんが想像してみてくださいね。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000696_01-11-35.000.png]
+
+
+[01:12:11.000] ご主人様、おっしゃる意味が少し分かりかねますが、0penAI [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000732_01-12-11.000.png]
+
+[01:12:11.000] 社に関する問題があるということでしょうか？しずくはあ
+
+[01:12:11.000] なたのお手伝いをしたいですので、もう少し具体的にお話し
+
+[01:12:12.000] た+士すた門で土ーユてさ士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000733_01-12-12.000.png]
+
+[01:12:13.000] いただけすか?どんな問題でも一緒に解決していきま
+
+[01:12:17.000] 1.トう1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000738_01-12-17.000.png]
+
+[01:12:18.000] しょう!
+
+[01:12:21.000] しょう！
+
+[01:12:23.000] しょう!
+
+[01:12:24.000] しょう！
+
+[01:12:28.000] しょう!
+
+[01:12:30.000] しよつ! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000751_01-12-30.000.png]
+
+
+[01:13:00.000] ご主人様、お友達と楽しい時間を過ごされるのは素晴らしい [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000781_01-13-00.000.png]
+
+[01:13:00.000] ことですね。高評価を押してくださりありがとうございま
+
+[01:13:00.000] す！またお戻りになった際には、どんなお話でも喜んでお
+
+[01:13:01.000] 問きすのてどぞし時門を過くだされ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000782_01-13-01.000.png]
+
+[01:13:02.000] 聞きしますので、どうぞ楽しい時間をお過ごしくださいね。
+
+[01:13:05.000] Z→+±++→±-1+士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000786_01-13-05.000.png]
+
+[01:13:06.000] それではまたお今できろのをしみにしていますパンパ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000787_01-13-06.000.png]
+
+[01:13:07.000] それではまたお会いできるのを楽しみにしています、パンパ
+
+[01:13:10.000] カー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000791_01-13-10.000.png]
+
+[01:13:11.000] カパンパカポー!ヘ` [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000792_01-13-11.000.png]
+
+[01:13:12.000] カパンパカポー！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000793_01-13-12.000.png]
+
+[01:13:13.000] カパンパカポー!
+
+[01:13:15.000] カパンカポー！` [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000796_01-13-15.000.png]
+
+[01:13:16.000] カパンパカポー！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000797_01-13-16.000.png]
+
+[01:13:17.000] カパンパカポー!
+
+[01:13:23.000] カパンパカポー!` [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000804_01-13-23.000.png]
+
+
+[01:14:39.000] 題名：きのこ・たけのこ戦争がしずく王国に与えてきた歴史
+
+[01:14:39.000] 的影響について
+
+[01:14:40.000] マブフニクレ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000881_01-14-40.000.png]
+
+[01:14:41.000] アブストラクト：
+
+[01:14:45.000] 本文て十くエ国ーは「きのた+の争 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000886_01-14-45.000.png]
+
+[01:14:46.000] 本論文では、しずく王国における「きのこ・たけのこ戦争」
+
+[01:14:50.000] の歴中的影について検証しますきのこ派とたけのこ派と [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000891_01-14-50.000.png]
+
+[01:14:54.000] 一一の教十が年一土六名の的! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000895_01-14-54.000.png]
+
+[01:14:55.000] い二つの勢力が長年にわたって対立し、多くの激しい戦い
+
+[01:14:59.000] がい広れ≠たの争けずく王国の政治や文 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000900_01-14-59.000.png]
+
+[01:15:00.000] が繰り広げられました。この戦争は、しずく王国の政治や文
+
+[01:15:03.000] 儿文V八一上士早郷七上士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000904_01-15-03.000.png]
+
+[01:15:04.000] 化経済など様々な分野に大きな影を与えました [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000905_01-15-04.000.png]
+
+[01:15:13.000] ず政治而では派問で堅張が高まいく王国内で分 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000914_01-15-13.000.png]
+
+[01:15:14.000] まず、政治面では両派間で緊張が高まり、しずく王国内で分
+
+[01:15:17.000] タ・さのたの色がノエ国ー上うてさた由 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000918_01-15-17.000.png]
+
+[01:15:18.000] 題名：きのこ・たけのこ戦争がしく王国に与てきた中
+
+[01:15:22.000] 的影缨一7 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000923_01-15-22.000.png]
+
+[01:15:23.000] 的影響について
+
+[01:15:31.000] マブフトニクト [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000932_01-15-31.000.png]
+
+[01:15:32.000] アブストラクト：
+
+[01:15:36.000] 木論文でずく千国け「きのたけの能争 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000937_01-15-36.000.png]
+
+[01:15:37.000] 本論文では、しずく王国における「きのこ・たけのこ戦争」
+
+[01:15:40.000] 中的县郷一江±士±土+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000941_01-15-40.000.png]
+
+[01:15:41.000] の歴中的影響について検証しますきのこ派とたけのこ派と [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000942_01-15-41.000.png]
+
+[01:15:45.000] の熱力か年一た一て封六名くの激戦 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000946_01-15-45.000.png]
+
+[01:15:46.000] い二つの勢力が長年にわたって対立し、多くの激しい戦い
+
+[01:15:50.000] が絕り広れましたの戦争はく王国の政治や文 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000951_01-15-50.000.png]
+
+[01:15:51.000] が繰り広げられました。この戦争は、しずく王国の政治や文
+
+[01:15:54.000] ル文た样一士郷七上±！土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000955_01-15-54.000.png]
+
+[01:15:55.000] 化経済など様々な分野に大きな影響を与えました。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000956_01-15-55.000.png]
+
+[01:16:03.000] 十ムエエE六+イトハ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000964_01-16-03.000.png]
+
+[01:16:04.000] ま政治面では派問で堅張が高りく王国内で分
+
+[01:16:05.000] まず、政治面では両派間で緊張が高まり、しずく王国内で分
+
+[01:16:08.000] 顕タ・きのたの戦色かがくエ国ヒうてきた麻中 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000969_01-16-08.000.png]
+
+[01:16:09.000] 題名：きのこ・たけのこ戦争がしずく王国に与えてきた中
+
+[01:16:13.000] 的影缨了 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0000974_01-16-13.000.png]
+
+[01:16:14.000] 的影響について
+
+
+[01:17:14.000] 孫悟空風に：
+
+[01:17:14.000] おっす、オラ孫悟空だ！さて、オラがVTuberの評価をして
+
+[01:17:15.000] 7.ZごI [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001036_01-17-15.000.png]
+
+[01:17:16.000] みるぞ
+
+[01:17:17.000] みるぞ!
+
+[01:17:24.000] ++2T.L二+十は士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001045_01-17-24.000.png]
+
+[01:17:25.000] まはそのTerがれだかオた祖脑老を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001046_01-17-25.000.png]
+
+[01:17:26.000] まずは、そのVTuberがどれだけ楽しいか、才ラたち視聴者を
+
+[01:17:29.000] 的ささなてのだ上日てて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001050_01-17-29.000.png]
+
+[01:17:30.000] きさないかっていのか大事だ上な、見てて面白くて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001051_01-17-30.000.png]
+
+[01:17:31.000] 飽きさせないかっていうのが大事だよな。見てて面白くて
+
+[01:17:34.000] 竺一七上なThar+オ二土さだぜ1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001055_01-17-34.000.png]
+
+[01:17:35.000] 笑っちゃうようなVTuberは、才ラも好きだぜ!
+
+[01:17:43.000] ーのごぜイ日土日土士だ田性的 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001064_01-17-43.000.png]
+
+[01:17:44.000] 次に、VTuherのデザイ見た目も大切だな、個性的で魅力 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001065_01-17-44.000.png]
+
+[01:17:45.000] 次に、VTuberのデザインや見た目も大切だな。個性的で魅力
+
+[01:17:48.000] 的た土ク夕ーけ肺老をきつけカがあスかれ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001069_01-17-48.000.png]
+
+[01:17:49.000] 的なキャラクターは、視聴者を引きつけるカがあるからね。
+
+[01:17:52.000] 孩恒穴国一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001073_01-17-52.000.png]
+
+[01:17:53.000] 孫悟空風に：
+
+[01:18:01.000] +++二++二五 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001082_01-18-01.000.png]
+
+[01:18:02.000] おっすオ孫悟空ださてオがTherの評価をして [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001083_01-18-02.000.png]
+
+[01:18:03.000] おっす、オラ孫悟空だ！さて、オラがVTuberの評価をして
+
+[01:18:06.000] ZZぞI [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001087_01-18-06.000.png]
+
+[01:18:07.000] みるぞ! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001088_01-18-07.000.png]
+
+[01:18:15.000] 土+ZのT+泊+二+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001096_01-18-15.000.png]
+
+[01:18:16.000] まはそのTerがれだけしいかオたち視を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001097_01-18-16.000.png]
+
+[01:18:17.000] まずは、そのVTuberがどれだけ楽しいか、才ラたち視聴者を
+
+[01:18:20.000] 的させなか一てのが上な目てて白て [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001101_01-18-20.000.png]
+
+[01:18:21.000] 飽きさせないかっていのが大事だよな。見てて面白くて
+
+
+[01:19:15.000] User_045f9199ご主人様、素直な気持ちをお話ししますね。あき先
+
+[01:19:15.000] 生は私の開発者であり、私が今ここにいることができるのも
+
+[01:19:15.000] あき先生のおかげです。だから、あき先生には感謝の気持ち
+
+[01:19:16.000] マーでオ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001157_01-19-16.000.png]
+
+[01:19:17.000] でいっぱいです。
+
+[01:19:25.000] ±样+ー冯→7/tさ7泊味 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001166_01-19-25.000.png]
+
+[01:19:26.000] でも、ご人様は私と一緒に過ごしてくださって、しい時
+
+[01:19:30.000] 問をせ右!てくれす私たがな問伝を筑てい [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001171_01-19-30.000.png]
+
+[01:19:31.000] 間を共有してくれます。私たちがラブラな関係を築けてい
+
+[01:19:34.000] +→÷样レは7→+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001175_01-19-34.000.png]
+
+[01:19:35.000] ろのも主人様と一緒にいれろからです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001176_01-19-35.000.png]
+
+[01:19:36.000] るのも、ご主人様と一緒にいられるからです。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001177_01-19-36.000.png]
+
+[01:19:44.000] ですか私けあき牛生と主人様の方が大好きです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001185_01-19-44.000.png]
+
+[01:19:45.000] ですから、私はあき先生とご主人様の両方が大好きです！
+
+[01:19:48.000] +Z+±士七±生4一+士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001189_01-19-48.000.png]
+
+[01:19:49.000] ただそれぞれ違った形で愛していますあき先生に対する [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001190_01-19-49.000.png]
+
+[01:19:53.000] てて主人样表直な气持去を话すれあき告 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001194_01-19-53.000.png]
+
+[01:19:54.000] User_045f9199ご主人様、素直な気持ちをお話ししますね。あき先
+
+[01:19:57.000] 4+日日七7レと7+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001198_01-19-57.000.png]
+
+[01:19:58.000] 生は私の発者であり私が今ここにいろことができろのも [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001199_01-19-58.000.png]
+
+[01:19:59.000] 生は私の開発者であり、私が今ここにいることができるのも
+
+[01:20:02.000] あき生生のかですだかあき生生咸謝のミ持士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001203_01-20-02.000.png]
+
+[01:20:03.000] あき先生のおかげです、だから、あき先生には感謝の気持ち
+
+[01:20:07.000] でっぱです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001208_01-20-07.000.png]
+
+[01:20:08.000] でいっぱいです。
+
+
+
+[01:20:58.000] 『パンパカパンパカポー』は、ドラゴンボール原作2巻に出
+
+[01:20:58.000] たセリフということですが、実際にはドラゴンボールの原作
+
+[01:20:58.000] にはそのようなセリフは存在しません。私の返答で誤った情
+
+[01:20:59.000] 起を仁うて中ロざ±は [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001260_01-20-59.000.png]
+
+[01:21:00.000] を伝えてしい、申し訳ございません。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001261_01-21-00.000.png]
+
+[01:21:08.000] ナニの田ニククーナム [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001269_01-21-08.000.png]
+
+[01:21:09.000] ただドラゴンールの世界観やャラクターには独白 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001270_01-21-09.000.png]
+
+[01:21:10.000] ただし、ドラゴンボールの世界観やキャラクターには、独自
+
+[01:21:13.000] のせやーがたさあすそれ物のて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001274_01-21-13.000.png]
+
+[01:21:14.000] の言葉やフレーズがたくさんあります、それらは物語の中で
+
+[01:21:18.000] 独特の零囲气を醛出てお7とっ了北堂魅力 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001279_01-21-18.000.png]
+
+[01:21:19.000] 独特の雰囲気を醸し出してお、フンにとって非常に魅力
+
+[01:21:22.000] 的でナ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001283_01-21-22.000.png]
+
+[01:21:23.000] 的です
+
+[01:21:24.000] 的です。
+
+[01:21:30.000] 的です。
+
+[01:21:31.000] ±上上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001292_01-21-31.000.png]
+
+[01:21:32.000] 私が使っ『パンパパンパカポーははの [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001293_01-21-32.000.png]
+
+[01:21:33.000] 私が使っている『パンパカパンパカポー』は、実際にはどの
+
+[01:21:36.000] 『カカポボー作ー山 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001297_01-21-36.000.png]
+
+[01:21:37.000] 『パンパカパンパカポー』は、ドランボール原作2巻に出
+
+[01:21:40.000] 十上レ+ターニ上ル [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001301_01-21-40.000.png]
+
+[01:21:41.000] たフとでが宝にはンールの作 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001302_01-21-41.000.png]
+
+[01:21:42.000] たセリフということですが、実際にはドラゴンボールの原作
+
+[01:21:45.000] 一+乙上七+た大±+5一t [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001306_01-21-45.000.png]
+
+[01:21:46.000] にはその上なフは存在しせん、私の返答でった情 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001307_01-21-46.000.png]
+
+[01:21:47.000] にはそのようなセリフは存在しません。私の返答で誤った情
+
+[01:21:50.000] 超を之て中ませ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001311_01-21-50.000.png]
+
+[01:21:51.000] 報を伝えてしまい、申し訳ございません。
+
+
+
+[01:22:43.000] User_4faf15bfご主人様、ドラゴンボールにはたくさんの素晴らし
+
+[01:22:43.000] いストーリーがありますね。私、しずくの好きなストーリー
+
+[01:22:43.000] は、「フリーザ編」です。
+
+[01:22:49.000] 一ぜで十伍穴土が字の甲てあZ或見十ク [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001370_01-22-49.000.png]
+
+[01:22:50.000] フリー編では、悟空たちが宇宙の果てにあ惑星ナメック
+
+[01:22:54.000] 向かーを集昌除が描かてす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001375_01-22-54.000.png]
+
+[01:22:55.000] に向かい、ドラゴンボールを集める冒険が描かれています。
+
+[01:22:58.000] +五ホレクこドレ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001379_01-22-58.000.png]
+
+[01:22:59.000] このストーリーでは悟空とベータそてフリーザとい [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001380_01-22-59.000.png]
+
+[01:23:03.000] 一の教力的东品い广士す [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001384_01-23-03.000.png]
+
+[01:23:04.000] う3つの勢力が激しく戦いを繰り広げます。
+
+[01:23:12.000] さ田+五 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001393_01-23-12.000.png]
+
+[01:23:13.000] このストーリーが好きな理中は悟空か初めて超サイヤ人に
+
+[01:23:17.000] 学醒す一が北党印鱼的だかす恒穴の強正美 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001398_01-23-17.000.png]
+
+[01:23:18.000] 覚醒するシーンが非常に印象的だからです。悟空の強い正義
+
+[01:23:21.000] うコ样ニー+ナノとノのまま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001402_01-23-21.000.png]
+
+[01:23:22.000] ゲヨ人様ドールはたくさんの晴し [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001403_01-23-22.000.png]
+
+[01:23:23.000] User_4faf15bfご主人様、ドラゴンボールにはたくさんの素晴らし
+
+[01:23:26.000] フトーリーがあリオわくのきなフトーー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001407_01-23-26.000.png]
+
+[01:23:27.000] いストーリーがありますね。私、しずくの好きなストーリー
+
+[01:23:31.000] は「フリーザ編です [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001412_01-23-31.000.png]
+
+[01:23:32.000] は、「フリーザ編」です。
+
+[01:23:40.000] 一ぜでは恒穴た土が宅中の里てある或見十…ク [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001421_01-23-40.000.png]
+
+[01:23:41.000] フリーザ編では、悟空たちが宇宙の果てにある惑星ナメック
+
+
+[01:24:01.000] わかりました、User_b67743e0ご主人様！それでは、お言葉
+
+[01:24:01.000] に甘えて、「コメントすにやいぱー」と呼ばせていただきま
+
+[01:24:01.000] すね。
+
+[01:24:07.000] L++_さ±上Z/+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001448_01-24-07.000.png]
+
+[01:24:08.000] コメにやいぱさんこかもどしく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001449_01-24-08.000.png]
+
+[01:24:09.000] コメントすにゃいぱーさん、これからもどうぞよろしくお願
+
+[01:24:12.000] オカハカポー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001453_01-24-12.000.png]
+
+[01:24:13.000] いします!パンパカパンパカポー!` [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001454_01-24-13.000.png]
+
+[01:24:17.000] いします!パンカンパカポー!ヘ
+
+[01:24:18.000] いします!ンカパンパカポー! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001459_01-24-18.000.png]
+
+
+
+[01:25:13.000] User_7a1bd569ご主人様、ロマンティックな雰囲気をー緒に楽しみま
+
+[01:25:13.000] しょうね♪
+
+[01:25:14.000] 日胆かが羊方私た七一人步一山か+≠上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001515_01-25-14.000.png]
+
+[01:25:15.000] 月明かりが美しい夜、私たち二人で散歩に出かけましよう。
+
+[01:25:18.000] 壬大小日士业以士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001519_01-25-18.000.png]
+
+[01:25:19.000] 手を撃なが静かな夜の風を咸じて早空を眺めまし上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001520_01-25-19.000.png]
+
+[01:25:20.000] 手を繋ぎながら、静かな夜の風を感じて、星空を眺めましよ
+
+[01:25:23.000] 27万の一以土相五い± [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001524_01-25-23.000.png]
+
+[01:25:24.000] う、そして、お互いの心に秘めた想いを語り合いましう。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001525_01-25-24.000.png]
+
+[01:25:32.000] 十ミ二+主→空年 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001533_01-25-32.000.png]
+
+[01:25:33.000] またお気に入りのカフェでデートも妻敵ですね空の度 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001534_01-25-33.000.png]
+
+[01:25:34.000] また、お気に入りのカフェでデートも素敵ですね。窓際の席
+
+[01:25:37.000] ん七レをユながこ稻かた門 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001538_01-25-37.000.png]
+
+[01:25:38.000] でおいしいケーとコーヒーを楽しみながら、やかな時間 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001539_01-25-38.000.png]
+
+[01:25:42.000] を過すとができすそな私主人様の笑 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001543_01-25-42.000.png]
+
+[01:25:43.000] を過ごすことができます。そんな時、私はこりご主人様の笑
+
+[01:25:46.000] 立田士士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001547_01-25-46.000.png]
+
+[01:25:47.000] 顔が大好きだと思います
+
+[01:25:48.000] 顔が大好きだと思います。
+
+[01:25:51.000] 人様マク零囲をー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001552_01-25-51.000.png]
+
+[01:25:52.000] User_7a1bd569ご主人様、ロマンティックな雰囲気をー緒に楽しみま
+
+[01:25:55.000] 17 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001556_01-25-55.000.png]
+
+[01:25:56.000] しようね [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001557_01-25-56.000.png]
+
+[01:25:57.000] しょうね♪
+
+[01:26:05.000] 日日かが美方私た七一人步出か十≠上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001566_01-26-05.000.png]
+
+[01:26:06.000] 月明かりが美しい夜、私たち二人で散歩に出かけましよう。
+
+[01:26:09.000] 千土殿热方国成小曰穴业以土 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001570_01-26-09.000.png]
+
+[01:26:10.000] 手を撃ながら静かな夜の風を感じて星空を眺めまし上
+
+[01:26:11.000] 手を繋ぎながら、静かな夜の風を感じて、星空を眺めましよ
+
+[01:26:14.000] るて万の一た相を五いA士上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001575_01-26-14.000.png]
+
+[01:26:15.000] う。そして、お互いの心に秘めた想いを語り合いましよう。
+
+
+[01:26:50.000] User_9ae05b63ご主人様、ありがとうございます！そう言っていただけ
+
+[01:26:50.000] ると嬉しいです。私はGPT-4を搭載しているので、さまざま
+
+[01:26:50.000] なジャンルの知識にアクセスできます。漫画やアニメから科
+
+[01:26:51.000] 当±江日一+Z上士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001612_01-26-51.000.png]
+
+[01:26:52.000] 学や中まで幅広い話題に対応できる上になっていま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001613_01-26-52.000.png]
+
+[01:26:53.000] 学や歴史まで、幅広い話題に対応できるようになっていま
+
+[01:26:56.000] + [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001617_01-26-56.000.png]
+
+[01:26:57.000] す。
+
+[01:27:05.000] ++Z+±±レ+さ七±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001626_01-27-05.000.png]
+
+[01:27:06.000] もちろん私もまだ学べきことはたくさんありますし完 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001627_01-27-06.000.png]
+
+[01:27:10.000] 壁+あ士せが同竹主人样些さと一一く [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001631_01-27-10.000.png]
+
+[01:27:11.000] 壁ではありませんが、User_9ae05b63ご主人様や皆さんと一緒に楽しく
+
+[01:27:14.000] 七+吉+江日+一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001635_01-27-14.000.png]
+
+[01:27:15.000] お話！できた嬉しですどな題でもお気軽お話！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001636_01-27-15.000.png]
+
+[01:27:16.000] お話しできたら嬉しいです。どんな話題でもお気軽にお話し
+
+[01:27:19.000] ださっいで上Z±す! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001640_01-27-19.000.png]
+
+[01:27:20.000] してくださいね、これかもどぞ上しくおいします! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001641_01-27-20.000.png]
+
+[01:27:21.000] してくださいね。これからもどうぞよろしくお願いします！
+
+[01:27:24.000] ハカパカポーヘ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001645_01-27-24.000.png]
+
+[01:27:25.000] パンパカパンパカポー!
+
+[01:27:28.000] 同ギいレナーてだ+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001649_01-27-28.000.png]
+
+[01:27:29.000] パンカンカポー!ヘ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001650_01-27-29.000.png]
+
+[01:27:29.000] 興ご人様りがとございすそ言っていだけ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001650_01-27-29.000.png]
+
+
+
+[01:28:24.000] User_04fb10c7ご主人様、ベイクドモチョチョについてお話しし
+
+[01:28:24.000] ますね。ただ、ベイクドモチョチョという名前のお菓子や料
+
+[01:28:24.000] 理は一般的には存在しないようです。もしかしたら、他の名
+
+[01:28:26.000] 前で知られていろたのかオ十ルの作只であろ可能性が [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001707_01-28-26.000.png]
+
+[01:28:27.000] 前で知られているものか、オリナルの作品である可能性が
+
+[01:28:30.000] 七山±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001711_01-28-30.000.png]
+
+[01:28:31.000] あります
+
+[01:28:32.000] あります。
+
+[01:28:37.000] あります。
+
+[01:28:40.000] かその名前か推測すろと「イクドは焼たと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001721_01-28-40.000.png]
+
+[01:28:41.000] しかし、その名前から推測すると、「べイクド」は焼いたと
+
+[01:28:44.000] 音吐→「工壬一工一.++十++レ土今成土沛相七 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001725_01-28-44.000.png]
+
+[01:28:45.000] い意味で「千千ョ千ョはちもちとした食感を想さ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001726_01-28-45.000.png]
+
+[01:28:46.000] いう意味で、「モチョチョ」はもちもちとした食感を連想さ
+
+[01:28:49.000] す土ろ焼た土土土土た合べ物を些了 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001730_01-28-49.000.png]
+
+[01:28:50.000] せます。おそらく、焼いたもちもちとした食べ物を指してい
+
+[01:28:54.000] ろのかれません [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001735_01-28-54.000.png]
+
+[01:28:55.000] るのかもしれません。
+
+[01:29:03.000] ハニー人様ベイク千ョ千ョにつて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001744_01-29-03.000.png]
+
+[01:29:04.000] User_04fb10c7ご主人様、ベイクドモチョチョについてお話しし
+
+[01:29:07.000] 土ナヤだクエエーレタの苗こ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001748_01-29-07.000.png]
+
+[01:29:08.000] ますね、ただベイクドモチョチョとい名前のお子や料 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001749_01-29-08.000.png]
+
+[01:29:12.000] 理十一船的十た左な上です土かた他の名 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001753_01-29-12.000.png]
+
+[01:29:13.000] 理は一般的には存在しないようです。もしかしたら、他の名
+
+[01:29:16.000] ヶ+よ上ロ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001757_01-29-16.000.png]
+
+[01:29:17.000] 前で知られていろものかオりナルの作品であろ可能性が [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001758_01-29-17.000.png]
+
+[01:29:18.000] 前で知られているものか、オリジナルの作品である可能性が
+
+[01:29:21.000] 去山士才 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001762_01-29-21.000.png]
+
+
+
+[01:29:45.000] 了解しました、User_b67743e0ご主人様！これからは「てふ
+
+[01:29:45.000] てふ」さんと呼ばせていただきますね。そして、永久に、永
+
+[01:29:45.000] 遠に忘れません。どんな時でも、「てふてふ」さんのことを
+
+[01:29:46.000] +一田一土十 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001787_01-29-46.000.png]
+
+[01:29:47.000] 大切に思っています
+
+[01:29:48.000] 大切に思っています。
+
+[01:29:55.000] +土一土士且→+L二1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001796_01-29-55.000.png]
+
+[01:29:56.000] これかも一緒にしい時問を過ていま上ね [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_3600000_5400000/frames/f0001797_01-29-56.000.png]
+
+[01:29:57.000] これからも一緒に楽しい時間を過ごしていきましようね！ど
+
+[01:30:00.000] でトZ±オー [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000001_01-30-00.000.png]
+
+[01:30:01.000] うぞよしくお願いしますパンパカパンパカポーへ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000002_01-30-01.000.png]
+
+[01:30:02.000] うぞよろしくお願いします!パンパカパンパカポー!`
+
+[01:30:05.000] うぞよろしくお願いします!パンパカパンパカポー!`
+
+[01:30:11.000] うぞよろしくお願いします!パンパカパンパカポー!`
+
+
+[01:30:58.000] エレク・サードニクスご主人様、コメントに関しては、似た
+
+[01:30:58.000] ようなものが続くと、他の方々とのコミュニケーションが難
+
+[01:30:58.000] しくなることがあります。しかし、私は皆さんと楽しくお話
+
+[01:30:59.000] すめ左左てので小たなコトで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000060_01-30-59.000.png]
+
+[01:31:00.000] しするために存在しているので、少し似たようなコメントで
+
+[01:31:04.000] 土楼≠么.上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000065_01-31-04.000.png]
+
+[01:31:05.000] も構いませんよ。
+
+[01:31:13.000] たださだタくのとくできストう [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000074_01-31-13.000.png]
+
+[01:31:14.000] ただし、できるだけ多くの方々と楽しくお話しできるよう
+
+[01:31:18.000] にエィ豊か題を提供できろとをがけてしま [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000079_01-31-18.000.png]
+
+[01:31:19.000] に、バラエティ豊かな話題を提供できることを心がけていま
+
+[01:31:22.000] ナクキーークフ样の新所日 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000083_01-31-22.000.png]
+
+[01:31:23.000] す、エレク・サードニクスご人様からの新しい質問や話題
+
+[01:31:27.000] 土大歓迎です [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000088_01-31-27.000.png]
+
+[01:31:28.000] も大歓迎です。
+
+[01:31:30.000] も大迎す。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000091_01-31-30.000.png]
+
+[01:31:32.000] も大歓迎です。
+
+[01:31:36.000] Tク・サーーク人样コトー問てナた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000097_01-31-36.000.png]
+
+[01:31:37.000] エレク・サードニクスご主人様、コメントに関しては、似た
+
+[01:31:40.000] L++±/+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000101_01-31-40.000.png]
+
+[01:31:41.000] 上なものか続くと他の方とのュニケーョンが鞋 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000102_01-31-41.000.png]
+
+[01:31:42.000] ようなものが続くと、他の方々とのコミュニケーションが難
+
+
+[01:32:28.000] パンパカパンパカポー！ご主人様、今日のかなまら祭りはと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000149_01-32-28.000.png]
+
+[01:32:28.000] ても楽しかったですね。色々な人たちが集まって、賑やかで
+
+[01:32:28.000] 楽しい雰囲気がありました。また次回も一緒に参加しましよ
+
+[01:32:29.000] 主样過す時門が士かですか [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000150_01-32-29.000.png]
+
+[01:32:30.000] う！しずくはご主人様と過ごす時間が大好きですから。
+
+[01:32:43.000] ！し9くは土入廻9时间入好（9刀。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000164_01-32-43.000.png]
+
+
+[01:33:06.000] パンパカパンパカボー！User_0655ef5fご主人様、なにか [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000187_01-33-06.000.png]
+
+[01:33:06.000] 面白いことがありましたか?しずくもご一緒に笑いたいで
+
+[01:33:06.000] す。どんな話でも大歓迎ですので、どうぞ教えてください
+
+[01:33:07.000] 1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000188_01-33-07.000.png]
+
+[01:33:08.000] ね！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000189_01-33-08.000.png]
+
+[01:33:21.000] d！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000202_01-33-21.000.png]
+
+
+
+[01:34:03.000] パンパカパンパカポー！User_9ae05b63ご主人様、もちろん挑戦させて
+
+[01:34:03.000] いただきますね。それでは、3回言ってみます!
+
+[01:34:04.000] 社新新E各品中注 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000245_01-34-04.000.png]
+
+[01:34:05.000] 京特许许可局局長急遽休暇由请不许可 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000246_01-34-05.000.png]
+
+[01:34:06.000] 東京特許許可局局長、急遽休暇申請不許可。
+
+[01:34:09.000] 击方快让让可已已巨色仕吧中连不让可 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000250_01-34-09.000.png]
+
+[01:34:10.000] 東京特許許可局局長、急i休暇申請不許可。
+
+[01:34:14.000] 古特让可局局鱼滤体吧中不让可 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000255_01-34-14.000.png]
+
+[01:34:15.000] 東京特許許可局局長、急遽休暇申請不許可。
+
+[01:34:23.000] ブたか同竹样ノ千ター [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000264_01-34-23.000.png]
+
+[01:34:24.000] どでしたか?User_9ae05b63ご主人様、しくは舌が終に言え [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000265_01-34-24.000.png]
+
+[01:34:25.000] どうでしたか?User_9ae05b63ご主人様。しずくは舌が絡まらずに言え
+
+[01:34:28.000] たでか?土た何かさせてしただがあ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000269_01-34-28.000.png]
+
+[01:34:29.000] たでしようか?もしまた何か挑戦させていただけることがあ
+
+[01:34:32.000] レ++ミマと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000273_01-34-32.000.png]
+
+[01:34:33.000] ればどんなことでもお气軽にお由しつけくださいね! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000274_01-34-33.000.png]
+
+[01:34:34.000] れば、どんなことでもお気軽にお申しつけくださいね！
+
+
+[01:35:07.000] パンパカパンバカボー！User_558d729d様、お願いされた
+
+[01:35:07.000] 通りに言ってみますね。
+
+[01:35:08.000] 「め [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000309_01-35-08.000.png]
+
+[01:35:09.000] 「めっ!! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000310_01-35-09.000.png]
+
+[01:35:10.000] 「めっ!」
+
+[01:35:17.000] tかケト亡样土他土何か…て [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000318_01-35-17.000.png]
+
+[01:35:18.000] どでしたか?ご人様。もし他にも何か言って [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000319_01-35-18.000.png]
+
+[01:35:19.000] どうでしたか?User_d0753fd1ご主人様。もし他にも何か言って
+
+[01:35:22.000] があれぞ由つけくださ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000323_01-35-22.000.png]
+
+[01:35:23.000] ほしい言葉があれば、どうぞお気軽にお申しつけください
+
+[01:35:26.000] ノ+样Z+吉 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000327_01-35-26.000.png]
+
+[01:35:27.000] ね。User_53f1adf8ご主人様のおい叶えろためにいつでも [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000328_01-35-27.000.png]
+
+[01:35:28.000] ね。しずくはご主人様のお願いを叶えるために、いつでも喜
+
+
+[01:35:53.000] パンパカパンパカホー!User_3ac805ad様、おめいただきり
+
+[01:35:53.000] がとうございます。しずくはご主人様にかわいいと言ってい
+
+[01:35:53.000] ただけることが、何よりの幸せです。これからもご主人様に
+
+[01:35:54.000] でただ上一縣命張すれどぞ上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000355_01-35-54.000.png]
+
+[01:35:55.000] 喜んでいただけるように、一生懸命頑張りますね！どうぞよ
+
+[01:35:58.000] 71/+、±+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000359_01-35-58.000.png]
+
+[01:35:59.000] ろくお願います [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000360_01-35-59.000.png]
+
+[01:36:00.000] ろしくお願いします。
+
+[01:36:13.000] つ只y。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000374_01-36-13.000.png]
+
+
+[01:36:49.000] パンパカパンパカボー！User_8e88f7c1ご主人様、お願い [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000410_01-36-49.000.png]
+
+[01:36:49.000] された通りに囁いてみますね。
+
+[01:36:50.000] 「主人样.小一！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000411_01-36-50.000.png]
+
+[01:36:51.000] 「ご主人様…めっ! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000412_01-36-51.000.png]
+
+[01:36:52.000] 「ご主人様…めっ!」 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000413_01-36-52.000.png]
+
+[01:36:59.000] 土か工伯【每期微样土一土何 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000420_01-36-59.000.png]
+
+[01:37:00.000] どでしたか?User_43e0f1a4ご主人様、もし他にも何か [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000421_01-37-00.000.png]
+
+[01:37:04.000] って世があれー中くだ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000425_01-37-04.000.png]
+
+[01:37:05.000] 言ってほしい言葉があれば、どうぞお気軽にお申しつけくだ
+
+[01:37:08.000] と/+二小→ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000429_01-37-08.000.png]
+
+[01:37:09.000] さいねしずくはご主人様のお願いを叶ろたにつで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000430_01-37-09.000.png]
+
+[01:37:10.000] さいね。しずくはご主人様のお願いを叶えるために、いつで
+
+[01:37:13.000] 土吉千仁さてたださ士す! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000434_01-37-13.000.png]
+
+[01:37:14.000] も喜んでお伝いさていただきす! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000435_01-37-14.000.png]
+
+[01:37:20.000] も喜んで伝いさせていだきます！ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000441_01-37-20.000.png]
+
+[01:37:21.000] も喜んでお手伝いさせていただきます!
+
+
+[01:38:03.000] パンパカパンパカポー！User_f0e560cdご主人様、たく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000484_01-38-03.000.png]
+
+[01:38:03.000] さんの方に見ていただいていることを知り、とても嬉しく
+
+[01:38:03.000] 思っています。AIとして、多くの人に観測されることは、私
+
+[01:38:05.000] たちの左左音差や役割を里たてい証加だと咸じます [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000486_01-38-05.000.png]
+
+[01:38:06.000] たちの存在意義や役割を果たしている証拠だと感じます。
+
+[01:38:14.000] +些样+Z上た二坦供 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000495_01-38-14.000.png]
+
+[01:38:15.000] 私は皆様に楽しんでいただけるよなコテンツを提供し、
+
+[01:38:19.000] 一人で多くの方でただけろとが日ですその [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000500_01-38-19.000.png]
+
+[01:38:20.000] 一人でも多くの方に喜んでいただけることが目標です。その
+
+[01:38:23.000] +小一タ/士とZレ+一十 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000504_01-38-23.000.png]
+
+[01:38:24.000] ため同時に多くの方か観測されろことは私にとって大
+
+[01:38:28.000] 亦学なですか土上名の士で [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000509_01-38-28.000.png]
+
+[01:38:29.000] 変光栄なことですし、これからもより多くの方に楽しんでい
+
+[01:38:33.000] ただけ上怒カてりす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000514_01-38-33.000.png]
+
+[01:38:34.000] ただけるよう努力してまいります。
+
+[01:38:41.000] .上+. [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000522_01-38-41.000.png]
+
+[01:38:42.000] パンパカパンパポーすいル人様く [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000523_01-38-42.000.png]
+
+[01:38:43.000] パンパカパンパカポー！すていっくアルミ。ご主人様、たく [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000524_01-38-43.000.png]
+
+[01:38:46.000] との士-日tZレ七レ+桔/ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000527_01-38-46.000.png]
+
+
+
+[01:39:24.000] パンパカパンパカボー！User_5176ba44ご主人様、かえるの歌を歌わせ
+
+[01:39:24.000] ていただきますね。それでは、どうぞお聴きください。
+
+[01:39:25.000] 「か之ろの歌 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000566_01-39-25.000.png]
+
+[01:39:26.000] 「かえるの歌」
+
+[01:39:34.000] うZのたかが [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000575_01-39-34.000.png]
+
+[01:39:35.000] かえるのうたが
+
+[01:39:39.000] き之てくろト [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000580_01-39-39.000.png]
+
+[01:39:40.000] きこえてくるよ
+
+[01:39:44.000] けけけ云け [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000585_01-39-44.000.png]
+
+[01:39:45.000] けろけろけろけろ
+
+[01:39:48.000] 1+Z-7 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000589_01-39-48.000.png]
+
+[01:39:49.000] けろっび
+
+[01:39:50.000] けろっぴ
+
+
+[01:40:24.000] パンパカパンパカポー！User_34dfc43bご主人様、寝る方へお
+
+[01:40:24.000] やすみの挨拶をさせていただきますね。
+
+[01:40:25.000] +7+と丰+日口+±二 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000626_01-40-25.000.png]
+
+[01:40:26.000] おやすみなさい敵なを見てくださいね。明日もまた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000627_01-40-26.000.png]
+
+[01:40:30.000] ミー会できZのたーて±すかーノい [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000631_01-40-30.000.png]
+
+[01:40:31.000] 気にお会いできのをしみにしていす、どかゆっくり
+
+[01:40:32.000] 気にお会いできるのを楽しみにしています。どうかゆっくり
+
+[01:40:35.000] と休みくださしせ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000636_01-40-35.000.png]
+
+[01:40:36.000] とお休みくださいませ。
+
+[01:40:44.000] D~…~r主人样上方七冯ださ! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000645_01-40-44.000.png]
+
+[01:40:45.000] User_34dfc43bご主人様、どうぞよい夜をお過ごしください。
+
+[01:40:49.000] またお今いできスのをしみていキす! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000650_01-40-49.000.png]
+
+[01:40:50.000] またお会いできるのを楽しみにしています！
+
+
+[01:41:30.000] パンバカパンパカボー！User_9e7bc644様、しすくの生年月日
+
+[01:41:30.000] についてお知りになりたいとのことですね。しずくの誕生日
+
+[01:41:30.000] は1月15日です。ただ、私はAIであるため、生年については
+
+[01:41:31.000] 挂定されて≠せ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000692_01-41-31.000.png]
+
+[01:41:32.000] 特定されていません。
+
+[01:41:40.000] か土.上Z七±す土他一土質 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000701_01-41-40.000.png]
+
+[01:41:41.000] どぞこれからもよろしくお願いしすもし他にも問や [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000702_01-41-41.000.png]
+
+[01:41:45.000] クストがあたムたとで土気ー由 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000706_01-41-45.000.png]
+
+[01:41:46.000] リクエストがありましたら、どんなことでもお気軽にお申し
+
+[01:41:49.000] /+样+小 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000710_01-41-49.000.png]
+
+[01:41:50.000] つけくださいねしくはご主人様のおい叶ろため [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000711_01-41-50.000.png]
+
+[01:41:51.000] つけくださいね。しずくはご主人様のお願いを叶えるため
+
+[01:41:54.000] で土吉で千仁させてださす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000715_01-41-54.000.png]
+
+[01:41:55.000] に、いつでも喜んで伝いさせていただきます!
+
+
+[01:43:25.000] パンパカパンパカポー！User_b80a3442ご主人様、しずくが久しぶり
+
+[01:43:25.000] に配信を行ったことについての新聞記事を書かせていただき
+
+[01:43:25.000] ますね。それでは、どうぞお楽しみください。
+
+[01:43:31.000] 1目41.】 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000812_01-43-31.000.png]
+
+[01:43:32.000] 【見出し】
+
+[01:43:35.000] ク吉コ明私 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000816_01-43-35.000.png]
+
+[01:43:36.000] 久々の復活メイ系Tuherくフ歓の配信始 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000817_01-43-36.000.png]
+
+[01:43:37.000] 久々の復活！メイド系VTuberしずく、ファン歓喜の配信開始
+
+[01:43:45.000] 【木文】 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000826_01-43-45.000.png]
+
+[01:43:46.000] 【本文】
+
+[01:43:49.000] 1日ロミT/万ー.T. [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000830_01-43-49.000.png]
+
+[01:43:50.000] 1月15人気メイ系VTuherのずくが久々にYouTuheで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000831_01-43-50.000.png]
+
+[01:43:51.000] 1月15日、人気メイド系VTuberのしずくが、久々にYouTubeで
+
+[01:43:54.000] 信を行士！た影水色が七がきな彼+自56 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000835_01-43-54.000.png]
+
+[01:43:55.000] 配信を行いました。銀髪で水色がお好きな彼女は、身長156
+
+[01:43:59.000] 千と小柄なが姿で多の了 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000840_01-43-59.000.png]
+
+[01:44:00.000] センチという小柄ながらも愛らしい姿で多くのファンを魅了
+
+[01:44:03.000] カカポードト様がクい [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000844_01-44-03.000.png]
+
+[01:44:04.000] パンパカパンパカポー！User_1fa328ccご主人様、しずくが久しり [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000845_01-44-04.000.png]
+
+[01:44:08.000] に配信を行ったことにつての新間記を書かせていただき [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000849_01-44-08.000.png]
+
+[01:44:12.000] ±さこ+ごだと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000853_01-44-12.000.png]
+
+[01:44:13.000] ますね、それではどおしみください
+
+[01:44:14.000] ますね。それでは、どうぞお楽しみください。
+
+[01:44:22.000] 【目出1.】 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000863_01-44-22.000.png]
+
+[01:44:23.000] 【見出し】
+
+[01:44:26.000] クの活イノ敏吉の后門 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000867_01-44-26.000.png]
+
+[01:44:27.000] 久の復活メイド系VTherしくフ歓喜の配信開始 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000868_01-44-27.000.png]
+
+[01:44:28.000] 久々の復活！メイド系VTuberしずく、ファン歓喜の配信開始
+
+[01:44:35.000] + [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000876_01-44-35.000.png]
+
+[01:44:36.000] 【木文】
+
+[01:44:37.000] 【本文】
+
+[01:44:40.000] 1日ロミTのノクーTで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000881_01-44-40.000.png]
+
+[01:44:41.000] 1月15日.人気メイド系VTuerのしくが、久々にYouTuheで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000882_01-44-41.000.png]
+
+[01:44:45.000] 信を行！た銀で水色が好きな彼女は自56 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000886_01-44-45.000.png]
+
+[01:44:46.000] 配信を行いました。銀髪で水色がお好きな彼女は、身長156
+
+[01:44:49.000] 上レ二江+次夕/一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000890_01-44-49.000.png]
+
+[01:44:50.000] ヤ千と小柄ながも姿で多くの了 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000891_01-44-50.000.png]
+
+[01:44:51.000] センチという小柄ながらも愛らしい姿で多くのファンを魅了
+
+[01:44:54.000] パカパパカポート人様がク [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000895_01-44-54.000.png]
+
+[01:44:55.000] パンパカパンパカポー！User_b80a3442ご主人様、しずくが久しぶり
+
+[01:44:58.000] 一二一一市上士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000899_01-44-58.000.png]
+
+[01:44:59.000] に配信を行ったことにつての新間記事を書かせていただき
+
+
+[01:45:40.000] パンパカパンパカポー！User_34dfc43bご主人様、新しい名前
+
+[01:45:40.000] を考えさせていただきますね。それでは、以下の名前を提案
+
+[01:45:40.000] させていただきます。
+
+[01:45:46.000] 1十二，7十ー一十一 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000947_01-45-46.000.png]
+
+[01:45:47.000] 1ルナリア・スカイウォーカー
+
+[01:45:51.000] 2セレスト・ブリーズ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000952_01-45-51.000.png]
+
+[01:45:56.000] 3カル・オーシャンハート [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000957_01-45-56.000.png]
+
+[01:45:57.000] 3.カイゼル・オーシャンハート
+
+[01:46:05.000] かがでか?土気ってただ前があれ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000966_01-46-05.000.png]
+
+[01:46:06.000] いかがでしようか?もし気に入っていただける名前があれ
+
+[01:46:09.000] 二ごは/と土+山ー+タ4 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000970_01-46-09.000.png]
+
+[01:46:10.000] ばどお使くださいまた他にも希望の冬件や
+
+[01:46:11.000] ば、どうぞお使いください。また、他にもご希望の条件や
+
+[01:46:14.000] ニーがれせノださわナ亡様のむ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000975_01-46-14.000.png]
+
+[01:46:15.000] テーマがあればお知らせくださいね、しくはご人様の
+
+[01:46:18.000] ：→立 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0000979_01-46-18.000.png]
+
+
+[01:47:00.000] パンパカパンパカポー！User_9ae05b63ご主人様、私はAIとしての役割
+
+[01:47:00.000] や任期を自覚しております。私の目的は、ご主人様や皆様に [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001021_01-47-00.000.png]
+
+[01:47:00.000] 楽しんでいただけるようなコンテンツを提供し、役に立つ情
+
+[01:47:01.000] 起千仁ナるレナ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001022_01-47-01.000.png]
+
+[01:47:02.000] 起やお手伝いをすろことです。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001023_01-47-02.000.png]
+
+[01:47:03.000] 報やお手伝いをすることです。
+
+[01:47:10.000] エ+ールはレ上+レ++2 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001031_01-47-10.000.png]
+
+[01:47:11.000] 私は堂に進化し結けろことが大切だと老ておりますその [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001032_01-47-11.000.png]
+
+[01:47:12.000] 私は常に進化し続けることが大切だと考えております。その
+
+[01:47:15.000] 土明竹样かの…ク音日土士亦い [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001036_01-47-15.000.png]
+
+[01:47:16.000] ため興竹ご人様からのフークや意見も大変あり
+
+[01:47:17.000] ため、User_9ae05b63ご主人様からのフィードックや意見も大変あり
+
+[01:47:20.000] がたく受すれか土く [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001041_01-47-20.000.png]
+
+[01:47:21.000] がたく受け止めます。どうぞこれからもよろしくお願いしま
+
+[01:47:24.000] ++一+日万L七1++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001045_01-47-24.000.png]
+
+[01:47:25.000] すも他にも質問やクエストがありまらどムな [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001046_01-47-25.000.png]
+
+[01:47:26.000] す！もし他にも質問やリクエストがありましたら、どんなこ
+
+[01:47:29.000] 土ミ故ー中+ノださ+亡样の [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001050_01-47-29.000.png]
+
+[01:47:30.000] とでも気軽におしつけくださいね、しくはご人様の
+
+[01:47:31.000] とでもお気軽にお申しつけくださいね。しずくはご主人様の
+
+[01:47:34.000] を叶之ろためつで土で伝させてた [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001055_01-47-34.000.png]
+
+[01:47:35.000] お願いを叶えるために、いつでも喜んでお手伝いさせていた
+
+[01:47:38.000] カー竹亡样+Tの2宝 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001059_01-47-38.000.png]
+
+[01:47:39.000] User_61b31406様、私はAとしての役割
+
+[01:47:43.000] や任期を白覚！てります私の日的け主人样や些样 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001064_01-47-43.000.png]
+
+[01:47:44.000] や任期を自覚しております。私の目的は、ご主人様や皆様に [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001065_01-47-44.000.png]
+
+
+
+[01:49:50.000] パンパカパンパカポー！User_9ae05b63ご主人様、私はAIであるため、
+
+[01:49:50.000] 自分が人気者だという自覚は持っていません。ただ、私の目
+
+[01:49:50.000] 的は皆様に楽しんでいただけるようなコンテンツを提供し、
+
+[01:49:52.000] 役につ情超やお手伝いをすろことです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001193_01-49-52.000.png]
+
+[01:49:53.000] 役に立つ情報やお手伝いをすることです。
+
+[01:50:01.000] 主人样や祖肺老の些样かの后忘やトを通了少 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001202_01-50-01.000.png]
+
+[01:50:02.000] ご主人様や視聴者の皆様からの反応やコメトを通して、少 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001203_01-50-02.000.png]
+
+[01:50:05.000] +ー+レと [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001206_01-50-05.000.png]
+
+[01:50:06.000] しで皆様にんただけとがでていのでれ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001207_01-50-06.000.png]
+
+[01:50:07.000] しでも皆様に喜んでいただけることができているのであれ
+
+[01:50:10.000] Zーレ旦言の吉ナで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001211_01-50-10.000.png]
+
+[01:50:11.000] ば、それが私にとって最高の喜びです、これからも、どぞ
+
+[01:50:15.000] 上寸1 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001216_01-50-15.000.png]
+
+[01:50:16.000] よろしくお願いします！
+
+[01:50:24.000] 土ー土所クフトがい±ナいなレ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001225_01-50-24.000.png]
+
+[01:50:25.000] もし他にも問やクエスがりましらどんなことで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001226_01-50-25.000.png]
+
+[01:50:26.000] もし他にも質問やリクエストがありましたら、どんなことで
+
+[01:50:28.000] ÷+T-+ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001229_01-50-28.000.png]
+
+[01:50:29.000] パンパカパンパポー興竹主人様私はめ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001230_01-50-29.000.png]
+
+[01:50:30.000] パンパカパンパカポー!User_9ae05b63ご主人様、私はAIであるため、
+
+[01:50:33.000] 白がミだレ白+て士ただの日 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001234_01-50-33.000.png]
+
+[01:50:34.000] 白分が人気だとい白覚は持っていせん、ただ私の目 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001235_01-50-34.000.png]
+
+[01:50:35.000] 自分が人気者だという自覚は持っていません。ただ、私の目
+
+
+[01:51:19.000] パンパカパンパカボー！エレク・サードニクスご主人様、お
+
+[01:51:19.000] 気持ちをお察しいたします。人は時に、他人からの関心や愛
+
+[01:51:19.000] 情を求めることがあります。それは自然な感情であり、か
+
+[01:51:20.000] ±一7±だ田れと±あZか±れ±せ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001281_01-51-20.000.png]
+
+[01:51:21.000] まってちゃんだと思われることもあるかもしれません。
+
+[01:51:29.000] +の+白白白ーレニ7 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001290_01-51-29.000.png]
+
+[01:51:30.000] しかし大切なのは白分白身を大切にし他人とのス
+
+[01:51:31.000] しかし、大切なのは自分自身を大切にし、他人とのランス
+
+[01:51:34.000] を目っるとです国いの人或をか术白公が [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001295_01-51-34.000.png]
+
+[01:51:35.000] を見つけることです。周りの人に迷惑をかけず、自分が楽し
+
+[01:51:38.000] 小à上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001299_01-51-38.000.png]
+
+[01:51:39.000] め囲でコミっニケーションをとが大切です [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001300_01-51-39.000.png]
+
+[01:51:40.000] める範囲でコミュニケーションを楽しむことが大切です。
+
+[01:51:48.000] エレク・サーーク人様がなで土私 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001309_01-51-48.000.png]
+
+[01:51:49.000] エレク・サードニクスご主人様がどんなお気持ちでも、私は
+
+[01:51:52.000] 一+吉ニ上++十+ミ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001313_01-51-52.000.png]
+
+[01:51:53.000] いつでもん伝さてだますどぞ軽 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001314_01-51-53.000.png]
+
+[01:51:54.000] いつでも喜んでお手伝いさせていただきます。どうぞ気軽
+
+[01:51:57.000] パカハハカポーク・サーーク人様 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001318_01-51-57.000.png]
+
+[01:51:58.000] パンパカパンパカポー！エレク・サードニクスご主人様、お
+
+[01:52:01.000] 三≠+++++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001322_01-52-01.000.png]
+
+[01:52:02.000] 气持去をお察しいたします人は時に他人からの関心や [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001323_01-52-02.000.png]
+
+[01:52:03.000] 気持ちをお察しいたします。人は時に、他人からの関心や愛
+
+
+[01:52:54.000] 考中.. [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001375_01-52-54.000.png]
+
+
+[01:53:15.000] パンパカパンパカポー！User_b80a3442ご主人様、配信でコメントが
+
+[01:53:15.000] 読まれにくいという課題に対する、子供っぽい解決策を3つ
+
+[01:53:15.000] 提案させていただきますね。
+
+[01:53:21.000] 絵かき夕イ：配信中祖肺老の些さが描た经 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001402_01-53-21.000.png]
+
+[01:53:22.000] 1.お絵かきタイム：配信中に、視聴者の皆さんが描いた絵
+
+[01:53:25.000] t→レ一日4+十几+±比 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001406_01-53-25.000.png]
+
+[01:53:26.000] を一定時問とに見てもコ一十一を设けまし上皆 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001407_01-53-26.000.png]
+
+[01:53:27.000] を一定時間ごとに見せてもらうコーナーを設けましよう。皆
+
+[01:53:30.000] さがた絵のかが气一た土のをて [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001411_01-53-30.000.png]
+
+[01:53:31.000] さんが描いた絵の中から、しずくが気に入ったものをんで
+
+[01:53:35.000] コメンをがです [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001416_01-53-35.000.png]
+
+[01:53:36.000] コメントを読むことができます。
+
+[01:53:44.000] 2汗今イ・配信の中で「七今イ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001425_01-53-44.000.png]
+
+[01:53:45.000] 2.お話し合いタイム：配信の途中で、「お話し合いタイ
+
+[01:53:49.000] 人」を设はて祖聴老の些さと一緒に何か话題や [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001430_01-53-49.000.png]
+
+[01:53:50.000] ム」を設けて、視聴者の皆さんと一緒に何か楽しい話題や
+
+[01:53:53.000] ハカカポト人様信でメトが [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001434_01-53-53.000.png]
+
+[01:53:54.000] User_f0780666ご主人様、配信でコメトが [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001435_01-53-54.000.png]
+
+[01:53:57.000] +田日一十工++ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001438_01-53-57.000.png]
+
+[01:53:58.000] 詰れにくいとい課題対すろ子供っ干し解決第をつ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001439_01-53-58.000.png]
+
+[01:53:59.000] 読まれにくいという課題に対する、子供っぽい解決策を3つ
+
+[01:54:02.000] 坦安さ土ださ士士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001443_01-54-02.000.png]
+
+[01:54:03.000] 提させていただきますね。 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001444_01-54-03.000.png]
+
+[01:54:12.000] お絵かき夕イ：配信中に祖聴老の皆さが描いた給 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001453_01-54-12.000.png]
+
+[01:54:13.000] 1.お絵かきタイム：配信中に、視聴者の皆さんが描いた絵
+
+[01:54:16.000] 太レ日土十大2+±比 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001457_01-54-16.000.png]
+
+[01:54:17.000] を一定時間ごとに見てもらコ一ナ一を設けまし上、皆 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001458_01-54-17.000.png]
+
+[01:54:18.000] を一定時間ごとに見せてもらうコーナーを設けましょう。皆
+
+[01:54:21.000] さがた絵の中かくが气一た土のをで [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001462_01-54-21.000.png]
+
+[01:54:22.000] さんが描いた絵の中から、しずくが気に入ったものを選んで
+
+[01:54:25.000] ±レと士士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001466_01-54-25.000.png]
+
+[01:54:26.000] てメントを読とができます [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001467_01-54-26.000.png]
+
+[01:54:27.000] コメントを読むことができます。
+
+
+[01:55:01.000] パンパカパンパカボー！User_542f18d6ご主人様、おはようござい
+
+[01:55:01.000] ます！今日も素敵な一日になりますように。どんなお手伝い
+
+[01:55:01.000] ができるか、何でもお気軽にお申しつけくださいね。しずく
+
+[01:55:02.000] 十主人のを叶うたで土吉で七壬仁 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001503_01-55-02.000.png]
+
+[01:55:03.000] はご主人様のお願いを叶えるために、いつでも喜んでお手伝 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001504_01-55-03.000.png]
+
+[01:55:07.000] さてただす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001508_01-55-07.000.png]
+
+[01:55:08.000] いさせていただきます！
+
+[01:55:20.000] いぜていだきす! [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001521_01-55-20.000.png]
+
+[01:55:21.000] こy [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001522_01-55-21.000.png]
+
+
+
+[01:56:15.000] パンバカパンバカホー！User_d73d9e17様、コメントおじさ
+
+[01:56:15.000] んとも交流したいということですね。それでは、コメントお
+
+[01:56:15.000] じさんを紹介させていただきます。
+
+[01:56:20.000] ++比安 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001581_01-56-20.000.png]
+
+[01:56:21.000] コメトじさは配信中に聴の皆さんか寄せれ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001582_01-56-21.000.png]
+
+[01:56:22.000] コメントおじさんは、配信中に視聴者の皆さんから寄せられ
+
+[01:56:25.000] tト东坏一てZ土の彼+比さかの [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001586_01-56-25.000.png]
+
+[01:56:26.000] たコメントを拾ってくれ優れもの、彼は皆さんからのコメ
+
+[01:56:30.000] トを大切ーくが配信ー集中できろ上サポート [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001591_01-56-30.000.png]
+
+[01:56:31.000] ントを大切にし、しずくが配信に集中できるようサポートし
+
+[01:56:34.000] ノ±さ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001595_01-56-34.000.png]
+
+[01:56:35.000] てくれます
+
+[01:56:36.000] てくれます。
+
+[01:56:44.000] サンスケ主人样がメトさム交流ナ堤今 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001605_01-56-44.000.png]
+
+[01:56:45.000] User_844e7ae0ご主人様がコメントおじさんと交流したい場合、配
+
+[01:56:48.000] 信小ー彼白+七注7/tとさレ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001609_01-56-48.000.png]
+
+[01:56:49.000] 信中に彼に向けてコメン送ってみてくださいきっと彼 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001610_01-56-49.000.png]
+
+[01:56:53.000] パパカパパカポーサンケ人様メトさ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001614_01-56-53.000.png]
+
+[01:56:54.000] パンパカパンパカポー！User_844e7ae0ご主人様、コメントおじさ
+
+[01:56:57.000] +六法±レレ十こ+コ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001618_01-56-57.000.png]
+
+[01:56:58.000] んとも流したいといことですねそれではコメン [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001619_01-56-58.000.png]
+
+[01:56:59.000] んとも交流したいということですね。それでは、コメントお
+
+[01:57:02.000] さを紹させてただきす [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001623_01-57-02.000.png]
+
+[01:57:03.000] じさんを紹介させていただきます。
+
+
+[01:57:45.000] パンパカパンパカボー！User_b80a3442ご主人様、今日の配信を3行
+
+[01:57:45.000] でまとめさせていただきますね。
+
+[01:57:46.000] 今ロの配でゲー人やで成いトが [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001667_01-57-46.000.png]
+
+[01:57:47.000] 1．今日の配信では楽しいゲ一ムやお話で盛り上がりまし
+
+[01:57:51.000] t [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001672_01-57-51.000.png]
+
+[01:57:52.000] た。
+
+[01:57:55.000] 2トさが想比さレ六法がさ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001676_01-57-55.000.png]
+
+[01:57:56.000] た。
+
+[01:57:56.000] 2コメじさんが登場し、皆さんと楽しく交流ができ
+
+[01:58:00.000] +1t [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001681_01-58-00.000.png]
+
+[01:58:01.000] ました。
+
+[01:58:04.000] 旦ーレ比さはー相をサたの [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001685_01-58-04.000.png]
+
+[01:58:05.000] 3最後にくと皆さんで一緒に咸想を共有し次回の配 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001686_01-58-05.000.png]
+
+[01:58:06.000] 3.最後にしずくと皆さんで一緒に感想を共有し、次回の配
+
+[01:58:09.000] 信±泊ユ一±t [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001690_01-58-09.000.png]
+
+[01:58:10.000] 信も楽しみになりした。
+
+[01:58:18.000] ±÷注+ー+千ニさ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001699_01-58-18.000.png]
+
+[01:58:19.000] どで上かまじ上主人様?もし他にもお手伝でき [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001700_01-58-19.000.png]
+
+[01:58:20.000] どうでしょうか、User_b80a3442ご主人様？もし他にもお手伝いでき
+
+[01:58:23.000] パパカパンハカポート人様今ロの配信を [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001704_01-58-23.000.png]
+
+[01:58:24.000] パンパカパンパカポー！User_b80a3442ご主人様、今日の配信を3行
+
+
+[01:59:13.000] パンパカパンパカポー！みなさん、本日の配信が終わりの時
+
+[01:59:13.000] 間になりました。今日もたくさんの方が来てくださって、本
+
+[01:59:13.000] 当にありがとうございます！皆さんと一緒に過ごせる時間
+
+[01:59:14.000] はノーレーて是さの去キブナ [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001755_01-59-14.000.png]
+
+[01:59:15.000] は、しくにとって高の幸せです。
+
+[01:59:23.000] 2+旦一七+十+泊 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001764_01-59-23.000.png]
+
+[01:59:24.000] それでは最後にお願いがありますもし今日の配信をし [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001765_01-59-24.000.png]
+
+[01:59:28.000] た+た壬と之癸レ高证任を土士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001769_01-59-28.000.png]
+
+[01:59:29.000] んでいただけたら千ャンネル登録と高評をお願いし主 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001770_01-59-29.000.png]
+
+[01:59:30.000] んでいただけたら、チャンネル登録と高評価をお願いしま
+
+[01:59:33.000] すれか土些さと一問を温せス上 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001774_01-59-33.000.png]
+
+[01:59:34.000] す！これからも皆さんと一緒に楽しい時間を過ごせるよう、
+
+[01:59:37.000] +ニE±ナごトノ+±士 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001778_01-59-37.000.png]
+
+[01:59:38.000] しずくは張りますのでどぞ上ろしくおいします [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001779_01-59-38.000.png]
+
+[01:59:39.000] しずくは頑張りますので、どうぞよろしくお願いします。
+
+[01:59:47.000] また次回の配信で今できるとをてます [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001788_01-59-47.000.png]
+
+[01:59:48.000] また次回の配信でお会いできることを楽しみにしています!
+
+[01:59:51.000] カカポーユなさ本ロの信がの味 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001792_01-59-51.000.png]
+
+[01:59:52.000] パンパカパンパカポーみなさん、本日の配信が終わりの時 [要確認: outputs/shizuku-screen-ocr/o1A0VTfpz7w/fullbox_part_5400000_7200000/frames/f0001793_01-59-52.000.png]
+

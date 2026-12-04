@@ -44,7 +44,90 @@ NON_VIEWER_PREFIXES = {
 }
 
 
-def merge_manifests(workdir: Path, parts: list[dict], manifest: Path, frame_prefix: str) -> int:
+def filter_speech_lines(lines: list[dict], config: dict) -> list[dict]:
+    anchor_x_min, anchor_x_max = config["anchor_x"]
+    row_ranges = config["anchor_rows_y"]
+    min_height = config["min_box_height"]
+    max_height = config["max_box_height"]
+
+    def row_index(line: dict) -> int | None:
+        box = line.get("box")
+        if not box or len(box) != 4:
+            return None
+        top, bottom = box[1], box[3]
+        height = bottom - top
+        if not min_height <= height <= max_height:
+            return None
+        return next((index for index, (minimum, maximum) in enumerate(row_ranges)
+                     if minimum <= top <= maximum), None)
+
+    anchored_rows = {
+        index for line in lines
+        if (index := row_index(line)) is not None
+        and anchor_x_min <= line["box"][0] <= anchor_x_max
+    }
+    grouped_rows = {index: [] for index in anchored_rows}
+    for line in lines:
+        index = row_index(line)
+        if index in anchored_rows:
+            grouped_rows[index].append(line)
+
+    filtered = []
+    for index in sorted(grouped_rows):
+        row_lines = sorted(grouped_rows[index], key=lambda line: line["box"][0])
+        if config.get("join_same_row") and row_lines:
+            boxes = [line["box"] for line in row_lines]
+            filtered.append({
+                "text": "".join(line["text"] for line in row_lines),
+                "score": min(line["score"] for line in row_lines),
+                "box": [
+                    min(box[0] for box in boxes),
+                    min(box[1] for box in boxes),
+                    max(box[2] for box in boxes),
+                    max(box[3] for box in boxes),
+                ],
+            })
+        else:
+            filtered.extend(row_lines)
+    return filtered
+
+
+def add_manual_uncertainty_annotations(text: str, entries: list[dict]) -> str:
+    annotations: dict[int, list[str]] = {}
+    for entry in entries:
+        timestamp_ms = entry["timestamp_ms"]
+        frame = PurePosixPath(entry["frame"])
+        if timestamp_ms < 0 or frame.is_absolute() or ".." in frame.parts:
+            raise ValueError(f"手動要確認注記の時刻または画像パスが不正です: {entry}")
+        frame_path = REPO_ROOT.joinpath(*frame.parts)
+        if not frame_path.is_file():
+            raise FileNotFoundError(frame_path)
+        annotations.setdefault(timestamp_ms, []).append(frame.as_posix())
+
+    found = set()
+    lines = []
+    for line in text.splitlines():
+        event = EVENT_LINE.match(line)
+        if event:
+            timestamp = TIMESTAMP.match(line).group(1)
+            hours, minutes, seconds = timestamp.split(":")
+            whole_seconds, milliseconds = seconds.split(".")
+            timestamp_ms = ((int(hours) * 60 + int(minutes)) * 60 + int(whole_seconds)) * 1000
+            timestamp_ms += int(milliseconds)
+            for frame in annotations.get(timestamp_ms, []):
+                line += f" [要確認: {frame}]"
+                found.add(timestamp_ms)
+        lines.append(line)
+
+    missing = set(annotations) - found
+    if missing:
+        raise ValueError(f"手動要確認注記の時刻が候補本文にありません: {sorted(missing)}")
+    result = "\n".join(lines)
+    return result + ("\n" if text.endswith("\n") else "")
+
+
+def merge_manifests(workdir: Path, parts: list[dict], manifest: Path, frame_prefix: str,
+                    speech_line_filter: dict | None = None) -> int:
     if not parts:
         raise ValueError("統合する区間がありません。")
     if manifest.exists():
@@ -71,6 +154,9 @@ def merge_manifests(workdir: Path, parts: list[dict], manifest: Path, frame_pref
                     pts_ms = record["pts_ms"]
                     if not start_ms <= pts_ms < end_ms or pts_ms < previous_pts:
                         raise ValueError(f"区間外または時刻順でないフレームです: {part_name} {pts_ms}")
+                    if speech_line_filter:
+                        record["lines"] = filter_speech_lines(
+                            record.get("lines", []), speech_line_filter)
                     frame = PurePosixPath(record["frame"])
                     if frame.is_absolute() or ".." in frame.parts:
                         raise ValueError(f"フレーム参照が相対パスではありません: {record['frame']}")
@@ -255,24 +341,30 @@ def make_candidate(workdir: Path, rebuild: bool = False) -> dict:
     raw_candidate = workdir / "merged_candidate.screen-ocr.txt"
     safe_candidate = workdir / "merged_candidate.anonymized.screen-ocr.txt"
     summary_path = workdir / "merge_summary.json"
-    if safe_candidate.exists() or summary_path.exists():
-        if safe_candidate.is_file() and summary_path.is_file():
-            if not rebuild:
-                return json.loads(summary_path.read_text(encoding="utf-8"))
-            archive_index = 1
-            while True:
-                suffix = ".superseded" if archive_index == 1 else f".superseded_{archive_index}"
-                superseded_candidate = workdir / f"merged_candidate.anonymized.screen-ocr{suffix}.txt"
-                superseded_summary = workdir / f"merge_summary{suffix}.json"
-                if not superseded_candidate.exists() and not superseded_summary.exists():
-                    break
-                archive_index += 1
-            safe_candidate.replace(superseded_candidate)
-            summary_path.replace(superseded_summary)
-        else:
-            raise FileExistsError("匿名化の途中ファイルが残っています。上書きせず状態を確認してください。")
+    if safe_candidate.exists() != summary_path.exists():
+        raise FileExistsError("匿名化の途中ファイルが残っています。上書きせず状態を確認してください。")
+    if safe_candidate.is_file() and summary_path.is_file() and not rebuild:
+        return json.loads(summary_path.read_text(encoding="utf-8"))
+    if rebuild:
+        archive_index = 1
+        while True:
+            suffix = ".superseded" if archive_index == 1 else f".superseded_{archive_index}"
+            archived_paths = {
+                manifest: workdir / f"merged.frames{suffix}.jsonl",
+                raw_candidate: workdir / f"merged_candidate.screen-ocr{suffix}.txt",
+                safe_candidate: workdir / f"merged_candidate.anonymized.screen-ocr{suffix}.txt",
+                summary_path: workdir / f"merge_summary{suffix}.json",
+            }
+            if not any(path.exists() for path in archived_paths.values()):
+                break
+            archive_index += 1
+        for source, destination in archived_paths.items():
+            if source.exists():
+                source.replace(destination)
     if not manifest.exists() and not raw_candidate.exists():
-        record_count = merge_manifests(workdir, parts, manifest, frame_prefix)
+        record_count = merge_manifests(
+            workdir, parts, manifest, frame_prefix,
+            parts_data.get("speech_line_filter"))
         entry_count = write_timeline(manifest, raw_candidate, parts_data["video_id"],
                                      parts_data["min_score"], include_frame_path=True)
     elif manifest.is_file():
@@ -292,6 +384,8 @@ def make_candidate(workdir: Path, rebuild: bool = False) -> dict:
     filtered_text, excluded_entries = exclude_exact_bodies(
         raw_text, set(parts_data.get("exclude_exact_text", [])))
     safe_text, anonymized_aliases, replaced_occurrences = anonymize_viewer_names(filtered_text)
+    safe_text = add_manual_uncertainty_annotations(
+        safe_text, parts_data.get("manual_uncertain_entries", []))
     with safe_candidate.open("x", encoding="utf-8", newline="\n") as target:
         target.write(safe_text)
 
@@ -410,6 +504,8 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str],
             "min_score": data["min_score"],
             "cache_dir": "outputs/shizuku-screen-ocr/models",
             "exclude_exact_text": data.get("exclude_exact_text", []),
+            "speech_line_filter": data.get("speech_line_filter"),
+            "manual_uncertain_entries": data.get("manual_uncertain_entries", []),
             "parts": data["parts"],
             "sampled_frames": sum(part["sampled"] for part in data["parts"]),
             "ocr_frames": sum(part["ocr_frames"] for part in data["parts"]),

@@ -1,0 +1,14 @@
+{
+  "video_id": "iv9WYKdC9k8",
+  "size": [1280, 720],
+  "regions": [
+    {
+      "start_ms": 50000,
+      "end_ms": 7154000,
+      "crop": [25, 598, 575, 110],
+      "mode": "scroll",
+      "dark_on_light": true,
+      "group_dark_ink": true
+    }
+  ]
+}
