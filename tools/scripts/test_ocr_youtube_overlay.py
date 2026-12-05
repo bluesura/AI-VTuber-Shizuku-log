@@ -5,6 +5,8 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
+import numpy as np
+
 import ocr_youtube_overlay as MODULE
 from ocr_youtube_overlay import new_scroll_lines, timeline_events
 
@@ -33,6 +35,17 @@ class OverlayTimelineTests(unittest.TestCase):
             manifest.write_text(json.dumps(row) + "\n", encoding="utf-8")
             MODULE.write_timeline(manifest, timeline, "AG_dsANTPd0", min_score=0.9)
             self.assertIn("[要確認: 1000]", timeline.read_text(encoding="utf-8"))
+
+    def test_write_timeline_records_japanese_recognizer_version(self):
+        row = observation(1000, "未確認候補")
+        with TemporaryDirectory() as temporary:
+            manifest = Path(temporary) / "frames.jsonl"
+            timeline = Path(temporary) / "result.txt"
+            manifest.write_text(json.dumps(row) + "\n", encoding="utf-8")
+            MODULE.write_timeline(manifest, timeline, "AG_dsANTPd0",
+                                  recognition_language="japan")
+            self.assertIn("# OCR: RapidOCR / PP-OCRv4 mobile / CPU",
+                          timeline.read_text(encoding="utf-8"))
 
     def test_write_timeline_can_keep_relative_frame_path(self):
         row = observation(1000, "未確認候補")
@@ -148,6 +161,18 @@ class OverlayOCRConfigTests(unittest.TestCase):
         params = rapidocr.RapidOCR.call_args.kwargs["params"]
         self.assertEqual(params["Rec.lang_type"], "japan")
 
+    def test_make_ocr_uses_v4_recognizer_for_japanese(self):
+        rapidocr = SimpleNamespace(
+            LangRec=SimpleNamespace(CH="ch", JAPAN="japan"),
+            ModelType=SimpleNamespace(MOBILE="mobile"),
+            OCRVersion=SimpleNamespace(PPOCRV4="det-v4", PPOCRV5="rec-v5"),
+            RapidOCR=Mock(),
+        )
+        with patch.dict("sys.modules", {"rapidocr": rapidocr}):
+            MODULE.make_ocr(Path("models"), "japan")
+        params = rapidocr.RapidOCR.call_args.kwargs["params"]
+        self.assertEqual(params["Rec.ocr_version"], "det-v4")
+
 
 class OverlayDisplayTests(unittest.TestCase):
     def test_same_ink_keeps_display_identity(self):
@@ -174,6 +199,48 @@ class OverlayDisplayTests(unittest.TestCase):
             path.write_text(json.dumps(layout), encoding="utf-8")
             _, regions = MODULE.load_layout(path, 1280, 720, 1000)
         self.assertTrue(regions[0].group_dark_ink)
+
+
+class OverlayPanelGateTests(unittest.TestCase):
+    def test_white_panel_gate_rejects_colored_background(self):
+        panel = np.full((100, 100, 3), 255, dtype=np.uint8)
+        panel[20:40] = 0
+        background = np.full((100, 100, 3), (210, 180, 140), dtype=np.uint8)
+
+        self.assertTrue(MODULE.white_panel_visible(panel, 0.6))
+        self.assertFalse(MODULE.white_panel_visible(background, 0.6))
+
+    def test_run_separates_repeated_dialogue_across_hidden_panel(self):
+        import cv2
+
+        panel = np.full((32, 32, 3), 255, dtype=np.uint8)
+        panel[10:12, 10:20] = 0
+        background = np.full((32, 32, 3), (210, 180, 140), dtype=np.uint8)
+        region = MODULE.Region(0, 5000, (0, 0, 32, 32), "replace", True, True, 0.6)
+        frames = iter([(0, panel), (1000, panel), (2000, background),
+                       (3000, background), (4000, panel)])
+        args = SimpleNamespace(
+            fps=1, change_pixels=1, min_score=0.85, input=Path("source.mp4"),
+            layout=Path("layout.json"), start_ms=0, end_ms=None,
+            workdir=None, models=Path("models"), recognition_language="japan",
+            all_frames=True,
+        )
+        with TemporaryDirectory() as temporary:
+            args.workdir = Path(temporary) / "run"
+            with (patch.object(MODULE, "video_info", return_value=(32, 32, 5000)),
+                  patch.object(MODULE, "load_layout", return_value=("AG_dsANTPd0", [region])),
+                  patch.object(MODULE, "read_frames", return_value=frames),
+                  patch.object(MODULE, "make_ocr", return_value=object()),
+                  patch.object(MODULE, "recognize", return_value=[{
+                      "text": "同じ発言", "score": 0.99, "box": [1, 1, 20, 10]
+                  }])):
+                MODULE.run(args)
+
+            transcript = (args.workdir / "AG_dsANTPd0.screen-ocr.txt").read_text(encoding="utf-8")
+            stats = json.loads((args.workdir / "stats.json").read_text(encoding="utf-8"))
+        self.assertEqual(transcript.count("同じ発言"), 2)
+        self.assertEqual(stats["ocr_frames"], 3)
+        self.assertEqual(stats["saved_frames"], 4)
 
 
 if __name__ == "__main__":

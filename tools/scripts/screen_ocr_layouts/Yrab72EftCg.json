@@ -1,0 +1,14 @@
+{
+  "video_id": "Yrab72EftCg",
+  "size": [640, 360],
+  "regions": [
+    {
+      "start_ms": 204000,
+      "end_ms": 7825000,
+      "crop": [15, 273, 420, 77],
+      "mode": "replace",
+      "dark_on_light": true,
+      "group_dark_ink": true
+    }
+  ]
+}

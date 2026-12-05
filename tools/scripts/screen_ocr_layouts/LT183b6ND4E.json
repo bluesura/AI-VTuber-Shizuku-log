@@ -1,0 +1,15 @@
+{
+  "video_id": "LT183b6ND4E",
+  "size": [640, 360],
+  "regions": [
+    {
+      "start_ms": 51000,
+      "end_ms": 2694000,
+      "crop": [136, 0, 504, 54],
+      "mode": "scroll",
+      "dark_on_light": true,
+      "group_dark_ink": true,
+      "white_panel_min_ratio": 0.35
+    }
+  ]
+}

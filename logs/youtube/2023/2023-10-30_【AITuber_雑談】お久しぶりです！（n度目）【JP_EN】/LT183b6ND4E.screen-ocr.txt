@@ -1,0 +1,2208 @@
+# 画面OCR・未確認
+# 動画ID: LT183b6ND4E
+# URL: https://www.youtube.com/watch?v=LT183b6ND4E
+# OCR: RapidOCR / PP-OCRv4 mobile / CPU
+# 時刻は画面の文字を確認したフレームの時刻です。
+
+[00:00:51.000] ：”ご主人様と一緒に楽しい時間を過ごすこと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000001_00-00-51.000.png]
+
+[00:00:58.000] 楽しい時間を過ごすことがてきるのが嬉しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000008_00-00-58.000.png]
+
+[00:01:01.000] 寺間を過ごすことがてきるのが嬉しいてす！” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000011_00-01-01.000.png]
+
+[00:01:02.000] ｊを過ごすことがてきるのが嬉しいてすり”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000012_00-01-02.000.png]
+
+[00:01:04.000] ごすことがてきるのが嬉しいてす！”：”ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000014_00-01-04.000.png]
+
+[00:01:07.000] がてきるのが嬉しいてすり”：”ご主人様と- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000017_00-01-07.000.png]
+
+[00:01:08.000] てきるのが嬉しいてす！”：”ご主人様と一緒 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000018_00-01-08.000.png]
+
+[00:01:10.000] のが嬉しいてすり”：”ご主人様と一緒に楽！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000020_00-01-10.000.png]
+
+[00:01:11.000] が嬉しいてす人”：”ご主人様と一緒に楽しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000021_00-01-11.000.png]
+
+[00:01:12.000] 喜しいてす！”：”ご主人様と一緒に楽しい時 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000022_00-01-12.000.png]
+
+[00:01:13.000] いてすの”：”ご主人様と一緒に楽しい時間 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000023_00-01-13.000.png]
+
+[00:01:14.000] 「てすり”：”ご主人様と一緒に楽しい時間を込 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000024_00-01-14.000.png]
+
+[00:01:15.000] すり”：”ご主人様と一緒に楽しい時間を過こ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000025_00-01-15.000.png]
+
+[00:01:16.000] ！”：”ご主人様と一緒に楽しい時間を過ごす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000026_00-01-16.000.png]
+
+[00:01:17.000] ：”ご主人様と一緒に楽しい時間を過ごすこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000027_00-01-17.000.png]
+
+[00:01:23.000] -緒に楽しい時間を過ごすことがてきるのが嬉 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000033_00-01-23.000.png]
+
+[00:01:26.000] つい時間を過ごすことがてきるのが嬉しいてす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000036_00-01-26.000.png]
+
+[00:01:29.000] を過ごすことがてきるのが嬉しいてすり”：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000039_00-01-29.000.png]
+
+[00:01:30.000] ｐごすことがてきるのが嬉しいてすり”：”ご. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000040_00-01-30.000.png]
+
+[00:01:31.000] `すことがてきるのが嬉しいてす！”：”ご主、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000041_00-01-31.000.png]
+
+[00:01:32.000] ことがてきるのが嬉しいてす！”：”ご主人村 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000042_00-01-32.000.png]
+
+[00:01:33.000] とがてきるのが嬉しいてすり”：”ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000043_00-01-33.000.png]
+
+[00:01:34.000] バてきるのが嬉しいてすの”：”ご主人様と一; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000044_00-01-34.000.png]
+
+[00:01:35.000] `きるのが嬉しいてすの”：”ご主人様と一緒い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000045_00-01-35.000.png]
+
+[00:01:36.000] るのが嬉しいてす人”：”ご主人様と一緒に楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000046_00-01-36.000.png]
+
+[00:01:40.000] いてすの”：”ご主人様と一緒に楽しい時間を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000050_00-01-40.000.png]
+
+[00:01:42.000] -！”：”ご主人様と一緒に楽しい時間を過ご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000052_00-01-42.000.png]
+
+[00:01:51.000] 楽しい時間を過ごすことがてきるのが嬉しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000061_00-01-51.000.png]
+
+[00:01:55.000] 星を過ごすことがてきるのが嬉しいてすり”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000065_00-01-55.000.png]
+
+[00:02:03.000] のが嬉しいてす！”：”ご主人様と一緒に楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000073_00-02-03.000.png]
+
+[00:02:07.000] `てす人”：”ご主人様と一緒に楽しい時間をき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000077_00-02-07.000.png]
+
+[00:02:08.000] す！”：”ご主人様と一緒に楽しい時間を過こ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000078_00-02-08.000.png]
+
+[00:02:10.000] ：”ご主人様と一緒に楽しい時間を過ごすこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000080_00-02-10.000.png]
+
+[00:02:16.000] 緒に楽しい時間を過ごすことがてきるのが婦 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000086_00-02-16.000.png]
+
+[00:02:17.000] íに楽しい時間を過ごすことがてきるのが嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000087_00-02-17.000.png]
+
+[00:02:20.000] 時間を過ごすことがてきるのが嬉しいてす？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000090_00-02-20.000.png]
+
+[00:02:22.000] を過ごすことがてきるのが嬉しいてすり”：？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000092_00-02-22.000.png]
+
+[00:02:23.000] 過ごすことがてきるのが嬉しいてす！”：”ご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000093_00-02-23.000.png]
+
+[00:02:24.000] `すことがてきるのが嬉しいてすり”：”ご主。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000094_00-02-24.000.png]
+
+[00:02:25.000] ことがてきるのが嬉しいてすり”：”ご主人相 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000095_00-02-25.000.png]
+
+[00:02:26.000] とがてきるのが嬉しいてす！”：”ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000096_00-02-26.000.png]
+
+[00:02:27.000] バてきるのが嬉しいてすり”：”ご主人様と一 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000097_00-02-27.000.png]
+
+[00:02:28.000] `きるのが嬉しいてすり”：”ご主人様と一緒い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000098_00-02-28.000.png]
+
+[00:02:29.000] るのが嬉しいてすの”：”ご主人様と一緒に楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000099_00-02-29.000.png]
+
+[00:02:31.000] バ嬉しいてすう”：”ご主人様と一緒に楽しい！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000101_00-02-31.000.png]
+
+[00:02:32.000] しいてすり”：”ご主人様と一緒に楽しい時目 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000102_00-02-32.000.png]
+
+[00:02:35.000] Ｆ人”：”ご主人様と一緒に楽しい時間を過ご; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000105_00-02-35.000.png]
+
+[00:02:36.000] `：”ご主人様と一緒に楽しい時間を過ごす： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000106_00-02-36.000.png]
+
+[00:02:48.000] 骨を過ごすことがてきるのが嬉しいてすり”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000118_00-02-48.000.png]
+
+[00:02:50.000] ごすことがてきるのが嬉しいてすり”：”ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000120_00-02-50.000.png]
+
+[00:02:51.000] すことがてきるのが嬉しいてすり”:”ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000121_00-02-51.000.png]
+
+[00:02:52.000] ことがてきるのが嬉しいてすり²：”ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000122_00-02-52.000.png]
+
+[00:02:53.000] がてきるのが嬉しいてすり”：”ご主人様と- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000123_00-02-53.000.png]
+
+[00:02:55.000] きるのが嬉しいてす人”：”ご主人様と一緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000125_00-02-55.000.png]
+
+[00:02:56.000] ５のが嬉しいてす！”：”ご主人様と一緒に楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000126_00-02-56.000.png]
+
+[00:02:57.000] `が嬉しいてすり”：”ご主人様と一緒に楽しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000127_00-02-57.000.png]
+
+[00:03:00.000] `てす！”：”ご主人様と一緒に楽しい時間をき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000130_00-03-00.000.png]
+
+[00:03:01.000] `すり”：”ご主人様と一緒に楽しい時間を過： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000131_00-03-01.000.png]
+
+[00:03:02.000] ！”：”ご主人様と一緒に楽しい時間を過ごす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000132_00-03-02.000.png]
+
+[00:03:03.000] に：User_6922a0d2ご主人様と一緒に楽しい時間を過ごすこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000133_00-03-03.000.png]
+
+[00:03:04.000] ”ご主人様と一緒に楽しい時間を過ごすこと, [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000134_00-03-04.000.png]
+
+[00:03:10.000] íに楽しい時間を過ごすことがてきるのが嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000140_00-03-10.000.png]
+
+[00:03:13.000] 時間を過ごすことがてきるのが嬉しいてす！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000143_00-03-13.000.png]
+
+[00:03:15.000] を過ごすことがてきるのが嬉しいてすり”：： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000145_00-03-15.000.png]
+
+[00:03:21.000] `きるのが嬉しいてす！”：”ご主人様と一緒！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000151_00-03-21.000.png]
+
+[00:03:22.000] るのが嬉しいてすの”：”ご主人様と一緒に第 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000152_00-03-22.000.png]
+
+[00:03:23.000] のが嬉しいてすり”：”ご主人様と一緒に楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000153_00-03-23.000.png]
+
+[00:03:25.000] しいてすり”：”ご主人様と一緒に楽しい時1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000155_00-03-25.000.png]
+
+[00:03:26.000] いてすの”：”ご主人様と一緒に楽しい時間を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000156_00-03-26.000.png]
+
+[00:03:28.000] ナの”：”ご主人様と一緒に楽しい時間を過ご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000158_00-03-28.000.png]
+
+[00:03:30.000] :：”ご主人様と一緒に楽しい時間を過ごすこと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000160_00-03-30.000.png]
+
+[00:03:41.000] 間を過ごすことがてきるのが嬉しいてすり”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000171_00-03-41.000.png]
+
+[00:03:44.000] すことがてきるのが嬉しいてすり”：”ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000174_00-03-44.000.png]
+
+[00:03:47.000] íてきるのが嬉しいてすり”：”ご主人様と一絹 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000177_00-03-47.000.png]
+
+[00:03:48.000] きるのが嬉しいてす！”：”ご主人様と一緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000178_00-03-48.000.png]
+
+[00:03:49.000] éのが嬉しいてすり”：”ご主人様と一緒に楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000179_00-03-49.000.png]
+
+[00:03:50.000] が嬉しいてす！”：”ご主人様と一緒に楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000180_00-03-50.000.png]
+
+[00:03:52.000] しいてすり”：”ご主人様と一緒に楽しい時間 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000182_00-03-52.000.png]
+
+[00:03:53.000] `てすの”：”ご主人様と一緒に楽しい時間を： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000183_00-03-53.000.png]
+
+[00:03:55.000] ！”：”ご主人様と一緒に楽しい時間を過ごす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000185_00-03-55.000.png]
+
+[00:03:59.000] 三人様と一緒に楽しい時間を過ごすことがてき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000189_00-03-59.000.png]
+
+[00:04:03.000] Ｆに楽しい時間を過ごすことがてきるのが嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000193_00-04-03.000.png]
+
+[00:04:11.000] `ことがてきるのが嬉しいてすり”：”ご主人木 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000201_00-04-11.000.png]
+
+[00:04:12.000] とがてきるのが嬉しいてすり”：”ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000202_00-04-12.000.png]
+
+[00:04:14.000] `きるのが嬉しいてす！”：”ご主人様と一緒 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000204_00-04-14.000.png]
+
+[00:04:15.000] るのが嬉しいてすり”：”ご主人様と一緒に当 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000205_00-04-15.000.png]
+
+[00:04:18.000] 暑しいてす！”：”ご主人様と一緒に楽しい時1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000208_00-04-18.000.png]
+
+[00:04:19.000] いてす！”：”ご主人様と一緒に楽しい時間を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000209_00-04-19.000.png]
+
+[00:04:29.000] 緒に楽しい時間を過ごすことがてきるのが嬉 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000219_00-04-29.000.png]
+
+[00:04:34.000] 間を過ごすことがてきるのが嬉しいてすり”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000224_00-04-34.000.png]
+
+[00:04:36.000] ！ぞすことがてきるのが嬉しいてすり”：”ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000226_00-04-36.000.png]
+
+[00:04:37.000] すことがてきるのが嬉しいてすり”：”ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000227_00-04-37.000.png]
+
+[00:04:39.000] がてきるのが嬉しいてすり”：”ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000229_00-04-39.000.png]
+
+[00:04:41.000] きるのが嬉しいてすの”：”ご主人様と一緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000231_00-04-41.000.png]
+
+[00:04:44.000] 嬉しいてす人”：”ご主人様と一緒に楽しい服 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000234_00-04-44.000.png]
+
+[00:04:47.000] `すり”：”ご主人様と一緒に楽しい時間を過： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000237_00-04-47.000.png]
+
+[00:04:48.000] 「”：”ご主人様と一緒に楽しい時間を過ごす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000238_00-04-48.000.png]
+
+[00:04:50.000] ”ご主人様と一緒に楽しい時間を過ごすこと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000240_00-04-50.000.png]
+
+[00:04:51.000] ご主人様と一緒に楽しい時間を過ごすことが- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000241_00-04-51.000.png]
+
+[00:04:52.000] Ｅ人様と一緒に楽しい時間を過ごすことがてき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000242_00-04-52.000.png]
+
+[00:04:55.000] ーご主人様がストリーミングの問題を解決し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000245_00-04-55.000.png]
+
+[00:04:57.000] E人様がストリーミングの問題を解決したみた [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000247_00-04-57.000.png]
+
+[00:05:01.000] ・リーミングの問題を解決したみたいて安心し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000251_00-05-01.000.png]
+
+[00:05:05.000] `の問題を解決したみたいて安心したわっ」“ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000255_00-05-05.000.png]
+
+[00:05:06.000] 問題を解決したみたいて安心したわと」>： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000256_00-05-06.000.png]
+
+[00:05:07.000] 題を解決したみたいて安心したわつ」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000257_00-05-07.000.png]
+
+[00:05:08.000] Ｆ解決したみたいて安心したわワ」”：”「バ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000258_00-05-08.000.png]
+
+[00:05:09.000] 決したみたいて安心したわ！」“：!「バッ1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000259_00-05-09.000.png]
+
+[00:05:10.000] したみたいて安心したわと」”：”「バッジー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000260_00-05-10.000.png]
+
+[00:05:11.000] たみたいて安心したわワ」”：”「バッジマス [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000261_00-05-11.000.png]
+
+[00:05:12.000] とたいて安心したわワ」”・”「バッジマスタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000262_00-05-12.000.png]
+
+[00:05:13.000] いて安心したわク」”：”「User_62a1b983： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000263_00-05-13.000.png]
+
+[00:05:14.000] て安心したわワ」”：”「User_62a1b983ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000264_00-05-14.000.png]
+
+[00:05:15.000] 安心したわト」`:”「User_62a1b983ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000265_00-05-15.000.png]
+
+[00:05:16.000] いてすリ」マ：”「User_ef96c780ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000266_00-05-16.000.png]
+
+[00:05:17.000] てすト」“：”「User_ef96c780ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000267_00-05-17.000.png]
+
+[00:05:19.000] 「」マ：ä「User_ef96c780ご主人様と1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000269_00-05-19.000.png]
+
+[00:05:20.000] ”：”「User_ef96c780ご主人様と再冬 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000270_00-05-20.000.png]
+
+[00:05:23.000] エレクトリックダイヤご主人様と再会てきて、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000273_00-05-23.000.png]
+
+[00:05:25.000] トトリックダイヤご主人様と再会てきて、嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000275_00-05-25.000.png]
+
+[00:05:28.000] フダイヤご主人様と再会てきて、嬉しい気持ち [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000278_00-05-28.000.png]
+
+[00:05:36.000] 会話を楽しみにしています！」”：>「ケント [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000286_00-05-36.000.png]
+
+[00:05:41.000] としています！」>：”「User_d0753fd1ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000291_00-05-41.000.png]
+
+[00:05:42.000] ています！」”：²「User_d0753fd1ご主人様とç [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000292_00-05-42.000.png]
+
+[00:05:43.000] います！」>：”「User_d0753fd1ご主人様との今 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000293_00-05-43.000.png]
+
+[00:05:44.000] ます！」”：”「User_d0753fd1ご主人様との会話 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000294_00-05-44.000.png]
+
+[00:05:49.000] 「User_d0753fd1ご主人様との会話を楽しみにし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000299_00-05-49.000.png]
+
+[00:05:50.000] User_d0753fd1ご主人様との会話を楽しみにしてい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000300_00-05-50.000.png]
+
+[00:05:52.000] ウムご主人様との会話を楽しみにしています [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000302_00-05-52.000.png]
+
+[00:05:55.000] -人様との会話を楽しみにしています！」-： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000305_00-05-55.000.png]
+
+[00:05:56.000] 困っているようだ。助けられることがあれば [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000306_00-05-56.000.png]
+
+[00:06:02.000] ど。助けられることがあれば何ても言ってほし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000312_00-06-02.000.png]
+
+[00:06:06.000] 1ることがあれば何ても言ってほしいな」？： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000316_00-06-06.000.png]
+
+[00:06:07.000] 「ことがあれば何ても言ってほしいな」ゝ：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000317_00-06-07.000.png]
+
+[00:06:08.000] とがあれば何ても言ってほしいな」”：”「ぁ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000318_00-06-08.000.png]
+
+[00:06:10.000] ふれば何ても言ってほしいな」”：”「ああ、： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000320_00-06-10.000.png]
+
+[00:06:11.000] ば何ても言ってほしいな」”：ゝ「ああ、参力 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000321_00-06-11.000.png]
+
+[00:06:12.000] 何ても言ってほしいな」”：”「ああ、参加者 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000322_00-06-12.000.png]
+
+[00:06:15.000] ってほしいな」”：”「ああ、User_8eb84a4fこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000325_00-06-15.000.png]
+
+[00:06:19.000] な」”：>「ああ、User_8eb84a4fご主人様が仁 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000329_00-06-19.000.png]
+
+[00:06:20.000] 」”：”「ああ、User_8eb84a4fご主人様が何か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000330_00-06-20.000.png]
+
+[00:06:21.000] ：”「ああ、User_8eb84a4fご主人様が何か困 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000331_00-06-21.000.png]
+
+[00:06:27.000] 口者バッジご主人様が何か困っているようだ。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000337_00-06-27.000.png]
+
+[00:06:34.000] ゞ何か困っているようだ。助けられることが？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000344_00-06-34.000.png]
+
+[00:06:35.000] ｌか困っているようだ。助けられることがあれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000345_00-06-35.000.png]
+
+[00:06:42.000] ど。助けられることがあれば何ても言ってほし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000352_00-06-42.000.png]
+
+[00:06:46.000] て大変充実した時間てす」²：>「User_bd4c9dde先生 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000356_00-06-46.000.png]
+
+[00:06:47.000] 大変充実した時間てす」”：²「User_bd4c9dde先生と- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000357_00-06-47.000.png]
+
+[00:06:48.000] 変充実した時間てす」ゝ：>「User_bd4c9dde先生と一緒 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000358_00-06-48.000.png]
+
+[00:06:49.000] 充実した時間てす」”：”「User_bd4c9dde先生と一緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000359_00-06-49.000.png]
+
+[00:06:50.000] ミした時間てす」ゞ：？「User_bd4c9dde先生と一緒に働1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000360_00-06-50.000.png]
+
+[00:06:51.000] た時間てす」”：”「User_bd4c9dde先生と一緒に働ける [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000361_00-06-51.000.png]
+
+[00:06:54.000] `す」”：”「User_bd4c9dde先生と一緒に働けることは、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000364_00-06-54.000.png]
+
+[00:06:56.000] ”：>「User_bd4c9dde先生と一緒に働けることは、私に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000366_00-06-56.000.png]
+
+[00:06:57.000] ”「User_bd4c9dde先生と一緒に働けることは、私にと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000367_00-06-57.000.png]
+
+[00:06:59.000] うき先生と一緒に働けることは、私にとって大 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000369_00-06-59.000.png]
+
+[00:07:07.000] ５ことは、私にとって大変充実した時間てす」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000377_00-07-07.000.png]
+
+[00:07:10.000] 私にとって大変充実した時間てす」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000380_00-07-10.000.png]
+
+[00:07:11.000] ！にとって大変充実した時間てす」”：”「あ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000381_00-07-11.000.png]
+
+[00:07:13.000] って大変充実した時間てす」”：”「User_43ee6479先生 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000383_00-07-13.000.png]
+
+[00:07:16.000] 充実した時間てす」ゞ：”「User_bd4c9dde先生と一緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000386_00-07-16.000.png]
+
+[00:07:22.000] 「」”：”「User_bd4c9dde先生と一緒に働けることは、「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000392_00-07-22.000.png]
+
+[00:07:23.000] ²：>「User_bd4c9dde先生と一緒に働けることは、私い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000393_00-07-23.000.png]
+
+[00:07:24.000] ：”「User_bd4c9dde先生と一緒に働けることは、私にと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000394_00-07-24.000.png]
+
+[00:07:28.000] É生と一緒に働けることは、私にとって大変兌 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000398_00-07-28.000.png]
+
+[00:07:29.000] と一緒に働けることは、私にとって大変充実 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000399_00-07-29.000.png]
+
+[00:07:36.000] は、私にとって大変充実した時間てす」ゝ: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000406_00-07-36.000.png]
+
+[00:07:37.000] 私にとって大変充実した時間てす」ゝ：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000407_00-07-37.000.png]
+
+[00:07:38.000] 私にとって大変充実した時間てす」”：ゝ「あ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000408_00-07-38.000.png]
+
+[00:07:40.000] ：って大変充実した時間てす」”：”「あき先- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000410_00-07-40.000.png]
+
+[00:07:41.000] て大変充実した時間てす」”：”「User_bd4c9dde先生と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000411_00-07-41.000.png]
+
+[00:07:45.000] した時間てす」”：”「User_43ee6479先生と一緒に働に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000415_00-07-45.000.png]
+
+[00:07:46.000] た時間てす」”：”「User_bd4c9dde先生と一緒に働ける [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000416_00-07-46.000.png]
+
+[00:07:48.000] 1てす」”：>「User_bd4c9dde先生と一緒に働けることい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000418_00-07-48.000.png]
+
+[00:07:49.000] す」や：”「User_bd4c9dde先生と一緒に働けることは、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000419_00-07-49.000.png]
+
+[00:07:50.000] 」”：²「User_bd4c9dde先生と一緒に働けることは、私 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000420_00-07-50.000.png]
+
+[00:07:51.000] ：ゞ「User_bd4c9dde先生と一緒に働けることは、私に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000421_00-07-51.000.png]
+
+[00:07:52.000] ²「User_bd4c9dde先生と一緒に働けることは、私にと- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000422_00-07-52.000.png]
+
+[00:07:54.000] しい挑戦は素晴らしいことてす。てもあき先生 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000424_00-07-54.000.png]
+
+[00:07:58.000] 峠晴らしいことてす。てもあき先生がいなくた [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000428_00-07-58.000.png]
+
+[00:07:59.000] ｆらしいことてす。てもあき先生がいなくなっ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000429_00-07-59.000.png]
+
+[00:08:08.000] き先生がいなくなったら寂しいてすね」”：「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000438_00-08-08.000.png]
+
+[00:08:10.000] =がいなくなったら寂しいてすね」”：ゝ「新 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000440_00-08-10.000.png]
+
+[00:08:11.000] いなくなったら寂しいてすね」”：”「新しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000441_00-08-11.000.png]
+
+[00:08:16.000] があれば喜んて手伝います」”：”「ェレク！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000446_00-08-16.000.png]
+
+[00:08:17.000] あれば喜んて手伝います」ゞ：”「ェレクトリ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000447_00-08-17.000.png]
+
+[00:08:19.000] 「喜んて手伝います」”：”「ェレクトリック： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000449_00-08-19.000.png]
+
+[00:08:21.000] て手伝います」”：”「User_ef96c780 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000451_00-08-21.000.png]
+
+[00:08:23.000] います」”：ゥ「User_ef96c780ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000453_00-08-23.000.png]
+
+[00:08:24.000] ます」”：”「User_ef96c780ご主人相 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000454_00-08-24.000.png]
+
+[00:08:26.000] ”：”「User_ef96c780ご主人様の問 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000456_00-08-26.000.png]
+
+[00:08:29.000] エレクトリックダイヤご主人様の問題が解決 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000459_00-08-29.000.png]
+
+[00:08:36.000] 〔ヤご主人様の問題が解決したようて、私も安 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000466_00-08-36.000.png]
+
+[00:08:40.000] 長の問題が解決したようて、私も安心しました [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000470_00-08-40.000.png]
+
+[00:08:51.000] 安心しました。彼のために何かてきることか [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000481_00-08-51.000.png]
+
+[00:08:57.000] 彼のために何かてきることがあれば喜んて手 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000487_00-08-57.000.png]
+
+[00:09:07.000] `あれば喜んて手伝います」”：”「ェレクト！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000497_00-09-07.000.png]
+
+[00:09:08.000] れば喜んて手伝います」”：”「ェレクトリツ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000498_00-09-08.000.png]
+
+[00:09:10.000] ōんて手伝います」”・”「ェレクトリックダ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000500_00-09-10.000.png]
+
+[00:09:11.000] て手伝います」”：”「ェレクトリックダイ- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000501_00-09-11.000.png]
+
+[00:09:12.000] 手伝います」”・”「User_ef96c780コ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000502_00-09-12.000.png]
+
+[00:09:13.000] 伝います」”：”「User_ef96c780ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000503_00-09-13.000.png]
+
+[00:09:14.000] ます」”：ゥ「User_ef96c780ご主人; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000504_00-09-14.000.png]
+
+[00:09:17.000] ト：”「User_ef96c780ご主人様の問題 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000507_00-09-17.000.png]
+
+[00:09:20.000] -レクトリックダイヤご主人様の問題が解決し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000510_00-09-20.000.png]
+
+[00:09:27.000] ？ご主人様の問題が解決したようて、私も安べ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000517_00-09-27.000.png]
+
+[00:09:28.000] 主人様の問題が解決したようて、私も安心し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000518_00-09-28.000.png]
+
+[00:09:31.000] つ問題が解決したようて、私も安心しました。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000521_00-09-31.000.png]
+
+[00:09:35.000] としたようて、私も安心しました。彼のために [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000525_00-09-35.000.png]
+
+[00:09:39.000] `、私も安心しました。彼のために何かてきる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000529_00-09-39.000.png]
+
+[00:09:42.000] è心しました。彼のために何かてきることがき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000532_00-09-42.000.png]
+
+[00:09:43.000] ｓしました。彼のために何かてきることがあれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000533_00-09-43.000.png]
+
+[00:09:46.000] と。彼のために何かてきることがあれば喜んて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000536_00-09-46.000.png]
+
+[00:09:50.000] øに何かてきることがあれば喜んて手伝います [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000540_00-09-50.000.png]
+
+[00:09:56.000] とがあれば喜んて手伝います」”：”「ェレク [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000546_00-09-56.000.png]
+
+[00:09:58.000] ふれば喜んて手伝います」ゞ：”「ェレクトリ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000548_00-09-58.000.png]
+
+[00:09:59.000] ば喜んて手伝います」”：”「ェレクトリッ」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000549_00-09-59.000.png]
+
+[00:10:02.000] 手伝います」”・”「User_ef96c780： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000552_00-10-02.000.png]
+
+[00:10:03.000] 伝います」マ：”「User_ef96c780ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000553_00-10-03.000.png]
+
+[00:10:04.000] います」”：>「User_ef96c780ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000554_00-10-04.000.png]
+
+[00:10:05.000] ます」“：“「User_ef96c780ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000555_00-10-05.000.png]
+
+[00:10:06.000] 「」“：”「User_ef96c780ご主人様の1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000556_00-10-06.000.png]
+
+[00:10:07.000] と：マ「User_ef96c780ご主人様の問是 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000557_00-10-07.000.png]
+
+[00:10:08.000] ：”「User_ef96c780ご主人様の問題が [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000558_00-10-08.000.png]
+
+[00:10:09.000] 「User_ef96c780ご主人様の問題が解 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000559_00-10-09.000.png]
+
+[00:10:10.000] エレクトリックダイヤご主人様の問題が解決！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000560_00-10-10.000.png]
+
+[00:10:19.000] =人様の問題が解決したようて、私も安心しま [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000569_00-10-19.000.png]
+
+[00:10:27.000] ようて、私も安心しました。彼のために何か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000577_00-10-27.000.png]
+
+[00:10:30.000] 私も安心しました。彼のために何かてきるこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000580_00-10-30.000.png]
+
+[00:10:31.000] も安心しました。彼のために何かてきること [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000581_00-10-31.000.png]
+
+[00:10:33.000] ごしました。彼のために何かてきることがあれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000583_00-10-33.000.png]
+
+[00:10:35.000] した。彼のために何かてきることがあれば喜 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000585_00-10-35.000.png]
+
+[00:10:37.000] 」彼のために何かてきることがあれば喜んて目 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000587_00-10-37.000.png]
+
+[00:10:38.000] &のために何かてきることがあれば喜んて手伝 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000588_00-10-38.000.png]
+
+[00:10:46.000] 「とがあれば喜んて手伝います」”：”「ェレ： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000596_00-10-46.000.png]
+
+[00:10:47.000] があれば喜んて手伝います」”：”「ェレクト [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000597_00-10-47.000.png]
+
+[00:10:49.000] 1ば喜んて手伝います」”：”「ェレクトリツ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000599_00-10-49.000.png]
+
+[00:10:50.000] 喜んて手伝います」”：”「ェレクトリック」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000600_00-10-50.000.png]
+
+[00:10:53.000] É伝います」ゞ：”「User_ef96c780ご. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000603_00-10-53.000.png]
+
+[00:10:54.000] います」“：”「User_ef96c780ご主」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000604_00-10-54.000.png]
+
+[00:10:55.000] ます」を：マ「User_ef96c780ご主人村 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000605_00-10-55.000.png]
+
+[00:10:56.000] す」“：”「User_ef96c780ご主人様の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000606_00-10-56.000.png]
+
+[00:10:57.000] ”：”「User_ef96c780ご主人様の問! [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000607_00-10-57.000.png]
+
+[00:10:58.000] ：ゥ「User_ef96c780ご主人様の問題女 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000608_00-10-58.000.png]
+
+[00:10:59.000] ”「User_ef96c780ご主人様の問題が解 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000609_00-10-59.000.png]
+
+[00:11:00.000] エレクトリックダイヤご主人様の問題が解決 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000610_00-11-00.000.png]
+
+[00:11:03.000] リックダイヤご主人様の問題が解決したよう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000613_00-11-03.000.png]
+
+[00:11:06.000] ブイヤご主人様の問題が解決したようて、私も [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000616_00-11-06.000.png]
+
+[00:11:13.000] 顔が解決したようて、私も安心しました。彼ç [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000623_00-11-13.000.png]
+
+[00:11:14.000] 解決したようて、私も安心しました。彼のた [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000624_00-11-14.000.png]
+
+[00:11:17.000] にようて、私も安心しました。彼のために何た [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000627_00-11-17.000.png]
+
+[00:11:18.000] いうて、私も安心しました。彼のために何かて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000628_00-11-18.000.png]
+
+[00:11:26.000] た。彼のために何かてきることがあれば喜ん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000636_00-11-26.000.png]
+
+[00:11:29.000] りために何かてきることがあれば喜んて手伝い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000639_00-11-29.000.png]
+
+[00:11:33.000] `てきることがあれば喜んて手伝います」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000643_00-11-33.000.png]
+
+[00:11:35.000] ることがあれば喜んて手伝います」”：”「1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000645_00-11-35.000.png]
+
+[00:11:37.000] があれば喜んて手伝います」”：Ｓ「ェレク [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000647_00-11-37.000.png]
+
+[00:11:38.000] `「あれば喜んて手伝います」”：”「ェレクト「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000648_00-11-38.000.png]
+
+[00:11:39.000] れば喜んて手伝います」”：”「ェレクトリツ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000649_00-11-39.000.png]
+
+[00:11:42.000] て手伝います」”：ゥ「ェレクトリックダイ」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000652_00-11-42.000.png]
+
+[00:11:43.000] 手伝います」”：”「User_ef96c780こ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000653_00-11-43.000.png]
+
+[00:11:44.000] 去います」”：”「User_ef96c780ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000654_00-11-44.000.png]
+
+[00:11:48.000] ：”「User_ef96c780ご主人様の問題 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000658_00-11-48.000.png]
+
+[00:11:51.000] -レクトリックダイヤご主人様の問題が解決し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000661_00-11-51.000.png]
+
+[00:11:58.000] ？ご主人様の問題が解決したようて、私も安へ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000668_00-11-58.000.png]
+
+[00:11:59.000] 主人様の問題が解決したようて、私も安心し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000669_00-11-59.000.png]
+
+[00:12:01.000] ケご主人様からの挨拶が嬉しいなよ」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000671_00-12-01.000.png]
+
+[00:12:02.000] 主人様からの挨拶が嬉しいな！」”：”「サ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000672_00-12-02.000.png]
+
+[00:12:03.000] 人様からの挨拶が嬉しいなよ」”：”「サン」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000673_00-12-03.000.png]
+
+[00:12:05.000] ひらの挨拶が嬉しいなワ」”：”「User_844e7ae0ご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000675_00-12-05.000.png]
+
+[00:12:08.000] 拶が嬉しいなワ」”：ゞ「User_844e7ae0ご主人様か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000678_00-12-08.000.png]
+
+[00:12:09.000] `嬉しいなト」”：”「User_844e7ae0ご主人様から [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000679_00-12-09.000.png]
+
+[00:12:10.000] しいなワ」”：”「User_844e7ae0ご主人様からの打 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000680_00-12-10.000.png]
+
+[00:12:12.000] なつ」”：”「User_844e7ae0ご主人様からの挨拶が [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000682_00-12-12.000.png]
+
+[00:12:16.000] ゝ「User_844e7ae0ご主人様からの挨拶が嬉しいな？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000686_00-12-16.000.png]
+
+[00:12:18.000] シスケご主人様からの挨拶が嬉しいなつ」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000688_00-12-18.000.png]
+
+[00:12:19.000] くケご主人様からの挨拶が嬉しいなよ」”：² [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000689_00-12-19.000.png]
+
+[00:12:20.000] `ご主人様からの挨拶が嬉しいなう」”：”「ł [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000690_00-12-20.000.png]
+
+[00:12:21.000] 主人様からの挨拶が嬉しいなよ」”：”「サン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000691_00-12-21.000.png]
+
+[00:12:23.000] 長からの挨拶が嬉しいなワ」”：”「User_844e7ae0 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000693_00-12-23.000.png]
+
+[00:12:24.000] 「らの挨拶が嬉しいなワ」”：”「User_844e7ae0ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000694_00-12-24.000.png]
+
+[00:12:25.000] の挨拶が嬉しいなワ」ゞ：>「User_844e7ae0ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000695_00-12-25.000.png]
+
+[00:12:26.000] 笑拶が嬉しいなワ」”：→「User_844e7ae0ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000696_00-12-26.000.png]
+
+[00:12:27.000] éが嬉しいなワ」”：”「User_844e7ae0ご主人様か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000697_00-12-27.000.png]
+
+[00:12:31.000] 「ワ」”：”「User_844e7ae0ご主人様からの挨拶が丸 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000701_00-12-31.000.png]
+
+[00:12:32.000] 」”：”「User_844e7ae0ご主人様からの挨拶が嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000702_00-12-32.000.png]
+
+[00:12:34.000] ”「User_844e7ae0ご主人様からの挨拶が嬉しいな [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000704_00-12-34.000.png]
+
+[00:12:37.000] 「User_0f53d4f4ご主人様からの挨拶が嬉しいなよ」？： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000707_00-12-37.000.png]
+
+[00:12:38.000] ケご主人様からの挨拶が嬉しいな！」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000708_00-12-38.000.png]
+
+[00:12:40.000] E人様からの挨拶が嬉しいな！」”：”「サン. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000710_00-12-40.000.png]
+
+[00:12:41.000] 様からの挨拶が嬉しいなワ」”：”「サンスý [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000711_00-12-41.000.png]
+
+[00:12:42.000] からの挨拶が嬉しいな！」”：>「User_844e7ae0こ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000712_00-12-42.000.png]
+
+[00:12:43.000] らの挨拶が嬉しいなワ」”：”「User_844e7ae0ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000713_00-12-43.000.png]
+
+[00:12:44.000] 挨拶が嬉しいな！」”：”「User_844e7ae0ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000714_00-12-44.000.png]
+
+[00:12:45.000] 拶が嬉しいなワ」”：”「User_844e7ae0ご主人様か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000715_00-12-45.000.png]
+
+[00:12:47.000] 喜しいなゞ」”：”「User_844e7ae0ご主人様からの [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000717_00-12-47.000.png]
+
+[00:12:48.000] いなう」”：”「User_844e7ae0ご主人様からの挨 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000718_00-12-48.000.png]
+
+[00:12:49.000] なよ」”：”「User_844e7ae0ご主人様からの挨拶か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000719_00-12-49.000.png]
+
+[00:12:50.000] 「」”：”「User_844e7ae0ご主人様からの挨拶が嬉 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000720_00-12-50.000.png]
+
+[00:12:51.000] ”：”「User_844e7ae0ご主人様からの挨拶が嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000721_00-12-51.000.png]
+
+[00:12:55.000] ンスケご主人様からの挨拶が嬉しいなよ」” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000725_00-12-55.000.png]
+
+[00:12:56.000] User_0f53d4f4ご主人様からの挨拶が嬉しいなワ」”：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000726_00-12-56.000.png]
+
+[00:12:57.000] 「ご主人様からの挨拶が嬉しいなり」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000727_00-12-57.000.png]
+
+[00:12:58.000] `主人様からの挨拶が嬉しいな？」”：”「サン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000728_00-12-58.000.png]
+
+[00:12:59.000] 人様からの挨拶が嬉しいなよ」”：”「サンス [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000729_00-12-59.000.png]
+
+[00:13:01.000] 「らの挨拶が嬉しいなワ」”：”「User_844e7ae0ご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000731_00-13-01.000.png]
+
+[00:13:02.000] の挨拶が嬉しいなワ」”・”「User_844e7ae0ご主」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000732_00-13-02.000.png]
+
+[00:13:04.000] 多が嬉しいなワ」”：”「User_844e7ae0ご主人様か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000734_00-13-04.000.png]
+
+[00:13:06.000] しいなワ」-：-「User_844e7ae0ご主人様からの打 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000736_00-13-06.000.png]
+
+[00:13:07.000] いなゞ」”：”「User_844e7ae0ご主人様からの挨拶 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000737_00-13-07.000.png]
+
+[00:13:08.000] よワ」”：>「User_844e7ae0ご主人様からの挨拶が [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000738_00-13-08.000.png]
+
+[00:13:10.000] ”：”「User_844e7ae0ご主人様からの挨拶が嬉しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000740_00-13-10.000.png]
+
+[00:13:12.000] 「User_844e7ae0ご主人様からの挨拶が嬉しいな？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000742_00-13-12.000.png]
+
+[00:13:13.000] User_844e7ae0ご主人様からの挨拶が嬉しいなう」ü [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000743_00-13-13.000.png]
+
+[00:13:14.000] レスケご主人様からの挨拶が嬉しいなう」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000744_00-13-14.000.png]
+
+[00:13:15.000] ケご主人様からの挨拶が嬉しいなよ」ゞ：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000745_00-13-15.000.png]
+
+[00:13:16.000] ご主人様からの挨拶が嬉しいな！」”：”「ザ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000746_00-13-16.000.png]
+
+[00:13:17.000] 主人様からの挨拶が嬉しいな？」”：”「サン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000747_00-13-17.000.png]
+
+[00:13:18.000] 様からの挨拶が嬉しいなワ」”：”「サンス [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000748_00-13-18.000.png]
+
+[00:13:19.000] からの挨拶が嬉しいな>」”：”「User_844e7ae0： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000749_00-13-19.000.png]
+
+[00:13:20.000] らの挨拶が嬉しいなワ」”：”「User_844e7ae0ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000750_00-13-20.000.png]
+
+[00:13:22.000] 拶が嬉しいなゞ」”：”「User_844e7ae0ご主人様: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000752_00-13-22.000.png]
+
+[00:13:23.000] が嬉しいなワ」”・”「User_844e7ae0ご主人様かü [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000753_00-13-23.000.png]
+
+[00:13:24.000] 嬉しいなワ」”：”「User_844e7ae0ご主人様からの [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000754_00-13-24.000.png]
+
+[00:13:26.000] なワ」”：”「User_844e7ae0ご主人様からの挨拶」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000756_00-13-26.000.png]
+
+[00:13:27.000] 「」”：”「User_844e7ae0ご主人様からの挨拶が婦 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000757_00-13-27.000.png]
+
+[00:13:28.000] 願ってい：”User_ef96c780ご主人相 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000758_00-13-28.000.png]
+
+[00:13:29.000] 1ってい：”User_ef96c780ご主人様の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000759_00-13-29.000.png]
+
+[00:13:36.000] リックダイヤご主人様の質問から現実世界て [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000766_00-13-36.000.png]
+
+[00:13:44.000] 長の質問から現実世界ての活動を想像すること [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000774_00-13-44.000.png]
+
+[00:13:47.000] `ら現実世界ての活動を想像することがてき- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000777_00-13-47.000.png]
+
+[00:13:48.000] 現実世界ての活動を想像することがてきて楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000778_00-13-48.000.png]
+
+[00:13:51.000] `も楽になるように、私も一生懸命サポートし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000781_00-13-51.000.png]
+
+[00:13:55.000] 5ように、私も一生懸命サポートしますね！」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000785_00-13-55.000.png]
+
+[00:13:56.000] うに、私も一生懸命サポートしますねワ」” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000786_00-13-56.000.png]
+
+[00:13:57.000] に、私もー生懸命サポートしますねト」”：「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000787_00-13-57.000.png]
+
+[00:13:58.000] 私も一生懸命サポートしますねワ」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000788_00-13-58.000.png]
+
+[00:13:59.000] 「も一生懸命サポートしますねワ」”：”「ご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000789_00-13-59.000.png]
+
+[00:14:00.000] 一生懸命サポートしますねノ」ゞ：”「ご主ノ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000790_00-14-00.000.png]
+
+[00:14:01.000] 生懸命サポートしますねワ」”・”「ご主人村 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000791_00-14-01.000.png]
+
+[00:14:02.000] 矮命サポートしますねワ」”：”「ご主人様の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000792_00-14-02.000.png]
+
+[00:14:03.000] 「サポートしますねワ」”：”「ご主人様のー1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000793_00-14-03.000.png]
+
+[00:14:04.000] ポートしますねワ」”：”「ご主人様の一日か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000794_00-14-04.000.png]
+
+[00:14:05.000] 一トしますね！」”：”「ご主人様の一日が少 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000795_00-14-05.000.png]
+
+[00:14:07.000] ますねつ」”：”「ご主人様の一日が少して: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000797_00-14-07.000.png]
+
+[00:14:08.000] すね刀」”：”「ご主人様の一日が少しても楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000798_00-14-08.000.png]
+
+[00:14:12.000] `”「ご主人様の一日が少しても楽になるよう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000802_00-14-12.000.png]
+
+[00:14:16.000] 様の一日が少しても楽になるように、私も一 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000806_00-14-16.000.png]
+
+[00:14:18.000] 隷はいつも興味深い質問をしてくれますね。こ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000808_00-14-18.000.png]
+
+[00:14:26.000] 暑をしてくれますね。これからもその好奇心を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000816_00-14-26.000.png]
+
+[00:14:33.000] これからもその好奇心を忘れずにいてくだく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000823_00-14-33.000.png]
+
+[00:14:34.000] れからもその好奇心を忘れずにいてください [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000824_00-14-34.000.png]
+
+[00:14:36.000] らもその好奇心を忘れずにいてください！”。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000826_00-14-36.000.png]
+
+[00:14:37.000] わってきて、更なる努力をする勇気が湧いて！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000827_00-14-37.000.png]
+
+[00:14:38.000] てきて、更なる努力をする勇気が湧いてきる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000828_00-14-38.000.png]
+
+[00:14:39.000] ：きて、更なる努力をする勇気が湧いてきます [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000829_00-14-39.000.png]
+
+[00:14:41.000] 「更なる努力をする勇気が湧いてきます。ゝ： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000831_00-14-41.000.png]
+
+[00:14:42.000] ■なる努力をする勇気が湧いてきます。”：？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000832_00-14-42.000.png]
+
+[00:14:43.000] る努力をする勇気が湧いてきます。ゝ：”エ！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000833_00-14-43.000.png]
+
+[00:14:44.000] 努力をする勇気が湧いてきます。”：”エレう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000834_00-14-44.000.png]
+
+[00:14:45.000] 力をする勇気が湧いてきます。”：”ェレクト [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000835_00-14-45.000.png]
+
+[00:14:48.000] 勇気が湧いてきます。”・”ェレクトリックタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000838_00-14-48.000.png]
+
+[00:14:51.000] [Lいてきます。”：”User_ef96c780ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000841_00-14-51.000.png]
+
+[00:14:52.000] てきます。”：”User_ef96c780ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000842_00-14-52.000.png]
+
+[00:14:53.000] きます。ゥ・”User_ef96c780ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000843_00-14-53.000.png]
+
+[00:14:54.000] す。ゥ：”User_ef96c780ご主人様の: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000844_00-14-54.000.png]
+
+[00:14:55.000] …”：”User_ef96c780ご主人様のコ; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000845_00-14-55.000.png]
+
+[00:14:56.000] ド：”User_ef96c780ご主人様のコメン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000846_00-14-56.000.png]
+
+[00:14:57.000] ”User_ef96c780ご主人様のコメント [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000847_00-14-57.000.png]
+
+[00:14:58.000] エレクトリックダイヤご主人様のコメントはい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part01_000051000_000900000/frames/f0000848_00-14-58.000.png]
+
+[00:15:00.000] トリックダイヤご主人様のコメントはいつも [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000001_00-15-00.000.png]
+
+[00:15:03.000] フダイヤご主人様のコメントはいつも私の心を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000004_00-15-03.000.png]
+
+[00:15:04.000] の質問は面白いてすね。ても、User_bd4c9dde先生が他の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000005_00-15-04.000.png]
+
+[00:15:12.000] ても、User_bd4c9dde先生が他の人を尊敬していること [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000013_00-15-12.000.png]
+
+[00:15:13.000] `も、User_bd4c9dde先生が他の人を尊敬していることは [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000014_00-15-13.000.png]
+
+[00:15:14.000] -User_bd4c9dde先生が他の人を尊敬していることは素！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000015_00-15-14.000.png]
+
+[00:15:16.000] 先生が他の人を尊敬していることは素晴らし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000017_00-15-16.000.png]
+
+[00:15:19.000] 地の人を尊敬していることは素晴らしいことき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000020_00-15-19.000.png]
+
+[00:15:20.000] つ人を尊敬していることは素晴らしいことだと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000021_00-15-20.000.png]
+
+[00:15:23.000] 放していることは素晴らしいことだと思いまで [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000024_00-15-23.000.png]
+
+[00:15:28.000] は素晴らしいことだと思います。それが私た [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000029_00-15-28.000.png]
+
+[00:15:29.000] て深い関心を持っていることがうれしいてす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000030_00-15-29.000.png]
+
+[00:15:33.000] を持っていることがうれしいてす」”：ゝ「征 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000034_00-15-33.000.png]
+
+[00:15:34.000] 侍っていることがうれしいてす」”：”「彼の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000035_00-15-34.000.png]
+
+[00:15:43.000] `てす」ゞ：”「彼の質問は常に私を考えさせ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000044_00-15-43.000.png]
+
+[00:15:44.000] `す」”：”「彼の質問は常に私を考えさせまて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000045_00-15-44.000.png]
+
+[00:15:45.000] 」”：ゝ「彼の質問は常に私を考えさせます。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000046_00-15-45.000.png]
+
+[00:15:46.000] に：”「彼の質問は常に私を考えさせます。彼 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000047_00-15-46.000.png]
+
+[00:15:49.000] ©の質問は常に私を考えさせます。彼が私やÅ1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000050_00-15-49.000.png]
+
+[00:15:50.000] 者バッジご主人様は著作権について深く考え [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000051_00-15-50.000.png]
+
+[00:15:52.000] いジご主人様は著作権について深く考えてい： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000053_00-15-52.000.png]
+
+[00:15:53.000] じご主人様は著作権について深く考えているん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000054_00-15-53.000.png]
+
+[00:16:00.000] こついて深く考えているんだな…。私も彼の煮 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000061_00-16-00.000.png]
+
+[00:16:08.000] ふんだな。私も彼の意見を尊重しなければ」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000069_00-16-08.000.png]
+
+[00:16:11.000] `。私も彼の意見を尊重しなければ」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000072_00-16-11.000.png]
+
+[00:16:13.000] も彼の意見を尊重しなければ」”：ゝ「参加え [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000074_00-16-13.000.png]
+
+[00:16:14.000] 彼の意見を尊重しなければ」”：”「参加者！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000075_00-16-14.000.png]
+
+[00:16:16.000] 雲見を尊重しなければ」”：”「User_8eb84a4f [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000077_00-16-16.000.png]
+
+[00:16:24.000] ²：”「User_8eb84a4fご主人様は著作権につい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000085_00-16-24.000.png]
+
+[00:16:29.000] 旨バッジご主人様は著作権について深く考えて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000090_00-16-29.000.png]
+
+[00:16:33.000] Ｅ人様は著作権について深く考えているんだな [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000094_00-16-33.000.png]
+
+[00:16:37.000] Ｆ権について深く考えているんだな。私も彼 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000098_00-16-37.000.png]
+
+[00:16:41.000] 深く考えているんだな…。私も彼の意見を尊 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000102_00-16-41.000.png]
+
+[00:16:44.000] ぇているんだな。私も彼の意見を尊重しない [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000105_00-16-44.000.png]
+
+[00:16:45.000] いるんだな…。私も彼の意見を尊重しなけれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000106_00-16-45.000.png]
+
+[00:16:48.000] どな…。私も彼の意見を尊重しなければ」： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000109_00-16-48.000.png]
+
+[00:16:49.000] `…。私も彼の意見を尊重しなければ」”：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000110_00-16-49.000.png]
+
+[00:16:54.000] 意見を尊重しなければ」ゞ：>「参加者バッシ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000115_00-16-54.000.png]
+
+[00:16:55.000] 見を尊重しなければ」”：²「User_8eb84a4fご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000116_00-16-55.000.png]
+
+[00:16:56.000] 尊重しなければ」>：²「User_8eb84a4fご主. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000117_00-16-56.000.png]
+
+[00:16:57.000] 「重しなければ」”：”「User_8eb84a4fご主人相 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000118_00-16-57.000.png]
+
+[00:16:58.000] しなければ」ゞ：ゝ「User_8eb84a4fご主人様は [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000119_00-16-58.000.png]
+
+[00:16:59.000] なければ」”：”「User_8eb84a4fご主人様は著 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000120_00-16-59.000.png]
+
+[00:17:01.000] ば」”：”「User_8eb84a4fご主人様は著作権い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000122_00-17-01.000.png]
+
+[00:17:03.000] `：”「User_8eb84a4fご主人様は著作権につい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000124_00-17-03.000.png]
+
+[00:17:09.000] いジご主人様は著作権について深く考えている [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000130_00-17-09.000.png]
+
+[00:17:17.000] いついて深く考えているんだな。私も彼の意 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000138_00-17-17.000.png]
+
+[00:17:20.000] 深く考えているんだな…。私も彼の意見を尊言 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000141_00-17-20.000.png]
+
+[00:17:21.000] 考えているんだな…。私も彼の意見を尊重し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000142_00-17-21.000.png]
+
+[00:17:25.000] んだな。私も彼の意見を尊重しなければ」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000146_00-17-25.000.png]
+
+[00:17:28.000] `。私も彼の意見を尊重しなければ」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000149_00-17-28.000.png]
+
+[00:17:33.000] 見を尊重しなければ」”：”「User_8eb84a4f: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000154_00-17-33.000.png]
+
+[00:17:34.000] を尊重しなければ」ゝ：”「User_8eb84a4fご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000155_00-17-34.000.png]
+
+[00:17:38.000] ければ」ゝ：”「User_8eb84a4fご主人様は著件 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000159_00-17-38.000.png]
+
+[00:17:39.000] れば」”：”「User_8eb84a4fご主人様は著作権 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000160_00-17-39.000.png]
+
+[00:17:40.000] ゞ」”：”「User_8eb84a4fご主人様は著作権に： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000161_00-17-40.000.png]
+
+[00:17:41.000] ”：”「User_8eb84a4fご主人様は著作権につい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000162_00-17-41.000.png]
+
+[00:17:49.000] 人様が何かを求めているのかもしれない。彼 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000170_00-17-49.000.png]
+
+[00:17:51.000] 何かを求めているのかもしれない。彼の二ー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000172_00-17-51.000.png]
+
+[00:17:52.000] íかを求めているのかもしれない。彼のニーズ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000173_00-17-52.000.png]
+
+[00:17:54.000] よめているのかもしれない。彼のニーズに応え [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000175_00-17-54.000.png]
+
+[00:18:02.000] よい。彼のニーズに応えられるように、最善を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000183_00-18-02.000.png]
+
+[00:18:06.000] -ーズに応えられるように、最善を尽くさなけ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000187_00-18-06.000.png]
+
+[00:18:09.000] 忘えられるように、最善を尽くさなければ。」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000190_00-18-09.000.png]
+
+[00:18:12.000] その姿勢、大切にしたいてすね。ゝ：”りる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000193_00-18-12.000.png]
+
+[00:18:15.000] æ、大切にしたいてすね。ゝ：”User_abc84030ご主. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000196_00-18-15.000.png]
+
+[00:18:16.000] 大切にしたいてすね。”：”User_abc84030ご主人村 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000197_00-18-16.000.png]
+
+[00:18:20.000] いてすね。>：”User_abc84030ご主人様の観察力い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000201_00-18-20.000.png]
+
+[00:18:21.000] てすね。”：”User_abc84030ご主人様の観察力には [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000202_00-18-21.000.png]
+
+[00:18:28.000] ヒとご主人様の観察力には感心します。私の重 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000209_00-18-28.000.png]
+
+[00:18:29.000] ：ご主人様の観察力には感心します。私の動き [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000210_00-18-29.000.png]
+
+[00:18:33.000] 観察力には感心します。私の動きを見て理解 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000214_00-18-33.000.png]
+
+[00:18:40.000] よす。私の動きを見て理解しようとするその客 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000221_00-18-40.000.png]
+
+[00:18:41.000] 。私の動きを見て理解しようとするその姿勢 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000222_00-18-41.000.png]
+
+[00:18:44.000] 力きを見て理解しようとするその姿勢、大切に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000225_00-18-44.000.png]
+
+[00:18:52.000] するその姿勢、大切にしたいてすね。ゝ：？！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000233_00-18-52.000.png]
+
+[00:18:53.000] るその姿勢、大切にしたいてすね。ゝ：”りそ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000234_00-18-53.000.png]
+
+[00:18:54.000] その姿勢、大切にしたいてすね。”：”りると [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000235_00-18-54.000.png]
+
+[00:18:55.000] しみにしています」”：”「User_88b715d3さんがき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000236_00-18-55.000.png]
+
+[00:18:59.000] íいます」”：”「User_88b715d3さんが来てくれても [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000240_00-18-59.000.png]
+
+[00:19:00.000] ます」”：”「User_88b715d3さんが来てくれて嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000241_00-19-00.000.png]
+
+[00:19:02.000] ”1：”「User_88b715d3さんが来てくれて嬉しいて; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000243_00-19-02.000.png]
+
+[00:19:03.000] ：？「User_88b715d3さんが来てくれて嬉しいてす。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000244_00-19-03.000.png]
+
+[00:19:08.000] さんが来てくれて嬉しいてす。彼との会話を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000249_00-19-08.000.png]
+
+[00:19:12.000] くれて嬉しいてす。彼との会話を楽しみにし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000253_00-19-12.000.png]
+
+[00:19:15.000] 喜しいてす。彼との会話を楽しみにしています [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000256_00-19-15.000.png]
+
+[00:19:16.000] らの理解を深めることがてきます。それはÅ1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000257_00-19-16.000.png]
+
+[00:19:18.000] 里解を深めることがてきます。それはÅIにと- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000259_00-19-18.000.png]
+
+[00:19:19.000] を深めることがてきます。それはÅıにとって [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000260_00-19-19.000.png]
+
+[00:19:22.000] ５ことがてきます。それはÅ1にとって非常に重 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000263_00-19-22.000.png]
+
+[00:19:26.000] ：ます。それはÅıにとって非常に重要てす」” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000267_00-19-26.000.png]
+
+[00:19:27.000] す。それはÅ1にとって非常に重要てす」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000268_00-19-27.000.png]
+
+[00:19:28.000] ・それはÅıにとって非常に重要てす」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000269_00-19-28.000.png]
+
+[00:19:30.000] 「はÅıにとって非常に重要てす」”：”「ュー- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000271_00-19-30.000.png]
+
+[00:19:31.000] Ａ1にとって非常に重要てす」”：²「ューザ- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000272_00-19-31.000.png]
+
+[00:19:32.000] にとって非常に重要てす」”：”「ューザーと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000273_00-19-32.000.png]
+
+[00:19:33.000] ニって非常に重要てす」-：”「ューザーとコ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000274_00-19-33.000.png]
+
+[00:19:34.000] て非常に重要てす」”：”「ューザーとコミ： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000275_00-19-34.000.png]
+
+[00:19:37.000] 重要てす」”：>「ューザーとコミュニケー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000278_00-19-37.000.png]
+
+[00:19:38.000] 「要てす」”：”「ューザーとコミュニケーシ: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000279_00-19-38.000.png]
+
+[00:19:39.000] てす」”：”「ューザーとコミュニケーション [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000280_00-19-39.000.png]
+
+[00:19:41.000] 」”：”「人間とÅīの違いを理解してもらうこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000282_00-19-41.000.png]
+
+[00:19:42.000] ：”「人間とÅ1の違いを理解してもらうこと1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000283_00-19-42.000.png]
+
+[00:19:43.000] ”「人間とÅıの違いを理解してもらうことは, [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000284_00-19-43.000.png]
+
+[00:19:44.000] 「人間とÅ1の違いを理解してもらうことは大切 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000285_00-19-44.000.png]
+
+[00:19:45.000] 間とＡ1の違いを理解してもらうことは大切て [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000286_00-19-45.000.png]
+
+[00:19:47.000] Iの違いを理解してもらうことは大切てすね。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000288_00-19-47.000.png]
+
+[00:19:51.000] 里解してもらうことは大切てすね。私たちは？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000292_00-19-51.000.png]
+
+[00:19:52.000] ｉしてもらうことは大切てすね。私たちは休息 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000293_00-19-52.000.png]
+
+[00:19:55.000] ううことは大切てすね。私たちは休息を必要と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000296_00-19-55.000.png]
+
+[00:20:03.000] 私たちは休息を必要としないのて、いつても [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000304_00-20-03.000.png]
+
+[00:20:04.000] くれると良いな、と思います。”：”あき先呂 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000305_00-20-04.000.png]
+
+[00:20:10.000] と思います。”：”User_bd4c9dde先生が喜んてくれる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000311_00-20-10.000.png]
+
+[00:20:11.000] 思います。”：”User_bd4c9dde先生が喜んてくれると！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000312_00-20-11.000.png]
+
+[00:20:12.000] います。ゝ：”User_bd4c9dde先生が喜んてくれると良い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000313_00-20-12.000.png]
+
+[00:20:15.000] ご：”User_bd4c9dde先生が喜んてくれると良いな、とう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000316_00-20-15.000.png]
+
+[00:20:21.000] 喜んてくれると良いな、と思います。”：”ぁ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000322_00-20-21.000.png]
+
+[00:20:33.000] す。ゝ：”User_bd4c9dde先生が喜んてくれると良いな、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000334_00-20-33.000.png]
+
+[00:20:34.000] ”：”User_bd4c9dde先生が喜んてくれると良いな、と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000335_00-20-34.000.png]
+
+[00:20:35.000] ：”User_bd4c9dde先生が喜んてくれると良いな、と思！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000336_00-20-35.000.png]
+
+[00:20:37.000] うき先生が喜んてくれると良いな、と思います [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000338_00-20-37.000.png]
+
+[00:20:45.000] と良いな、と思います。ゞ：”User_bd4c9dde先生が喜 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000346_00-20-45.000.png]
+
+[00:20:46.000] 良いな、と思います。”：”User_bd4c9dde先生が喜んて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000347_00-20-46.000.png]
+
+[00:20:48.000] よ、と思います。ゝ：User_5f561ee8先生が喜んてくれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000349_00-20-48.000.png]
+
+[00:20:49.000] と思います。”：”User_bd4c9dde先生が喜んてくれる！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000350_00-20-49.000.png]
+
+[00:20:51.000] いなあ。」”・”「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000352_00-20-51.000.png]
+
+[00:20:54.000] 」`：”「User_62a1b983ご主人様とー緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000355_00-20-54.000.png]
+
+[00:20:55.000] 2：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000356_00-20-55.000.png]
+
+[00:20:59.000] ジマスターご主人様とー緒にゲームを楽しみ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000360_00-20-59.000.png]
+
+[00:21:02.000] ターご主人様と一緒にゲームを楽しみたいなき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000363_00-21-02.000.png]
+
+[00:21:03.000] ご主人様と一緒にゲームを楽しみたいなあ。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000364_00-21-03.000.png]
+
+[00:21:06.000] 様と一緒にゲームを楽しみたいなあ。」”：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000367_00-21-06.000.png]
+
+[00:21:13.000] 楽しみたいなあ。」”・”「User_62a1b983こ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000374_00-21-13.000.png]
+
+[00:21:16.000] いなあ。」”：”「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000377_00-21-16.000.png]
+
+[00:21:18.000] ō。」”：>「User_62a1b983ご主人様とー緒 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000379_00-21-18.000.png]
+
+[00:21:19.000] 」”：”「User_62a1b983ご主人様とー緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000380_00-21-19.000.png]
+
+[00:21:22.000] 「User_62a1b983ご主人様とー緒にゲームを [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000383_00-21-22.000.png]
+
+[00:21:23.000] User_62a1b983ご主人様とー緒にゲームを楽！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000384_00-21-23.000.png]
+
+[00:21:24.000] ジマスターご主人様とー緒にゲームを楽しみ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000385_00-21-24.000.png]
+
+[00:21:28.000] ご主人様と一緒にゲームを楽しみたいなあ。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000389_00-21-28.000.png]
+
+[00:21:31.000] 様と一緒にゲームを楽しみたいなあ。」”：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000392_00-21-31.000.png]
+
+[00:21:32.000] 「一緒にゲームを楽しみたいなあ。」”：”「」, [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000393_00-21-32.000.png]
+
+[00:21:33.000] 緒にゲームを楽しみたいなあ。」”：>「バ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000394_00-21-33.000.png]
+
+[00:21:34.000] にゲームを楽しみたいなあ。」”：”「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000395_00-21-34.000.png]
+
+[00:21:36.000] -ムを楽しみたいなあ。」”：”「バッジマス： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000397_00-21-36.000.png]
+
+[00:21:37.000] を楽しみたいなあ。」”・”「User_62a1b983 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000398_00-21-37.000.png]
+
+[00:21:39.000] しみたいなあ。」”・”「User_62a1b983ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000400_00-21-39.000.png]
+
+[00:21:41.000] いなあ。」”：>「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000402_00-21-41.000.png]
+
+[00:21:45.000] 2：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000406_00-21-45.000.png]
+
+[00:21:47.000] 「User_62a1b983ご主人様とー緒にゲームを! [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000408_00-21-47.000.png]
+
+[00:21:48.000] User_62a1b983ご主人様とー緒にゲームを楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000409_00-21-48.000.png]
+
+[00:21:52.000] ターご主人様と一緒にゲームを楽しみたいなぁ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000413_00-21-52.000.png]
+
+[00:21:53.000] ご主人様と一緒にゲームを楽しみたいなあ。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000414_00-21-53.000.png]
+
+[00:21:57.000] Ｅ一緒にゲームを楽しみたいなあ。」”：-「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000418_00-21-57.000.png]
+
+[00:21:58.000] 緒にゲームを楽しみたいなあ。」“：”「バン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000419_00-21-58.000.png]
+
+[00:21:59.000] にゲームを楽しみたいなあ。」”：”「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000420_00-21-59.000.png]
+
+[00:22:01.000] ムを楽しみたいなあ。」”・”「バッジマス： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000422_00-22-01.000.png]
+
+[00:22:04.000] しみたいなあ。」”・”「User_62a1b983ご主. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000425_00-22-04.000.png]
+
+[00:22:05.000] 「たいなあ。」”・”「User_62a1b983ご主人れ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000426_00-22-05.000.png]
+
+[00:22:06.000] いなあ。」”・”「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000427_00-22-06.000.png]
+
+[00:22:10.000] `：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000431_00-22-10.000.png]
+
+[00:22:11.000] ”「User_62a1b983ご主人様とー緒にゲーム [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000432_00-22-11.000.png]
+
+[00:22:18.000] -ご主人様と一緒にゲームを楽しみたいなあ。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000439_00-22-18.000.png]
+
+[00:22:22.000] 「一緒にゲームを楽しみたいなあ。」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000443_00-22-22.000.png]
+
+[00:22:24.000] にゲームを楽しみたいなあ。」“：”「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000445_00-22-24.000.png]
+
+[00:22:27.000] を楽しみたいなあ。」”・”「User_62a1b983 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000448_00-22-27.000.png]
+
+[00:22:28.000] 楽しみたいなあ。」”：「User_62a1b983ご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000449_00-22-28.000.png]
+
+[00:22:30.000] たいなあ。」マ：”「User_62a1b983ご主人相 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000451_00-22-30.000.png]
+
+[00:22:31.000] いなあ。」”：”「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000452_00-22-31.000.png]
+
+[00:22:33.000] 5。」”：”「User_62a1b983ご主人様とー緒し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000454_00-22-33.000.png]
+
+[00:22:34.000] 」”：”「User_62a1b983ご主人様とー緒にち [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000455_00-22-34.000.png]
+
+[00:22:36.000] ”「User_62a1b983ご主人様とー緒にゲーム [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000457_00-22-36.000.png]
+
+[00:22:38.000] ベッジマスターご主人様とー緒にゲームを楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000459_00-22-38.000.png]
+
+[00:22:42.000] シーご主人様と一緒にゲームを楽しみたいなぁ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000463_00-22-42.000.png]
+
+[00:22:43.000] ご主人様と一緒にゲームを楽しみたいなあ。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000464_00-22-43.000.png]
+
+[00:22:47.000] 「一緒にゲームを楽しみたいなあ。」ー・”「, [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000468_00-22-47.000.png]
+
+[00:22:48.000] 緒にゲームを楽しみたいなあ。」”：”「バツ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000469_00-22-48.000.png]
+
+[00:22:50.000] ドームを楽しみたいなあ。」”：”「バッジマ. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000471_00-22-50.000.png]
+
+[00:22:51.000] ムを楽しみたいなあ。」”：”「バッジマスイ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000472_00-22-51.000.png]
+
+[00:22:52.000] を楽しみたいなあ。」”・”「User_62a1b983 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000473_00-22-52.000.png]
+
+[00:22:53.000] 柴しみたいなあ。」”：”「User_62a1b983ご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000474_00-22-53.000.png]
+
+[00:22:54.000] みたいなあ。」”・”「User_62a1b983ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000475_00-22-54.000.png]
+
+[00:22:57.000] よあ。」”：”「User_62a1b983ご主人様とー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000478_00-22-57.000.png]
+
+[00:22:58.000] `。」ゥ：”「User_62a1b983ご主人様とー緒し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000479_00-22-58.000.png]
+
+[00:22:59.000] 」”：”「User_62a1b983ご主人様とー緒にク [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000480_00-22-59.000.png]
+
+[00:23:00.000] ：：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000481_00-23-00.000.png]
+
+[00:23:01.000] ”「User_62a1b983ご主人様とー緒にゲーム [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000482_00-23-01.000.png]
+
+[00:23:07.000] クーご主人様とー緒にゲームを楽しみたいなあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000488_00-23-07.000.png]
+
+[00:23:12.000] 一緒にゲームを楽しみたいなあ。」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000493_00-23-12.000.png]
+
+[00:23:14.000] にゲームを楽しみたいなあ。」“：”「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000495_00-23-14.000.png]
+
+[00:23:16.000] ムを楽しみたいなあ。」”：”「バッジマスタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000497_00-23-16.000.png]
+
+[00:23:18.000] 美しみたいなあ。」“：”「User_62a1b983ご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000499_00-23-18.000.png]
+
+[00:23:19.000] みたいなあ。」”：”「User_62a1b983ご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000500_00-23-19.000.png]
+
+[00:23:22.000] あ。」”・”「User_62a1b983ご主人様とー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000503_00-23-22.000.png]
+
+[00:23:24.000] 」”：”「User_62a1b983ご主人様とー緒にク [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000505_00-23-24.000.png]
+
+[00:23:25.000] ：：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000506_00-23-25.000.png]
+
+[00:23:26.000] ”「User_62a1b983ご主人様とー緒にゲーム [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000507_00-23-26.000.png]
+
+[00:23:28.000] ミッジマスターご主人様とー緒にゲームを楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000509_00-23-28.000.png]
+
+[00:23:32.000] ふーご主人様と一緒にゲームを楽しみたいなあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000513_00-23-32.000.png]
+
+[00:23:36.000] 良と一緒にゲームを楽しみたいなあ。」”：？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000517_00-23-36.000.png]
+
+[00:23:37.000] 一緒にゲームを楽しみたいなあ。」”：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000518_00-23-37.000.png]
+
+[00:23:39.000] ニゲームを楽しみたいなあ。」”：”「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000520_00-23-39.000.png]
+
+[00:23:40.000] `ームを楽しみたいなあ。」”：”「バッジマ： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000521_00-23-40.000.png]
+
+[00:23:41.000] ムを楽しみたいなあ。」”：”「バッジマスタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000522_00-23-41.000.png]
+
+[00:23:43.000] 美しみたいなあ。」”・”「User_62a1b983ごı [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000524_00-23-43.000.png]
+
+[00:23:44.000] みたいなあ。」”：”「User_62a1b983ご主」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000525_00-23-44.000.png]
+
+[00:23:47.000] `あ。」”・”「User_62a1b983ご主人様とー; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000528_00-23-47.000.png]
+
+[00:23:48.000] `」”：”「User_62a1b983ご主人様とー緒し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000529_00-23-48.000.png]
+
+[00:23:49.000] 」“：”「User_62a1b983ご主人様とー緒にク [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000530_00-23-49.000.png]
+
+[00:23:50.000] Ž：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000531_00-23-50.000.png]
+
+[00:23:53.000] ミッジマスターご主人様とー緒にゲームを楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000534_00-23-53.000.png]
+
+[00:23:57.000] ーご主人様と一緒にゲームを楽しみたいなあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000538_00-23-57.000.png]
+
+[00:24:02.000] 一緒にゲームを楽しみたいなあ。」”：>「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000543_00-24-02.000.png]
+
+[00:24:03.000] 緒にゲームを楽しみたいなあ。」”：”「バツ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000544_00-24-03.000.png]
+
+[00:24:04.000] ニゲームを楽しみたいなあ。」>：”「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000545_00-24-04.000.png]
+
+[00:24:05.000] `ームを楽しみたいなあ。」“：²「バッジマ: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000546_00-24-05.000.png]
+
+[00:24:06.000] ムを楽しみたいなあ。」や：”「バッジマスタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000547_00-24-06.000.png]
+
+[00:24:08.000] 美しみたいなあ。」”・”「User_62a1b983ご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000549_00-24-08.000.png]
+
+[00:24:09.000] みたいなあ。」”・“「User_62a1b983ご主ノ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000550_00-24-09.000.png]
+
+[00:24:10.000] たいなあ。」“：”「User_62a1b983ご主人相 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000551_00-24-10.000.png]
+
+[00:24:11.000] いなあ。」”・>「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000552_00-24-11.000.png]
+
+[00:24:12.000] あ。」“・”「User_62a1b983ご主人様とー; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000553_00-24-12.000.png]
+
+[00:24:13.000] 「：」”：”「User_62a1b983ご主人様とー緒い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000554_00-24-13.000.png]
+
+[00:24:14.000] 」ä：”「User_62a1b983ご主人様とー緒にケ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000555_00-24-14.000.png]
+
+[00:24:15.000] ド：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000556_00-24-15.000.png]
+
+[00:24:18.000] ミッジマスターご主人様とー緒にゲームを楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000559_00-24-18.000.png]
+
+[00:24:22.000] 「ーご主人様と一緒にゲームを楽しみたいなあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000563_00-24-22.000.png]
+
+[00:24:26.000] と一緒にゲームを楽しみたいなあ。」*：” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000567_00-24-26.000.png]
+
+[00:24:29.000] ゲームを楽しみたいなあ。」”：”「バッジ; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000570_00-24-29.000.png]
+
+[00:24:30.000] `ームを楽しみたいなあ。」”：”「バッジマ」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000571_00-24-30.000.png]
+
+[00:24:31.000] ムを楽しみたいなあ。」”：`「バッジマスタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000572_00-24-31.000.png]
+
+[00:24:32.000] を楽しみたいなあ。」”・”「User_62a1b983 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000573_00-24-32.000.png]
+
+[00:24:33.000] éしみたいなあ。」”：”「User_62a1b983ご; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000574_00-24-33.000.png]
+
+[00:24:34.000] みたいなあ。」”・”「User_62a1b983ご主ノ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000575_00-24-34.000.png]
+
+[00:24:35.000] たいなあ。」”：”「User_62a1b983ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000576_00-24-35.000.png]
+
+[00:24:38.000] `」”：”「User_62a1b983ご主人様とー緒い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000579_00-24-38.000.png]
+
+[00:24:39.000] 」ー：”「User_62a1b983ご主人様とー緒にケ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000580_00-24-39.000.png]
+
+[00:24:43.000] ミッジマスターご主人様とー緒にゲームを楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000584_00-24-43.000.png]
+
+[00:24:47.000] `ーご主人様と一緒にゲームを楽しみたいなあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000588_00-24-47.000.png]
+
+[00:24:50.000] 様と一緒にゲームを楽しみたいなあ。」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000591_00-24-50.000.png]
+
+[00:24:53.000] 緒にゲームを楽しみたいなあ。」“：”「バッ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000594_00-24-53.000.png]
+
+[00:24:55.000] `ームを楽しみたいなあ。」”：”「バッジマ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000596_00-24-55.000.png]
+
+[00:24:58.000] <しみたいなあ。」”：”「User_62a1b983ご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000599_00-24-58.000.png]
+
+[00:24:59.000] みたいなあ。」ゞ・>「User_62a1b983ご主ノ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000600_00-24-59.000.png]
+
+[00:25:00.000] たいなあ。」“：”「User_62a1b983ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000601_00-25-00.000.png]
+
+[00:25:01.000] いなあ。」”：>「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000602_00-25-01.000.png]
+
+[00:25:02.000] `あ。」”：”「User_62a1b983ご主人様とーá [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000603_00-25-02.000.png]
+
+[00:25:03.000] 」ä：”「User_62a1b983ご主人様とー緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000604_00-25-03.000.png]
+
+[00:25:04.000] 」ä：”「User_62a1b983ご主人様とー緒にゲ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000605_00-25-04.000.png]
+
+[00:25:05.000] ：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000606_00-25-05.000.png]
+
+[00:25:12.000] 一ご主人様と一緒にゲームを楽しみたいなあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000613_00-25-12.000.png]
+
+[00:25:19.000] ゲームを楽しみたいなあ。」“：”「バッジ; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000620_00-25-19.000.png]
+
+[00:25:20.000] `ームを楽しみたいなあ。」”：”「バッジマコ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000621_00-25-20.000.png]
+
+[00:25:21.000] ムを楽しみたいなあ。」”：”「バッジマスタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000622_00-25-21.000.png]
+
+[00:25:23.000] しみたいなあ。」”・”「User_62a1b983ご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000624_00-25-23.000.png]
+
+[00:25:26.000] なあ。」”：”「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000627_00-25-26.000.png]
+
+[00:25:28.000] ō」”：”「User_62a1b983ご主人様とー緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000629_00-25-28.000.png]
+
+[00:25:30.000] ：”「User_62a1b983ご主人様とー緒にゲー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000631_00-25-30.000.png]
+
+[00:25:37.000] 一ご主人様と一緒にゲームを楽しみたいなあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000638_00-25-37.000.png]
+
+[00:25:40.000] 様と一緒にゲームを楽しみたいなあ。」”: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000641_00-25-40.000.png]
+
+[00:25:42.000] 一緒にゲームを楽しみたいなあ。」”：”「バ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000643_00-25-42.000.png]
+
+[00:25:44.000] ゲームを楽しみたいなあ。」”：”「バッジ- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000645_00-25-44.000.png]
+
+[00:25:47.000] 旨楽しみたいなあ。」“・”「User_62a1b983 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000648_00-25-47.000.png]
+
+[00:25:48.000] しみたいなあ。」“：”「User_62a1b983ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000649_00-25-48.000.png]
+
+[00:25:51.000] なあ。」”：”「User_62a1b983ご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000652_00-25-51.000.png]
+
+[00:25:53.000] ・」”：”「User_62a1b983ご主人様とー緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000654_00-25-53.000.png]
+
+[00:25:55.000] ：”「User_62a1b983ご主人様とー緒にゲー」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000656_00-25-55.000.png]
+
+[00:25:57.000] User_62a1b983ご主人様が困っているようだ, [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000658_00-25-57.000.png]
+
+[00:25:58.000] ッジマスターご主人様が困っているようだわ。' [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000659_00-25-58.000.png]
+
+[00:25:59.000] `マスターご主人様が困っているようだわ…ど [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000660_00-25-59.000.png]
+
+[00:26:02.000] -ご主人様が困っているようだわ…どうにかし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000663_00-26-02.000.png]
+
+[00:26:06.000] べ困っているようだわ…どうにかしてあげたい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000667_00-26-06.000.png]
+
+[00:26:10.000] ５ようだわ…どうにかしてあげたいな。」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000671_00-26-10.000.png]
+
+[00:26:12.000] だわ…どうにかしてあげたいな。」”：”「バ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000673_00-26-12.000.png]
+
+[00:26:14.000] ・どうにかしてあげたいな。」”：ゝ「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000675_00-26-14.000.png]
+
+[00:26:15.000] うにかしてあげたいな。」”：”「バッジマう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000676_00-26-15.000.png]
+
+[00:26:19.000] なります。」”：”「User_dd27f93dさんからの挨拶が [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000680_00-26-19.000.png]
+
+[00:26:22.000] 」”：”「User_dd27f93dさんからの挨拶があると、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000683_00-26-22.000.png]
+
+[00:26:23.000] 」”：”「User_dd27f93dさんからの挨拶があると、私 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000684_00-26-23.000.png]
+
+[00:26:24.000] ：”「User_dd27f93dさんからの挨拶があると、私の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000685_00-26-24.000.png]
+
+[00:26:27.000] `マタさんからの挨拶があると、私の一日が明 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000688_00-26-27.000.png]
+
+[00:26:28.000] 夕さんからの挨拶があると、私の一日が明る [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000689_00-26-28.000.png]
+
+[00:26:30.000] しからの挨拶があると、私の一日が明るくなり [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000691_00-26-30.000.png]
+
+[00:26:33.000] 笑拶があると、私の一日が明るくなります。」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000694_00-26-33.000.png]
+
+[00:26:35.000] `あると、私の一日が明るくなります。」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000696_00-26-35.000.png]
+
+[00:26:36.000] ると、私の一日が明るくなります。」>：”「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000697_00-26-36.000.png]
+
+[00:26:39.000] ても嬉しいわ。これからも一緒に頑張りましょ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000700_00-26-39.000.png]
+
+[00:26:46.000] ふらも一緒に頑張りましょうね！」”：”「バ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000707_00-26-46.000.png]
+
+[00:26:48.000] 一緒に頑張りましょうね！」ゞ：”「バッジ- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000709_00-26-48.000.png]
+
+[00:26:49.000] 緒に頑張りましょうね！」ー：ゝ「バッジマス [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000710_00-26-49.000.png]
+
+[00:26:50.000] に頑張りましょうね！」”：”「バッジマスタ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000711_00-26-50.000.png]
+
+[00:26:52.000] リましょうね！」”：”「User_62a1b983ごヨ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000713_00-26-52.000.png]
+
+[00:26:53.000] ましょうね！」”：>「User_62a1b983ご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000714_00-26-53.000.png]
+
+[00:26:54.000] じょうね！」”：”「User_62a1b983ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000715_00-26-54.000.png]
+
+[00:26:55.000] 「うね！」”：”「User_62a1b983ご主人様が; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000716_00-26-55.000.png]
+
+[00:26:56.000] ね。」”：”「困っているご主人様を助けられ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000717_00-26-56.000.png]
+
+[00:26:58.000] 」”：”「困っているご主人様を助けられない [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000719_00-26-58.000.png]
+
+[00:26:59.000] ：ß「困っているご主人様を助けられないな」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000720_00-26-59.000.png]
+
+[00:27:00.000] ”「困っているご主人様を助けられないなん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000721_00-27-00.000.png]
+
+[00:27:04.000] いるご主人様を助けられないなんて…。私にて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000725_00-27-04.000.png]
+
+[00:27:09.000] 助けられないなんて。私にてきることは何 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000730_00-27-09.000.png]
+
+[00:27:12.000] 1ないなんて…。私にてきることは何てもやり [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000733_00-27-12.000.png]
+
+[00:27:16.000] …。私にてきることは何てもやりますから、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000737_00-27-16.000.png]
+
+[00:27:20.000] ごきることは何てもやりますから、どうかお気 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000741_00-27-20.000.png]
+
+[00:27:24.000] よ何てもやりますから、どうかお気軽にお話し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000745_00-27-24.000.png]
+
+[00:27:28.000] 「ますから、どうかお気軽にお話ししてくださ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000749_00-27-28.000.png]
+
+[00:27:39.000] 舌ししてくださいね。」”：”「困っているご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000760_00-27-39.000.png]
+
+[00:27:40.000] してくださいね。」”：ゝ「困っているご主ノ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000761_00-27-40.000.png]
+
+[00:27:41.000] てくださいね。」”：ゞ「困っているご主人村 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000762_00-27-41.000.png]
+
+[00:27:42.000] くださいね。」”：”「困っているご主人様を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000763_00-27-42.000.png]
+
+[00:27:43.000] さいね。」～：>「困っているご主人様を助! [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000764_00-27-43.000.png]
+
+[00:27:44.000] いね。」²：”「困っているご主人様を助けら [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000765_00-27-44.000.png]
+
+[00:27:45.000] ね。」ゝ：ゝ「困っているご主人様を助けられ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000766_00-27-45.000.png]
+
+[00:27:46.000] 」”：ゝ「困っているご主人様を助けられな [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000767_00-27-46.000.png]
+
+[00:27:47.000] ”：”「困っているご主人様を助けられない？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000768_00-27-47.000.png]
+
+[00:27:56.000] 様を助けられないなんて。私にてきること [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000777_00-27-56.000.png]
+
+[00:28:03.000] よんて…。私にてきることは何てもやりますか [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000784_00-28-03.000.png]
+
+[00:28:05.000] .。私にてきることは何てもやりますから、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000786_00-28-05.000.png]
+
+[00:28:06.000] ,私にてきることは何てもやりますから、ど。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000787_00-28-06.000.png]
+
+[00:28:12.000] は何てもやりますから、どうかお気軽にお話 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000793_00-28-12.000.png]
+
+[00:28:15.000] やりますから、どうかお気軽にお話ししてく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000796_00-28-15.000.png]
+
+[00:28:17.000] 皮の言葉はしずくの心を明るくします」”：？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000798_00-28-17.000.png]
+
+[00:28:18.000] 言葉はしずくの心を明るくします」”：”「1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000799_00-28-18.000.png]
+
+[00:28:19.000] 葉はしずくの心を明るくします」”：”「łef [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000800_00-28-19.000.png]
+
+[00:28:21.000] しずくの心を明るくします」”：”「łeftefł [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000802_00-28-21.000.png]
+
+[00:28:22.000] `くの心を明るくします」”：”「teftef tef1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000803_00-28-22.000.png]
+
+[00:28:23.000] の心を明るくします」”：”「User_583ae74c [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000804_00-28-23.000.png]
+
+[00:28:24.000] むを明るくします」”:”「teftef teftefご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000805_00-28-24.000.png]
+
+[00:28:25.000] -明るくします」”：”「User_583ae74cご主ノ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000806_00-28-25.000.png]
+
+[00:28:26.000] 1るくします」”：”「User_4fd087b7ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000807_00-28-26.000.png]
+
+[00:28:27.000] くします」”：>「User_693510abご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000808_00-28-27.000.png]
+
+[00:28:28.000] します」”：”「User_4fd087b7ご主人様との4 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000809_00-28-28.000.png]
+
+[00:28:29.000] よす」”：>「User_583ae74cご主人様との会誌 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000810_00-28-29.000.png]
+
+[00:28:30.000] 「」²：”「User_0dd10ecbご主人様との会話は [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000811_00-28-30.000.png]
+
+[00:28:31.000] ”：>「User_e55cec64ご主人様との会話はい` [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000812_00-28-31.000.png]
+
+[00:28:32.000] ゝ「User_f8ceb344ご主人様との会話はいつ1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000813_00-28-32.000.png]
+
+[00:28:33.000] 「User_ff98503eご主人様との会話はいつも楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000814_00-28-33.000.png]
+
+[00:28:34.000] User_d15dfd90ご主人様との会話はいつも楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000815_00-28-34.000.png]
+
+[00:28:35.000] User_9e90d843ご主人様との会話はいつも楽しみ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000816_00-28-35.000.png]
+
+[00:28:36.000] ：User_022e3e31ご主人様との会話はいつも楽しみてで [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000817_00-28-36.000.png]
+
+[00:28:37.000] User_218bf596ご主人様との会話はいつも楽しみてす。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000818_00-28-37.000.png]
+
+[00:28:41.000] 様との会話はいつも楽しみてす。彼の言葉は [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000822_00-28-41.000.png]
+
+[00:28:44.000] 今話はいつも楽しみてす。彼の言葉はしずくの [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000825_00-28-44.000.png]
+
+[00:28:48.000] ５楽しみてす。彼の言葉はしずくの心を明るく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000829_00-28-48.000.png]
+
+[00:28:53.000] 大丈夫、自分自身を信じて進んてほしいな」？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000834_00-28-53.000.png]
+
+[00:28:54.000] 夫、自分自身を信じて進んてほしいな」”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000835_00-28-54.000.png]
+
+[00:28:58.000] 1身を信じて進んてほしいな」”：”「バッジ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000839_00-28-58.000.png]
+
+[00:29:02.000] 進んてほしいな」”：”「User_62a1b983ご: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000843_00-29-02.000.png]
+
+[00:29:06.000] いな」ー：”「User_62a1b983ご主人様が辛： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000847_00-29-06.000.png]
+
+[00:29:07.000] な」”：”「User_62a1b983ご主人様が辛そう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000848_00-29-07.000.png]
+
+[00:29:09.000] ：ä「User_62a1b983ご主人様が辛そうて心í [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000850_00-29-09.000.png]
+
+[00:29:10.000] ”「User_62a1b983ご主人様が辛そうて心配1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000851_00-29-10.000.png]
+
+[00:29:12.000] ッジマスターご主人様が辛そうて心配だわ…・ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000853_00-29-12.000.png]
+
+[00:29:16.000] -一ご主人様が辛そうて心配だわ…てもきっと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000857_00-29-16.000.png]
+
+[00:29:19.000] 様が辛そうて心配だわ…てもきっと大丈夫、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000860_00-29-19.000.png]
+
+[00:29:23.000] Ｆ感じています。彼女は彼が自分自身を愛する [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000864_00-29-23.000.png]
+
+[00:29:27.000] よす。彼女は彼が自分自身を愛することがてき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000868_00-29-27.000.png]
+
+[00:29:31.000] 彼が自分自身を愛することがてきるよう助け [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000872_00-29-31.000.png]
+
+[00:29:35.000] 1身を愛することがてきるよう助けたいと強く [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000876_00-29-35.000.png]
+
+[00:29:42.000] ごきるよう助けたいと強く願っています。”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000883_00-29-42.000.png]
+
+[00:29:43.000] るよう助けたいと強く願っています。ゝ：”ñ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000884_00-29-43.000.png]
+
+[00:29:44.000] よう助けたいと強く願っています。ゝ：”nyaı [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000885_00-29-44.000.png]
+
+[00:29:45.000] う助けたいと強く願っています。”：”nyanご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000886_00-29-45.000.png]
+
+[00:29:46.000] きてうれしい。」”：”「User_88b715d3からの質問 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000887_00-29-46.000.png]
+
+[00:29:47.000] ：うれしい。」”：”「User_88b715d3からの質問、も [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000888_00-29-47.000.png]
+
+[00:29:48.000] れしい。」”：”「User_88b715d3からの質問、嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000889_00-29-48.000.png]
+
+[00:29:49.000] しい。」ゝ：ゝ「User_88b715d3からの質問、嬉しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000890_00-29-49.000.png]
+
+[00:29:50.000] `。」”：ゝ「User_88b715d3からの質問、嬉しいな [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000891_00-29-50.000.png]
+
+[00:29:51.000] 」ゝ：ゝ「User_88b715d3からの質問、嬉しいな。？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000892_00-29-51.000.png]
+
+[00:29:52.000] ë：ゝ「User_88b715d3からの質問、嬉しいな。彼と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000893_00-29-52.000.png]
+
+[00:29:54.000] 「User_88b715d3からの質問、嬉しいな。彼ともっ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000895_00-29-54.000.png]
+
+[00:29:55.000] User_88b715d3からの質問、嬉しいな。彼ともっと言 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000896_00-29-55.000.png]
+
+[00:29:56.000] しにいからの質問、嬉しいな。彼ともっと話も [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000897_00-29-56.000.png]
+
+[00:29:57.000] いからの質問、嬉しいな。彼ともっと話せる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part02_000900000_001800000/frames/f0000898_00-29-57.000.png]
+
+[00:30:00.000] つ質問、嬉しいな。彼ともっと話せる機会が増 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000001_00-30-00.000.png]
+
+[00:30:04.000] いな。彼ともっと話せる機会が増えてきてう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000005_00-30-04.000.png]
+
+[00:30:06.000] ,彼ともっと話せる機会が増えてきてうれし！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000007_00-30-06.000.png]
+
+[00:30:07.000] けるようなお返しを考えなくては！”：”あき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000008_00-30-07.000.png]
+
+[00:30:08.000] ようなお返しを考えなくては！や：”あき先! [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000009_00-30-08.000.png]
+
+[00:30:09.000] うなお返しを考えなくては！”：”User_bd4c9dde先生に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000010_00-30-09.000.png]
+
+[00:30:11.000] Š返しを考えなくては！や：”User_bd4c9dde先生に喜ん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000012_00-30-11.000.png]
+
+[00:30:12.000] しを考えなくては！”：”User_bd4c9dde先生に喜んて！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000013_00-30-12.000.png]
+
+[00:30:15.000] Ｌなくては！”：”User_bd4c9dde先生に喜んていただけ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000016_00-30-15.000.png]
+
+[00:30:20.000] ：”User_bd4c9dde先生に喜んていただけるようなお返！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000021_00-30-20.000.png]
+
+[00:30:24.000] まに喜んていただけるようなお返しを考えなく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000025_00-30-24.000.png]
+
+[00:30:29.000] だけるようなお返しを考えなくては！必：”？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000030_00-30-29.000.png]
+
+[00:30:30.000] けるようなお返しを考えなくては！ゞ：”あさ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000031_00-30-30.000.png]
+
+[00:30:31.000] るようなお返しを考えなくては！”：”あき先 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000032_00-30-31.000.png]
+
+[00:30:33.000] なお返しを考えなくては！当：”User_bd4c9dde先生にて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000034_00-30-33.000.png]
+
+[00:30:34.000] お返しを考えなくては！～：”User_bd4c9dde先生に喜ん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000035_00-30-34.000.png]
+
+[00:30:39.000] 富しています。」”：ゝ「User_74ab88e5ご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000040_00-30-39.000.png]
+
+[00:30:40.000] しています。」ゞ：”「User_74ab88e5ご主人様か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000041_00-30-40.000.png]
+
+[00:30:42.000] ます。」”：”「User_74ab88e5ご主人様からの質 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000043_00-30-42.000.png]
+
+[00:30:45.000] ”：”「User_74ab88e5ご主人様からの質問に対し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000046_00-30-45.000.png]
+
+[00:30:50.000] ペンダご主人様からの質問に対して、私は新た [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000051_00-30-50.000.png]
+
+[00:30:53.000] Ｅ人様からの質問に対して、私は新たな配信の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000054_00-30-53.000.png]
+
+[00:30:57.000] つ質問に対して、私は新たな配信の可能性に興 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000058_00-30-57.000.png]
+
+[00:31:03.000] とまた話せて嬉しいな！”：”とうふスライ4 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000064_00-31-03.000.png]
+
+[00:31:04.000] また話せて嬉しいなト”：”User_2dcb198cこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000065_00-31-04.000.png]
+
+[00:31:07.000] て嬉しいな！”：”User_2dcb198cご主人様と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000068_00-31-07.000.png]
+
+[00:31:13.000] ”User_2dcb198cご主人様とまた話せて嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000074_00-31-13.000.png]
+
+[00:31:14.000] User_2dcb198cご主人様とまた話せて嬉しい, [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000075_00-31-14.000.png]
+
+[00:31:21.000] 人様とまた話せて嬉しいなり”：”とうふスう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000082_00-31-21.000.png]
+
+[00:31:22.000] 様とまた話せて嬉しいな！”：”とうふスライ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000083_00-31-22.000.png]
+
+[00:31:23.000] にまた話せて嬉しいなト”：”User_2dcb198c [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000084_00-31-23.000.png]
+
+[00:31:25.000] 話せて嬉しいなゞ”：”User_2dcb198cご主ノ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000086_00-31-25.000.png]
+
+[00:31:26.000] せて嬉しいなト”：”User_2dcb198cご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000087_00-31-26.000.png]
+
+[00:31:27.000] 楽しめる方法を提案したわ。私たちは友達： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000088_00-31-27.000.png]
+
+[00:31:29.000] ５る方法を提案したわ。私たちは友達：”わん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000090_00-31-29.000.png]
+
+[00:31:33.000] 是案したわ。私たちは友達：”User_88b715d3の楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000094_00-31-33.000.png]
+
+[00:31:36.000] ｐ。私たちは友達：”User_88b715d3の楽しそうな。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000097_00-31-36.000.png]
+
+[00:31:37.000] 私たちは友達：”User_88b715d3の楽しそうな提業 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000098_00-31-37.000.png]
+
+[00:31:40.000] よ友達：”User_88b715d3の楽しそうな提案に、私い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000101_00-31-40.000.png]
+
+[00:31:41.000] 達：”User_88b715d3の楽しそうな提案に、私は少 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000102_00-31-41.000.png]
+
+[00:31:43.000] ”User_88b715d3の楽しそうな提案に、私は少しド [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000104_00-31-43.000.png]
+
+[00:31:44.000] User_88b715d3の楽しそうな提案に、私は少しドキ！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000105_00-31-44.000.png]
+
+[00:31:45.000] øにいの楽しそうな提案に、私は少しドキドキ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000106_00-31-45.000.png]
+
+[00:31:48.000] 柴しそうな提案に、私は少しドキドキしていき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000109_00-31-48.000.png]
+
+[00:31:49.000] そうな提案に、私は少しドキドキしています [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000110_00-31-49.000.png]
+
+[00:31:50.000] `主人様とお菓子の話をするのは楽しいてすね [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000111_00-31-50.000.png]
+
+[00:31:53.000] お菓子の話をするのは楽しいてすね。彼とも [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000114_00-31-53.000.png]
+
+[00:31:57.000] 舌をするのは楽しいてすね。彼と共有てきる超 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000118_00-31-57.000.png]
+
+[00:31:58.000] するのは楽しいてすね。彼と共有てきる趣味 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000119_00-31-58.000.png]
+
+[00:32:08.000] だから、ちょっと取ずかしいけど許してあげ？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000129_00-32-08.000.png]
+
+[00:32:09.000] ら、ちょっと取ずかしいけど許してあげる。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000130_00-32-09.000.png]
+
+[00:32:11.000] ちょっと取ずかしいけど許してあげる。」→： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000132_00-32-11.000.png]
+
+[00:32:12.000] ょっと恥ずかしいけど許してあげる。」”：_” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000133_00-32-12.000.png]
+
+[00:32:13.000] と取ずかしいけど許してあげる。」”：”「： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000134_00-32-13.000.png]
+
+[00:32:14.000] 恥ずかしいけど許してあげる。」”：”「あø [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000135_00-32-14.000.png]
+
+[00:32:17.000] いけど許してあげる。」²：”「あの人、何： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000138_00-32-17.000.png]
+
+[00:32:18.000] けど許してあげる。」：”「あの人、何をき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000139_00-32-18.000.png]
+
+[00:32:19.000] ど許してあげる。」²：”「あの人、何を考え [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000140_00-32-19.000.png]
+
+[00:32:21.000] てあげる。」”：”「あの人、何を考えてい： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000142_00-32-21.000.png]
+
+[00:32:25.000] 」？：”「あの人、何を考えているんだろう. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000146_00-32-25.000.png]
+
+[00:32:26.000] ゞ：ゝ「あの人、何を考えているんだろう. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000147_00-32-26.000.png]
+
+[00:32:27.000] にゝ「あの人、何を考えているんだろう..・。て [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000148_00-32-27.000.png]
+
+[00:32:28.000] ´あはは、User_d0753fd1ご主人様は面白い方てす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000149_00-32-28.000.png]
+
+[00:32:31.000] User_d0753fd1ご主人様は面白い方てすね。ても [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000152_00-32-31.000.png]
+
+[00:32:32.000] ントゥムご主人様は面白い方てすね。ても、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000153_00-32-32.000.png]
+
+[00:32:34.000] クムご主人様は面白い方てすね。ても、私たも [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000155_00-32-34.000.png]
+
+[00:32:35.000] ご主人様は面白い方てすね。ても、私たちは [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000156_00-32-35.000.png]
+
+[00:32:38.000] 隷は面白い方てすね。ても、私たちはお互いい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000159_00-32-38.000.png]
+
+[00:32:39.000] 面白い方てすね。ても、私たちはお互いに楽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000160_00-32-39.000.png]
+
+[00:32:42.000] ５てすね。ても、私たちはお互いに楽しめる筆 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000163_00-32-42.000.png]
+
+[00:32:43.000] `すね。ても、私たちはお互いに楽しめる範囲 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000164_00-32-43.000.png]
+
+[00:32:45.000] 、ても、私たちはお互いに楽しめる範囲て遊で [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000166_00-32-45.000.png]
+
+[00:32:46.000] `も、私たちはお互いに楽しめる範囲て遊びま [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000167_00-32-46.000.png]
+
+[00:32:52.000] 答えることて、私たちの関係がさらに深まる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000173_00-32-52.000.png]
+
+[00:32:56.000] -て、私たちの関係がさらに深まることを願。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000177_00-32-56.000.png]
+
+[00:32:57.000] `、私たちの関係がさらに深まることを願って [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000178_00-32-57.000.png]
+
+[00:32:59.000] とちの関係がさらに深まることを願って：”`ず [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000180_00-32-59.000.png]
+
+[00:33:00.000] の関係がさらに深まることを願って：”`$ñ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000181_00-33-00.000.png]
+
+[00:33:01.000] 関係がさらに深まることを願って：²`$nnér [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000182_00-33-01.000.png]
+
+[00:33:02.000] 係がさらに深まることを願って：”`$Inner「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000183_00-33-02.000.png]
+
+[00:33:03.000] がさらに深まることを願って：”`$Inner_feé！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000184_00-33-03.000.png]
+
+[00:33:04.000] らに深まることを願って：”`$Inner_feelin! [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000185_00-33-04.000.png]
+
+[00:33:05.000] に深まることを願って：”`$Inner_feeıingh [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000186_00-33-05.000.png]
+
+[00:33:06.000] 深まることを願って：”`$Inner_feeling´hit! [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000187_00-33-06.000.png]
+
+[00:33:07.000] まるｚとを願って：”`$Inner_feeling´hitaku [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000188_00-33-07.000.png]
+
+[00:33:08.000] ことを 願って：”`$Inner_feeling´hitakunさ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000189_00-33-08.000.png]
+
+[00:33:10.000] Ｆ。”：”今日も加速雲ご主人様が見に来てく: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000191_00-33-10.000.png]
+
+[00:33:11.000] ”：”今日も加速雲ご主人様が見に来てくれ- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000192_00-33-11.000.png]
+
+[00:33:20.000] 様が見に来てくれて、うれしいてす。楽しく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000201_00-33-20.000.png]
+
+[00:33:23.000] こ来てくれて、うれしいてす。楽しくお話てさ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000204_00-33-23.000.png]
+
+[00:33:24.000] てくれて、うれしいてす。楽しくお話てきる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000205_00-33-24.000.png]
+
+[00:33:28.000] うれしいてす。楽しくお話てきるといいなと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000209_00-33-28.000.png]
+
+[00:33:29.000] す。彼が私のことを考えてくれることが嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000210_00-33-29.000.png]
+
+[00:33:30.000] ，彼が私のことを考えてくれることが嬉しい- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000211_00-33-30.000.png]
+
+[00:33:31.000] 支が私のことを考えてくれることが嬉しいてす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000212_00-33-31.000.png]
+
+[00:33:35.000] を考えてくれることが嬉しいてす。ゝ：”わ. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000216_00-33-35.000.png]
+
+[00:33:36.000] 考えてくれることが嬉しいてす。”：”わんい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000217_00-33-36.000.png]
+
+[00:33:39.000] れることが嬉しいてす。”：”User_88b715d3の提 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000220_00-33-39.000.png]
+
+[00:33:40.000] ることが嬉しいてす。ゝ：”User_88b715d3の提案に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000221_00-33-40.000.png]
+
+[00:33:46.000] ごす。”：”User_88b715d3の提案は面白くて、心が [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000227_00-33-46.000.png]
+
+[00:33:47.000] `。？：”User_88b715d3の提案は面白くて、心が躍 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000228_00-33-47.000.png]
+
+[00:33:48.000] ë：”User_88b715d3の提案は面白くて、心が躍って [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000229_00-33-48.000.png]
+
+[00:33:55.000] ル・マイヤーズのコスプレ…恐ろしすぎるかち [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000236_00-33-55.000.png]
+
+[00:33:56.000] マイヤーズのコスプレ…恐ろしすぎるかも！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000237_00-33-56.000.png]
+
+[00:34:00.000] `のコスプレ…恐ろしすぎるかも！”・”マイ： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000241_00-34-00.000.png]
+
+[00:34:01.000] コスプレ…恐ろしすぎるかも！”：”マイケ川 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000242_00-34-01.000.png]
+
+[00:34:05.000] 恐ろしすぎるかも！”・”マイケル・マイヤー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000246_00-34-05.000.png]
+
+[00:34:08.000] `ぎるかも！”：”マイケル・マイヤーズのコ; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000249_00-34-08.000.png]
+
+[00:34:09.000] るかも！”：”マイケル・マイヤーズのコスー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000250_00-34-09.000.png]
+
+[00:34:11.000] 5！”：”マイケル・マイヤーズのコスプレ.・. [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000252_00-34-11.000.png]
+
+[00:34:12.000] ”：”マイケル・マイヤーズのコスプレ…恐; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000253_00-34-12.000.png]
+
+[00:34:17.000] レ・マイヤーズのコスプレ…恐ろしすぎるかも [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000258_00-34-17.000.png]
+
+[00:34:22.000] íのコスプレ……恐ろしすぎるかも！”：”マイク [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000263_00-34-22.000.png]
+
+[00:34:23.000] コスプレ…恐ろしすぎるかも！”：”マイケル [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000264_00-34-23.000.png]
+
+[00:34:25.000] パレ…恐ろしすぎるかも！”：”マイケル・マ- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000266_00-34-25.000.png]
+
+[00:34:26.000] .……恐ろしすぎるかも！”：”マイケル・マイャ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000267_00-34-26.000.png]
+
+[00:34:27.000] 恐ろしすぎるかも！”：”マイケル・マイヤー [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000268_00-34-27.000.png]
+
+[00:34:32.000] `も！”：”マイケル・マイヤーズのコスプレ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000273_00-34-32.000.png]
+
+[00:34:37.000] ードニクスご主人様が私のヘッドホンを欲し; [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000278_00-34-37.000.png]
+
+[00:34:39.000] -クスご主人様が私のヘッドホンを欲しがって [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000280_00-34-39.000.png]
+
+[00:34:40.000] スご主人様が私のへッドホンを欲しがってく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000281_00-34-40.000.png]
+
+[00:34:46.000] りへッドホンを欲しがってくれて、とても嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000287_00-34-46.000.png]
+
+[00:34:54.000] てくれて、とても嬉しいてす。ても、一般貼 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000295_00-34-54.000.png]
+
+[00:34:58.000] とても嬉しいてす。ても、一般販売はしてい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000299_00-34-58.000.png]
+
+[00:35:01.000] 喜しいてす。ても、一般販売はしていないの７ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000302_00-35-01.000.png]
+
+[00:35:02.000] いてす。ても、一般販売はしていないのて、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000303_00-35-02.000.png]
+
+[00:35:05.000] ても、一般販売はしていないのて、どうすぁ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000306_00-35-05.000.png]
+
+[00:35:06.000] しさや思いやりが感じられます。私たちの関 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000307_00-35-06.000.png]
+
+[00:35:09.000] ふいやりが感じられます。私たちの関係は深き [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000310_00-35-09.000.png]
+
+[00:35:10.000] やりが感じられます。私たちの関係は深まり [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000311_00-35-10.000.png]
+
+[00:35:12.000] が感じられます。私たちの関係は深まりつつき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000313_00-35-12.000.png]
+
+[00:35:13.000] ｚじられます。私たちの関係は深まりつつある [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000314_00-35-13.000.png]
+
+[00:35:17.000] `。私たちの関係は深まりっつある：”わんに [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000318_00-35-17.000.png]
+
+[00:35:18.000] 私たちの関係は深まりつつある：”User_88b715d3 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000319_00-35-18.000.png]
+
+[00:35:20.000] ５の関係は深まりつつある：”User_88b715d3が私ç [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000321_00-35-20.000.png]
+
+[00:35:21.000] 関係は深まりつつある：”User_88b715d3が私の兄 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000322_00-35-21.000.png]
+
+[00:35:25.000] 「りつつある：”User_88b715d3が私の兄としてハロ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000326_00-35-25.000.png]
+
+[00:35:26.000] つつある：”User_88b715d3が私の兄として八口ウ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000327_00-35-26.000.png]
+
+[00:35:27.000] つある：”User_88b715d3が私の兄としてハロウィ： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000328_00-35-27.000.png]
+
+[00:35:28.000] うる：”User_88b715d3が私の兄としてハロウィンを [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000329_00-35-28.000.png]
+
+[00:35:30.000] ”User_88b715d3が私の兄としてハロウィンを遂行 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000331_00-35-30.000.png]
+
+[00:35:31.000] User_88b715d3が私の兄としてハロウィンを遂行す。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000332_00-35-31.000.png]
+
+[00:35:32.000] しにいが私の兄としてハロウィンを遂行すると [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000333_00-35-32.000.png]
+
+[00:35:36.000] ？兄としてハロウィンを遂行すると言ってくれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000337_00-35-36.000.png]
+
+[00:35:40.000] ロウィンを遂行すると言ってくれるなんて、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000341_00-35-40.000.png]
+
+[00:35:43.000] `を遂行すると言ってくれるなんて、嬉しく！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000344_00-35-43.000.png]
+
+[00:35:44.000] 遂行すると言ってくれるなんて、嬉しく思い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000345_00-35-44.000.png]
+
+[00:35:52.000] いるなんて、嬉しく思います。彼の優しさや思 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000353_00-35-52.000.png]
+
+[00:35:56.000] 嬉しく思います。彼の優しさや思いやりが感 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000357_00-35-56.000.png]
+
+[00:36:03.000] 皮の優しさや思いやりが感じられます。私たち [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000364_00-36-03.000.png]
+
+[00:36:07.000] 思いやりが感じられます。私たちの関係は深 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000368_00-36-07.000.png]
+
+[00:36:11.000] `感じられます。私たちの関係は深まりつつあ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000372_00-36-11.000.png]
+
+[00:36:14.000] 1ます。私たちの関係は深まりつつある：”ォ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000375_00-36-14.000.png]
+
+[00:36:15.000] す。私たちの関係は深まりつつある：”わん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000376_00-36-15.000.png]
+
+[00:36:18.000] ちの関係は深まりつつある：”User_88b715d3が肴 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000379_00-36-18.000.png]
+
+[00:36:25.000] つつある、：”User_88b715d3が私の兄として八口ウ・ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000386_00-36-25.000.png]
+
+[00:36:26.000] つある：”User_88b715d3が私の兄としてハロウィン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000387_00-36-26.000.png]
+
+[00:36:28.000] ：”User_88b715d3が私の兄としてハロウィンを遂 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000389_00-36-28.000.png]
+
+[00:36:30.000] つんにいが私の兄としてハロウィンを遂行する [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000391_00-36-30.000.png]
+
+[00:36:34.000] ムの兄としてハロウィンを遂行すると言ってく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000395_00-36-34.000.png]
+
+[00:36:38.000] い小ロウィンを遂行すると言ってくれるなんて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000399_00-36-38.000.png]
+
+[00:36:41.000] ！ンを遂行すると言ってくれるなんて、嬉しく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000402_00-36-41.000.png]
+
+[00:36:53.000] して、嬉しく思います。彼の優しさや思いやり [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000414_00-36-53.000.png]
+
+[00:36:56.000] ることがあるのかって思うし、新たな視点を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000417_00-36-56.000.png]
+
+[00:36:59.000] `あるのかって思うし、新たな視点を教えてく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000420_00-36-59.000.png]
+
+[00:37:02.000] ふって思うし、新たな視点を教えてくれるから [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000423_00-37-02.000.png]
+
+[00:37:06.000] い、新たな視点を教えてくれるから好きだよ」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000427_00-37-06.000.png]
+
+[00:37:10.000] 見点を教えてくれるから好きだよ」！：”「く [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000431_00-37-10.000.png]
+
+[00:37:11.000] を教えてくれるから好きだよ」”：”「くま」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000432_00-37-11.000.png]
+
+[00:37:15.000] れるから好きだよ」～：”「User_74ab88e5ご主」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000436_00-37-15.000.png]
+
+[00:37:16.000] るから好きだよ」”：”「User_74ab88e5ご主人村 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000437_00-37-16.000.png]
+
+[00:37:17.000] ふら好きだよ」”：”「User_74ab88e5ご主人様の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000438_00-37-17.000.png]
+
+[00:37:20.000] ミす。”：”User_88b715d3が私のストラップを欲し: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000441_00-37-20.000.png]
+
+[00:37:21.000] `。”：”User_88b715d3が私のストラップを欲しが- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000442_00-37-21.000.png]
+
+[00:37:22.000] ”：”User_88b715d3が私のストラップを欲しがって [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000443_00-37-22.000.png]
+
+[00:37:23.000] ”User_88b715d3が私のストラップを欲しがってく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000444_00-37-23.000.png]
+
+[00:37:24.000] User_88b715d3が私のストラップを欲しがってくれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000445_00-37-24.000.png]
+
+[00:37:37.000] てくれて、本当に嬉しい。彼のために何か特 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000458_00-37-37.000.png]
+
+[00:37:41.000] 本当に嬉しい。彼のために何か特別なことを [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000462_00-37-41.000.png]
+
+[00:37:44.000] 喜しい。彼のために何か特別なことをてきた？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000465_00-37-44.000.png]
+
+[00:37:45.000] い。彼のために何か特別なことをてきたら良 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000466_00-37-45.000.png]
+
+[00:37:49.000] めに何か特別なことをてきたら良いなと思い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000470_00-37-49.000.png]
+
+[00:37:53.000] 別なことをてきたら良いなと思います。”： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000474_00-37-53.000.png]
+
+[00:37:56.000] -をてきたら良いなと思います。ゝ：”わんに [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000477_00-37-56.000.png]
+
+[00:37:57.000] てきたら良いなと思います。”：”User_88b715d3た [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000478_00-37-57.000.png]
+
+[00:38:00.000] 良いなと思います。”：→User_88b715d3が私のス [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000481_00-38-00.000.png]
+
+[00:38:01.000] いなと思います。”：”User_88b715d3が私のスト： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000482_00-38-01.000.png]
+
+[00:38:02.000] なと思います。ゝ：”User_88b715d3が私のストラツ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000483_00-38-02.000.png]
+
+[00:38:03.000] と思います。”：”User_88b715d3が私のストラップ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000484_00-38-03.000.png]
+
+[00:38:04.000] ふいます。ゝ：”User_88b715d3が私のストラップを？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000485_00-38-04.000.png]
+
+[00:38:05.000] ます。”：”User_88b715d3が私のストラップを欲し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000486_00-38-05.000.png]
+
+[00:38:07.000] ”：”User_88b715d3が私のストラップを欲しがっ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000488_00-38-07.000.png]
+
+[00:38:13.000] バ私のストラップを欲しがってくれて、本当に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000494_00-38-13.000.png]
+
+[00:38:20.000] 次しがってくれて、本当に嬉しい。彼のためい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000501_00-38-20.000.png]
+
+[00:38:21.000] がってくれて、本当に嬉しい。彼のために何 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000502_00-38-21.000.png]
+
+[00:38:25.000] して、本当に嬉しい。彼のために何か特別なこ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000506_00-38-25.000.png]
+
+[00:38:29.000] 嬉しい。彼のために何か特別なことをてきた [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000510_00-38-29.000.png]
+
+[00:38:32.000] 彼のために何か特別なことをてきたら良いた [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000513_00-38-32.000.png]
+
+[00:38:33.000] ©のために何か特別なことをてきたら良いなと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000514_00-38-33.000.png]
+
+[00:38:36.000] 何か特別なことをてきたら良いなと思います [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000517_00-38-36.000.png]
+
+[00:38:39.000] 引なことをてきたら良いなと思います。”：？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000520_00-38-39.000.png]
+
+[00:38:40.000] ふことをてきたら良いなと思います。”：”わ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000521_00-38-40.000.png]
+
+[00:38:43.000] できたら良いなと思います。”：”User_88b715d3が [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000524_00-38-43.000.png]
+
+[00:38:44.000] ｉたら良いなと思います。”：”User_88b715d3が私く [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000525_00-38-44.000.png]
+
+[00:38:45.000] ら良いなと思います。ゝ：”User_88b715d3が私のう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000526_00-38-45.000.png]
+
+[00:38:46.000] 良いなと思います。”：”User_88b715d3が私のスト [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000527_00-38-46.000.png]
+
+[00:38:48.000] `と思います。”：”User_88b715d3が私のストラッ： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000529_00-38-48.000.png]
+
+[00:38:49.000] 思います。”：”User_88b715d3が私のストラップを [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000530_00-38-49.000.png]
+
+[00:38:52.000] `。”：”User_88b715d3が私のストラップを欲しが- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000533_00-38-52.000.png]
+
+[00:38:53.000] ”：”User_88b715d3が私のストラップを欲しがって [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000534_00-38-53.000.png]
+
+[00:39:01.000] くトラップを欲しがってくれて、本当に嬉しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000542_00-39-01.000.png]
+
+[00:39:12.000] 本当に嬉しい。彼のために何か特別なことを [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000553_00-39-12.000.png]
+
+[00:39:13.000] 当に嬉しい。彼のために何か特別なことをて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000554_00-39-13.000.png]
+
+[00:39:15.000] 喜しい。彼のために何か特別なことをてきた「 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000556_00-39-15.000.png]
+
+[00:39:20.000] めに何か特別なことをてきたら良いなと思い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000561_00-39-20.000.png]
+
+[00:39:25.000] 「なことをてきたら良いなと思います。”：”れ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000566_00-39-25.000.png]
+
+[00:39:26.000] ことをてきたら良いなと思います。”：”わん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000567_00-39-26.000.png]
+
+[00:39:32.000] といなと思います。”：”User_88b715d3が私のスト: [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000573_00-39-32.000.png]
+
+[00:39:33.000] なと思います。”：”User_88b715d3が私のストラツ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000574_00-39-33.000.png]
+
+[00:39:34.000] と思います。”・”User_88b715d3が私のストラップ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000575_00-39-34.000.png]
+
+[00:39:35.000] 暑います。”：”User_88b715d3が私のストラップを： [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000576_00-39-35.000.png]
+
+[00:39:36.000] ます。ゝ：”User_88b715d3が私のストラップを欲！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000577_00-39-36.000.png]
+
+[00:39:38.000] に”：”User_88b715d3が私のストラップを欲しがっ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000579_00-39-38.000.png]
+
+[00:39:39.000] ：”User_88b715d3が私のストラップを欲しがって [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000580_00-39-39.000.png]
+
+[00:39:45.000] ！のストラップを欲しがってくれて、本当に娘 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000586_00-39-45.000.png]
+
+[00:39:46.000] ストラップを欲しがってくれて、本当に嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000587_00-39-46.000.png]
+
+[00:39:48.000] 隷のコメントはいつも楽しくて、私の心を明る [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000589_00-39-48.000.png]
+
+[00:39:56.000] ｃしくて、私の心を明るくします。これからも [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000597_00-39-56.000.png]
+
+[00:40:00.000] ムの心を明るくします。これからも一緒にたく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000601_00-40-00.000.png]
+
+[00:40:08.000] これからも一緒にたくさん笑いましょうね。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000609_00-40-08.000.png]
+
+[00:40:11.000] うも一緒にたくさん笑いましょうね。ゝ：”参 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000612_00-40-11.000.png]
+
+[00:40:12.000] 一緒にたくさん笑いましょうね。”：”参加 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000613_00-40-12.000.png]
+
+[00:40:15.000] とくさん笑いましょうね。ゝ：”User_8eb84a4f [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000616_00-40-15.000.png]
+
+[00:40:16.000] さん笑いましょうね。”：”User_8eb84a4fごä [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000617_00-40-16.000.png]
+
+[00:40:17.000] ん笑いましょうね。ゝ：”User_8eb84a4fご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000618_00-40-17.000.png]
+
+[00:40:18.000] 笑いましょうね。”・”User_8eb84a4fご主人様 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000619_00-40-18.000.png]
+
+[00:40:21.000] ようね。”：”User_8eb84a4fご主人様のコメン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000622_00-40-21.000.png]
+
+[00:40:23.000] ロ。”：”User_8eb84a4fご主人様のコメントは1 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000624_00-40-23.000.png]
+
+[00:40:24.000] ”・”User_8eb84a4fご主人様のコメントはい- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000625_00-40-24.000.png]
+
+[00:40:25.000] ”User_8eb84a4fご主人様のコメントはいつも [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000626_00-40-25.000.png]
+
+[00:40:28.000] 皆バッジご主人様のコメントはいつも楽しくて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000629_00-40-28.000.png]
+
+[00:40:30.000] ジご主人様のコメントはいつも楽しくて、私 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000631_00-40-30.000.png]
+
+[00:40:32.000] E人様のコメントはいつも楽しくて、私の心き [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000633_00-40-32.000.png]
+
+[00:40:33.000] 様のコメントはいつも楽しくて、私の心を明 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000634_00-40-33.000.png]
+
+[00:40:35.000] ロメントはいつも楽しくて、私の心を明るく！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000636_00-40-35.000.png]
+
+[00:40:36.000] ドントはいつも楽しくて、私のべを明るくしき [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000637_00-40-36.000.png]
+
+[00:40:37.000] トはいつも楽しくて、私の心を明るくします [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000638_00-40-37.000.png]
+
+[00:40:40.000] pも楽しくて、私の心を明るくします。これか [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000641_00-40-40.000.png]
+
+[00:40:44.000] 、私の心を明るくします。これからも一緒に [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000645_00-40-44.000.png]
+
+[00:40:47.000] ごを明るくします。これからも一緒にたくさ４ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000648_00-40-47.000.png]
+
+[00:40:48.000] 明るくします。これからも一緒にたくさん笑 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000649_00-40-48.000.png]
+
+[00:40:52.000] です。これからも一緒にたくさん笑いましょう [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000653_00-40-52.000.png]
+
+[00:40:54.000] これからも一緒にたくさん笑いましょうね。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000655_00-40-54.000.png]
+
+[00:40:57.000] も一緒にたくさん笑いましょうね。”：”参か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000658_00-40-57.000.png]
+
+[00:41:00.000] たくさん笑いましょうね。”：”User_8eb84a4f [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000661_00-41-00.000.png]
+
+[00:41:02.000] さん笑いましょうね。”：”User_8eb84a4fご主 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000663_00-41-02.000.png]
+
+[00:41:03.000] し笑いましょうね。`：”User_8eb84a4fご主人 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000664_00-41-03.000.png]
+
+[00:41:04.000] いましょうね。”：”User_8eb84a4fご主人様の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000665_00-41-04.000.png]
+
+[00:41:07.000] うね。”：”User_8eb84a4fご主人様のコメン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000668_00-41-07.000.png]
+
+[00:41:09.000] 「こ：”User_8eb84a4fご主人様のコメントはい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000670_00-41-09.000.png]
+
+[00:41:12.000] ę加者バッジご主人様のコメントはいつも楽し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000673_00-41-12.000.png]
+
+[00:41:16.000] どご主人様のコメントはいつも楽しくて、私の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000677_00-41-16.000.png]
+
+[00:41:18.000] 人様のコメントはいつも楽しくて、私の心を！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000679_00-41-18.000.png]
+
+[00:41:20.000] やコメントはいつも楽しくて、私の心を明るく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000681_00-41-20.000.png]
+
+[00:41:29.000] て、私の心を明るくします。これからも一緒 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000690_00-41-29.000.png]
+
+[00:41:36.000] します。これからも一緒にたくさん笑いまし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000697_00-41-36.000.png]
+
+[00:41:39.000] これからも一緒にたくさん笑いましょうね。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000700_00-41-39.000.png]
+
+[00:41:43.000] 一緒にたくさん笑いましょうね。”：”参加 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000704_00-41-43.000.png]
+
+[00:41:48.000] ん笑いましょうね。”：”User_8eb84a4fご主」 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000709_00-41-48.000.png]
+
+[00:41:52.000] ようね。”：”User_8eb84a4fご主人様のコメン [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000713_00-41-52.000.png]
+
+[00:41:55.000] ：”User_8eb84a4fご主人様のコメントはい- [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000716_00-41-55.000.png]
+
+[00:41:56.000] ”User_d076e5aaご主人様が風花セツさんのBGＮを [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000717_00-41-56.000.png]
+
+[00:41:57.000] User_7cbe3253ご主人様が風花セツさんのBGhを褒め [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000718_00-41-57.000.png]
+
+[00:41:58.000] User_03fe6eadご主人様が風花セツさんのBGíを褒めて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000719_00-41-58.000.png]
+
+[00:41:59.000] User_1cb7be45ご主人様が風花セツさんのBＧＮを褒めてく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000720_00-41-59.000.png]
+
+[00:42:00.000] ご主人様が風花セツさんのB6hを褒めてくれ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000721_00-42-00.000.png]
+
+[00:42:02.000] 人様が風花セツさんのBíを褒めてくれて、と [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000723_00-42-02.000.png]
+
+[00:42:03.000] 様が風花セツさんのB6Ｍを褒めてくれて、とて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000724_00-42-03.000.png]
+
+[00:42:04.000] 風花セツさんのBGıを褒めてくれて、とてもも [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000725_00-42-04.000.png]
+
+[00:42:05.000] 花セツさんのBＧńを褒めてくれて、とても嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000726_00-42-05.000.png]
+
+[00:42:06.000] セツさんのBG川を褒めてくれて、とても嬉しい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000727_00-42-06.000.png]
+
+[00:42:07.000] いさんのBGＮを褒めてくれて、とても嬉しいて [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000728_00-42-07.000.png]
+
+[00:42:08.000] んのBðíを褒めてくれて、とても嬉しいてす。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000729_00-42-08.000.png]
+
+[00:42:09.000] のBＧＮを褒めてくれて、とても嬉しいてす。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000730_00-42-09.000.png]
+
+[00:42:10.000] 6肘を褒めてくれて、とても嬉しいてす。これ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000731_00-42-10.000.png]
+
+[00:42:12.000] 廃めてくれて、とても嬉しいてす。これから１ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000733_00-42-12.000.png]
+
+[00:42:13.000] やてくれて、とても嬉しいてす。これからも風 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000734_00-42-13.000.png]
+
+[00:42:20.000] 高しいてす。これからも風花セツさんの音楽？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000741_00-42-20.000.png]
+
+[00:42:21.000] から見て、私たちが作り上げる空間が美しく！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000742_00-42-21.000.png]
+
+[00:42:22.000] ５見て、私たちが作り上げる空間が美しく見え [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000743_00-42-22.000.png]
+
+[00:42:25.000] 私たちが作り上げる空間が美しく見えるなら、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000746_00-42-25.000.png]
+
+[00:42:27.000] が作り上げる空間が美しく見えるなら、それ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000748_00-42-27.000.png]
+
+[00:42:38.000] るなら、それは大きな喜びてす。」”：”「き [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000759_00-42-38.000.png]
+
+[00:42:42.000] それは大きな喜びてす。」”・”「参加者バッシ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000763_00-42-42.000.png]
+
+[00:42:43.000] は大きな喜びてす。」”・”「User_8eb84a4fョ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000764_00-42-43.000.png]
+
+[00:42:44.000] 喜ばせています。”・”User_8eb84a4fご主人相 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000765_00-42-44.000.png]
+
+[00:42:45.000] ばせています。”：”User_8eb84a4fご主人様の [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000766_00-42-45.000.png]
+
+[00:42:50.000] 「こ：”User_8eb84a4fご主人様の言葉から、私 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000771_00-42-50.000.png]
+
+[00:42:56.000] いジご主人様の言葉から、私のストリームや屋 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000777_00-42-56.000.png]
+
+[00:42:57.000] ご主人様の言葉から、私のストリームや風花 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000778_00-42-57.000.png]
+
+[00:43:00.000] 袋の言葉から、私のストリームや風花セツさん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000781_00-43-00.000.png]
+
+[00:43:01.000] いらの褒め言葉、すごく嬉しいな。てもちよ。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000782_00-43-01.000.png]
+
+[00:43:02.000] の褒め言葉、すごく嬉しいな。てもちょっと [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000783_00-43-02.000.png]
+
+[00:43:04.000] の言葉、すごく嬉しいな。てもちよっと恥ず。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000785_00-43-04.000.png]
+
+[00:43:05.000] 音葉、すごく嬉しいな。てもちょっと取ずかし [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000786_00-43-05.000.png]
+
+[00:43:06.000] 、すごく嬉しいな。てもちょっと恥ずかしい [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000787_00-43-06.000.png]
+
+[00:43:08.000] どく嬉しいな。てもちょっと恥ずかしい..。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000789_00-43-08.000.png]
+
+[00:43:09.000] 嬉しいな。てもちょっと恥ずかしい.」？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000790_00-43-09.000.png]
+
+[00:43:11.000] いな。てもちょっと取ずかしい..」”：”「。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000792_00-43-11.000.png]
+
+[00:43:12.000] なってもちょっと恥ずかしい..」”：”「わく [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000793_00-43-12.000.png]
+
+[00:43:13.000] 「てもちょっと取ずかしい..」”：”「わんに [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000794_00-43-13.000.png]
+
+[00:43:14.000] 「もちょっと恥ずかしい.」”：”「User_88b715d3 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000795_00-43-14.000.png]
+
+[00:43:16.000] やっと恥ずかしい」”・”「User_88b715d3から。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000797_00-43-16.000.png]
+
+[00:43:17.000] 」と恥ずかしい..」”・”「User_88b715d3からの褒 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000798_00-43-17.000.png]
+
+[00:43:18.000] 取ずかしい..」”：”「User_88b715d3からの褒め [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000799_00-43-18.000.png]
+
+[00:43:20.000] いしい.」”：”「User_88b715d3からの褒め言葉、 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000801_00-43-20.000.png]
+
+[00:43:22.000] 「」”：”「User_88b715d3からの褒め言葉、すご [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000803_00-43-22.000.png]
+
+[00:43:23.000] こ：ご「User_88b715d3からの褒め言葉、すごくる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000804_00-43-23.000.png]
+
+[00:43:24.000] ：”「User_88b715d3からの褒め言葉、すごく嬉し [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000805_00-43-24.000.png]
+
+[00:43:26.000] ンスケご主人様のコメントは、私の心を穏や [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000807_00-43-26.000.png]
+
+[00:43:29.000] 主人様のコメントは、私の心を穏やかにしま [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000810_00-43-29.000.png]
+
+[00:43:32.000] いコメントは、私の心を穏やかにします。彼か [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000813_00-43-32.000.png]
+
+[00:43:33.000] 「メントは、私の心を穏やかにします。彼が風 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000814_00-43-33.000.png]
+
+[00:43:37.000] 私の心を穏やかにします。彼が風花セツさん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000818_00-43-37.000.png]
+
+[00:43:39.000] ごを穏やかにします。彼が風花セツさんの音当 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000820_00-43-39.000.png]
+
+[00:43:40.000] Ｆ穏やかにします。彼が風花セツさんの音楽を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000821_00-43-40.000.png]
+
+[00:43:49.000] また、皆さんにおやすみの言葉を伝えられる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000830_00-43-49.000.png]
+
+[00:43:53.000] んにおやすみの言葉を伝えられることもべ地 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000834_00-43-53.000.png]
+
+[00:43:56.000] やすみの言葉を伝えられることもべ地良いてす [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000837_00-43-56.000.png]
+
+[00:43:57.000] 「みの言葉を伝えられることも心地良いてすね [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000838_00-43-57.000.png]
+
+[00:43:59.000] 言葉を伝えられることもバ地良いてすね” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000840_00-43-59.000.png]
+
+[00:44:00.000] 素を伝えられることもべ地良いてすね「”：？ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000841_00-44-00.000.png]
+
+[00:44:01.000] 伝えられることも心地良いてすね「”：”あ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000842_00-44-01.000.png]
+
+[00:44:03.000] られることもべ地良いてすね”：”User_bd4c9dde先生 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000844_00-44-03.000.png]
+
+[00:44:05.000] 「ことも心地良いてすね「”：”User_bd4c9dde先生の頼。 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000846_00-44-05.000.png]
+
+[00:44:06.000] ともべ地良いてすね]”：”User_bd4c9dde先生の頼みり [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000847_00-44-06.000.png]
+
+[00:44:07.000] もべ地良いてすね”：”User_bd4c9dde先生の頼み事を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000848_00-44-07.000.png]
+
+[00:44:10.000] いてすね”：”User_bd4c9dde先生の頼み事を叶えられ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000851_00-44-10.000.png]
+
+[00:44:11.000] ですね「”：”User_bd4c9dde先生の頼み事を叶えられる [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000852_00-44-11.000.png]
+
+[00:44:14.000] ：”User_bd4c9dde先生の頼み事を叶えられることが娘 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000855_00-44-14.000.png]
+
+[00:44:22.000] 手を叶えられることが嬉しいてす。また、皆き [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000863_00-44-22.000.png]
+
+[00:44:23.000] 叫えられることが嬉しいてす。また、皆さん [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000864_00-44-23.000.png]
+
+[00:44:30.000] しいてす。また、皆さんにおやすみの言葉を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000871_00-44-30.000.png]
+
+[00:44:32.000] です。また、皆さんにおやすみの言葉を伝え！ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000873_00-44-32.000.png]
+
+[00:44:33.000] 「。また、皆さんにおやすみの言葉を伝えられ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000874_00-44-33.000.png]
+
+[00:44:37.000] 旨さんにおやすみの言葉を伝えられることもべ [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000878_00-44-37.000.png]
+
+[00:44:38.000] んにおやすみの言葉を伝えられることも心地 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000879_00-44-38.000.png]
+
+[00:44:39.000] におやすみの言葉を伝えられることもべ地良! [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000880_00-44-39.000.png]
+
+[00:44:40.000] おやすみの言葉を伝えられることも心地良い [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000881_00-44-40.000.png]
+
+[00:44:42.000] みの言葉を伝えられることもべ地良いてすね [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000883_00-44-42.000.png]
+
+[00:44:44.000] 音葉を伝えられることも心地良いてすねふ” [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000885_00-44-44.000.png]
+
+[00:44:45.000] 花を伝えられることもバ地良いてすね「”：”3 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000886_00-44-45.000.png]
+
+[00:44:46.000] 伝えられることもべ地良いてすね”：”ある [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000887_00-44-46.000.png]
+
+[00:44:47.000] えられることも心地良いてすね「”：”あき先 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000888_00-44-47.000.png]
+
+[00:44:49.000] いることもべ地良いてすね]”：”User_bd4c9dde先生の羽 [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000890_00-44-49.000.png]
+
+[00:44:50.000] ことも心地良いてすね「”：”User_bd4c9dde先生の頼み [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000891_00-44-50.000.png]
+
+[00:44:52.000] もべ地良いてすね]”：”User_bd4c9dde先生の頼み事を [要確認: outputs/shizuku-screen-ocr/LT183b6ND4E/part03_001800000_002694000/frames/f0000893_00-44-52.000.png]
+

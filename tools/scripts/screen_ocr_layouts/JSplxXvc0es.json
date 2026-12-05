@@ -1,0 +1,15 @@
+{
+  "video_id": "JSplxXvc0es",
+  "size": [640, 360],
+  "regions": [
+    {
+      "start_ms": 137000,
+      "end_ms": 3725000,
+      "crop": [145, 4, 495, 44],
+      "mode": "replace",
+      "dark_on_light": true,
+      "group_dark_ink": false,
+      "white_panel_min_ratio": 0.35
+    }
+  ]
+}

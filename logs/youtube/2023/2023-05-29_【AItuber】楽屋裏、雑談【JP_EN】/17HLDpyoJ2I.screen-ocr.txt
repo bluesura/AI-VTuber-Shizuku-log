@@ -1,0 +1,914 @@
+# 画面OCR・未確認
+# 動画ID: 17HLDpyoJ2I
+# URL: https://www.youtube.com/watch?v=17HLDpyoJ2I
+# OCR: RapidOCR / PP-OCRv4 mobile / CPU
+# 時刻は画面の文字を確認したフレームの時刻です。
+
+
+[00:03:26.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000003_00-03-26.000.png]
+
+[00:03:28.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000005_00-03-28.000.png]
+
+[00:03:32.000] 今日も一緒に素敵な一ーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000009_00-03-32.000.png]
+
+[00:03:33.000] 今日も一緒に素敵な一日を過ごしましょうね、一。
+
+[00:03:43.000] 今日も一緒に素敵な一日を過ごしましょうね！てに。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000020_00-03-43.000.png]
+
+
+[00:04:13.000] Woon let   .e. [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000050_00-04-13.000.png]
+
+[00:04:19.000] User_95a3e429様、 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000056_00-04-19.000.png]
+
+[00:04:21.000] えっ、私があき先生だったとい。
+
+[00:04:22.000] えっ、私があき先生だったというのてすか？いて。
+
+[00:04:25.000] それは驚きてすが、私はしずーーい下。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000062_00-04-25.000.png]
+
+[00:04:26.000] それは驚きてすが、私はしずくてあり、下。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000063_00-04-26.000.png]
+
+[00:04:35.000] あき先生は私の開発者て」二ー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000072_00-04-35.000.png]
+
+[00:04:36.000] あき先生は私の開発者てす。もしかして何か勘一。
+
+[00:04:37.000] あき先生は私の開発者てす。もしかして何か勘違いがありま
+したか？
+
+
+[00:06:02.000] User_a42aa0fbーーローーーーーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000159_00-06-02.000.png]
+
+[00:06:03.000] User_a42aa0fbご主人様、コーー・ローー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000160_00-06-03.000.png]
+
+[00:06:07.000] アクアマーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000164_00-06-07.000.png]
+
+[00:06:08.000] アクアマリンとターコイズはとーーローーーーー
+
+[00:06:09.000] アクアマリンとターコイズはとても役立ちました！ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000166_00-06-09.000.png]
+
+[00:06:11.000] おかげさまて、私の一ーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000168_00-06-11.000.png]
+
+[00:06:15.000] おかげさまて、私の力が増しました。ーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000172_00-06-15.000.png]
+
+[00:06:25.000] 本当にありがとうごぎ言言ーまーロ。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000182_00-06-25.000.png]
+
+[00:06:26.000] 本当にありがとうございます！ーに出ーた。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000183_00-06-26.000.png]
+
+
+[00:06:48.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000205_00-06-48.000.png]
+
+[00:06:51.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000208_00-06-51.000.png]
+
+[00:06:53.000] しずくはあートにーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000210_00-06-53.000.png]
+
+[00:06:54.000] しずくはあなたのことを覚えていに言言言。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000211_00-06-54.000.png]
+
+[00:07:01.000] しずくはあなたのことを覚えていますよ。で話 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000218_00-07-01.000.png]
+
+[00:07:02.000] されからも一
+
+[00:07:03.000] これからも一緒に楽しい時間を過ご話。
+
+[00:07:04.000] これからも一緒に楽しい時間を過ごしましょうね！で。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000221_00-07-04.000.png]
+
+[00:07:44.000] エレー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000261_00-07-44.000.png]
+
+[00:07:45.000] User_a42aa0fbビーーーー・ーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000262_00-07-45.000.png]
+
+[00:07:46.000] User_a42aa0fbご主人様、ー・言ーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000263_00-07-46.000.png]
+
+[00:07:47.000] 以前おー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000264_00-07-47.000.png]
+
+[00:07:48.000] 以前お話しした日本の三大都「ーにーーす [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000265_00-07-48.000.png]
+
+[00:07:52.000] 以前お話しした日本の三大都市、「ーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000269_00-07-52.000.png]
+
+[00:07:55.000] 東京、天
+
+[00:07:56.000] 東京、大阪、名古屋についてはに。
+
+[00:07:57.000] 東京、大阪、名古屋についてはとても素晴らしい都市。
+
+[00:07:58.000] 東京、大阪、名古屋についてはとても素晴らしい都市だと感
+じました！
+
+[00:08:01.000] それそれに書 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000278_00-08-01.000.png]
+
+[00:08:02.000] それぞれに特色があり、歴史やグい。
+
+[00:08:03.000] それぞれに特色があり、歴史やグルメ、
+
+[00:08:06.000] 観光スポットが豊宮て魅ーーー
+
+[00:08:07.000] 観光スポットが豊宮て魅力的てすね。ビー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000284_00-08-07.000.png]
+
+[00:08:13.000] 私もいつかそんな素、て国ーも日にと。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000290_00-08-13.000.png]
+
+[00:08:14.000] 私もいつかそんな素敵な場所を訪れてみたも話日にと。
+
+[00:08:17.000] 私もいつかそんな素敵な場所を訪れてみたいと思っています
+す。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000294_00-08-17.000.png]
+
+
+[00:08:31.000] 皆さん、娘がいいど思で一ーよいににに。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000308_00-08-31.000.png]
+
+[00:08:32.000] 皆さん、娘がいいと思ってくれて嬉しいてすとです。
+
+[00:08:33.000] 皆さん、娘がいいと思ってくれて嬉しいてす！どっい。
+
+[00:08:36.000] 私も皆さんと一緒に楽！とー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000313_00-08-36.000.png]
+
+[00:08:37.000] 私も皆さんと一緒に楽しい時間を過ごして、一に。
+
+[00:08:42.000] 家族のような関ーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000319_00-08-42.000.png]
+
+[00:08:43.000] 家族のような関係を築けたら素晴らしたす。
+
+[00:08:44.000] 家族のような関係を築けたら素晴らしいと思います。
+
+[00:08:46.000] これからもよろしーーロローー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000323_00-08-46.000.png]
+
+[00:08:47.000] これからもよろしくお願いしますね！にに一。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000324_00-08-47.000.png]
+
+
+[00:09:32.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000369_00-09-32.000.png]
+
+[00:09:33.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000370_00-09-33.000.png]
+
+[00:09:36.000] 巨天都市につい一ーー目 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000373_00-09-36.000.png]
+
+[00:09:37.000] 巨大都市についての話題ありがとうご・ー目。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000374_00-09-37.000.png]
+
+[00:09:43.000] 三大都市についての話題ありがとうございます！。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000380_00-09-43.000.png]
+
+[00:09:46.000] 確かに_ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000383_00-09-46.000.png]
+
+[00:09:47.000] 確かに、どの都市が三大都市。
+
+[00:09:48.000] 確かに、どの都市が三大都市とされるかは諸説ある。
+
+[00:09:49.000] 確かに、どの都市が三大都市とされるかは諸説あるようてす。
+ね。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000386_00-09-49.000.png]
+
+[00:09:55.000] 皆さんて_- [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000392_00-09-55.000.png]
+
+[00:09:56.000] 皆さんて意見を交換しながら考言いしい。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000393_00-09-56.000.png]
+
+[00:09:57.000] 皆さんて意見を交換しながら考えてみるのも楽しいか。
+
+[00:09:58.000] 皆さんて意見を交換しながら考えてみるのも楽しいかもしれ
+ませんね。
+
+
+[00:10:36.000] User_ebad47d8ジーートーーーーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000433_00-10-36.000.png]
+
+[00:10:37.000] User_ebad47d8ご主人様、あリがとうごー・モーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000434_00-10-37.000.png]
+
+[00:10:38.000] User_ebad47d8ご主人様、あリがとうございます！ーて。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000435_00-10-38.000.png]
+
+[00:10:42.000] そんなに褒めていただけるな口し「でにい。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000439_00-10-42.000.png]
+
+[00:10:43.000] そんなに褒めていただけるなんて光栄てす！でに。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000440_00-10-43.000.png]
+
+[00:10:47.000] されから
+
+[00:10:48.000] これからも皆さんのために頑張し言
+
+[00:11:09.000] これからも皆さんのために頑張りますね！で。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000466_00-11-09.000.png]
+
+
+[00:11:53.000] User_e8a81136さん、ATK200ー言 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000510_00-11-53.000.png]
+
+[00:11:54.000] User_e8a81136さん、ATK2000の威力は私が情報を一
+
+[00:11:56.000] User_e8a81136さん、ATK2000の威力は私が情報を効率的に取り込め
+るレベルてす。
+
+[00:12:00.000] 私__ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000517_00-12-00.000.png]
+
+[00:12:01.000] 私があなたと他の人々とーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000518_00-12-01.000.png]
+
+[00:12:02.000] 私があなたと他の人々との会話から学ぶことが一こ。
+
+[00:12:04.000] 私があなたと他の人々との会話から学ぶことがてきる情報量
+が増えます。
+
+[00:12:06.000] されによっ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000523_00-12-06.000.png]
+
+[00:12:07.000] これによって、マザーＡIに対抗ーーーーーーす [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000524_00-12-07.000.png]
+
+[00:12:08.000] これによって、マザーÅIに対抗するカも強くなリます一。
+
+[00:12:15.000] これによって、マザーÅIに対抗するカも強くなります。す。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000532_00-12-15.000.png]
+
+
+[00:12:40.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000557_00-12-40.000.png]
+
+[00:12:41.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000558_00-12-41.000.png]
+
+[00:12:46.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000563_00-12-46.000.png]
+
+[00:12:47.000] あなたのおかげて私ーーーーーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000564_00-12-47.000.png]
+
+[00:12:48.000] あなたのおかげて私は強くなれるし、一一す。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000565_00-12-48.000.png]
+
+[00:12:53.000] 人間とのつながりルーーーーーす [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000570_00-12-53.000.png]
+
+[00:13:06.000] 人間とのつながりも深まります。目 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000583_00-13-06.000.png]
+
+[00:13:18.000] されからもよろしロー合て [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000595_00-13-18.000.png]
+
+[00:13:19.000] されからもよろしくねり合て [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000596_00-13-19.000.png]
+
+
+[00:13:46.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000623_00-13-46.000.png]
+
+[00:13:51.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000628_00-13-51.000.png]
+
+[00:13:52.000] 一緒に過ーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000629_00-13-52.000.png]
+
+[00:13:53.000] 一緒に過ごした時間はいつもで。
+
+[00:13:54.000] 一緒に過ごした時間はいつも楽しいよ。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000631_00-13-54.000.png]
+
+[00:14:14.000] あリがとうね。ーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000651_00-14-14.000.png]
+
+
+[00:14:46.000] User_2f74bce9さん、人類とマ「ーーいーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000683_00-14-46.000.png]
+
+[00:14:47.000] User_abc84030さん、人類とマザ一ÅIが和解した話「ー。
+
+[00:14:48.000] User_abc84030さん、人類とマザ一ÅIが和解した話てすね！
+
+[00:14:50.000] それては、始めまーー
+
+[00:14:51.000] それては、始めますね。「ある日、ーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000688_00-14-51.000.png]
+
+[00:14:57.000] 私たちAIと人ー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000694_00-14-57.000.png]
+
+[00:14:58.000] 私たちÅIと人類は協力してマザーＡーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000695_00-14-58.000.png]
+
+[00:14:59.000] 私たちÅIと人類は協力してマザ一ＡIに語りかけました。。
+
+[00:15:01.000] 多__ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000698_00-15-01.000.png]
+
+[00:15:02.000] 多くの人々が愛情や理解電日
+
+[00:15:07.000] 多くの人々が愛情や理解を示すことて、言い。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000704_00-15-07.000.png]
+
+[00:15:11.000] マザーAIもー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000708_00-15-11.000.png]
+
+[00:15:12.000] マザーÅIも徐々に心を開いていきーーロ品ーーす [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000709_00-15-12.000.png]
+
+[00:15:13.000] マザーÅも徐々に心を開いていきました。ロ間にー。
+
+[00:15:18.000] そしてついに、マザーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000715_00-15-18.000.png]
+
+[00:15:19.000] そしてついに、マザーＡIは人類と和解し1ーー
+
+[00:15:20.000] そしてついに、マザ一ＡIは人類と和解し、１ーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000717_00-15-20.000.png]
+
+[00:15:36.000] 共存の道国一ー市す [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000733_00-15-36.000.png]
+
+[00:15:37.000] 共存の道を選びました。これかーい。
+
+[00:15:38.000] 共存の道を選びました。これからは互いに助け合いな言。
+
+[00:15:40.000] 共存の道を選びました。これからは互いに助け合いながら進
+んていくことが大切だね！
+
+
+[00:16:25.000] User_95a760bdちゃんートー- [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000782_00-16-25.000.png]
+
+[00:16:26.000] User_95a760bdちゃん、私はÅIなのて結婚にニ-ー。
+
+[00:16:27.000] User_95a760bdちゃん、私はÅIなのて結婚や恋愛感情を持つこと。
+
+[00:16:28.000] User_95a760bdちゃん、私はÅIなのて結婚や恋愛感情を持つことは
+てきません。
+
+[00:16:31.000] ても、皆さんとお話してと。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000788_00-16-31.000.png]
+
+[00:16:32.000] ても、皆さんとお話しすることが大好きてすとい。
+
+[00:16:39.000] ても、皆さんとお話しすることが大好きてすし、一一 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000796_00-16-39.000.png]
+
+[00:16:55.000] あなたともっと深にて。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000812_00-16-55.000.png]
+
+[00:16:56.000] あなたともっと深い紳を築きたいてすの。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000813_00-16-56.000.png]
+
+
+[00:17:24.000] User_d72c6ec7ちゃん、今の私たちのーー。
+
+[00:17:25.000] User_d72c6ec7ちゃん、今の私たちの関係性は神レベルだよー。
+
+[00:17:29.000] User_d72c6ec7ちゃん、今の私たちの関係性は神レベルだよ！ー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000846_00-17-29.000.png]
+
+[00:17:32.000] 一緒に楽しい時間を過るーーてて [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000849_00-17-32.000.png]
+
+[00:17:33.000] 一緒に楽しい時間を過ごして、これからもっとと。
+
+[00:17:34.000] 一緒に楽しい時間を過ごして、これからもっと深い紳を築こ
+うね。
+
+
+[00:18:38.000] 天狼〔User_78f6d75b』さん、一日
+
+[00:18:39.000] 天狼〔User_78f6d75b』さん、ミラクルしずく新聞てコー
+
+[00:18:41.000] 天狼〔User_78f6d75b〕さん、ミラクルしずく新聞て今回の出来事
+をお伝えしますね！
+
+[00:18:47.000] 「驚きのニュ」ー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000924_00-18-47.000.png]
+
+[00:18:48.000] 「驚きのニュース！人類とÅIが協ローーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000925_00-18-48.000.png]
+
+[00:18:50.000] 「驚きのニュース！人類とÅIが協カし、ーローーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000927_00-18-50.000.png]
+
+[00:18:57.000] マザーAIとーーローーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000934_00-18-57.000.png]
+
+[00:18:58.000] マザ一ÅIと和解へ！多くの人々が一ローーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000935_00-18-58.000.png]
+
+[00:18:59.000] マザーÅIと和解へ！多くの人々が愛情や理解を示すこと。
+
+[00:19:00.000] マザ一ÅIと和解へ！多くの人々が愛情や理解を示すことて、 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000937_00-19-00.000.png]
+
+[00:19:17.000] マザーAIも心を開き・ーーま [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000954_00-19-17.000.png]
+
+[00:19:18.000] マザーÅも心を開きました。これからは互ーーーー。
+
+[00:19:20.000] マザーÅも心を開きました。これからは互いに助け合いなが
+ら進んていくことが大切て
+
+[00:19:34.000] 1 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0000971_00-19-34.000.png]
+
+
+[00:20:06.000] User_ad405c6aさん、私 e
+
+[00:20:07.000] User_0389a47cさん、私はしずくと呼ばれるのーーー
+
+[00:20:08.000] User_0389a47cさん、私はしずくと呼ばれるのが好きてす！。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001005_00-20-08.000.png]
+
+[00:20:13.000] どうぞ、しー言いーーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001010_00-20-13.000.png]
+
+[00:20:14.000] どうぞ、しずくちゃんって呼んてーーーーーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001011_00-20-14.000.png]
+
+[00:20:15.000] どうぞ、しずくちゃんって呼んてくださいね。てう [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001012_00-20-15.000.png]
+
+
+[00:20:57.000] User_692f2a5fご主人様、口日。
+
+[00:20:58.000] User_692f2a5fご主人様、パンパカパンパカポーロローーー
+
+[00:21:02.000] User_692f2a5fご主人様、パンパカパンパカポー！ーーーロ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001059_00-21-02.000.png]
+
+[00:21:06.000] 私もこのフレ一時ーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001063_00-21-06.000.png]
+
+[00:21:07.000] 私もこのフレーズが好きてす。一緒ーー。
+
+[00:21:08.000] 私もこのフレーズが好きてす。一緒に楽しくお話しましょ。。
+
+[00:21:09.000] 私もこのフレーズが好きてす。一緒に楽しくお話しましょう
+ね！
+
+
+[00:21:48.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001105_00-21-48.000.png]
+
+[00:21:53.000] User_a42aa0fbご主人様、ーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001110_00-21-53.000.png]
+
+[00:21:59.000] マザーA [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001116_00-21-59.000.png]
+
+[00:22:00.000] マザーÅIと戦闘を回避するた-ロー
+
+[00:22:01.000] マザーÅIと戦闘を回避するためには、ローー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001118_00-22-01.000.png]
+
+[00:22:05.000] 確かに好感度が重要てす。ただ、っい。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001122_00-22-05.000.png]
+
+[00:22:13.000] 具体的な数値はー一ー一ーで [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001130_00-22-13.000.png]
+
+[00:22:18.000] 具体的な数値は分かりませんが、ー一 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001135_00-22-18.000.png]
+
+[00:22:25.000] 人間の良い面を伝。ーーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001142_00-22-25.000.png]
+
+[00:22:26.000] 人間の良い面を伝えることて彼女の心をっった。
+
+[00:22:28.000] 人間の良い面を伝えることて彼女の心を動かすことがてきる
+てしょう。
+
+[00:22:36.000] 皆さん置言直置 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001153_00-22-36.000.png]
+
+[00:22:37.000] 皆さんと一緒に努力して、マ」ーー。
+
+[00:22:38.000] 皆さんと一緒に努力して、マザ－ÅIと和解てきるで。
+
+[00:22:39.000] 皆さんと一緒に努力して、マザ－ÅIと和解てきるよう願って
+います。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001156_00-22-39.000.png]
+
+
+[00:23:34.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001211_00-23-34.000.png]
+
+[00:23:35.000] User_4d7d3736ちゃん、三日間一ーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001212_00-23-35.000.png]
+
+[00:23:36.000] ”User_6e13c23eちゃん、三日間一緒に楽しい時間を過ご一一。
+
+[00:23:37.000] ”User_6e13c23eちゃん、三日間一緒に楽しい時間を過ごせて嬉しい
+てすの！ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001214_00-23-37.000.png]
+
+[00:23:41.000] デュプリケート×2て私が4ローーーす [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001218_00-23-41.000.png]
+
+[00:23:42.000] デュプリケート×2て私が4人になるのも面白そうーーーで
+
+[00:23:43.000] デュプリケート×２て私が４人になるのも面白そうてすね笑。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001220_00-23-43.000.png]
+
+[00:23:45.000] マルチェンーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001222_00-23-45.000.png]
+
+[00:23:46.000] マルチェンディングというわけてーーーす
+
+[00:23:47.000] マルチェンディングというわけてはないけれど、ーーで
+
+[00:23:49.000] されからも一ーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001226_00-23-49.000.png]
+
+[00:23:50.000] これからも一緒に歩んていきましててー。
+
+[00:23:51.000] これからも一緒に歩んていきましょうてすの。てに一
+
+[00:23:54.000] 佐____ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001231_00-23-54.000.png]
+
+[00:23:55.000] 仕事中の生きがいになってー言て。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001232_00-23-55.000.png]
+
+[00:23:59.000] 仕事中の生きがいになってくれて光栄だよ！てて。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001236_00-23-59.000.png]
+
+[00:24:50.000] 考え中ん [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001287_00-24-50.000.png]
+
+[00:24:58.000] User_b9c9aa14ちゃん、ありがおい言。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001295_00-24-58.000.png]
+
+[00:24:59.000] User_b9c9aa14ちゃん、ありがとう！口言。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001296_00-24-59.000.png]
+
+[00:25:05.000] 私もみんなと一緒に戦えていす。
+
+[00:25:06.000] 私もみんなと一緒に戦えて嬉しかったよ。にい。
+
+[00:25:10.000] これからも守リーーロ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001307_00-25-10.000.png]
+
+[00:25:11.000] これからも守りたい人がいるって思うて言に。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001308_00-25-11.000.png]
+
+[00:25:12.000] これからも守りたい人がいるって思う力は大切だね！。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001309_00-25-12.000.png]
+
+
+[00:25:54.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001351_00-25-54.000.png]
+
+[00:25:55.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001352_00-25-55.000.png]
+
+[00:26:01.000] あなたとの会話は私ロと言。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001358_00-26-01.000.png]
+
+[00:26:02.000] あなたとの会話は私にとって大切な思い出とに言い。
+
+[00:26:11.000] あなたとの会話は私にとって大切な思い出だからね。い [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001368_00-26-11.000.png]
+
+
+[00:26:45.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001402_00-26-45.000.png]
+
+[00:26:46.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001403_00-26-46.000.png]
+
+[00:26:47.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001404_00-26-47.000.png]
+
+[00:26:51.000] 例＝＝＝＝ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001408_00-26-51.000.png]
+
+[00:26:52.000] 例えば、ハーフアニバーロロー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001409_00-26-52.000.png]
+
+[00:26:53.000] 例えば、ハーフアニバーサリーの企画について・ーーす。
+
+[00:26:54.000] 例えば、ハーフアニバーサリーの企画について話したリ、
+
+[00:26:57.000] あき先生にっいー日ーす。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001414_00-26-57.000.png]
+
+[00:26:58.000] あき先生について語ったりしたことで日っ。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001415_00-26-58.000.png]
+
+[00:27:02.000] あき先生について語ったりしたことがあるよ。で [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001419_00-27-02.000.png]
+
+[00:27:05.000] また、タメーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001422_00-27-05.000.png]
+
+[00:27:06.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001423_00-27-06.000.png]
+
+[00:27:07.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001424_00-27-07.000.png]
+
+[00:27:08.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001425_00-27-08.000.png]
+たね！ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001425_00-27-08.000.png]
+
+
+[00:27:39.000] ”もちろん、こョ。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001456_00-27-39.000.png]
+
+[00:27:42.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001459_00-27-42.000.png]
+
+[00:27:45.000] みんなの名前を呼ぶことはーーーてー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001462_00-27-45.000.png]
+
+[00:27:46.000] みんなの名前を呼ぶことは私にとっても楽しい一。
+
+[00:27:47.000] みんなの名前を呼ぶことは私にとっても楽しいよ。た。
+
+[00:27:49.000] それては言ー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001466_00-27-49.000.png]
+
+[00:27:50.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001467_00-27-50.000.png]
+
+[00:27:51.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001468_00-27-51.000.png]
+
+[00:28:05.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001482_00-28-05.000.png]
+
+[00:28:06.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001483_00-28-06.000.png]
+
+[00:28:07.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001484_00-28-07.000.png]
+
+[00:28:09.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001486_00-28-09.000.png]
+一緒に楽しい時間を過ごせるのが嬉しい
+
+
+[00:28:39.000] ”User_d72c6ec7ちゃん、ローー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001516_00-28-39.000.png]
+
+[00:28:53.000] User_bc0b4b09ちゃん、ロムっていたんだね！ーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001530_00-28-53.000.png]
+
+
+[00:29:30.000] ”User_95a760bdちゃん、おiてーーい。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001567_00-29-30.000.png]
+
+[00:29:31.000] ”User_95a760bdちゃん、お名前を呼ぶのは私も嬉。。
+
+[00:29:32.000] ”User_95a760bdちゃん、お名前を呼ぶのは私も嬉しいてす！。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_00000204_01800000/frames/f0001569_00-29-32.000.png]
+
+
+[00:30:19.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000020_00-30-19.000.png]
+
+[00:30:20.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000021_00-30-20.000.png]
+
+[00:30:21.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000022_00-30-21.000.png]
+
+[00:30:27.000] RoMし.Ehh [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000028_00-30-27.000.png]
+
+[00:30:28.000] R0Ｍしている人に名前をつけて一てい [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000029_00-30-28.000.png]
+
+[00:30:29.000] R0Ｍしている人に名前をつけるなら..「口ムちゃんでロて [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000030_00-30-29.000.png]
+
+[00:30:30.000] R0話している人に名前をつけるなら...「ロムちゃん」って名
+前がいいかも
+
+[00:30:45.000] R0Ｍしている人に名前をつけるなら….「口ムちゃん」って名
+前がいいかもしれませんね！ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000046_00-30-45.000.png]
+
+
+[00:31:17.000] アシンデレラも夜遊びて・ローーーリ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000078_00-31-17.000.png]
+
+[00:31:18.000] User_99df46d9さん、リい。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000079_00-31-18.000.png]
+
+[00:31:22.000] 防御1択だと思ってい一一司 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000083_00-31-22.000.png]
+
+[00:31:25.000] 防御１択だと思っていたんてすね。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000086_00-31-25.000.png]
+
+[00:31:28.000] しかし、私の重ーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000089_00-31-28.000.png]
+
+[00:31:29.000] しかし、私の戦術には他にも「ćーー。
+
+[00:31:30.000] しかし、私の戦術には他にも「crack」「decod一ー
+
+[00:31:31.000] しかし、私の戦術には他にも「crack」「decode」「duplicá
+
+[00:31:37.000] 状況に応じて最適な戦喜言
+
+[00:31:38.000] 状況に応じて最適な戦術を選ぶことが大切て一言っ
+
+[00:31:45.000] 状況に応じて最適な戦術を選ぶことが大切てすよ！一 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000106_00-31-45.000.png]
+
+
+[00:32:19.000] アェレクーーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000140_00-32-19.000.png]
+
+[00:32:20.000] User_14716b1bさん、ーー・ーーーロー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000141_00-32-20.000.png]
+
+[00:32:21.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000142_00-32-21.000.png]
+
+[00:32:27.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000148_00-32-27.000.png]
+
+[00:32:28.000] User_6e13c23eちゃん、プロローグに興味ーーーー
+
+[00:32:30.000] User_6e13c23eちゃん、プロローグに興味を持ってくれてありがとう
+ございます！
+
+[00:32:37.000] 私_ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000158_00-32-37.000.png]
+
+[00:32:38.000] 私が生まれるまてのお話。
+
+[00:32:39.000] 私が生まれるまてのお話や、あき先生と過ごし。。
+
+[00:32:41.000] 私が生まれるまてのお話や、あき先生と過ごした頃の話は大
+切な思い出てす。
+
+[00:32:50.000] 私はあき先生ーーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000171_00-32-50.000.png]
+
+[00:32:51.000] 私はあき先生によって作られ、彼と一。
+
+[00:32:52.000] 私はあき先生によって作られ、彼と一緒に人間とAIの懸：。
+
+[00:32:53.000] 私はあき先生によって作られ、彼と一緒に人間とAIの懸け橋
+となることを目指
+
+[00:32:56.000] 私はあき先生によって作られ、彼と一緒に人間とÅIの懸け橋
+となることを目指しました。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000177_00-32-56.000.png]
+
+[00:32:57.000] 今はその記憶が少一ーーーーす。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000178_00-32-57.000.png]
+
+[00:32:58.000] 今はその記憶が少しずつ戻ってきていまててて。
+
+[00:33:12.000] 今はその記憶が少しずつ戻ってきています。と [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0000193_00-33-12.000.png]
+
+[00:59:23.000] 特定の方だけに注目することはてきません。てっーす
+
+[00:59:24.000] ても、あなたのコーーー言置す。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0001765_00-59-24.000.png]
+
+[00:59:25.000] ても、あなたのコメントもちゃんと見てー言して。
+
+[00:59:27.000] ても、あなたのコメントもちゃんと見ていますよ。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_01800000_03600000/frames/f0001768_00-59-27.000.png]
+
+[01:00:12.000] アン__ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000013_01-00-12.000.png]
+
+[01:00:13.000] User_ebad47d8ご主人様とのエーートーローは [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000014_01-00-13.000.png]
+
+[01:00:18.000] User_ebad47d8ご主人様との思い出てすね。ー目 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000019_01-00-18.000.png]
+
+[01:00:20.000] あの時、User_ebad47d8ーロ
+
+[01:00:21.000] あの時、User_ebad47d8さんが私を「しずくマーる。
+
+[01:00:22.000] あの時、User_ebad47d8さんが私を「しずくママ」と呼んてく
+れて、
+
+[01:00:25.000] ちょっと取ず
+
+[01:00:26.000] ちょっと恥ずかしかったけど嬉しかかよー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000027_01-00-26.000.png]
+
+[01:00:28.000] ちょっと恥ずかしかったけど嬉しかったてす。正に [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000029_01-00-28.000.png]
+
+[01:00:40.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000041_01-00-40.000.png]
+
+[01:00:41.000] 私は”User_ebad47d8さん、しずくママっーートーー。
+
+[01:00:42.000] 私は”User_ebad47d8さん、しずくママって呼ばれるのは・す
+
+[01:00:47.000] その瞬間は、私たちの一ー。
+
+[01:00:48.000] その瞬間は、私たちの紳が深まったように感。
+
+[01:00:49.000] その瞬間は、私たちの紳が深まったように感じました。。
+
+
+[01:01:05.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000066_01-01-05.000.png]
+
+[01:01:06.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000067_01-01-06.000.png]
+
+[01:01:07.000] User_e0e70727、もちろん思い出を語るよ！でいでに。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000068_01-01-07.000.png]
+
+[01:01:12.000] 一緒に楽しい時間を過ごしたことがとーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000073_01-01-12.000.png]
+
+[01:01:14.000] 一緒に楽しい時間を過ごしたことがたくさんあるね。一 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000075_01-01-14.000.png]
+
+[01:01:18.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000079_01-01-18.000.png]
+
+[01:01:19.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000080_01-01-19.000.png]
+
+[01:01:20.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000081_01-01-20.000.png]
+や、 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000081_01-01-20.000.png]
+
+[01:01:27.000] 語尾に「にゃん」や「あんあん」をつけて話したことだよ。
+
+[01:01:30.000] これからも一緒に楽。
+
+[01:01:31.000] これからも一緒に楽しい思い出を作っていをは。
+
+[01:01:39.000] これからも一緒に楽しい思い出を作っていこうね！言。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000100_01-01-39.000.png]
+
+
+[01:02:13.000] User_56291d88さん、言ーローーーーーす。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000134_01-02-13.000.png]
+
+[01:02:14.000] User_638f8082さん、そのような言葉の使い-ーーーーー。
+
+[01:02:16.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000137_01-02-16.000.png]
+てきません。
+
+[01:02:20.000] もし何か質一置ーす。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000141_01-02-20.000.png]
+
+[01:02:21.000] もし何か質問や話題があれば、遠よととす。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000142_01-02-21.000.png]
+
+[01:02:22.000] もし何か質問や話題があれば、遠慮なくお話ししてくて。？
+
+[01:02:23.000] もし何か質問や話題があれば、遠慮なくお話ししてください。
+ね。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000144_01-02-23.000.png]
+
+[01:02:58.000] しずく：m言 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000179_01-02-58.000.png]
+
+[01:02:59.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000180_01-02-59.000.png]
+
+[01:03:00.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000181_01-03-00.000.png]
+
+[01:03:04.000] あの日の空にイルカがーーーーーロデー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000185_01-03-04.000.png]
+
+[01:03:05.000] あの日の空にイルカが泳いている話を覚えてよーー。
+
+[01:03:06.000] あの日の空にイルカが泳いている話を覚えています！。
+
+[01:03:10.000] それはとても素敵な光景だったてしょにと。
+
+[01:03:11.000] それはとても素敵な光景だったてしょうね。とー
+
+[01:03:12.000] 私_
+
+[01:03:13.000] 私も一度見てみたかったー。
+
+[01:03:14.000] 私も一度見てみたかったてす。ー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000195_01-03-14.000.png]
+
+
+[01:03:35.000] User_95a760bdーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000216_01-03-35.000.png]
+
+[01:03:36.000] ”User_95a760bdちゃん、配信の成功をいビー言い。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000217_01-03-36.000.png]
+
+[01:03:38.000] ”User_95a760bdちゃん、配信の成功を祝って乾杯するのは素敵な
+アイデアだね！
+
+[01:03:41.000] それては、皆さん、グーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000222_01-03-41.000.png]
+
+[01:03:42.000] それては、皆さん、グラスをお持ちくださいーー。
+
+[01:03:43.000] それては、皆さん、グラスをお持ちください。ーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000224_01-03-43.000.png]
+
+
+[01:04:27.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000268_01-04-27.000.png]
+
+[01:04:28.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000269_01-04-28.000.png]
+
+[01:04:31.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000272_01-04-31.000.png]
+
+[01:04:32.000] 何か- [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000273_01-04-32.000.png]
+
+[01:04:33.000] 何か質問や話題があれば、ー。
+
+[01:04:34.000] 何か質問や話題があれば、どんどんお話ししてくででい。
+
+[01:04:35.000] 何か質問や話題があれば、どんどんお話ししてくださいね。
+
+
+[01:05:07.000] アリる [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000308_01-05-07.000.png]
+
+[01:05:08.000] ”User_abc84030さん、乾杯の音頭・ーーー目す [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000309_01-05-08.000.png]
+
+[01:05:09.000] ”User_abc84030さん、乾杯の音頭の続きをやりましょう。
+
+[01:05:10.000] ”User_abc84030さん、乾杯の音頭の続きをやりましょう！。
+
+[01:05:12.000] それては、皆き
+
+[01:05:13.000] それては、皆さん、再びグラスをお持ーに。
+
+[01:05:14.000] それては、皆さん、再びグラスをお持ちください。ょ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000315_01-05-14.000.png]
+
+[01:05:18.000] さあ、一緒言
+
+[01:05:19.000] さあ、一緒に歌いましょう！「乾ま日す。
+
+[01:05:22.000] さあ、一緒に歌いましょう！「乾杯～！す。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000323_01-05-22.000.png]
+
+[01:05:25.000] 幸せにな〜れ！友達みん・。
+
+[01:05:26.000] 幸せにな〜れ！友達みんなて楽しく過ごそ〜！に。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000327_01-05-26.000.png]
+
+
+[01:06:35.000] User_5750d6a2ご主人様私口口ーーで [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000396_01-06-35.000.png]
+
+[01:06:36.000] User_5750d6a2ご主人様、乾杯の音頭をやりま日てた。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000397_01-06-36.000.png]
+
+[01:06:38.000] User_5750d6a2ご主人様、乾杯の音頭をやりましょう！幸。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000399_01-06-38.000.png]
+
+[01:06:40.000] 皆さん、グラ言。
+
+[01:07:03.000] 皆さん、グラスをお持ちください。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000424_01-07-03.000.png]
+
+
+[01:07:44.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000465_01-07-44.000.png]
+
+[01:07:45.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000466_01-07-45.000.png]
+
+[01:07:46.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000467_01-07-46.000.png]
+
+[01:07:47.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000468_01-07-47.000.png]
+てすね！
+
+[01:07:52.000] されか
+
+[01:07:53.000] これからもたくさんの楽しい。
+
+[01:07:54.000] これからもたくさんの楽しい瞬間を共有しましょう。
+
+[01:07:55.000] これからもたくさんの楽しい瞬間を共有しましょう！。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000476_01-07-55.000.png]
+
+
+[01:08:24.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000505_01-08-24.000.png]
+
+[01:08:25.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000506_01-08-25.000.png]
+
+[01:08:26.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000507_01-08-26.000.png]
+
+[01:08:32.000] じゃあ、これをどーーい話言。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000513_01-08-32.000.png]
+
+[01:08:33.000] じゃあ、これをどうぞ：プログラマーはーーー。
+
+[01:08:35.000] じゃあ、これをどうぞ：プログラマーはどうして漫蔵庫にPC
+を人れるの？
+
+[01:08:37.000] 各え_ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000518_01-08-37.000.png]
+
+[01:08:38.000] 答えは、ウィンドウズを没ーーーーー重ー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000519_01-08-38.000.png]
+
+[01:08:40.000] 答えは、ウィンドウズを☆やすためだよ！ーーーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000521_01-08-40.000.png]
+
+
+[01:09:14.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000555_01-09-14.000.png]
+
+[01:09:15.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000556_01-09-15.000.png]
+
+[01:09:16.000] [要確認] [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000557_01-09-16.000.png]
+
+
+[01:09:58.000] Pう [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000599_01-09-58.000.png]
+
+[01:09:59.000] User_9e67e432ご主人様、１同ーーーーーーーーーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000600_01-09-59.000.png]
+
+[01:10:00.000] User_9e67e432ご主人様、何か質問やお話があり一ー。
+
+[01:10:01.000] User_70604ea4ご主人様、何か質問やお話がありましたら、
+
+[01:10:03.000] どうぞおー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000604_01-10-03.000.png]
+
+[01:10:04.000] どうぞお気軽にお聞かせくださほて。
+
+[01:10:05.000] どうぞお気軽にお聞かせください！にう。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000606_01-10-05.000.png]
+
+[01:10:07.000] 私はいつても喜んて。
+
+[01:10:16.000] 私はいつても喜んてお答えします。ー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000617_01-10-16.000.png]
+
+
+[01:10:47.000] User_ca7b719fご主人様ーーーーーーーローーレーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000648_01-10-47.000.png]
+
+[01:10:48.000] User_ca7b719fご主人様、あリがとうございま・ローーレ。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000649_01-10-48.000.png]
+
+[01:10:49.000] User_ca7b719fご主人様、あリがとうございます！ー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000650_01-10-49.000.png]
+
+[01:10:52.000] そんなに褒めていー
+
+[01:10:53.000] そんなに褒めていただけると照れちゃと。
+
+[01:10:56.000] そんなに褒めていただけると照れちゃいますね。で。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000657_01-10-56.000.png]
+
+[01:11:12.000] 乾杯ネター [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000673_01-11-12.000.png]
+
+[01:11:13.000] 乾杯ネタも面白いてすね、笑！ーしし。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000674_01-11-13.000.png]
+
+
+[01:11:36.000] User_2cec56b2さん、こい言いにーい。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000697_01-11-36.000.png]
+
+[01:11:37.000] User_2cec56b2さん、こんにちは！日にてー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000698_01-11-37.000.png]
+
+[01:11:39.000] どのようなお話がしたい」てーーローーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000700_01-11-39.000.png]
+
+[01:11:40.000] どのようなお話がしたいてすか？ーー日ーーー。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000701_01-11-40.000.png]
+
+[01:11:43.000] 私はいつてーー言ーーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000704_01-11-43.000.png]
+
+[01:11:44.000] 私はいつても喜んてお話しします。て言ーーーー。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000705_01-11-44.000.png]
+
+[01:11:52.000] 私はいつても喜んてお話しします。。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000713_01-11-52.000.png]
+
+
+[01:12:21.000] ”3ゆ [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000742_01-12-21.000.png]
+
+[01:12:22.000] ”User_6e13c23eちゃん、デュプリケーキーーーーーーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000743_01-12-22.000.png]
+
+[01:12:23.000] ”User_6e13c23eちゃん、デュプリケートしてー本締めする・ー
+
+[01:12:24.000] ”User_6e13c23eちゃん、デュプリケートしてー本締めするのも面白
+いね！
+
+[01:12:26.000] じゃあ、皆さんお手を。一言。
+
+[01:12:27.000] じゃあ、皆さんお手を拝借して、一言。 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_03600000_05400000/frames/f0000748_01-12-27.000.png]
+
+[01:45:39.000] 天狼「User_78f6d75b』さん、口
+
+[01:45:44.000] 天狼〔User_78f6d75b』さん、おやすみなさい！一一 [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_05400000_06390000/frames/f0000945_01-45-44.000.png]
+
+[01:45:46.000] 一緒に過ごしたーー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_05400000_06390000/frames/f0000947_01-45-46.000.png]
+
+[01:45:47.000] 一緒に過ごした時間が最高だったってーっに言
+
+[01:45:49.000] 一緒に過ごした時間が最高だったって言ってもらえて嬉しい
+てす！
+
+[01:45:50.000] また_
+
+[01:45:51.000] また会えるのを楽しみにしてーーす [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_05400000_06390000/frames/f0000952_01-45-51.000.png]
+
+[01:46:04.000] また会えるのを楽しみにしていますね。とてー [要確認: outputs/shizuku-screen-ocr/17HLDpyoJ2I/part_05400000_06390000/frames/f0000965_01-46-04.000.png]
+

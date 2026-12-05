@@ -11,39 +11,66 @@ from datetime import datetime
 from pathlib import Path, PurePosixPath
 
 from anonymize_chat import hash_username
-from ocr_youtube_overlay import video_info, write_timeline
+from ocr_youtube_overlay import timecode, video_info, write_timeline
 
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 TIMESTAMP = re.compile(r"^\[(\d{2}:\d{2}:\d{2}\.\d{3})\]")
 EVENT_LINE = re.compile(r"^(\[\d{2}:\d{2}:\d{2}\.\d{3}\]\s+)(.*)$")
-VIEWER_NAME_PATTERN = r"[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*"
+VIEWER_NAME_PATTERN = r"[\w@.()（）\-【】\[\]［］~+=$×・!！]+?(?:[ '][\w@.()（）\-【】\[\]［］~+=$×・!！]+?)*?"
 VIEWER_NAME = re.compile(rf"^{VIEWER_NAME_PATTERN}$")
 DIRECT_ADDRESS = re.compile(
-    r"^(?P<name>[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*)(?:、|，|,)\s*"
-    r"(?=了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい)")
+    rf"^(?P<name>{VIEWER_NAME_PATTERN})\s*(?:さん|ちゃん)\s*(?:、|，|,)\s*")
+DIRECT_ADDRESS_WITHOUT_HONORIFIC = re.compile(
+    rf"^(?P<name>{VIEWER_NAME_PATTERN})(?:、|，|,)\s*"
+    r"(?=了解|承知|こんにちは|こんばんは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい)")
 VIEWER_HONORIFIC = re.compile(
-    r"(?<!\w)(?P<name>[\w@.()（）\-【】\[\]［］~+]+(?:[ '][\w@.()（）\-【】\[\]［］~+]+)*)"
+    rf"(?<!\w)(?P<name>{VIEWER_NAME_PATTERN})"
     r"(?<!ご主人)(?<!主人)様(?=[、，,！!]|のご希望)")
 VIEWER_GREETING_PREFIX = re.compile(
     r"^(?:はじめまして|初めまして|こんばんは|こんにちは|はい|ありがとう|お久しぶりです)[、，,]\s*")
 VIEWER_GREETING_HONORIFIC = re.compile(
     rf"(?P<name>{VIEWER_NAME_PATTERN})(?:さん|ちゃん)(?=[、，,。！？!?]|$)")
+VIEWER_DIRECT_TEACHER_HONORIFIC = re.compile(
+    rf"(?:^|[、，,])\s*(?P<name>{VIEWER_NAME_PATTERN})先生(?=[、，,。！？!?]|$)")
+PAPA_VIEWER_NAME_PATTERN = (
+    r"[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF"
+    r"\uFF21-\uFF3A\uFF41-\uFF5A]"
+    r"[A-Za-z0-9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF"
+    r"\uFF21-\uFF3A\uFF41-\uFF5A_@~.+\-']*")
+VIEWER_PAPA_HONORIFIC = re.compile(
+    rf"(?<!\w)(?P<name>{PAPA_VIEWER_NAME_PATTERN})\s*"
+    r"(?=パパ(?:[、，,。！？!?]|[がはをにの]|$))")
+VIEWER_QUOTED_HONORIFIC = re.compile(
+    rf"[「『](?P<name>{VIEWER_NAME_PATTERN})[」』](?:さん|ちゃん)"
+    r"(?=と呼|[、，,。！？!?]|$)")
+VIEWER_REFERENCE_HONORIFIC = re.compile(
+    rf"(?:[：:]|[「『])\s*[”\"「『]?(?P<name>{VIEWER_NAME_PATTERN})"
+    r"(?:さん|ちゃん|先生|(?:ご)?主人様)(?=(?:から|と|の|が|は|へ|、|。|！|!|」|』|$))")
 OCR_VIEWER_HANDLE = re.compile(
     r"(?<![A-Za-z0-9_])(?P<name>[A-Za-z][A-Za-z0-9_~.+-]{2,}"
     r"(?:\s+[A-Za-z][A-Za-z0-9_~.+-]{2,})*)"
-    r"(?=(?:ご)?(?:主人(?:様|样|樣)|主(?:样|樣)))")
+    r"(?=(?:(?:ご)?(?:主人(?:様|样|樣)|主(?:样|樣))|さん|ちゃん))")
 OCR_VIEWER_AFTER_SELF = re.compile(
     r"(?:私[、，,]?|[、，,])\s*(?P<name>[A-Za-z][A-Za-z0-9_~+-]{2,}"
     r"(?:\s+[A-Za-z][A-Za-z0-9_~+-]{2,})*)(?=ご?$)")
 OCR_VIEWER_NAME_WITH_HONORIFIC = re.compile(
     r"^(?P<name>[A-Za-z][A-Za-z0-9_~.+-]{2,}(?:\s+[A-Za-z][A-Za-z0-9_~.+-]{2,})*)"
     r"(?:ご)?(?:主人(?:样|樣)|主(?:样|樣))$")
+ANONYMIZED_NAME_RESIDUE = re.compile(
+    r"(?P<identifier>User_[0-9A-Fa-f]{8})(?!ご)[ぁ-ゖァ-ヺ一-鿿々〆ヶ]{1,2}"
+    r"主人様")
+MANUAL_VIEWER_ADDRESS_PREFIX = re.compile(
+    r"^(?P<name>[^\s、，,。！？!?「」『』]{1,48}"
+    r"(?:\s+[^\s、，,。！？!?「」『』]{1,48}){0,3}?)(?P<address>"
+    r"ご主人様|主人様|パパ|さん|ちゃん|先生)"
+    r"(?P<suffix>.*)$")
 VIEWER_ADDRESS_TITLES = ("ご主人様", "主人様")
 VIEWER_ADDRESS_FILLERS = ("大好きな", "大切な", "素敵な", "かわいい", "愛しい")
 ENGLISH_HANDLE = re.compile(r"(?<![A-Za-z0-9_])[A-Za-z][A-Za-z0-9_]{2,}master(?![A-Za-z0-9_])")
 NON_VIEWER_PREFIXES = {
-    "ご", "お客", "しずくは", "わたしは", "私は", "あなたは", "私たち", "わが", "我が",
+    "[要確認]", "ご", "お客", "しずくは", "わたしは", "私は", "あなたは", "私たち", "わが", "我が",
+    "皆", "みな",
     "本日は", "今日は", "今日も", "大切な", "大好きな", "素敵な", "かわいい", "愛しい", "これからも",
     "もちろん", "そうですね", "それでは", "あらら", "ありがとうございます",
 }
@@ -97,37 +124,130 @@ def filter_speech_lines(lines: list[dict], config: dict) -> list[dict]:
     return filtered
 
 
+def redact_anonymized_name_residue(text: str) -> tuple[str, int]:
+    return ANONYMIZED_NAME_RESIDUE.subn(
+        lambda match: f"{match.group('identifier')} [要確認]", text)
+
+
 def add_manual_uncertainty_annotations(text: str, entries: list[dict]) -> str:
-    annotations: dict[int, list[str]] = {}
+    annotations: dict[int, list[tuple[str, bool, bool]]] = {}
+    insertions: dict[int, str] = {}
     for entry in entries:
         timestamp_ms = entry["timestamp_ms"]
         frame = PurePosixPath(entry["frame"])
+        redact = entry.get("redact", False)
+        redact_viewer_name_prefix = entry.get("redact_viewer_name_prefix", False)
+        insert_if_missing = entry.get("insert_if_missing", False)
         if timestamp_ms < 0 or frame.is_absolute() or ".." in frame.parts:
             raise ValueError(f"手動要確認注記の時刻または画像パスが不正です: {entry}")
+        if (not isinstance(redact, bool) or not isinstance(redact_viewer_name_prefix, bool)
+                or not isinstance(insert_if_missing, bool)):
+            raise ValueError(f"手動要確認注記のredact、redact_viewer_name_prefix、"
+                             f"insert_if_missingは真偽値で指定してください: {entry}")
+        if insert_if_missing and not redact:
+            raise ValueError("未認識フレームの挿入はredact=trueで指定してください。")
         frame_path = REPO_ROOT.joinpath(*frame.parts)
         if not frame_path.is_file():
             raise FileNotFoundError(frame_path)
-        annotations.setdefault(timestamp_ms, []).append(frame.as_posix())
+        annotations.setdefault(timestamp_ms, []).append(
+            (frame.as_posix(), redact, redact_viewer_name_prefix))
+        if insert_if_missing:
+            insertions[timestamp_ms] = frame.as_posix()
 
     found = set()
-    lines = []
-    for line in text.splitlines():
+    lines = text.splitlines()
+    annotated_lines = []
+    line_index = 0
+    while line_index < len(lines):
+        line = lines[line_index]
         event = EVENT_LINE.match(line)
-        if event:
-            timestamp = TIMESTAMP.match(line).group(1)
-            hours, minutes, seconds = timestamp.split(":")
-            whole_seconds, milliseconds = seconds.split(".")
-            timestamp_ms = ((int(hours) * 60 + int(minutes)) * 60 + int(whole_seconds)) * 1000
-            timestamp_ms += int(milliseconds)
-            for frame in annotations.get(timestamp_ms, []):
-                line += f" [要確認: {frame}]"
-                found.add(timestamp_ms)
-        lines.append(line)
+        if not event:
+            annotated_lines.append(line)
+            line_index += 1
+            continue
+
+        timestamp = TIMESTAMP.match(line).group(1)
+        hours, minutes, seconds = timestamp.split(":")
+        whole_seconds, milliseconds = seconds.split(".")
+        timestamp_ms = ((int(hours) * 60 + int(minutes)) * 60 + int(whole_seconds)) * 1000
+        timestamp_ms += int(milliseconds)
+        event_annotations = annotations.get(timestamp_ms, [])
+        if not event_annotations:
+            annotated_lines.append(line)
+            line_index += 1
+            continue
+
+        found.add(timestamp_ms)
+        if any(redact for _, redact, _ in event_annotations):
+            line = event.group(1) + "[要確認]"
+            for frame, _, _ in event_annotations:
+                annotation = f"[要確認: {frame}]"
+                if annotation not in line:
+                    line += f" {annotation}"
+            annotated_lines.append(line)
+            line_index += 1
+            while line_index < len(lines) and not EVENT_LINE.match(lines[line_index]):
+                line_index += 1
+            if line_index < len(lines) and annotated_lines[-1] != "":
+                annotated_lines.append("")
+            continue
+
+        for frame, _, _ in event_annotations:
+            annotation = f"[要確認: {frame}]"
+            if annotation not in line:
+                line += f" {annotation}"
+        annotated_lines.append(line)
+        line_index += 1
+        if any(prefix for _, _, prefix in event_annotations):
+            redacted_prefix = False
+            while (line_index < len(lines) and lines[line_index]
+                   and not EVENT_LINE.match(lines[line_index])):
+                continuation = lines[line_index]
+                match = MANUAL_VIEWER_ADDRESS_PREFIX.match(continuation)
+                if match:
+                    continuation = ("[要確認]" + match.group("address")
+                                    + match.group("suffix"))
+                    redacted_prefix = True
+                annotated_lines.append(continuation)
+                line_index += 1
+            if not redacted_prefix:
+                raise ValueError(f"敬称前の表示名を伏字にできません: {timestamp}")
 
     missing = set(annotations) - found
+    unhandled = missing - insertions.keys()
+    if unhandled:
+        raise ValueError(f"手動要確認注記の時刻が候補本文にありません: {sorted(unhandled)}")
     if missing:
-        raise ValueError(f"手動要確認注記の時刻が候補本文にありません: {sorted(missing)}")
-    result = "\n".join(lines)
+        inserted = sorted((timestamp, insertions[timestamp]) for timestamp in missing)
+        inserted_index = 0
+        ordered_lines = []
+        for line in annotated_lines:
+            event = EVENT_LINE.match(line)
+            if event:
+                timestamp = TIMESTAMP.match(line).group(1)
+                hours, minutes, seconds = timestamp.split(":")
+                whole_seconds, milliseconds = seconds.split(".")
+                event_ms = ((int(hours) * 60 + int(minutes)) * 60
+                            + int(whole_seconds)) * 1000 + int(milliseconds)
+                while inserted_index < len(inserted) and inserted[inserted_index][0] < event_ms:
+                    missing_ms, frame = inserted[inserted_index]
+                    if ordered_lines and ordered_lines[-1] != "":
+                        ordered_lines.append("")
+                    ordered_lines.append(
+                        f"[{timecode(missing_ms)}] [要確認] [要確認: {frame}]"
+                    )
+                    ordered_lines.append("")
+                    inserted_index += 1
+            ordered_lines.append(line)
+        while inserted_index < len(inserted):
+            missing_ms, frame = inserted[inserted_index]
+            if ordered_lines and ordered_lines[-1] != "":
+                ordered_lines.append("")
+            ordered_lines.append(f"[{timecode(missing_ms)}] [要確認] [要確認: {frame}]")
+            ordered_lines.append("")
+            inserted_index += 1
+        annotated_lines = ordered_lines
+    result = "\n".join(annotated_lines)
     return result + ("\n" if text.endswith("\n") else "")
 
 
@@ -176,49 +296,138 @@ def merge_manifests(workdir: Path, parts: list[dict], manifest: Path, frame_pref
 
 def anonymize_viewer_names(text: str, hash_name=hash_username) -> tuple[str, int, int]:
     aliases: dict[str, str] = {}
-    for line in text.splitlines():
-        event = EVENT_LINE.match(line)
+    ocr_after_self_names = set()
+    papa_address_names = set()
+    lines = text.splitlines()
+    index = 0
+    while index < len(lines):
+        event = EVENT_LINE.match(lines[index])
         if not event:
+            index += 1
             continue
-        body = re.sub(r"\s+\[要確認:.*\]\s*$", "", event.group(2))
-        for name in viewer_name_candidates(body):
-            if (not is_non_viewer_prefix(name) and not is_ambiguous_single_name(name)
-                    and not (name.startswith("User_") and len(name) == 13)):
-                anonymized = hash_name(name)
-                if anonymized != name:
-                    aliases[name] = anonymized
+        end = index + 1
+        while end < len(lines) and not EVENT_LINE.match(lines[end]):
+            end += 1
+        body_lines = [event.group(2), *lines[index + 1:end]]
+        for raw_body in body_lines:
+            body = re.sub(r"\s+\[要確認:.*\]\s*$", "", raw_body)
+            direct_address = DIRECT_ADDRESS.match(body)
+            quoted_honorific = VIEWER_QUOTED_HONORIFIC.search(body)
+            after_self_names = {
+                match.group("name").strip()
+                for match in OCR_VIEWER_AFTER_SELF.finditer(body)
+            }
+            papa_names = {
+                match.group("name").strip()
+                for match in VIEWER_PAPA_HONORIFIC.finditer(body)
+            }
+            ocr_after_self_names.update(after_self_names)
+            papa_address_names.update(papa_names)
+            for name in viewer_name_candidates(body):
+                strong_single_name = (
+                    direct_address is not None
+                    and direct_address.group("name").strip() == name
+                ) or name in viewer_greeting_names(body) or (
+                    quoted_honorific is not None
+                    and quoted_honorific.group("name").strip() == name
+                ) or name in after_self_names or name in papa_names
+                if (not is_non_viewer_prefix(name)
+                        and (not is_ambiguous_single_name(name) or strong_single_name)
+                        and not (name.startswith("User_") and len(name) == 13)):
+                    anonymized = hash_name(name)
+                    if anonymized != name:
+                        aliases[name] = anonymized
+        index = end
 
-    for name in ENGLISH_HANDLE.findall(text):
+    english_handles = set(ENGLISH_HANDLE.findall(text))
+    for name in english_handles:
         if name not in aliases and not (name.startswith("User_") and len(name) == 13):
             anonymized = hash_name(name)
             if anonymized != name:
                 aliases[name] = anonymized
 
-    replacements = 0
+    substitutions = []
+    address_context = (
+        r"(?=\s*(?:(?:ご)?主人様|様|(?:」|』)?さん|(?:」|』)?ちゃん|"
+        r"(?:」|』)?先生|パパ)|"
+        r"[、，,]\s*(?:了解|承知|こんにちは|こんばんは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
     for name, anonymized in sorted(aliases.items(), key=lambda item: len(item[0]), reverse=True):
+        replace_unqualified = name in english_handles or (
+            len(name) >= 4 and name not in papa_address_names)
+        if name in ocr_after_self_names:
+            after_self_pattern = re.compile(
+                rf"((?:私[、，,]?|[、，,])\s*){re.escape(name)}(?=ご?$)")
+            substitutions.append((after_self_pattern, anonymized, True))
         if re.fullmatch(r"[A-Za-z0-9_~.+\- ]+", name):
-            pattern = re.compile(rf"(?<![A-Za-z0-9_]){re.escape(name)}(?![A-Za-z0-9_])")
+            suffix = "" if replace_unqualified else rf"\s*{address_context}"
+            pattern = re.compile(
+                rf"(?<![A-Za-z0-9_]){re.escape(name)}(?![A-Za-z0-9_]){suffix}")
         else:
             filler_boundary = "|".join(
                 rf"(?<={re.escape(filler)})" for filler in VIEWER_ADDRESS_FILLERS)
+            suffix = "" if replace_unqualified else rf"\s*{address_context}"
             pattern = re.compile(
                 rf"(?:(?<!\w)|{filler_boundary}){re.escape(name)}"
-                rf"(?=(?:ご)?主人様|様|さん|ちゃん|[、，,]\s*(?:了解|承知|こんにちは|ありがとう|おめでとう|もちろん|大丈夫|お疲れ|お久しぶり|はい))")
-        text, count = pattern.subn(lambda _: anonymized, text)
-        replacements += count
+                rf"{suffix}")
+        substitutions.append((pattern, anonymized, False))
 
-    for line in text.splitlines():
-        event = EVENT_LINE.match(line)
-        if not event:
+    replaced_text = []
+    replacements = 0
+    inside_event = False
+    for line in text.splitlines(keepends=True):
+        line_body = line.rstrip("\r\n")
+        line_ending = line[len(line_body):]
+        event = EVENT_LINE.match(line_body)
+        if event:
+            prefix = event.group(1)
+            body = event.group(2)
+            inside_event = True
+        elif inside_event and line_body:
+            prefix = ""
+            body = line_body
+        else:
+            if not line_body:
+                inside_event = False
+            replaced_text.append(line)
             continue
-        body = re.sub(r"\s+\[要確認:.*\]\s*$", "", event.group(2))
-        for name in viewer_name_candidates(body):
-            if (not is_non_viewer_prefix(name) and not is_ambiguous_single_name(name)
-                    and not (name.startswith("User_") and len(name) == 13)):
-                if hash_name(name) != name:
-                    fingerprint = hashlib.sha256(name.encode("utf-8")).hexdigest()[:8]
-                    raise ValueError(f"未匿名化表示名が {event.group(1).strip()} に残存 "
-                                     f"(length={len(name)}, fingerprint={fingerprint})")
+        annotation = re.search(r"\s+\[要確認:.*\]\s*$", body)
+        if annotation:
+            annotation_text = body[annotation.start():]
+            body = body[:annotation.start()]
+        else:
+            annotation_text = ""
+        for pattern, anonymized, keep_prefix in substitutions:
+            if keep_prefix:
+                body, count = pattern.subn(lambda match: match.group(1) + anonymized, body)
+            else:
+                body, count = pattern.subn(lambda _: anonymized, body)
+            replacements += count
+        replaced_text.append(prefix + body + annotation_text + line_ending)
+    text = "".join(replaced_text)
+    text, residue_count = redact_anonymized_name_residue(text)
+    replacements += residue_count
+
+    lines = text.splitlines()
+    index = 0
+    while index < len(lines):
+        event = EVENT_LINE.match(lines[index])
+        if not event:
+            index += 1
+            continue
+        end = index + 1
+        while end < len(lines) and not EVENT_LINE.match(lines[end]):
+            end += 1
+        body_lines = [event.group(2), *lines[index + 1:end]]
+        for raw_body in body_lines:
+            body = re.sub(r"\s+\[要確認:.*\]\s*$", "", raw_body)
+            for name in viewer_name_candidates(body):
+                if (not is_non_viewer_prefix(name) and not is_ambiguous_single_name(name)
+                        and not (name.startswith("User_") and len(name) == 13)):
+                    if hash_name(name) != name:
+                        fingerprint = hashlib.sha256(name.encode("utf-8")).hexdigest()[:8]
+                        raise ValueError(f"未匿名化表示名が {event.group(1).strip()} に残存 "
+                                         f"(length={len(name)}, fingerprint={fingerprint})")
+        index = end
     for name in ENGLISH_HANDLE.findall(text):
         if hash_name(name) != name:
             fingerprint = hashlib.sha256(name.encode("utf-8")).hexdigest()[:8]
@@ -227,16 +436,39 @@ def anonymize_viewer_names(text: str, hash_name=hash_username) -> tuple[str, int
 
 
 def exclude_exact_bodies(text: str, excluded_bodies: set[str]) -> tuple[str, int]:
+    return exclude_regex_bodies(text, [re.escape(body) for body in excluded_bodies])
+
+
+def exclude_regex_bodies(text: str, excluded_patterns: list[str]) -> tuple[str, int]:
+    patterns = [re.compile(pattern) for pattern in excluded_patterns]
+    if not patterns:
+        return text, 0
+
+    lines = text.splitlines(keepends=True)
     kept_lines = []
     excluded_count = 0
-    for line in text.splitlines(keepends=True):
-        event = EVENT_LINE.match(line.rstrip("\r\n"))
-        if event:
-            body = re.sub(r"\s+\[要確認:.*\]\s*$", "", event.group(2)).strip()
-            if body in excluded_bodies:
-                excluded_count += 1
-                continue
-        kept_lines.append(line)
+    index = 0
+    while index < len(lines):
+        event = EVENT_LINE.match(lines[index].rstrip("\r\n"))
+        if not event:
+            kept_lines.append(lines[index])
+            index += 1
+            continue
+
+        end = index + 1
+        while end < len(lines):
+            continuation = lines[end].rstrip("\r\n")
+            if not continuation or EVENT_LINE.match(continuation):
+                break
+            end += 1
+        block = lines[index:end]
+        body = "\n".join([event.group(2), *(line.rstrip("\r\n") for line in block[1:])])
+        body = re.sub(r"\s+\[要確認:.*\]\s*$", "", body).strip()
+        if any(pattern.fullmatch(body) for pattern in patterns):
+            excluded_count += 1
+        else:
+            kept_lines.extend(block)
+        index = end
     return "".join(kept_lines), excluded_count
 
 
@@ -351,7 +583,8 @@ def viewer_name_prefix(body: str) -> str | None:
                         return None
                     name = prefix
             else:
-                match = DIRECT_ADDRESS.match(body)
+                match = (DIRECT_ADDRESS.match(body)
+                         or DIRECT_ADDRESS_WITHOUT_HONORIFIC.match(body))
                 if not match:
                     return None
                 name = match.group("name").strip()
@@ -371,6 +604,12 @@ def viewer_name_prefix(body: str) -> str | None:
 
 def viewer_name_candidates(body: str) -> set[str]:
     names = set(viewer_greeting_names(body))
+    names.update(match.group("name").strip()
+                 for match in VIEWER_DIRECT_TEACHER_HONORIFIC.finditer(body))
+    names.update(match.group("name") for match in VIEWER_PAPA_HONORIFIC.finditer(body))
+    names.update(match.group("name") for match in VIEWER_QUOTED_HONORIFIC.finditer(body))
+    names.update(match.group("name").strip()
+                 for match in VIEWER_REFERENCE_HONORIFIC.finditer(body))
     name = viewer_name_prefix(body)
     if name:
         names.add(name)
@@ -448,7 +687,8 @@ def make_candidate(workdir: Path, rebuild: bool = False) -> dict:
             workdir, parts, manifest, frame_prefix,
             parts_data.get("speech_line_filter"))
         entry_count = write_timeline(manifest, raw_candidate, parts_data["video_id"],
-                                     parts_data["min_score"], include_frame_path=True)
+                                     parts_data["min_score"], include_frame_path=True,
+                                     recognition_language=parts_data["recognition_language"])
     elif manifest.is_file():
         with manifest.open(encoding="utf-8") as records:
             record_count = sum(1 for _ in records)
@@ -459,31 +699,37 @@ def make_candidate(workdir: Path, rebuild: bool = False) -> dict:
                               if TIMESTAMP.match(line))
         else:
             entry_count = write_timeline(manifest, raw_candidate, parts_data["video_id"],
-                                         parts_data["min_score"], include_frame_path=True)
+                                         parts_data["min_score"], include_frame_path=True,
+                                         recognition_language=parts_data["recognition_language"])
     else:
         raise FileExistsError("統合の途中ファイルが残っています。上書きせず状態を確認してください。")
     raw_text = raw_candidate.read_text(encoding="utf-8")
     filtered_text, excluded_entries = exclude_exact_bodies(
         raw_text, set(parts_data.get("exclude_exact_text", [])))
+    filtered_text, excluded_regex_count = exclude_regex_bodies(
+        filtered_text, parts_data.get("exclude_regex", []))
+    excluded_entries += excluded_regex_count
     filtered_text, excluded_range_count = exclude_time_ranges(
         filtered_text, parts_data.get("exclude_time_ranges", []))
     excluded_entries += excluded_range_count
     filtered_text, excluded_event_count = exclude_exact_events(
         filtered_text, parts_data.get("exclude_exact_events", []))
     excluded_entries += excluded_event_count
+    filtered_text = add_manual_uncertainty_annotations(
+        filtered_text, parts_data.get("manual_uncertain_entries", []))
     safe_text, anonymized_aliases, replaced_occurrences = anonymize_viewer_names(filtered_text)
-    safe_text = add_manual_uncertainty_annotations(
-        safe_text, parts_data.get("manual_uncertain_entries", []))
     with safe_candidate.open("x", encoding="utf-8", newline="\n") as target:
         target.write(safe_text)
 
-    uncertain = sum("[要確認:" in line for line in safe_text.splitlines())
+    candidate_entries = sum(1 for line in safe_text.splitlines() if TIMESTAMP.match(line))
+    uncertain = sum("[要確認:" in line or "[要確認]" in line
+                    for line in safe_text.splitlines())
     result = {
         "video_id": parts_data["video_id"],
         "merged_records": record_count,
         "raw_entries": entry_count,
         "excluded_entries": excluded_entries,
-        "candidate_entries": entry_count - excluded_entries,
+        "candidate_entries": candidate_entries,
         "anonymized_alias_count": anonymized_aliases,
         "anonymized_occurrences": replaced_occurrences,
         "uncertain_entries": uncertain,
@@ -538,7 +784,18 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str],
     parts = data["parts"]
     layout_path = REPO_ROOT / data["layout"]
     layout = json.loads(layout_path.read_text(encoding="utf-8"))
-    source = workdir / "source.mkv"
+    region = layout["regions"][0]
+    range_start_ms = max(parts[0]["start_ms"], region.get("start_ms", parts[0]["start_ms"]))
+    range_end_ms = min(parts[-1]["end_ms"], region.get("end_ms", parts[-1]["end_ms"]))
+    if range_start_ms >= range_end_ms:
+        raise ValueError("区間とレイアウトの有効範囲が重なっていません。")
+    source_relative_path = Path(data.get("source_path", "source.mkv"))
+    if source_relative_path.is_absolute() or ".." in source_relative_path.parts:
+        raise ValueError("映像ソースのパスは作業フォルダー内の相対パスで指定してください。")
+    resolved_workdir = workdir.resolve()
+    source = (resolved_workdir / source_relative_path).resolve()
+    if not source.is_relative_to(resolved_workdir):
+        raise ValueError("映像ソースが作業フォルダーの外を指しています。")
     width, height, duration_ms = video_info(source)
     source_stat = source.stat()
     expected_output_hash = hashlib.sha256(candidate_text.encode("utf-8")).hexdigest()
@@ -567,7 +824,7 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str],
         "source_url": f"https://www.youtube.com/watch?v={data['video_id']}",
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "source": {
-            "path": workdir.resolve().relative_to(REPO_ROOT).as_posix() + "/source.mkv",
+            "path": source.relative_to(REPO_ROOT).as_posix(),
             "acquired_at": data.get("source_acquired_at", "不明（取得時刻の記録なし）"),
             "filesystem_modified_at": datetime.fromtimestamp(source_stat.st_mtime).astimezone().isoformat(timespec="seconds"),
             "sha256": sha256(source),
@@ -576,22 +833,26 @@ def publish_candidate(workdir: Path, output: Path, reviewed_frames: list[str],
             "duration_ms": duration_ms,
         },
         "processing": {
-            "range_ms": [parts[0]["start_ms"], parts[-1]["end_ms"]],
+            "range_ms": [range_start_ms, range_end_ms],
             "range_end_exclusive": True,
             "layout": data["layout"],
             "crop": layout["regions"][0]["crop"],
             "mode": layout["regions"][0]["mode"],
             "dark_on_light": layout["regions"][0]["dark_on_light"],
             "group_dark_ink": layout["regions"][0]["group_dark_ink"],
+            "white_panel_min_ratio": layout["regions"][0].get("white_panel_min_ratio"),
             "recognition_language": data["recognition_language"],
             "detector": "ch_PP-OCRv4_det_mobile.onnx",
-            "recognizer": "ch_PP-OCRv5_rec_mobile.onnx",
+            "recognizer": ("japan_PP-OCRv4_rec_mobile.onnx"
+                           if data["recognition_language"] == "japan"
+                           else "ch_PP-OCRv5_rec_mobile.onnx"),
             "runtime": "ONNX Runtime CPU",
             "fps": data.get("fps", parts[0]["fps"]),
             "change_pixels": data["change_pixels"],
             "min_score": data["min_score"],
             "cache_dir": "outputs/shizuku-screen-ocr/models",
             "exclude_exact_text": data.get("exclude_exact_text", []),
+            "exclude_regex": data.get("exclude_regex", []),
             "exclude_time_ranges": data.get("exclude_time_ranges", []),
             "exclude_exact_events": data.get("exclude_exact_events", []),
             "speech_line_filter": data.get("speech_line_filter"),

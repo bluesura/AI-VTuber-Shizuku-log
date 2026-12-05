@@ -1,0 +1,14 @@
+{
+  "video_id": "Jsb1sRXMOHs",
+  "size": [640, 360],
+  "regions": [
+    {
+      "start_ms": 126000,
+      "end_ms": 7419008,
+      "crop": [366, 25, 240, 165],
+      "mode": "replace",
+      "dark_on_light": false,
+      "group_dark_ink": false
+    }
+  ]
+}

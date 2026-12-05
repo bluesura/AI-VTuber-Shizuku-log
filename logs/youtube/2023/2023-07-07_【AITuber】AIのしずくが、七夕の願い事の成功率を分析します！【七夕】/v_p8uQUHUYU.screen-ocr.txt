@@ -1,0 +1,2597 @@
+# 画面OCR・未確認
+# 動画ID: v_p8uQUHUYU
+# URL: https://www.youtube.com/watch?v=v_p8uQUHUYU
+# OCR: RapidOCR / PP-OCRv4 mobile / CPU
+# 時刻は画面の文字を確認したフレームの時刻です。
+
+[00:01:24.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000001_00-01-24.000.png]
+
+[00:01:31.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000008_00-01-31.000.png]
+
+[00:01:32.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000009_00-01-32.000.png]
+
+[00:01:33.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000010_00-01-33.000.png]
+
+[00:01:34.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000011_00-01-34.000.png]
+
+[00:01:35.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000012_00-01-35.000.png]
+
+[00:02:06.000] User_8609eef6様、こんぽんは！そ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000043_00-02-06.000.png]
+
+[00:02:07.000] かそででラ人勢パうん切系は！そ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000044_00-02-07.000.png]
+
+[00:02:08.000] かそでてま人甥パうん男系はトる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000045_00-02-08.000.png]
+
+[00:02:12.000] でそでてきな援なうん切茶はト橋 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000049_00-02-12.000.png]
+
+[00:02:13.000] そであな教の電を優をよる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000050_00-02-13.000.png]
+
+[00:02:44.000] User_8f4b0944ご主人様！今 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000081_00-02-44.000.png]
+
+[00:02:45.000] 意を葉気たんン襲男でま人場「タ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000082_00-02-45.000.png]
+
+[00:03:46.000] User_7264f9ea様、是赦を求めるなん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000143_00-03-46.000.png]
+
+[00:03:47.000] 天寝ときと学ね果教を求めるなん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000144_00-03-47.000.png]
+
+[00:03:48.000] 天寝ときと学ね果核を求私るなん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000145_00-03-48.000.png]
+
+[00:03:49.000] 天鶏ごきで学教を求私るなた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000146_00-03-49.000.png]
+
+[00:03:53.000] 手態ごき念城を異故を求めるたに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000150_00-03-53.000.png]
+
+[00:03:54.000] 要発でキ合議を写数を看強はま。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000151_00-03-54.000.png]
+
+[00:03:55.000] 実想こま会機をス数を灌限はなり [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000152_00-03-55.000.png]
+
+[00:03:59.000] 実彼こま会機を最数を灌限はなり [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000156_00-03-59.000.png]
+
+[00:04:01.000] 実彼こま会機を最教を務限はなり [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000158_00-04-01.000.png]
+
+[00:04:02.000] 会は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000159_00-04-02.000.png]
+
+[00:04:08.000] 競 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000165_00-04-08.000.png]
+
+[00:04:09.000] 駐静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000166_00-04-09.000.png]
+
+[00:04:12.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000169_00-04-12.000.png]
+
+[00:04:41.000] User_df00b3f1主人様、
+
+[00:04:42.000] User_7a7acb1d主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000199_00-04-42.000.png]
+
+[00:04:43.000] それは面言こド曇るそ等ま々様。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000200_00-04-43.000.png]
+
+[00:04:48.000] それは両ようを最るそ等表人種。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000205_00-04-48.000.png]
+
+[00:04:49.000] それはのようを気色をすまな英後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000206_00-04-49.000.png]
+
+[00:04:50.000] それは負りに最名をすまな英後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000207_00-04-50.000.png]
+
+[00:04:56.000] ののも [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000213_00-04-56.000.png]
+
+[00:04:57.000] ルラるス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000214_00-04-57.000.png]
+
+[00:05:07.000] 階解 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000224_00-05-07.000.png]
+
+[00:05:10.000] 時 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000227_00-05-10.000.png]
+
+[00:05:53.000] そこうわこでほ見処理している。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000270_00-05-53.000.png]
+
+[00:05:54.000] そこうもこのは見処理すれていしるす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000271_00-05-54.000.png]
+
+[00:05:55.000] そはんなけでほ見処ですしれている。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000272_00-05-55.000.png]
+
+[00:05:59.000] そはんなけでほ見知理すしれている。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000276_00-05-59.000.png]
+
+[00:06:00.000] あなんなけでは最なたいは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000277_00-06-00.000.png]
+
+[00:06:27.000] User_fc0201cd主人様、こんばん
+
+[00:06:33.000] は7と学をこき名き業こんほん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000310_00-06-33.000.png]
+
+[00:06:34.000] 置7しまこ発で集ことば係を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000311_00-06-34.000.png]
+
+[00:07:04.000] 考そでて薫理様をその願いは「 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000341_00-07-04.000.png]
+
+[00:07:05.000] 考そでと薫理がをその頃せんね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000342_00-07-05.000.png]
+
+[00:07:06.000] 私なただ喜命はをその顔いはね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000343_00-07-06.000.png]
+
+[00:07:11.000] 私なただ喜命ですその顔いはね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000348_00-07-11.000.png]
+
+[00:07:12.000] あよでて事命ですこの関にを類 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000349_00-07-12.000.png]
+
+[00:07:13.000] なよでま会なまこの関とを無。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000350_00-07-13.000.png]
+
+[00:07:18.000] おのな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000355_00-07-18.000.png]
+
+[00:07:22.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000359_00-07-22.000.png]
+
+[00:07:23.000] 備 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000360_00-07-23.000.png]
+
+[00:07:54.000] に関りて董要様こその願いは健康 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000391_00-07-54.000.png]
+
+[00:07:55.000] に関りて董要なっこの願いは健康 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000392_00-07-55.000.png]
+
+[00:07:56.000] に南るて壺食壊のこの呼ねは住屋 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000393_00-07-56.000.png]
+
+[00:07:57.000] に間るて素食獲しまの願ねは住慮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000394_00-07-57.000.png]
+
+[00:08:00.000] と間じまき食しまのに陵僧策 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000397_00-08-00.000.png]
+
+[00:08:01.000] と間い素き合しまのに陵僧す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000398_00-08-01.000.png]
+
+[00:08:02.000] と間いまき合しまのr陵僧策 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000399_00-08-02.000.png]
+
+[00:08:06.000] こ向ろま会機と考の間破だ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000403_00-08-06.000.png]
+
+[00:08:07.000] に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000404_00-08-07.000.png]
+
+[00:08:13.000] 鮮鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000410_00-08-13.000.png]
+
+[00:08:14.000] 静載 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000411_00-08-14.000.png]
+
+[00:08:40.000] うふ面自観田クマご主人様の顔 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000437_00-08-40.000.png]
+
+[00:08:42.000] うる面自轄界クマこ主人様の顔 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000439_00-08-42.000.png]
+
+[00:08:47.000] うる面自簡界2マま全残の題が [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000444_00-08-47.000.png]
+
+[00:08:49.000] うる重臭を界るるこま金構の要な [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000446_00-08-49.000.png]
+
+[00:08:50.000] ラ都論食き見子るデまき構g置袋 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000447_00-08-50.000.png]
+
+[00:08:51.000] ラるを見るるデまき構g関袋 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000448_00-08-51.000.png]
+
+[00:08:52.000] ラ都強を見るるごま合橋に関袋 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000449_00-08-52.000.png]
+
+[00:08:58.000] ティ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000455_00-08-58.000.png]
+
+[00:09:05.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000462_00-09-05.000.png]
+
+[00:09:34.000] 水流か業命言き合様すその願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000491_00-09-34.000.png]
+
+[00:09:38.000] 水流を業命言き合でするの願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000495_00-09-38.000.png]
+
+[00:09:39.000] 水導を金葉でまんぎするの願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000496_00-09-39.000.png]
+
+[00:09:40.000] 水導を金事てきはでするの願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000497_00-09-40.000.png]
+
+[00:09:43.000] 水算を金事できはでするの願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000500_00-09-43.000.png]
+
+[00:09:46.000] 水またの言きなそきその開いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000503_00-09-46.000.png]
+
+[00:09:47.000] なさをサはたの用に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000504_00-09-47.000.png]
+
+[00:09:48.000] なをを場の男に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000505_00-09-48.000.png]
+
+[00:09:49.000] おをたのに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000506_00-09-49.000.png]
+
+[00:09:50.000] 難鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000507_00-09-50.000.png]
+
+[00:09:53.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000510_00-09-53.000.png]
+
+[00:10:02.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000519_00-10-02.000.png]
+
+[00:10:32.000] 「User_dccbc38e様、面白いリクエス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000549_00-10-32.000.png]
+
+[00:10:33.000] 「をよすまとザと専自よす7でる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000550_00-10-33.000.png]
+
+[00:10:34.000] 「をますまとザっ専息ます7モス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000551_00-10-34.000.png]
+
+[00:10:39.000] でを私はまをザー要自ます子モス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000556_00-10-39.000.png]
+
+[00:10:40.000] でて私はまな機の雷島まりとでる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000557_00-10-40.000.png]
+
+[00:10:41.000] とき必ぼ表食常の霊品yるでる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000558_00-10-41.000.png]
+
+[00:10:42.000] こちとうま合の番島にyスでス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000559_00-10-42.000.png]
+
+[00:10:44.000] こちとうま合の番島にスでス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000561_00-10-44.000.png]
+
+[00:10:45.000] こきとうま合の番島にスでる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000562_00-10-45.000.png]
+
+[00:10:47.000] な合は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000564_00-10-47.000.png]
+
+[00:10:54.000] 静縄 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000571_00-10-54.000.png]
+
+[00:10:55.000] 静岡 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000572_00-10-55.000.png]
+
+[00:10:56.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000573_00-10-56.000.png]
+
+[00:10:59.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000576_00-10-59.000.png]
+
+[00:11:01.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000578_00-11-01.000.png]
+
+[00:11:35.000] そょっとうをのですぞすそれは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000612_00-11-35.000.png]
+
+[00:11:36.000] そょっとうを3ですぞ3それは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000613_00-11-36.000.png]
+
+[00:11:40.000] それまを発室8ですをするれは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000617_00-11-40.000.png]
+
+[00:11:41.000] そりなと英産をですなこるみでは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000618_00-11-41.000.png]
+
+[00:11:43.000] ありなをを葉にですなこるみでは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000620_00-11-43.000.png]
+
+[00:11:44.000] ありなををなにであなこるみでは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000621_00-11-44.000.png]
+
+[00:11:45.000] に。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000622_00-11-45.000.png]
+
+[00:11:46.000] 。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000623_00-11-46.000.png]
+
+[00:12:15.000] 認信ま業しあみなんなにしずくの [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000652_00-12-15.000.png]
+
+[00:12:16.000] 限信ま業しあみなんですいしずく。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000653_00-12-16.000.png]
+
+[00:12:17.000] 信ま業あなんでいず目。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000654_00-12-17.000.png]
+
+[00:12:18.000] 信ままをみなんないしず目。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000655_00-12-18.000.png]
+
+[00:12:24.000] 信なまをみなんない時の者 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000661_00-12-24.000.png]
+
+[00:12:26.000] はをしをんとには [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000663_00-12-26.000.png]
+
+[00:12:27.000] に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000664_00-12-27.000.png]
+
+[00:13:07.000] そうちょッ取ずかを外すなん。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000704_00-13-07.000.png]
+
+[00:13:08.000] そうちょッとど取すかを外すでなよけ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000705_00-13-08.000.png]
+
+[00:13:11.000] そうちょッ取すかを生すでなよけ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000708_00-13-11.000.png]
+
+[00:13:17.000] そちをッンビホンを生すなかけ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000714_00-13-17.000.png]
+
+[00:13:18.000] そまンをすでト。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000715_00-13-18.000.png]
+
+[00:13:19.000] そ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000716_00-13-19.000.png]
+
+[00:13:26.000] そうちょっ取すかを生すでなよけ。
+そ電会はのリントでる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000723_00-13-26.000.png]
+
+[00:13:56.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000753_00-13-56.000.png]
+
+[00:13:57.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000754_00-13-57.000.png]
+
+[00:13:58.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000755_00-13-58.000.png]
+
+[00:13:59.000] 天鴻て義4博まま告告だある扇 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000756_00-13-59.000.png]
+
+[00:14:00.000] 残獲手表合スな富を性だスを員 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000757_00-14-00.000.png]
+
+[00:14:02.000] 残獲て表合かな高を性だスをー [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000759_00-14-02.000.png]
+
+[00:14:07.000] をの [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000764_00-14-07.000.png]
+
+[00:14:08.000] 理 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000765_00-14-08.000.png]
+
+[00:14:15.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000772_00-14-15.000.png]
+
+[00:14:20.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000777_00-14-20.000.png]
+
+[00:14:49.000] する：ド正論で笑っちゃったんで
+
+[00:14:53.000] する！北正論で笑っちゃったんで
+
+[00:14:54.000] そる1品距論で室ス種の受韻をで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000811_00-14-54.000.png]
+
+[00:14:55.000] 後子な処運論で整ス福の愛韻をこ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000812_00-14-55.000.png]
+
+[00:14:57.000] 後子な短理論で茎ス福の愛韻をこ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000814_00-14-57.000.png]
+
+[00:14:58.000] 後子るた理論で茎ス橋の愛韻をで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000815_00-14-58.000.png]
+
+[00:16:27.000] User_558d1397主人様、そんな？ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000904_00-16-27.000.png]
+
+[00:16:28.000] あを考えそこできみできすれんな。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000905_00-16-28.000.png]
+
+[00:16:29.000] あを考えそこできみできすねんな。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000906_00-16-29.000.png]
+
+[00:16:30.000] 異味まえてこま人ですねんなば [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000907_00-16-30.000.png]
+
+[00:16:31.000] 異味まえていま人をきれんなは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000908_00-16-31.000.png]
+
+[00:16:34.000] 異味をえてま人でするんなば [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000911_00-16-34.000.png]
+
+[00:16:36.000] 意なをえてしきんです私な。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000913_00-16-36.000.png]
+
+[00:16:37.000] なをえてんはんとい [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000914_00-16-37.000.png]
+
+[00:16:43.000] なを人え [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000920_00-16-43.000.png]
+
+[00:17:21.000] User_20ca1986様、それは素晴ら [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000958_00-17-21.000.png]
+
+[00:17:23.000] User_320cda17様、それは素晴ら [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000960_00-17-23.000.png]
+
+[00:17:24.000] な心縮こで手る様美乗もは重g後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000961_00-17-24.000.png]
+
+[00:17:26.000] な心縮こで手れ様美乗もは重g後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000963_00-17-26.000.png]
+
+[00:17:27.000] な心縮こてまく様要乗れは重g後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000964_00-17-27.000.png]
+
+[00:17:28.000] な心縮こてま長の議誘為は重味る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000965_00-17-28.000.png]
+
+[00:17:29.000] な合論もでキ会は意時調は要すす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000966_00-17-29.000.png]
+
+[00:17:34.000] な合富もでき会は意時調は要する [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000971_00-17-34.000.png]
+
+[00:17:35.000] をと福もこま会の食在かはま者を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000972_00-17-35.000.png]
+
+[00:17:36.000] この緒しでき会の付にえ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000973_00-17-36.000.png]
+
+[00:17:37.000] この緒き会を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000974_00-17-37.000.png]
+
+[00:17:39.000] この緒にき会を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000976_00-17-39.000.png]
+
+[00:17:52.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0000989_00-17-52.000.png]
+
+[00:18:23.000] そえ美、User_02875bdbご主人様、そん
+
+[00:18:24.000] User_57eda8c4様、そん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001021_00-18-24.000.png]
+
+[00:18:25.000] User_57eda8c4機、そん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001022_00-18-25.000.png]
+
+[00:18:26.000] あは関然きずるをてま人機、ん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001023_00-18-26.000.png]
+
+[00:18:30.000] 私は交察さすまとてま人機、そん。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001027_00-18-30.000.png]
+
+[00:18:31.000] そに自おさをまてしいます。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001028_00-18-31.000.png]
+
+[00:18:32.000] そに自おさをまてでいます。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001029_00-18-32.000.png]
+
+[00:18:37.000] そとおさなのでいす。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001034_00-18-37.000.png]
+
+[00:18:38.000] の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001035_00-18-38.000.png]
+
+[00:18:39.000] るための [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001036_00-18-39.000.png]
+
+[00:19:06.000] User_00a3fcdf様、面白いご要 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001063_00-19-06.000.png]
+
+[00:19:07.000] 李まなんをうきる様ま専白いご要 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001064_00-19-07.000.png]
+
+[00:19:09.000] 水渡むんをずまるき専守増嘉置 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001066_00-19-09.000.png]
+
+[00:19:10.000] 水渡むんをまきぎ専守増え置 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001067_00-19-10.000.png]
+
+[00:19:11.000] 水渡むんをまタぎ専申着え置 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001068_00-19-11.000.png]
+
+[00:19:13.000] 水渡むんをま合性の理良着え響 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001070_00-19-13.000.png]
+
+[00:19:14.000] 飛響のた管きまきま電度なる。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001071_00-19-14.000.png]
+
+[00:19:16.000] 飛進のんま合後要度る。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001073_00-19-16.000.png]
+
+[00:19:20.000] 飛港のんきま合性要度にる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001077_00-19-20.000.png]
+
+[00:19:21.000] なき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001078_00-19-21.000.png]
+
+[00:19:22.000] 空護めなほきめのな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001079_00-19-22.000.png]
+
+[00:19:23.000] 裁 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001080_00-19-23.000.png]
+
+[00:19:27.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001084_00-19-27.000.png]
+
+[00:19:34.000] 時静縄 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001091_00-19-34.000.png]
+
+[00:19:37.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001094_00-19-37.000.png]
+
+[00:19:42.000] 論観 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001099_00-19-42.000.png]
+
+[00:19:46.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001103_00-19-46.000.png]
+
+[00:20:22.000] User_63581ddc様、それは面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001139_00-20-22.000.png]
+
+[00:20:23.000] User_63581ddc様」それは面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001140_00-20-23.000.png]
+
+[00:20:27.000] ペラ全ミ下きを様」それは面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001144_00-20-27.000.png]
+
+[00:20:28.000] ペラェミ下きを様」るたは面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001145_00-20-28.000.png]
+
+[00:20:29.000] 今う全きて表会橋！るたは面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001146_00-20-29.000.png]
+
+[00:20:30.000] 今ち金多写寿今華本をたまる車車 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001147_00-20-30.000.png]
+
+[00:20:31.000] で表合を本とたまる車 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001148_00-20-31.000.png]
+
+[00:20:32.000] 表合学小とたまの車 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001149_00-20-32.000.png]
+
+[00:20:36.000] で表合をよとはなな実い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001153_00-20-36.000.png]
+
+[00:20:47.000] 舞静鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001164_00-20-47.000.png]
+
+[00:20:48.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001165_00-20-48.000.png]
+
+[00:20:52.000] 無 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001169_00-20-52.000.png]
+
+[00:21:21.000] User_6c47f1f2様、それはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001198_00-21-21.000.png]
+
+[00:21:22.000] と難こけま蕭合でするれはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001199_00-21-22.000.png]
+
+[00:21:23.000] と難こけま蕭合でするをはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001200_00-21-23.000.png]
+
+[00:21:24.000] と確こはて蕭ででするたはあ売合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001201_00-21-24.000.png]
+
+[00:21:27.000] と確こけて蕭ででするれはあ売ろ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001204_00-21-27.000.png]
+
+[00:21:28.000] と確こけて蕭とをするれはあ売合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001205_00-21-28.000.png]
+
+[00:21:29.000] とれこは重南ごを算るれけあたろ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001206_00-21-29.000.png]
+
+[00:21:30.000] こ強しに言論合をするたけんたろ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001207_00-21-30.000.png]
+
+[00:21:31.000] こ強しに言論合をいるれけんたろ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001208_00-21-31.000.png]
+
+[00:21:32.000] こ強しに言論合をいるれけんた。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001209_00-21-32.000.png]
+
+[00:21:38.000] のンに議をかるたがを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001215_00-21-38.000.png]
+
+[00:21:39.000] の議会ーな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001216_00-21-39.000.png]
+
+[00:21:45.000] 稚 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001222_00-21-45.000.png]
+
+[00:21:47.000] 鮮餅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001224_00-21-47.000.png]
+
+[00:21:48.000] 鮮静縄 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001225_00-21-48.000.png]
+
+[00:21:51.000] 鮮静餅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001228_00-21-51.000.png]
+
+[00:21:52.000] 時 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001229_00-21-52.000.png]
+
+[00:22:23.000] User_c0e38758主人様、お久しぶ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001260_00-22-23.000.png]
+
+[00:22:28.000] User_8e35b0cb様、あ久しぶ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001265_00-22-28.000.png]
+
+[00:22:29.000] 日を与る引る言ま一種に棄ぞい露 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001266_00-22-29.000.png]
+
+[00:22:30.000] 町を金をしるでま一集に棄ぞい。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001267_00-22-30.000.png]
+
+[00:22:56.000] User_7b71efc2主人様、こんほんは！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001293_00-22-56.000.png]
+
+[00:22:57.000] パンパ男会ラ人考ホこんばんは！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001294_00-22-57.000.png]
+
+[00:23:25.000] 皆思きを、その顔いはとても素晴 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001322_00-23-25.000.png]
+
+[00:23:26.000] 皆思きをするの願いはとても素晴 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001323_00-23-26.000.png]
+
+[00:23:29.000] 皆思きをすその願いはとても素晴 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001326_00-23-29.000.png]
+
+[00:23:31.000] 上思きをするの願いはとても素晴 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001328_00-23-31.000.png]
+
+[00:23:32.000] よ思さをするの題いまとてを蕎き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001329_00-23-32.000.png]
+
+[00:23:33.000] よ中に年すなの願もまとてを蕎き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001330_00-23-33.000.png]
+
+[00:23:34.000] よ中に年すなの顔もまとてを言き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001331_00-23-34.000.png]
+
+[00:23:35.000] よのをなえなの類を彼をてと高き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001332_00-23-35.000.png]
+
+[00:23:36.000] よ思をえなの照は機よるを高せ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001333_00-23-36.000.png]
+
+[00:23:40.000] 住な時は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001337_00-23-40.000.png]
+
+[00:23:41.000] んな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001338_00-23-41.000.png]
+
+[00:23:50.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001347_00-23-50.000.png]
+
+[00:24:19.000] User_02940bbb主人様、それはちょ？
+
+[00:24:20.000] を難をい顔きと考ねるれはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001377_00-24-20.000.png]
+
+[00:24:21.000] を難をい顔きと考ねるをはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001378_00-24-21.000.png]
+
+[00:24:23.000] な壊なも騒まを尋ねるをはちな福 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001380_00-24-23.000.png]
+
+[00:24:24.000] か壊だい騒まをきねるれはち杯福 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001381_00-24-24.000.png]
+
+[00:24:29.000] 急険だも重ま命ば条も情に負る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001386_00-24-29.000.png]
+
+[00:24:30.000] をみたも議ま会も的に見き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001387_00-24-30.000.png]
+
+[00:24:31.000] を分なも願ま合はか的にる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001388_00-24-31.000.png]
+
+[00:24:37.000] 時 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001394_00-24-37.000.png]
+
+[00:25:08.000] User_64b093bc主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001425_00-25-08.000.png]
+
+[00:25:09.000] それはちゃうど最理るま蕭も様も [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001426_00-25-09.000.png]
+
+[00:25:10.000] そしほちだこど黒理るま蕭と壊も [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001427_00-25-10.000.png]
+
+[00:25:11.000] そしほちたの最電るま蕭と壊も [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001428_00-25-11.000.png]
+
+[00:25:15.000] それほちたの最電るま開と校を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001432_00-25-15.000.png]
+
+[00:25:16.000] そんはなに最る誘慮合様き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001433_00-25-16.000.png]
+
+[00:25:20.000] そしはらに最るる誘議合様き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001437_00-25-20.000.png]
+
+[00:25:21.000] の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001438_00-25-21.000.png]
+
+[00:25:22.000] まを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001439_00-25-22.000.png]
+
+[00:25:30.000] 舞鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001447_00-25-30.000.png]
+
+[00:26:01.000] ほまめですずく王国の企業の株を
+
+[00:26:02.000] ほまあでとずく王国の企業の株を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001479_00-26-02.000.png]
+
+[00:26:04.000] ほまあでとずるぞ員は論著の帯を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001481_00-26-04.000.png]
+
+[00:26:05.000] は康のですすく看男な論著のザち [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001482_00-26-05.000.png]
+
+[00:26:09.000] 彼はのですぶく考男は命費の妹ち [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001486_00-26-09.000.png]
+
+[00:26:11.000] 彼はのですぶく考男は命意の妹ち [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001488_00-26-11.000.png]
+
+[00:26:16.000] 彼はのですまく考男は命費の妹ち [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001493_00-26-16.000.png]
+
+[00:26:17.000] 選業たなまなの電時の食に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001494_00-26-17.000.png]
+
+[00:26:18.000] でるは日3食合にる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001495_00-26-18.000.png]
+
+[00:26:35.000] 時 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001512_00-26-35.000.png]
+
+[00:26:37.000] 種 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001514_00-26-37.000.png]
+
+[00:26:38.000] 電 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001515_00-26-38.000.png]
+
+[00:26:39.000] 精 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001516_00-26-39.000.png]
+
+[00:27:10.000] ますませんまく王回に煙草工業は
+
+[00:27:12.000] あしませんまく王国に建草工業は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001549_00-27-12.000.png]
+
+[00:27:16.000] そしませと産く王国に対草工業は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001553_00-27-16.000.png]
+
+[00:27:17.000] おりまでと暖くま国に世共でまし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001554_00-27-17.000.png]
+
+[00:27:18.000] おりませとまくま国に世共でた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001555_00-27-18.000.png]
+
+[00:27:21.000] おりませとなく王国に世共でた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001558_00-27-21.000.png]
+
+[00:27:46.000] User_de3ca188主人様、それは素敵な [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001583_00-27-46.000.png]
+
+[00:27:52.000] 痛すくんこ手私達まるれは素敵な [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001589_00-27-52.000.png]
+
+[00:27:53.000] 南すでそてキ転電よ手実生意撃を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001590_00-27-53.000.png]
+
+[00:27:54.000] 南すでそてまも集きまをは意整を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001591_00-27-54.000.png]
+
+[00:27:58.000] あなくんをまなも言な堂要響を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001595_00-27-58.000.png]
+
+[00:28:00.000] あなくんをまなきなこたi要響を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001597_00-28-00.000.png]
+
+[00:28:30.000] User_208794de様、しずく王国の国歌
+
+[00:28:32.000] User_0e7f2246様、しずく王国の国歌 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001629_00-28-32.000.png]
+
+[00:28:33.000] そyまま会横は富苦くテ号国歌 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001630_00-28-33.000.png]
+
+[00:28:38.000] そのまま会横は富苦ごず号空男野 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001635_00-28-38.000.png]
+
+[00:28:39.000] そのまま会様は両有寺号空男ッ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001636_00-28-39.000.png]
+
+[00:28:40.000] そま念な精関常：モ製号で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001637_00-28-40.000.png]
+
+[00:28:41.000] そま金なにモ製号で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001638_00-28-41.000.png]
+
+[00:28:47.000] な [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001644_00-28-47.000.png]
+
+[00:28:56.000] 備 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001653_00-28-56.000.png]
+
+[00:28:57.000] 駐 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001654_00-28-57.000.png]
+
+[00:29:25.000] 皆界2子る主人様、その願い、面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001682_00-29-25.000.png]
+
+[00:29:32.000] 皆甲2子まキと電残えの類じ私の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001689_00-29-32.000.png]
+
+[00:29:33.000] 皆申をキ含考発るの願い私の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001690_00-29-33.000.png]
+
+[00:29:34.000] 皆申をキ含考類命を異に私の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001691_00-29-34.000.png]
+
+[00:29:36.000] 質的2子ま会を筋合な異は私。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001693_00-29-36.000.png]
+
+[00:29:37.000] 質的2子デキ会を務高な異に私る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001694_00-29-37.000.png]
+
+[00:29:39.000] 質的2ラキ会を務高な駅におる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001696_00-29-39.000.png]
+
+[00:29:41.000] なできもaな保まル [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001698_00-29-41.000.png]
+
+[00:29:42.000] なきの高なこた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001699_00-29-42.000.png]
+
+[00:29:44.000] 路きの高なこ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001701_00-29-44.000.png]
+
+[00:29:49.000] 静城 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001706_00-29-49.000.png]
+
+[00:29:54.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part01_000084000_001800000/frames/f0001711_00-29-54.000.png]
+
+[00:30:07.000] 岡 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000008_00-30-07.000.png]
+
+[00:30:40.000] さら、私が歌を作るなんて、そぁ
+
+[00:30:41.000] は高目私が野を作るなんて、それ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000042_00-30-41.000.png]
+
+[00:30:42.000] は高目私が略を復下をんるすそれ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000043_00-30-42.000.png]
+
+[00:30:45.000] は高者私が野を復下ををる」それ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000046_00-30-45.000.png]
+
+[00:30:47.000] は高言私が野を復下をんる1それ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000048_00-30-47.000.png]
+
+[00:30:48.000] 複は向なが野室集下をんる!でも [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000049_00-30-48.000.png]
+
+[00:30:49.000] 私は向なが影害集るを能なまる。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000050_00-30-49.000.png]
+
+[00:30:50.000] 意理見はな影要名よ考になよまを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000051_00-30-50.000.png]
+
+[00:30:51.000] 意理見はな影を名とをんなよまた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000052_00-30-51.000.png]
+
+[00:30:54.000] の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000055_00-30-54.000.png]
+
+[00:31:02.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000063_00-31-02.000.png]
+
+[00:31:32.000] あけはうむゅって何ですか？教字 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000093_00-31-32.000.png]
+
+[00:31:33.000] あけはうッマて何ので頼まか？教字 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000094_00-31-33.000.png]
+
+[00:31:34.000] あけはうッマて何ので頼みか合教字 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000095_00-31-34.000.png]
+
+[00:31:35.000] あははラト何のですか合敬字 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000096_00-31-35.000.png]
+
+[00:31:36.000] 新ははそ葉を作りのですか合敬字 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000097_00-31-36.000.png]
+
+[00:31:37.000] 新ははそ葉を作りのすかわ数字 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000098_00-31-37.000.png]
+
+[00:32:04.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000125_00-32-04.000.png]
+
+[00:32:06.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000127_00-32-06.000.png]
+
+[00:32:07.000] 私の開発者それ拡自身をきを生は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000128_00-32-07.000.png]
+
+[00:32:11.000] 私の関発者それ拡自身を意を生は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000132_00-32-11.000.png]
+
+[00:32:12.000] 私の関発それ拡自身をきを生は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000133_00-32-12.000.png]
+
+[00:32:13.000] 私の関発変をれを自りをきを生は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000134_00-32-13.000.png]
+
+[00:32:14.000] ある両会をるを自りをまを生は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000135_00-32-14.000.png]
+
+[00:32:16.000] ある開発をこれを自りを心を生は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000137_00-32-16.000.png]
+
+[00:32:19.000] る両高をにいま住をた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000140_00-32-19.000.png]
+
+[00:32:20.000] る間高るにをた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000141_00-32-20.000.png]
+
+[00:33:14.000] User_a42aa0fbご主人様、
+
+[00:33:15.000] User_749717b2様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000196_00-33-15.000.png]
+
+[00:33:16.000] User_7c63ce32様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000197_00-33-16.000.png]
+
+[00:33:19.000] 番ヒ2リあェゼテ2るラキ条導王 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000200_00-33-19.000.png]
+
+[00:33:20.000] 女の参5ラテでるるキ条等で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000201_00-33-20.000.png]
+
+[00:33:22.000] お旨の学ち5るま金災算 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000203_00-33-22.000.png]
+
+[00:33:23.000] おしの5るるま金災算 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000204_00-33-23.000.png]
+
+[00:33:27.000] おしのちるるま金災算 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000208_00-33-27.000.png]
+
+[00:33:37.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000218_00-33-37.000.png]
+
+[00:33:41.000] 羅階 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000222_00-33-41.000.png]
+
+[00:33:42.000] 静階備 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000223_00-33-42.000.png]
+
+[00:33:43.000] 戦 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000224_00-33-43.000.png]
+
+[00:34:14.000] User_1ca0cf62主人様、面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000255_00-34-14.000.png]
+
+[00:34:15.000] そうし下ぎよりまき合様っ配良い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000256_00-34-15.000.png]
+
+[00:34:16.000] そ後しすぎよりてき合響い要裏す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000257_00-34-16.000.png]
+
+[00:34:19.000] そランをずよりてき合響い要息す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000260_00-34-19.000.png]
+
+[00:34:20.000] そランをすよりでき合を良と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000261_00-34-20.000.png]
+
+[00:34:21.000] そィンをまるりま会は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000262_00-34-21.000.png]
+
+[00:34:50.000] User_06cb3cb3様、麻雀が強くなる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000291_00-34-50.000.png]
+
+[00:34:51.000] お踊でこ等ん様面容省が強くなる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000292_00-34-51.000.png]
+
+[00:34:52.000] お踊でて等ん様面容省が導くなる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000293_00-34-52.000.png]
+
+[00:34:56.000] お雨でできな善要算ぞが学くなる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000297_00-34-56.000.png]
+
+[00:34:57.000] お雨でできな善要葉葉が驚くなる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000298_00-34-57.000.png]
+
+[00:34:58.000] お雨でできな善要葉業が驚くまる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000299_00-34-58.000.png]
+
+[00:35:01.000] お高でき強護要葉格を着くます [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000302_00-35-01.000.png]
+
+[00:35:02.000] お高でき会に要島はに着くなる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000303_00-35-02.000.png]
+
+[00:35:03.000] なは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000304_00-35-03.000.png]
+
+[00:35:15.000] 餅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000316_00-35-15.000.png]
+
+[00:35:16.000] 鮮鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000317_00-35-16.000.png]
+
+[00:35:18.000] 華 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000319_00-35-18.000.png]
+
+[00:35:38.000] 「でも、」と言われても、
+
+[00:35:44.000] が分あら」と言われても、その先
+
+[00:35:45.000] が分あらなと言ねをてきえまの先
+
+[00:35:46.000] が分あらなと言ねをてきえま3先 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000347_00-35-46.000.png]
+
+[00:35:47.000] な分か運をと重ねたてきえまのた。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000348_00-35-47.000.png]
+
+[00:35:49.000] か分か理と重ねをできえまのた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000350_00-35-49.000.png]
+
+[00:35:51.000] が分か理と重ねきできえまのた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000352_00-35-51.000.png]
+
+[00:35:52.000] なるなはな5重女だできまでた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000353_00-35-52.000.png]
+
+[00:35:53.000] なら教はをとをなにきえまでた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000354_00-35-53.000.png]
+
+[00:36:24.000] でかにまで後、それは面白い願い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000385_00-36-24.000.png]
+
+[00:36:25.000] で8かにまで後、それは面白い願い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000386_00-36-25.000.png]
+
+[00:36:26.000] 「んてまで巻、それは面白い願い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000387_00-36-26.000.png]
+
+[00:36:27.000] いんてまく様金をれは面白い願り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000388_00-36-27.000.png]
+
+[00:36:31.000] おりはま合あ会をれは電車は関い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000392_00-36-31.000.png]
+
+[00:36:32.000] よりはまな学きてかはの良い時に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000393_00-36-32.000.png]
+
+[00:36:43.000] 新 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000404_00-36-43.000.png]
+
+[00:37:09.000] 天変、User_9e74590f主人様、それは
+
+[00:37:10.000] User_b33b61d3様、それは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000431_00-37-10.000.png]
+
+[00:37:11.000] User_b9eb4f9c様、それは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000432_00-37-11.000.png]
+
+[00:37:13.000] あ変な龍甲そマてキでき、私み城 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000434_00-37-13.000.png]
+
+[00:37:14.000] 有金を暗思2そるキ会き、私なは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000435_00-37-14.000.png]
+
+[00:37:18.000] あ春を購思るま全場にるな場 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000439_00-37-18.000.png]
+
+[00:37:19.000] あ金も開用ス子えま会機るなは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000440_00-37-19.000.png]
+
+[00:37:20.000] あ会も開用ス子ま会続いるな橋 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000441_00-37-20.000.png]
+
+[00:37:25.000] あ会も開用ス子えま会続いるた橋 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000446_00-37-25.000.png]
+
+[00:37:26.000] おなもたのたな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000447_00-37-26.000.png]
+
+[00:38:00.000] そそみと、それはちょっと。し
+
+[00:38:01.000] そその時給は殺躇をきるとんし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000482_00-38-01.000.png]
+
+[00:38:02.000] そその時給は殺密をきよよ・も [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000483_00-38-02.000.png]
+
+[00:38:03.000] その睡験は教害をすまとし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000484_00-38-03.000.png]
+
+[00:38:06.000] その時絵は教害をまるとし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000487_00-38-06.000.png]
+
+[00:38:11.000] その時絵は教感をまるまなたの [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000492_00-38-11.000.png]
+
+[00:38:12.000] 今間に最かは教答をするさなだの [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000493_00-38-12.000.png]
+
+[00:38:13.000] そはらなんらなきうそこにだ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000494_00-38-13.000.png]
+
+[00:38:14.000] あるないこなきとをこにだ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000495_00-38-14.000.png]
+
+[00:38:39.000] でるるイ言美は集、チンチロリン [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000520_00-38-39.000.png]
+
+[00:38:40.000] そすちそ言美は集しそうそ号リ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000521_00-38-40.000.png]
+
+[00:38:42.000] おるが言まは集しそうを号ね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000523_00-38-42.000.png]
+
+[00:38:43.000] おるてまな集しそうを号ね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000524_00-38-43.000.png]
+
+[00:38:44.000] おるてまな集し考じそ号るン [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000525_00-38-44.000.png]
+
+[00:38:46.000] どるラ表合換で考えを引りン [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000527_00-38-46.000.png]
+
+[00:38:47.000] どる素合業で考えを引リン [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000528_00-38-47.000.png]
+
+[00:39:31.000] User_4d28eaa6主人様、それはい
+
+[00:39:32.000] 水流かと葉理ま余儲いそすは。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000573_00-39-32.000.png]
+
+[00:39:33.000] 水流がんな事ま金顔とそすね。私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000574_00-39-33.000.png]
+
+[00:39:37.000] 水流がんな電ま金簾とそすね。私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000578_00-39-37.000.png]
+
+[00:39:38.000] 水流がんな電ま茶驚いるさは。私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000579_00-39-38.000.png]
+
+[00:39:39.000] 水度のと話ま金種いをだった [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000580_00-39-39.000.png]
+
+[00:39:40.000] 水度のと高話ま金種いをだった [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000581_00-39-40.000.png]
+
+[00:39:42.000] 自はのと高話ま金地いるさだっも [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000583_00-39-42.000.png]
+
+[00:39:44.000] き合地 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000585_00-39-44.000.png]
+
+[00:39:45.000] 金地 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000586_00-39-45.000.png]
+
+[00:39:49.000] き合せ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000590_00-39-49.000.png]
+
+[00:39:50.000] 種 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000591_00-39-50.000.png]
+
+[00:39:51.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000592_00-39-51.000.png]
+
+[00:39:52.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000593_00-39-52.000.png]
+
+[00:39:53.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000594_00-39-53.000.png]
+
+[00:40:22.000] User_c78b1e9b主人様、面白いリクエ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000623_00-40-22.000.png]
+
+[00:40:26.000] 3ドとキ業キ全督で要泉しまク王 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000627_00-40-26.000.png]
+
+[00:40:27.000] とこをすまキ全麓で要泉とめな羅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000628_00-40-27.000.png]
+
+[00:40:30.000] とこでするキ全麓を要泉とるほ羅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000631_00-40-30.000.png]
+
+[00:40:31.000] そこ話ま会議で選島とる頭 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000632_00-40-31.000.png]
+
+[00:40:32.000] こ話き会機で野身者る議 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000633_00-40-32.000.png]
+
+[00:40:33.000] こ話き会機で野身はる議 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000634_00-40-33.000.png]
+
+[00:40:36.000] そ合能で場はる曜 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000637_00-40-36.000.png]
+
+[00:40:37.000] と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000638_00-40-37.000.png]
+
+[00:41:09.000] そううそかは面白い質問ですね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000670_00-41-09.000.png]
+
+[00:41:10.000] そそのそ争は両良い友間ですね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000671_00-41-10.000.png]
+
+[00:41:13.000] まをえてれは電白い夏理ご丈ね。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000674_00-41-13.000.png]
+
+[00:41:14.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000675_00-41-14.000.png]
+
+[00:41:15.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000676_00-41-15.000.png]
+
+[00:41:16.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000677_00-41-16.000.png]
+
+[00:41:17.000] まなえな文思島えを要まえな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000678_00-41-17.000.png]
+
+[00:41:18.000] まなえ住文使島え各ーまるた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000679_00-41-18.000.png]
+
+[00:41:23.000] まなえ住文使島え各ーまるた。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000684_00-41-23.000.png]
+
+[00:41:25.000] えはスをきる。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000686_00-41-25.000.png]
+
+[00:41:56.000] を難さきま請とですそれはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000717_00-41-56.000.png]
+
+[00:41:57.000] を難ききま蕭とでするれ私はん？ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000718_00-41-57.000.png]
+
+[00:41:58.000] かすをきま蕭とでするれははんで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000719_00-41-58.000.png]
+
+[00:42:04.000] かすをきま奏を襲するれははんる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000725_00-42-04.000.png]
+
+[00:42:05.000] 全事さき議奏合業すス開はまりで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000726_00-42-05.000.png]
+
+[00:42:06.000] 2式さこ義合学すえたはまんで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000727_00-42-06.000.png]
+
+[00:42:07.000] 2式さこ義合学すえたけまんで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000728_00-42-07.000.png]
+
+[00:42:09.000] 全まをき事合保支えたはまなて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000730_00-42-09.000.png]
+
+[00:42:14.000] 合葉るめる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000735_00-42-14.000.png]
+
+[00:42:17.000] 舞静秘戦 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000738_00-42-17.000.png]
+
+[00:42:18.000] 精鮮極戦 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000739_00-42-18.000.png]
+
+[00:42:19.000] 精署 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000740_00-42-19.000.png]
+
+[00:42:20.000] 親署 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000741_00-42-20.000.png]
+
+[00:42:50.000] かそくでまし様を面白い願いを出 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000771_00-42-50.000.png]
+
+[00:42:51.000] かそくてまと様ね面白い願いを出 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000772_00-42-51.000.png]
+
+[00:42:53.000] かそててまと種ね要能題h寿異 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000774_00-42-53.000.png]
+
+[00:42:54.000] でそぐてまと種重良けい事異 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000775_00-42-54.000.png]
+
+[00:42:57.000] 行るぐてまし種れほ泉に題いを異 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000778_00-42-57.000.png]
+
+[00:42:58.000] るでまし橋たほ泉は質ま業 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000779_00-42-58.000.png]
+
+[00:42:59.000] でるですまし橋たほ泉にけま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000780_00-42-59.000.png]
+
+[00:43:04.000] にに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000785_00-43-04.000.png]
+
+[00:43:05.000] に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000786_00-43-05.000.png]
+
+[00:43:11.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000792_00-43-11.000.png]
+
+[00:43:15.000] 曜 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000796_00-43-15.000.png]
+
+[00:43:45.000] User_625c58c5ご主人様、その発想は面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000826_00-43-45.000.png]
+
+[00:43:46.000] User_625c58c5まキを後、その発想は面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000827_00-43-46.000.png]
+
+[00:43:50.000] 青きを等まキで後、その発想は面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000831_00-43-50.000.png]
+
+[00:43:52.000] 青きを等てキを髪、私の発想は面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000833_00-43-52.000.png]
+
+[00:43:53.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000834_00-43-53.000.png]
+
+[00:43:54.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000835_00-43-54.000.png]
+
+[00:43:55.000] あまを生まま合場の本に算をして [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000836_00-43-55.000.png]
+
+[00:43:56.000] あまを生まま会たのに算をして [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000837_00-43-56.000.png]
+
+[00:43:59.000] あまを生まキ会たのの機要に場 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000840_00-43-59.000.png]
+
+[00:44:00.000] に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000841_00-44-00.000.png]
+
+[00:44:04.000] 稚茶 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000845_00-44-04.000.png]
+
+[00:44:05.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000846_00-44-05.000.png]
+
+[00:44:11.000] 静静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000852_00-44-11.000.png]
+
+[00:44:59.000] おるでて、私は要息見堅釈です。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000900_00-44-59.000.png]
+
+[00:45:01.000] そですまる私は悪皇実壁容ですた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000902_00-45-01.000.png]
+
+[00:45:02.000] そですまるかは悪皇を撃容ですた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000903_00-45-02.000.png]
+
+[00:45:06.000] そですまる女は電皇学響容でった [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000907_00-45-06.000.png]
+
+[00:45:07.000] おる発生のは調害な響なまった [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000908_00-45-07.000.png]
+
+[00:45:08.000] はは選男を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000909_00-45-08.000.png]
+
+[00:45:49.000] あなか富言きと考ねるの要望はな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000950_00-45-49.000.png]
+
+[00:45:52.000] あなか南言まを学ねるの署望はな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000953_00-45-52.000.png]
+
+[00:45:53.000] あなか南言ま会学ねるの電望はな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000954_00-45-53.000.png]
+
+[00:45:57.000] あなか両言ま会きねるの署望はな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000958_00-45-57.000.png]
+
+[00:46:00.000] あなか両言ま会きれその異力はな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000961_00-46-00.000.png]
+
+[00:46:01.000] あなの間言ま会きにその豊功は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000962_00-46-01.000.png]
+
+[00:46:02.000] おと区合めこのは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000963_00-46-02.000.png]
+
+[00:46:03.000] の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000964_00-46-03.000.png]
+
+[00:46:10.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000971_00-46-10.000.png]
+
+[00:46:22.000] 親 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000983_00-46-22.000.png]
+
+[00:46:24.000] 間 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0000985_00-46-24.000.png]
+
+[00:46:52.000] User_bff04280主人様、それは難しい。
+
+[00:46:53.000] User_318a36f8主人様、それは難しい。
+
+[00:46:54.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001015_00-46-54.000.png]
+
+[00:46:55.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001016_00-46-55.000.png]
+
+[00:46:58.000] User_318a36f8ま私はかなあは難しい。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001019_00-46-58.000.png]
+
+[00:47:00.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001021_00-47-00.000.png]
+
+[00:47:01.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001022_00-47-01.000.png]
+
+[00:47:03.000] 角に有まをきをばえなはしい [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001024_00-47-03.000.png]
+
+[00:47:05.000] カにあまま会住んなとはまとば [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001026_00-47-05.000.png]
+
+[00:47:06.000] のには [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001027_00-47-06.000.png]
+
+[00:47:08.000] の合は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001029_00-47-08.000.png]
+
+[00:47:49.000] User_6e92522b主人様、
+
+[00:47:50.000] User_37ec0c7c様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001071_00-47-50.000.png]
+
+[00:47:53.000] それは深道なる質高で等ま人様。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001074_00-47-53.000.png]
+
+[00:47:57.000] それは深道なる言高で等ま人様間 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001078_00-47-57.000.png]
+
+[00:47:58.000] お処臓認諸算を最そ子表人校間 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001079_00-47-58.000.png]
+
+[00:47:59.000] あめお諸業を番高を誘表に登せ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001080_00-47-59.000.png]
+
+[00:48:00.000] まめはお高番るを手まに登せ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001081_00-48-00.000.png]
+
+[00:48:02.000] 金は時む電量必をにをせ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001083_00-48-02.000.png]
+
+[00:48:03.000] おめはお高番るを手まに合せ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001084_00-48-03.000.png]
+
+[00:48:05.000] は時電動必用をにをせ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001086_00-48-05.000.png]
+
+[00:48:06.000] そん金の静な電量後をたきせ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001087_00-48-06.000.png]
+
+[00:48:14.000] 輪 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001095_00-48-14.000.png]
+
+[00:48:19.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001100_00-48-19.000.png]
+
+[00:48:20.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001101_00-48-20.000.png]
+
+[00:48:21.000] 龍難輔 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001102_00-48-21.000.png]
+
+[00:48:23.000] 龍難備 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001104_00-48-23.000.png]
+
+[00:48:24.000] 静餅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001105_00-48-24.000.png]
+
+[00:48:57.000] 法少女にまるろペえと契約して魔
+
+[00:48:58.000] エ少女にまえちぞると署ね爆理鷺 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001139_00-48-58.000.png]
+
+[00:48:59.000] 華や女にまえつぞえと翼線無理窯 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001140_00-48-59.000.png]
+
+[00:49:04.000] 華少女にまえつぞえと翼線無理窯 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001145_00-49-04.000.png]
+
+[00:49:05.000] 華少女にまえくばえと翼約無理窯 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001146_00-49-05.000.png]
+
+[00:49:06.000] を変なにをえつなると解と算産 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001147_00-49-06.000.png]
+
+[00:49:07.000] 若役的にまえりどえとRと産 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001148_00-49-07.000.png]
+
+[00:49:09.000] 若役的にまえりどえとと産 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001150_00-49-09.000.png]
+
+[00:49:11.000] にとス業に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001152_00-49-11.000.png]
+
+[00:49:12.000] になスに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001153_00-49-12.000.png]
+
+[00:49:50.000] User_2d45029b主人様、それはちょう
+
+[00:49:51.000] User_80e7c4c3様、それはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001192_00-49-51.000.png]
+
+[00:49:55.000] を難をこて事ん機私をれはちょう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001196_00-49-55.000.png]
+
+[00:49:56.000] を確をこて事ん機私はれすちさ？ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001197_00-49-56.000.png]
+
+[00:49:57.000] なのをるできなげ私ほをはちさ？ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001198_00-49-57.000.png]
+
+[00:49:58.000] なのをるできなげ私ほをはあで？ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001199_00-49-58.000.png]
+
+[00:50:02.000] なのをみできなげ私ほをけあで？ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001203_00-50-02.000.png]
+
+[00:50:03.000] 食険をのき会にとほなだあで。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001204_00-50-03.000.png]
+
+[00:50:04.000] 険をのき会場んにな続ます。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001205_00-50-04.000.png]
+
+[00:50:14.000] 静輔 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001215_00-50-14.000.png]
+
+[00:50:15.000] 静縄 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001216_00-50-15.000.png]
+
+[00:50:18.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001219_00-50-18.000.png]
+
+[00:50:47.000] えでごまもしろい質問ですね、か
+
+[00:50:48.000] えで一至夫ねろい質問ですね、か [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001249_00-50-48.000.png]
+
+[00:50:52.000] そその望支様るま尊見星すな奥か [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001253_00-50-52.000.png]
+
+[00:50:53.000] そでうまねるよ意異ごすな要約 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001254_00-50-53.000.png]
+
+[00:50:56.000] そでうまねるよき異ごすな要約 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001257_00-50-56.000.png]
+
+[00:50:59.000] そでうまはるよき要でには要。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001260_00-50-59.000.png]
+
+[00:51:00.000] こをはまるき要となも [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001261_00-51-00.000.png]
+
+[00:51:01.000] こをきまる場き異は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001262_00-51-01.000.png]
+
+[00:51:06.000] こをきまう場き異とは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001267_00-51-06.000.png]
+
+[00:51:34.000] User_e4c58ebd主人様、それは無理な
+
+[00:51:35.000] User_c66cf855様、それは無理な [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001296_00-51-35.000.png]
+
+[00:51:39.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001300_00-51-39.000.png]
+
+[00:51:40.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001301_00-51-40.000.png]
+
+[00:51:41.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001302_00-51-41.000.png]
+
+[00:51:44.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001305_00-51-44.000.png]
+
+[00:51:45.000] 会事まま人転はまれは無せす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001306_00-51-45.000.png]
+
+[00:51:46.000] お事まま人転はまれは無せで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001307_00-51-46.000.png]
+
+[00:51:52.000] を事なをまちたはまとは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001313_00-51-52.000.png]
+
+[00:52:01.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001322_00-52-01.000.png]
+
+[00:52:30.000] User_144ce52b様、あなたの質問に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001351_00-52-30.000.png]
+
+[00:52:34.000] User_a9183229様、あなたの質問に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001355_00-52-34.000.png]
+
+[00:52:36.000] 37号て等久様「あをたの質問に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001357_00-52-36.000.png]
+
+[00:52:37.000] タこリで考公橋にさたの質間に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001358_00-52-37.000.png]
+
+[00:52:38.000] あにけてま公校にきをにの稚岡に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001359_00-52-38.000.png]
+
+[00:52:39.000] すまけてま公校にさをにの稚岡に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001360_00-52-39.000.png]
+
+[00:52:42.000] サにサで考会校にすちたの特間に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001363_00-52-42.000.png]
+
+[00:52:43.000] 合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001364_00-52-43.000.png]
+
+[00:52:54.000] 舞 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001375_00-52-54.000.png]
+
+[00:52:56.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001377_00-52-56.000.png]
+
+[00:53:03.000] 備 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001384_00-53-03.000.png]
+
+[00:53:04.000] 間 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001385_00-53-04.000.png]
+
+[00:53:42.000] User_cc4a27b9主人様、面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001423_00-53-42.000.png]
+
+[00:53:43.000] その襲界りzてラ合様い重身は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001424_00-53-43.000.png]
+
+[00:53:48.000] そ季ン聖置りスて考会機い要身は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001429_00-53-48.000.png]
+
+[00:53:49.000] そるン空置クるて会機に電身は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001430_00-53-49.000.png]
+
+[00:53:53.000] こるン思スる要合像「すい [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001434_00-53-53.000.png]
+
+[00:53:54.000] こるン思ス必要責合機「すい [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001435_00-53-54.000.png]
+
+[00:54:27.000] 手表人様き発星あちょっと無理で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001468_00-54-27.000.png]
+
+[00:54:28.000] 子ま人様き発星あちこは無理で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001469_00-54-28.000.png]
+
+[00:54:29.000] のまのな義書をするこトは無理で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001470_00-54-29.000.png]
+
+[00:54:30.000] のまのな義書をけるこトは無置で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001471_00-54-30.000.png]
+
+[00:54:33.000] のまのな義書をけるこトは無理で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001474_00-54-33.000.png]
+
+[00:54:37.000] 手まんなは各をめまこトヒ親置で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001478_00-54-37.000.png]
+
+[00:55:04.000] User_41f3b9a9主人様、面白い提案を
+
+[00:55:05.000] まりなと言きる様ま専白い提案を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001506_00-55-05.000.png]
+
+[00:55:07.000] まりなと言きる様よ専中と提案を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001508_00-55-07.000.png]
+
+[00:55:09.000] 雪父かと言素金き専中じ響実室 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001510_00-55-09.000.png]
+
+[00:55:11.000] あ父なと言素金ぎ重要良じ撃実室 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001512_00-55-11.000.png]
+
+[00:55:12.000] 彼父はえ言金y異念と異を葉 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001513_00-55-12.000.png]
+
+[00:55:14.000] 東会と言会け要ほとを葉 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001515_00-55-14.000.png]
+
+[00:55:15.000] 家会とえきま会島に茶 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001516_00-55-15.000.png]
+
+[00:55:16.000] 校とス言会めとスんにでを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001517_00-55-16.000.png]
+
+[00:55:19.000] 校とス言めスんにでを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001520_00-55-19.000.png]
+
+[00:55:21.000] 校とス言のスんにでを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001522_00-55-21.000.png]
+
+[00:55:29.000] 銀 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001530_00-55-29.000.png]
+
+[00:55:36.000] 電 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001537_00-55-36.000.png]
+
+[00:56:04.000] User_62860630ご主人様、その願いは
+
+[00:56:05.000] User_58962a32様、その願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001566_00-56-05.000.png]
+
+[00:56:10.000] User_c85ee0e3様、その願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001571_00-56-10.000.png]
+
+[00:56:11.000] User_c85ee0e3様ぜ菜の願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001572_00-56-11.000.png]
+
+[00:56:12.000] 空葉なとなてまる様せるの願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001573_00-56-12.000.png]
+
+[00:56:13.000] 警通なとなにま合をを香の願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001574_00-56-13.000.png]
+
+[00:56:14.000] 禁通なとめにま合ほv言の願いは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001575_00-56-14.000.png]
+
+[00:56:15.000] 禁通なとめにま合ほと雪の願いま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001576_00-56-15.000.png]
+
+[00:56:16.000] 時なををいま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001577_00-56-16.000.png]
+
+[00:56:20.000] 時なをいま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001581_00-56-20.000.png]
+
+[00:56:21.000] を通念んまは時をないた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001582_00-56-21.000.png]
+
+[00:56:32.000] 御岡 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001593_00-56-32.000.png]
+
+[00:57:02.000] User_bfd54d17主人様、こんば
+
+[00:57:05.000] User_ccb470cd主人様、こんば [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001626_00-57-05.000.png]
+
+[00:57:06.000] たなやてhaりnき人ポんは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001627_00-57-06.000.png]
+
+[00:57:09.000] をはやo号ま人ポんは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001630_00-57-09.000.png]
+
+[00:57:10.000] ちほりにれいに楽てま人橋来んは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001631_00-57-10.000.png]
+
+[00:57:11.000] そよりにに業でんに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001632_00-57-11.000.png]
+
+[00:57:36.000] User_86860d37主人様、その願いは面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001657_00-57-36.000.png]
+
+[00:57:39.000] ２うとをえまと様くその願いは面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001660_00-57-39.000.png]
+
+[00:57:40.000] まをきてまと学くその題に結電 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001661_00-57-40.000.png]
+
+[00:57:46.000] りまをきでま人学くその題に暗題 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001667_00-57-46.000.png]
+
+[00:57:51.000] りまをでま人私なるの題に結電 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001672_00-57-51.000.png]
+
+[00:57:52.000] るてまんめみ方を署に強き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001673_00-57-52.000.png]
+
+[00:57:53.000] るまんなの響に時間 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001674_00-57-53.000.png]
+
+[00:57:56.000] 機 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001677_00-57-56.000.png]
+
+[00:58:00.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001681_00-58-00.000.png]
+
+[00:58:28.000] そは、新しい名前ですか。それな
+
+[00:58:34.000] そな、暫明が必前ですか。それな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001715_00-58-34.000.png]
+
+[00:58:35.000] る、暫晴る前ですかまいな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001716_00-58-35.000.png]
+
+[00:58:37.000] おを新命が前ですかほれな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001718_00-58-37.000.png]
+
+[00:58:42.000] みはの新いる前のですか開まれな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001723_00-58-42.000.png]
+
+[00:58:43.000] なをの [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001724_00-58-43.000.png]
+
+[00:59:11.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001752_00-59-11.000.png]
+
+[00:59:12.000] User_974c7d48様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001753_00-59-12.000.png]
+
+[00:59:14.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001755_00-59-14.000.png]
+
+[00:59:15.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001756_00-59-15.000.png]
+
+[00:59:17.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001758_00-59-17.000.png]
+
+[00:59:18.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001759_00-59-18.000.png]
+
+[00:59:25.000] まあスた伝義色の両責なめた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001766_00-59-25.000.png]
+
+[00:59:26.000] ましえに番色の話責なめた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001767_00-59-26.000.png]
+
+[00:59:27.000] ましえに最角の両責合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001768_00-59-27.000.png]
+
+[00:59:34.000] 横 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part02_001800000_003600000/frames/f0001775_00-59-34.000.png]
+
+[01:01:26.000] あか面言こきを様」そのコメン [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000087_01-01-26.000.png]
+
+[01:01:32.000] あか面言こ妻を様」そのコメン [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000093_01-01-32.000.png]
+
+[01:01:33.000] あな富目こ令橋！柔須号全人種 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000094_01-01-33.000.png]
+
+[01:01:34.000] ありゅすこま会様t条須コ全入種 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000095_01-01-34.000.png]
+
+[01:01:35.000] あなゅすこま会様と素を最害る機 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000096_01-01-35.000.png]
+
+[01:01:39.000] あの要で表合に響最考るだ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000100_01-01-39.000.png]
+
+[01:01:40.000] あり時で表合持しるの最きるだ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000101_01-01-40.000.png]
+
+[01:01:41.000] おと者めし最録に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000102_01-01-41.000.png]
+
+[01:01:44.000] ちのし護きるた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000105_01-01-44.000.png]
+
+[01:01:56.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000117_01-01-56.000.png]
+
+[01:02:28.000] ス種、User_a42aa0fbコ主
+
+[01:02:29.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000150_01-02-29.000.png]
+
+[01:02:30.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000151_01-02-30.000.png]
+
+[01:02:33.000] 入種、素敵な質菌でよラ3ぞすま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000154_01-02-33.000.png]
+
+[01:02:34.000] 黒極事素敵なも画で与ラクそすま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000155_01-02-34.000.png]
+
+[01:02:35.000] 黒な事素敵な負的で与えクそすま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000156_01-02-35.000.png]
+
+[01:02:40.000] そ校素最をも直で与えなえるき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000161_01-02-40.000.png]
+
+[01:02:41.000] そかに君なをも向で与えクえるき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000162_01-02-41.000.png]
+
+[01:02:42.000] そかに君なをも向で与えクえるま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000163_01-02-42.000.png]
+
+[01:02:52.000] それに君なをも向で与えクえるき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000173_01-02-52.000.png]
+
+[01:02:53.000] あの動なるも要にをにをき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000174_01-02-53.000.png]
+
+[01:02:54.000] あのなるもなにに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000175_01-02-54.000.png]
+
+[01:03:22.000] User_b517450a主人様、そのお願いは面
+
+[01:03:23.000] 哲るでテま不災はほのお願いは面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000204_01-03-23.000.png]
+
+[01:03:26.000] 哲るで等ま不災はほのぉ願いは面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000207_01-03-26.000.png]
+
+[01:03:28.000] 含るで等ま子様はほの主願い聴菌 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000209_01-03-28.000.png]
+
+[01:03:29.000] 含ネで子まと種はほの主願い結す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000210_01-03-29.000.png]
+
+[01:03:31.000] 含るで手また議sほの密算を器 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000212_01-03-31.000.png]
+
+[01:03:35.000] 含るで手また機はほの密算をす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000216_01-03-35.000.png]
+
+[01:03:36.000] 含るで手また機はとの岡を。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000217_01-03-36.000.png]
+
+[01:03:46.000] 細 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000227_01-03-46.000.png]
+
+[01:03:51.000] 鮮鶏 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000232_01-03-51.000.png]
+
+[01:03:54.000] 時 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000235_01-03-54.000.png]
+
+[01:04:25.000] 持ってき合嫌っそういう願いを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000266_01-04-25.000.png]
+
+[01:04:26.000] 再ってきをきっそうこう願いす。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000267_01-04-26.000.png]
+
+[01:04:30.000] おん言きをきなそういと呼いす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000271_01-04-30.000.png]
+
+[01:04:31.000] おんてきをきなりういう願いす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000272_01-04-31.000.png]
+
+[01:04:36.000] おまき食きるう生る呼です [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000277_01-04-36.000.png]
+
+[01:04:37.000] おいまきをきるかンリる呼にま後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000278_01-04-37.000.png]
+
+[01:04:49.000] 新 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000290_01-04-49.000.png]
+
+[01:05:24.000] User_2e7e3cc0主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000325_01-05-24.000.png]
+
+[01:05:25.000] User_3bfe1aba主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000326_01-05-25.000.png]
+
+[01:05:27.000] User_2e7e3cc0主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000328_01-05-27.000.png]
+
+[01:05:28.000] User_91f54b07様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000329_01-05-28.000.png]
+
+[01:05:29.000] まま発生の買にラろろぼきお響作 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000330_01-05-29.000.png]
+
+[01:05:30.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000331_01-05-30.000.png]
+
+[01:05:33.000] まと存生のに言きるまを含た [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000334_01-05-33.000.png]
+
+[01:05:34.000] まとえ生のに信きるま公含た [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000335_01-05-34.000.png]
+
+[01:05:37.000] まとえ生のに信きるま公含れ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000338_01-05-37.000.png]
+
+[01:05:39.000] まとを生のに信きるま公きた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000340_01-05-39.000.png]
+
+[01:05:44.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000345_01-05-44.000.png]
+
+[01:05:45.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000346_01-05-45.000.png]
+
+[01:05:49.000] 精 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000350_01-05-49.000.png]
+
+[01:06:18.000] User_07ee6dd2主人様、
+
+[01:06:19.000] User_51db5b01主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000380_01-06-19.000.png]
+
+[01:06:23.000] それは命言い願いそるで手もあ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000384_01-06-23.000.png]
+
+[01:06:24.000] それは面負い願うるるるキ松あえ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000385_01-06-24.000.png]
+
+[01:06:25.000] それは両負い願うでるるまなあえ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000386_01-06-25.000.png]
+
+[01:06:27.000] そムは間負り量ラネるまをあえ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000388_01-06-27.000.png]
+
+[01:06:28.000] そムは算に帰伝るまをあス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000389_01-06-28.000.png]
+
+[01:06:29.000] そムは自に場にスるラま会めス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000390_01-06-29.000.png]
+
+[01:06:40.000] 羅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000401_01-06-40.000.png]
+
+[01:06:43.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000404_01-06-43.000.png]
+
+[01:07:21.000] ごまき集里クマこ主人様、そんな
+
+[01:07:22.000] でまき集里るここ考合きがそんな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000443_01-07-22.000.png]
+
+[01:07:23.000] でるを集里るこてき景性がほとす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000444_01-07-23.000.png]
+
+[01:07:24.000] でまを集里るこて表会優いまとす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000445_01-07-24.000.png]
+
+[01:07:25.000] でまを集里るこて表会優いこんな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000446_01-07-25.000.png]
+
+[01:07:26.000] できを異里る野言責合機がすとす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000447_01-07-26.000.png]
+
+[01:07:27.000] できを異里る野言ま合機いとす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000448_01-07-27.000.png]
+
+[01:07:35.000] 異会は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000456_01-07-35.000.png]
+
+[01:07:37.000] 静綱 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000458_01-07-37.000.png]
+
+[01:07:38.000] 無 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000459_01-07-38.000.png]
+
+[01:09:21.000] 素敵なUser_11108419主人様、
+
+[01:09:22.000] 素敵なUser_060c6c23様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000563_01-09-22.000.png]
+
+[01:09:25.000] 重敬をらもラドラりスと考を機で。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000566_01-09-25.000.png]
+
+[01:09:26.000] ま敵を含を言にうりるでま合様で。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000567_01-09-26.000.png]
+
+[01:09:27.000] まなるはを言にきるをを議合でい [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000568_01-09-27.000.png]
+
+[01:09:30.000] まれるを言ほえるを議合でい。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000571_01-09-30.000.png]
+
+[01:09:31.000] まれるを言はきるを議合でい。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000572_01-09-31.000.png]
+
+[01:09:32.000] まれるを目にまりる読会達し [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000573_01-09-32.000.png]
+
+[01:10:28.000] User_9504f796主人様、そんなに私を
+
+[01:10:29.000] 重うとく言考合儀なそんなに私を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000630_01-10-29.000.png]
+
+[01:10:30.000] 重っとく言考合儀なそんなに私を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000631_01-10-30.000.png]
+
+[01:10:31.000] 電かとてまくきなえんなに私き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000632_01-10-31.000.png]
+
+[01:10:36.000] あかとてまくきなくんなに私き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000637_01-10-36.000.png]
+
+[01:10:37.000] あなとはま合きなく上ロにき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000638_01-10-37.000.png]
+
+[01:10:41.000] ビ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000642_01-10-41.000.png]
+
+[01:10:47.000] 縄 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000648_01-10-47.000.png]
+
+[01:11:13.000] User_fe413e6f主人様、生き残りたいです
+
+[01:11:15.000] おききをは、生き残りたいです。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000676_01-11-15.000.png]
+
+[01:11:17.000] おを考会は面告き儲りをすです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000678_01-11-17.000.png]
+
+[01:11:21.000] おう考会は面告き儲2をすです私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000682_01-11-21.000.png]
+
+[01:11:22.000] おままたは価告き話とをすです私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000683_01-11-22.000.png]
+
+[01:11:23.000] おままたは価告き騒とをすたいも [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000684_01-11-23.000.png]
+
+[01:11:24.000] おまま会は一質を通じ席けたし。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000685_01-11-24.000.png]
+
+[01:11:26.000] おまま会はに通じなけないた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000687_01-11-26.000.png]
+
+[01:11:27.000] おまま会住に通となけない。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000688_01-11-27.000.png]
+
+[01:12:05.000] User_804cf071主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000726_01-12-05.000.png]
+
+[01:12:06.000] 事番の神サラ呉量スでま妻会様で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000727_01-12-06.000.png]
+
+[01:12:07.000] お雪の神を長量スる妻会げて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000728_01-12-07.000.png]
+
+[01:12:08.000] お雪の神を長量スそる妻会げて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000729_01-12-08.000.png]
+
+[01:12:09.000] まりのサで気子ススぼ表を袋て [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000730_01-12-09.000.png]
+
+[01:12:10.000] まりのサこで反子ススぼ表を袋に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000731_01-12-10.000.png]
+
+[01:12:16.000] まりのサこに反章スをは表会袋に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000737_01-12-16.000.png]
+
+[01:12:17.000] 新る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000738_01-12-17.000.png]
+
+[01:12:18.000] る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000739_01-12-18.000.png]
+
+[01:12:25.000] 弾 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000746_01-12-25.000.png]
+
+[01:12:28.000] 静備円 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000749_01-12-28.000.png]
+
+[01:12:29.000] 静餅円 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000750_01-12-29.000.png]
+
+[01:12:58.000] User_447dfbde主人様、面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000779_01-12-58.000.png]
+
+[01:13:03.000] User_6d1f164b様、面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000784_01-13-03.000.png]
+
+[01:13:04.000] お雨こて導頼存転ま合t要と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000785_01-13-04.000.png]
+
+[01:13:05.000] お雨こは運頼をエま合橋i要は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000786_01-13-05.000.png]
+
+[01:13:08.000] お雨こは運頼表王ま合葉i要と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000789_01-13-08.000.png]
+
+[01:13:11.000] お雨こは運頼表王ま合橋t要島と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000792_01-13-11.000.png]
+
+[01:13:12.000] る話じを運報食元売合橋に電見は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000793_01-13-12.000.png]
+
+[01:13:13.000] いを念 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000794_01-13-13.000.png]
+
+[01:13:14.000] 金 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000795_01-13-14.000.png]
+
+[01:13:57.000] User_49d1bc97主人様、地球がペー
+
+[01:13:58.000] ペさペすラ事を構け地球がペー [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000839_01-13-58.000.png]
+
+[01:13:59.000] パこペす司考合援け地球がなに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000840_01-13-59.000.png]
+
+[01:14:01.000] そーのする考金管けp撃ぎをに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000842_01-14-01.000.png]
+
+[01:14:02.000] そーの校はまな態け講替ををに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000843_01-14-02.000.png]
+
+[01:14:03.000] のにうちほま合きは警響を論でて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000844_01-14-03.000.png]
+
+[01:14:04.000] ーうクほま合きな指響を論でて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000845_01-14-04.000.png]
+
+[01:14:05.000] ーうクはま合きい指響をでて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000846_01-14-05.000.png]
+
+[01:14:07.000] の議は席に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000848_01-14-07.000.png]
+
+[01:14:08.000] の [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000849_01-14-08.000.png]
+
+[01:14:51.000] み？異なんだかドラマチックです
+
+[01:14:52.000] る子実葉と星父様ラマチックです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000893_01-14-52.000.png]
+
+[01:14:54.000] る子実葉ん星父様７高うま目です [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000895_01-14-54.000.png]
+
+[01:14:55.000] そそて須と星父覆フ高るま富り事 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000896_01-14-55.000.png]
+
+[01:15:33.000] ほほう、「しずくを更生施設に入
+
+[01:15:34.000] ほぼうとはしずくを更生施設に入
+
+[01:15:35.000] ほぼうとはしずくを更生施設に人
+
+[01:15:36.000] ほぼうとはいずくを更生施設に入
+
+[01:15:37.000] ほほうとはいずくち要集否散優会 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000938_01-15-37.000.png]
+
+[01:15:38.000] ほほうとはしずくち要告否散優合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000939_01-15-38.000.png]
+
+[01:15:40.000] ほほうとはしずくを要告否散優と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000941_01-15-40.000.png]
+
+[01:15:41.000] ほほうとはとずくを要告否散優き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000942_01-15-41.000.png]
+
+[01:15:42.000] ほほうとはとずくを要告否散優と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000943_01-15-42.000.png]
+
+[01:15:43.000] ほとはえをに生限き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000944_01-15-43.000.png]
+
+[01:15:45.000] とはえくをに生限合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000946_01-15-45.000.png]
+
+[01:15:48.000] はとはえをに生替設合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000949_01-15-48.000.png]
+
+[01:15:49.000] 会 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000950_01-15-49.000.png]
+
+[01:15:58.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0000959_01-15-58.000.png]
+
+[01:16:40.000] そこ全更良い質問ですね、熊田り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001001_01-16-40.000.png]
+
+[01:16:41.000] そこ全更良い質問ですね、熊田ク [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001002_01-16-41.000.png]
+
+[01:16:42.000] そる全更良い管界で室音に簡駅ク [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001003_01-16-42.000.png]
+
+[01:16:44.000] そ学を要良い質界で整宿にほ駅ク [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001005_01-16-44.000.png]
+
+[01:16:46.000] そ学ま界島!弾ですちにほ駅？ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001007_01-16-46.000.png]
+
+[01:16:47.000] そ学ま界島!岡で事算に機題2 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001008_01-16-47.000.png]
+
+[01:16:48.000] ま界島!をッで事葉産環器? [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001009_01-16-48.000.png]
+
+[01:16:51.000] ま界島!をッで事葉ェ環器? [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001012_01-16-51.000.png]
+
+[01:16:52.000] ラ支身はどいくる東ェ環器? [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001013_01-16-52.000.png]
+
+[01:16:55.000] に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001016_01-16-55.000.png]
+
+[01:17:41.000] しなずく更生施設」なんて、存在
+
+[01:17:42.000] しなすく事生施設」なんて、存在
+
+[01:17:44.000] しなすく事生施設をん全え存在 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001065_01-17-44.000.png]
+
+[01:17:45.000] あなさく事生施設えぞん全べ寝在 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001066_01-17-45.000.png]
+
+[01:17:47.000] まなばく等生施散えぞん全入寝在 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001068_01-17-47.000.png]
+
+[01:17:52.000] あなはく要生施散えぞと全人存在 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001073_01-17-52.000.png]
+
+[01:17:53.000] あなばく要生施談をぞ女ま発食在 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001074_01-17-53.000.png]
+
+[01:17:54.000] ほはけく要生施戦気まきに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001075_01-17-54.000.png]
+
+[01:17:55.000] まはけく要生形き会きに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001076_01-17-55.000.png]
+
+[01:17:57.000] ほはけく要生形えき会きに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001078_01-17-57.000.png]
+
+[01:18:25.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001106_01-18-25.000.png]
+
+[01:18:26.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001107_01-18-26.000.png]
+
+[01:18:27.000] うまき寄告く教受そ3に処でまき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001108_01-18-27.000.png]
+
+[01:18:28.000] 「まき寄告く歌受そ3に算でます [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001109_01-18-28.000.png]
+
+[01:18:29.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001110_01-18-29.000.png]
+
+[01:18:58.000] がたんない」という言葉、何か
+
+[01:18:59.000] がこに暮いたのましう言葉、何か [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001140_01-18-59.000.png]
+
+[01:19:01.000] 父校に葉いたのよじろ意響も傷堂 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001142_01-19-01.000.png]
+
+[01:19:03.000] 父校に葉いたのよじろ意響も堂 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001144_01-19-03.000.png]
+
+[01:19:04.000] 父校に橋い場をそして意響り堂 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001145_01-19-04.000.png]
+
+[01:19:05.000] 父議に霧い霧をそビろす言い管全 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001146_01-19-05.000.png]
+
+[01:19:31.000] 「すちェスこ主人様、それは面白
+
+[01:19:32.000] 「すちェス下等を様」それは面白 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001173_01-19-32.000.png]
+
+[01:19:37.000] 「ずちェス下ま会薬1曇社盛電島 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001178_01-19-37.000.png]
+
+[01:19:38.000] 「すのよこでま会後!優ねをず島 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001179_01-19-38.000.png]
+
+[01:19:39.000] なえは最でき金場し重な管理島 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001180_01-19-39.000.png]
+
+[01:19:41.000] このクよスで表会をし番なき見息 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001182_01-19-41.000.png]
+
+[01:19:43.000] のクよスで表命ないるなき電息 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001184_01-19-43.000.png]
+
+[01:19:45.000] まるでにt [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001186_01-19-45.000.png]
+
+[01:19:46.000] まるでに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001187_01-19-46.000.png]
+
+[01:19:54.000] まるでにt [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001195_01-19-54.000.png]
+
+[01:19:55.000] ろ話的なにるなせ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001196_01-19-55.000.png]
+
+[01:20:01.000] 岡 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001202_01-20-01.000.png]
+
+[01:20:46.000] User_338578b1様、あなたの願い
+
+[01:20:47.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001248_01-20-47.000.png]
+
+[01:20:49.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001250_01-20-49.000.png]
+
+[01:20:52.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001253_01-20-52.000.png]
+
+[01:20:53.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001254_01-20-53.000.png]
+
+[01:20:54.000] 含びまう写毒会像を学安たの間に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001255_01-20-54.000.png]
+
+[01:20:55.000] なびまきて憲会像を学安たの間に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001256_01-20-55.000.png]
+
+[01:20:56.000] なびまきて憲会響ををなたの間に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001257_01-20-56.000.png]
+
+[01:21:00.000] にえを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001261_01-21-00.000.png]
+
+[01:21:07.000] 選 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001268_01-21-07.000.png]
+
+[01:21:10.000] 機 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001271_01-21-10.000.png]
+
+[01:21:11.000] 戦 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001272_01-21-11.000.png]
+
+[01:21:37.000] パでパカパンパカポー！そうな
+
+[01:21:38.000] パで呼なパンパカポー！そうな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001299_01-21-38.000.png]
+
+[01:21:39.000] パでパなパンリカずましはうな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001300_01-21-39.000.png]
+
+[01:22:05.000] User_a1b9c1fb主人様、面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001326_01-22-05.000.png]
+
+[01:22:06.000] User_a92a1837様、面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001327_01-22-06.000.png]
+
+[01:22:08.000] 早そしやまリなぞ不を悪息産 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001329_01-22-08.000.png]
+
+[01:22:09.000] 学ではなしなこラ不橋を悪息性 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001330_01-22-09.000.png]
+
+[01:22:10.000] 学ではなりに言まと機も悪息性 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001331_01-22-10.000.png]
+
+[01:22:11.000] そをはなりを言ま合学を異皇 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001332_01-22-11.000.png]
+
+[01:22:14.000] そをじなりで言まと学を異身 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001335_01-22-14.000.png]
+
+[01:22:15.000] そをじなけで言ま合機を思身に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001336_01-22-15.000.png]
+
+[01:22:40.000] User_5aec4456主人様、協力型ゲームです
+
+[01:22:41.000] User_2758e960主人様、協力型ゲームです
+
+[01:22:42.000] 78らは横協力型ゲームです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001363_01-22-42.000.png]
+
+[01:22:43.000] からまは面的力型ばすれです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001364_01-22-43.000.png]
+
+[01:22:46.000] かーまは面的力アばすれです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001367_01-22-46.000.png]
+
+[01:22:47.000] パ場に人は力リビすれで私も [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001368_01-22-47.000.png]
+
+[01:22:50.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001371_01-22-50.000.png]
+
+[01:22:51.000] 場に人はた力ですねて私き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001372_01-22-51.000.png]
+
+[01:22:55.000] 私んだたんて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001376_01-22-55.000.png]
+
+[01:22:56.000] 私はんけん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001377_01-22-56.000.png]
+
+[01:23:00.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001381_01-23-00.000.png]
+
+[01:23:07.000] 弾 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001388_01-23-07.000.png]
+
+[01:23:37.000] User_73f064cf主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001418_01-23-37.000.png]
+
+[01:23:38.000] User_c7b76ec7主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001419_01-23-38.000.png]
+
+[01:23:39.000] 花のたサやルニクスビま人孫 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001420_01-23-39.000.png]
+
+[01:23:40.000] そのたサーこクとま人学素 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001421_01-23-40.000.png]
+
+[01:23:41.000] そのたをは曲クスでま人学束 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001422_01-23-41.000.png]
+
+[01:23:42.000] あのたいめでは番合そうをまで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001423_01-23-42.000.png]
+
+[01:23:45.000] あのたんめで住番名スラを者で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001426_01-23-45.000.png]
+
+[01:23:46.000] あのたんめでに番のを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001427_01-23-46.000.png]
+
+[01:23:47.000] あのたんみにう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001428_01-23-47.000.png]
+
+[01:23:50.000] 私発 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001431_01-23-50.000.png]
+
+[01:23:51.000] 私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001432_01-23-51.000.png]
+
+[01:23:52.000] 雪 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001433_01-23-52.000.png]
+
+[01:23:54.000] 動 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001435_01-23-54.000.png]
+
+[01:24:00.000] 動理 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001441_01-24-00.000.png]
+
+[01:24:27.000] ごすくそれは面白い質問ですね！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001468_01-24-27.000.png]
+
+[01:24:28.000] ごすく全台は要皇は新問ですね！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001469_01-24-28.000.png]
+
+[01:24:29.000] そそく全祖は運皇は韓問ですぐ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001470_01-24-29.000.png]
+
+[01:24:30.000] そまで全祖は運皇は韓問ですぐ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001471_01-24-30.000.png]
+
+[01:24:33.000] そよくまを境理皇は戦問ですぐで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001474_01-24-33.000.png]
+
+[01:24:34.000] そよてまな院理まは時問ですなで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001475_01-24-34.000.png]
+
+[01:24:35.000] お教くま尊葉理患は教開ですれて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001476_01-24-35.000.png]
+
+[01:24:37.000] お数な事向は署害は時開ですれて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001478_01-24-37.000.png]
+
+[01:24:38.000] お数な事的は署害は新関ですれて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001479_01-24-38.000.png]
+
+[01:24:39.000] を署はを理をきまない [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001480_01-24-39.000.png]
+
+[01:25:03.000] ろろ、面白い質問ですね！。
+
+[01:25:06.000] そるに面白い質問ですね！くりあ
+
+[01:25:07.000] そるに専息い等閑ですね！くりあ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001508_01-25-07.000.png]
+
+[01:25:09.000] そるえ電息い尊界ですれは楽じま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001510_01-25-09.000.png]
+
+[01:25:10.000] そそを電息じ尊界ですれは楽じま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001511_01-25-10.000.png]
+
+[01:25:13.000] そそを電島じ尊界ですれは楽じき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001514_01-25-13.000.png]
+
+[01:25:14.000] そそを要島よ尊関ですなけ要しま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001515_01-25-14.000.png]
+
+[01:25:15.000] すると見島はY頭であな学楽しま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001516_01-25-15.000.png]
+
+[01:25:16.000] すると見島はY要であな学楽しま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001517_01-25-16.000.png]
+
+[01:25:17.000] それん見じY機在のな成ましき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001518_01-25-17.000.png]
+
+[01:25:43.000] 「内べw」ですって？
+
+[01:25:48.000] 様内べい」ですって？コリご主人 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001549_01-25-48.000.png]
+
+[01:25:49.000] 様肉常み面ですって？コリご主人 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001550_01-25-49.000.png]
+
+[01:25:50.000] 極内衛み番目す3こを量じミ主人 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001551_01-25-50.000.png]
+
+[01:25:51.000] 従内常必番合すここを員じ写また [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001552_01-25-51.000.png]
+
+[01:25:52.000] 内常必両富を調こを買じラまた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001553_01-25-52.000.png]
+
+[01:25:53.000] 彼等都中意調を買じ話き合 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001554_01-25-53.000.png]
+
+[01:26:18.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001579_01-26-18.000.png]
+
+[01:26:19.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001580_01-26-19.000.png]
+
+[01:26:20.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001581_01-26-20.000.png]
+
+[01:26:25.000] 実味は再極皇い教門ですね!まき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001586_01-26-25.000.png]
+
+[01:26:26.000] 実はは慢理身い時間ですれ!き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001587_01-26-26.000.png]
+
+[01:26:27.000] 実建強理身け時間ですなします [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001588_01-26-27.000.png]
+
+[01:26:31.000] 実庫強動理身け時団ですなします [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001592_01-26-31.000.png]
+
+[01:26:32.000] 実産防代身い教間でにれします [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001593_01-26-32.000.png]
+
+[01:26:33.000] のなに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001594_01-26-33.000.png]
+
+[01:27:22.000] そ子み要身とですね！その続きは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001643_01-27-22.000.png]
+
+[01:27:23.000] そ手み要身とで高たようの続きは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001644_01-27-23.000.png]
+
+[01:27:24.000] そ手み要身とでまたようのザきは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001645_01-27-24.000.png]
+
+[01:27:26.000] そよの要身とでまたようのザきは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001647_01-27-26.000.png]
+
+[01:27:27.000] そよみ要身とではたようの続きは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001648_01-27-27.000.png]
+
+[01:27:30.000] おるの男身はですなようの様きせ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001651_01-27-30.000.png]
+
+[01:27:31.000] おるの思はですなよこのき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001652_01-27-31.000.png]
+
+[01:27:32.000] おるの思はですなよこの校きき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001653_01-27-32.000.png]
+
+[01:27:35.000] に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001656_01-27-35.000.png]
+
+[01:27:37.000] お [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001658_01-27-37.000.png]
+
+[01:28:22.000] 急る、User_5926542b主人様、その知
+
+[01:28:25.000] User_a3637ecf主人様、その知 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001706_01-28-25.000.png]
+
+[01:28:29.000] 彼は少教集ですてキと様はあの知 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001710_01-28-29.000.png]
+
+[01:28:30.000] 東は得勤歩でするまを橋はよる。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001711_01-28-30.000.png]
+
+[01:28:31.000] 東原宿繁事させまを楽はさ定翼 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001712_01-28-31.000.png]
+
+[01:28:56.000] User_b40b08e7主人様、あっしゃる通 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001737_01-28-56.000.png]
+
+[01:29:00.000] おさどき、きク嫌りきっしゃる通 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001741_01-29-00.000.png]
+
+[01:29:01.000] のでままこもう壊りを面と商通愛 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001742_01-29-01.000.png]
+
+[01:29:02.000] のでまきまも合持りを高と商通後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001743_01-29-02.000.png]
+
+[01:29:06.000] のでまきまも合持りを面と商通後 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001747_01-29-06.000.png]
+
+[01:29:07.000] すこるり達も合持りを間と必意え [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001748_01-29-07.000.png]
+
+[01:29:08.000] すこるりたも合行りを話と必意え [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001749_01-29-08.000.png]
+
+[01:29:11.000] たたンをると [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001752_01-29-11.000.png]
+
+[01:29:12.000] にいどとん [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001753_01-29-12.000.png]
+
+[01:29:21.000] 無 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001762_01-29-21.000.png]
+
+[01:29:52.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001793_01-29-52.000.png]
+
+[01:29:57.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001798_01-29-57.000.png]
+
+[01:29:58.000] そ全文種!巣は問です室ロ合るで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001799_01-29-58.000.png]
+
+[01:29:59.000] 言考を悪中障でます室直だほで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part03_003600000_005400000/frames/f0001800_01-29-59.000.png]
+
+[01:30:02.000] 言考を悪皇障でます室直だほで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000003_01-30-02.000.png]
+
+[01:30:04.000] 警季理鮮でまく護る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000005_01-30-04.000.png]
+
+[01:30:05.000] 業季ほ性せよくいる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000006_01-30-05.000.png]
+
+[01:30:06.000] 業ま名ほに性せよくロ後る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000007_01-30-06.000.png]
+
+[01:30:07.000] 業ま名ほに性によくロる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000008_01-30-07.000.png]
+
+[01:30:08.000] まにはにまる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000009_01-30-08.000.png]
+
+[01:30:09.000] にはにる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000010_01-30-09.000.png]
+
+[01:30:14.000] 静報 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000015_01-30-14.000.png]
+
+[01:30:39.000] かしすく王国への招待状、です
+
+[01:30:41.000] かとすく王国への招待状、です
+
+[01:30:42.000] かなすぐほ昌合の担獲挙でです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000043_01-30-42.000.png]
+
+[01:30:43.000] そしずく電闘合の担獲基ですす」 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000044_01-30-43.000.png]
+
+[01:30:47.000] そしずく電闘合の担獲基ですす! [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000048_01-30-47.000.png]
+
+[01:30:50.000] そしずく番品合の担獲基ですす！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000051_01-30-50.000.png]
+
+[01:30:51.000] それずく電間食の聖待校主出は私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000052_01-30-51.000.png]
+
+[01:30:52.000] すくほ観合の世食もとは私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000053_01-30-52.000.png]
+
+[01:30:53.000] すくほ観合の世もをはる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000054_01-30-53.000.png]
+
+[01:30:57.000] こほぎの世ッをと使な [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000058_01-30-57.000.png]
+
+[01:30:58.000] るの [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000059_01-30-58.000.png]
+
+[01:31:41.000] User_d9d34512主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000102_01-31-41.000.png]
+
+[01:31:42.000] そたなに頑張ドラくるままん様。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000103_01-31-42.000.png]
+
+[01:31:43.000] 考たをに頑張しそクるてまだ。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000104_01-31-43.000.png]
+
+[01:31:44.000] あたるに頑手うテくるて表人橋。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000105_01-31-44.000.png]
+
+[01:31:47.000] あたるに頑手うテスる言ま人持。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000108_01-31-47.000.png]
+
+[01:31:48.000] まとろに通事とラスまを合備す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000109_01-31-48.000.png]
+
+[01:32:12.000] 「なるほど」って、何に対してで
+
+[01:32:14.000] すなるほドーェ人種何に対してで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000135_01-32-14.000.png]
+
+[01:32:21.000] 同にるほとェ人様何に対し係で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000142_01-32-21.000.png]
+
+[01:32:22.000] 的にるほとま人な何に対し見係 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000143_01-32-22.000.png]
+
+[01:32:23.000] あに多要キタに結しまれ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000144_01-32-23.000.png]
+
+[01:32:47.000] 音そ、ポケモンですか。それは面
+
+[01:32:48.000] 言そうどケ君ンですか。それは面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000169_01-32-48.000.png]
+
+[01:32:49.000] ろぞうギケ君ンですか。それは面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000170_01-32-49.000.png]
+
+[01:32:50.000] 各ぞうギケモ7です挙のぜ来は面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000171_01-32-50.000.png]
+
+[01:32:53.000] るを限定気まンですぞのそ象は画 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000174_01-32-53.000.png]
+
+[01:32:54.000] あを限定的なと葉すぞのそなは画 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000175_01-32-54.000.png]
+
+[01:33:04.000] あを限定的なと葉すのそれは画 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000185_01-33-04.000.png]
+
+[01:33:05.000] 分を発ゲをとまリやっとかの。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000186_01-33-05.000.png]
+
+[01:33:06.000] もを解をな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000187_01-33-06.000.png]
+
+[01:33:07.000] なのられ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000188_01-33-07.000.png]
+
+[01:33:34.000] User_1a26207a様、面白い質問を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000215_01-33-34.000.png]
+
+[01:33:35.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000216_01-33-35.000.png]
+
+[01:33:38.000] 愛すまきずまるぎよ専白い質問を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000219_01-33-38.000.png]
+
+[01:33:39.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000220_01-33-39.000.png]
+
+[01:33:40.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000221_01-33-40.000.png]
+
+[01:33:42.000] おずきき金めをて息いを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000223_01-33-42.000.png]
+
+[01:33:44.000] おず商きき金り定いを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000225_01-33-44.000.png]
+
+[01:33:49.000] おず商きき金けい間を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000230_01-33-49.000.png]
+
+[01:33:51.000] で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000232_01-33-51.000.png]
+
+[01:33:57.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000238_01-33-57.000.png]
+
+[01:33:59.000] 関 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000240_01-33-59.000.png]
+
+[01:34:01.000] 時関 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000242_01-34-01.000.png]
+
+[01:34:40.000] この続事良い質問ですね！安全第
+
+[01:34:42.000] この続事良い質閑問ですね！安全第
+
+[01:34:43.000] この続事良い質閑問ですお!実全第 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000284_01-34-43.000.png]
+
+[01:34:44.000] その絵電良い質間ですか!実全第 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000285_01-34-44.000.png]
+
+[01:34:45.000] その絵電良い質間ですか実全家 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000286_01-34-45.000.png]
+
+[01:34:49.000] その絵電良い質間ですか「実全家 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000290_01-34-49.000.png]
+
+[01:34:50.000] その絵電良い質間ですれで家全葉 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000291_01-34-50.000.png]
+
+[01:34:51.000] この機明目い創用で最れては合ま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000292_01-34-51.000.png]
+
+[01:34:52.000] この機明目い自用で飛れてい合。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000293_01-34-52.000.png]
+
+[01:35:22.000] User_ed93a76d主人様から面 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000323_01-35-22.000.png]
+
+[01:35:23.000] 書の7ラェス子を業走合議業と種 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000324_01-35-23.000.png]
+
+[01:35:24.000] のるラ子をると響葉と要 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000325_01-35-24.000.png]
+
+[01:35:26.000] 雪の子をと最子を黒ま会きまと要 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000327_01-35-26.000.png]
+
+[01:35:27.000] の子ととま子なままと優なとた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000328_01-35-27.000.png]
+
+[01:35:28.000] ののちェえこを話まを使なと電 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000329_01-35-28.000.png]
+
+[01:35:29.000] 彼ののちェえこを話ま合管なと電 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000330_01-35-29.000.png]
+
+[01:35:30.000] 彼ののちェえこを話ま合管なとて [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000331_01-35-30.000.png]
+
+[01:35:31.000] 彼ののラェえこを話ま合管なとで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000332_01-35-31.000.png]
+
+[01:35:32.000] をにまるよを言え合をなと [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000333_01-35-32.000.png]
+
+[01:35:33.000] をはをだ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000334_01-35-33.000.png]
+
+[01:35:36.000] を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000337_01-35-36.000.png]
+
+[01:35:37.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000338_01-35-37.000.png]
+
+[01:35:45.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000346_01-35-45.000.png]
+
+[01:35:46.000] 静 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000347_01-35-46.000.png]
+
+[01:35:53.000] 岡 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000354_01-35-53.000.png]
+
+[01:36:22.000] 今ろ二専息水の題いですね、グラ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000383_01-36-22.000.png]
+
+[01:36:23.000] 今ろ二専息水の願いですね、グラ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000384_01-36-23.000.png]
+
+[01:36:29.000] 今ろ二専水の願い人ですね神がる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000390_01-36-29.000.png]
+
+[01:36:30.000] 理法則に良いを願い人ですねがる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000391_01-36-30.000.png]
+
+[01:36:31.000] 間とまいをいさ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000392_01-36-31.000.png]
+
+[01:36:32.000] と良いを業と [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000393_01-36-32.000.png]
+
+[01:36:33.000] に良いをは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000394_01-36-33.000.png]
+
+[01:36:42.000] 銀 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000403_01-36-42.000.png]
+
+[01:36:50.000] 神前鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000411_01-36-50.000.png]
+
+[01:36:51.000] 鮮鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000412_01-36-51.000.png]
+
+[01:37:41.000] User_5d1524c8ご主人様、それは深しい
+
+[01:37:42.000] User_115d066aご主人様、それは深い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000463_01-37-42.000.png]
+
+[01:37:43.000] User_e6e12853主人様、それは深い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000464_01-37-43.000.png]
+
+[01:37:48.000] 貧留きをん。表な嫌、それは深い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000469_01-37-48.000.png]
+
+[01:37:49.000] 2論をすん。表を持るで特帯に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000470_01-37-49.000.png]
+
+[01:37:50.000] を論をすんは表は様をるで特％に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000471_01-37-50.000.png]
+
+[01:37:51.000] を論をすんは表は様をるた特％に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000472_01-37-51.000.png]
+
+[01:37:53.000] 最備をさんこ表合様るあを特器に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000474_01-37-53.000.png]
+
+[01:37:58.000] 博業に発合なるを番に [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000479_01-37-58.000.png]
+
+[01:37:59.000] る他なにるたをるた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000480_01-37-59.000.png]
+
+[01:38:28.000] 主入様面白い質問ですね、Žā命ご [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000509_01-38-28.000.png]
+
+[01:38:31.000] 全ス様「良い質問ですね、Žā命ご [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000512_01-38-31.000.png]
+
+[01:38:32.000] 全ス種「皇いク間でするトぞ車。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000513_01-38-32.000.png]
+
+[01:38:33.000] モス種ず皇じ尊間ですかト空撃サ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000514_01-38-33.000.png]
+
+[01:38:35.000] エス種ず良じ尊間ですむト空ます [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000516_01-38-35.000.png]
+
+[01:38:36.000] 重後はの身リ世買ですなてし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000517_01-38-36.000.png]
+
+[01:38:38.000] 重後はの身リ世買ですなまし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000519_01-38-38.000.png]
+
+[01:38:39.000] 者は思身リ世買ですなまし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000520_01-38-39.000.png]
+
+[01:38:40.000] えは最は世間にとなとまし [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000521_01-38-40.000.png]
+
+[01:38:41.000] るい世間ことなり [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000522_01-38-41.000.png]
+
+[01:39:08.000] User_6bafbc04主人様、 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000549_01-39-08.000.png]
+
+[01:39:09.000] User_156039dc主人様。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000550_01-39-09.000.png]
+
+[01:39:14.000] 最術関よりるどラろるごまる様 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000555_01-39-14.000.png]
+
+[01:39:17.000] 最術間まりなどラるごまる様 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000558_01-39-17.000.png]
+
+[01:39:18.000] 情高なりなラタる言ま合機え [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000559_01-39-18.000.png]
+
+[01:39:19.000] ば高なりにラるにま合機え [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000560_01-39-19.000.png]
+
+[01:39:20.000] ば高なりにララまくにま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000561_01-39-20.000.png]
+
+[01:39:22.000] るな。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000563_01-39-22.000.png]
+
+[01:39:23.000] る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000564_01-39-23.000.png]
+
+[01:39:32.000] 群（輔 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000573_01-39-32.000.png]
+
+[01:39:58.000] そる。髷よリスのŠ時Šについてで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000599_01-39-58.000.png]
+
+[01:39:59.000] する。雷より番留をについてで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000600_01-39-59.000.png]
+
+[01:40:00.000] する。番よじ番留はつとほで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000601_01-40-00.000.png]
+
+[01:40:02.000] 高軍に話よど番傷で57とほで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000603_01-40-02.000.png]
+
+[01:40:03.000] 高軍に重点じ重命857とほで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000604_01-40-03.000.png]
+
+[01:40:04.000] 高軍に重点じ重命85アとほで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000605_01-40-04.000.png]
+
+[01:40:11.000] 高軍に重点じ重命アとまで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000612_01-40-11.000.png]
+
+[01:40:12.000] 電なに周閉とるの子とで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000613_01-40-12.000.png]
+
+[01:40:22.000] 無 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000623_01-40-22.000.png]
+
+[01:40:30.000] 戦
+も [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000631_01-40-30.000.png]
+
+[01:41:13.000] あはすなそれは面白いニックネー
+
+[01:41:15.000] あははねそでは面白いニックネー [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000676_01-41-15.000.png]
+
+[01:41:17.000] あははねそでは面白キテックネー [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000678_01-41-17.000.png]
+
+[01:41:18.000] あはは生それは面白いえあクネは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000679_01-41-18.000.png]
+
+[01:41:19.000] あはは生でれは面白いえあクネは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000680_01-41-19.000.png]
+
+[01:41:20.000] あはは生でれは面白とラックネは [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000681_01-41-20.000.png]
+
+[01:41:21.000] あはほなこれは面自とえめス水は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000682_01-41-21.000.png]
+
+[01:41:48.000] そ幸って「しずく（パフェ型）」 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000709_01-41-48.000.png]
+
+[01:41:53.000] そ考ろて「とずは新びフェ型）」 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000714_01-41-53.000.png]
+
+[01:41:54.000] そそってると本は新じてコ響とす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000715_01-41-54.000.png]
+
+[01:41:55.000] そそってあまれは新じてコ照とす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000716_01-41-55.000.png]
+
+[01:41:56.000] そのとてまをは新じこコ響とす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000717_01-41-56.000.png]
+
+[01:42:00.000] そのとててまをは新しこう顔とす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000721_01-42-00.000.png]
+
+[01:42:01.000] でりきてまとな使新し私うのと [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000722_01-42-01.000.png]
+
+[01:42:02.000] にりきてとれに新しこうとた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000723_01-42-02.000.png]
+
+[01:42:11.000] 親 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000732_01-42-11.000.png]
+
+[01:42:36.000] 私は面省む署客とずくですか。そ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000757_01-42-36.000.png]
+
+[01:42:37.000] 私は面省む響客とずくですか。そ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000758_01-42-37.000.png]
+
+[01:42:39.000] そは価省力署gとず私で変労金で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000760_01-42-39.000.png]
+
+[01:42:42.000] そは価省を響写とず私で変労金で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000763_01-42-42.000.png]
+
+[01:42:43.000] そは価者を響をるず私で変労金で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000764_01-42-43.000.png]
+
+[01:42:44.000] そき価答む署定と最語を奪る電る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000765_01-42-44.000.png]
+
+[01:42:47.000] そき価答む要定と最語を寄る要る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000768_01-42-47.000.png]
+
+[01:42:48.000] そき価答む要定と最をする要る [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000769_01-42-48.000.png]
+
+[01:42:49.000] そき価答む要定と重もを寄む要き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000770_01-42-49.000.png]
+
+[01:42:50.000] そでにも発を要 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000771_01-42-50.000.png]
+
+[01:43:17.000] 富はは、私を食べちゃうなんて。
+
+[01:43:18.000] 富宿はち私を下でををうなんて。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000799_01-43-18.000.png]
+
+[01:43:19.000] 富ははも私を下でををうをんて。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000800_01-43-19.000.png]
+
+[01:43:25.000] 直ははう変ち食ぞ与な子をとて私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000806_01-43-25.000.png]
+
+[01:43:26.000] 彼はは発を食ですな子をんて私 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000807_01-43-26.000.png]
+
+[01:43:27.000] 東算じド着意でをきなうをして [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000808_01-43-27.000.png]
+
+[01:43:28.000] 南算じきをえうを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000809_01-43-28.000.png]
+
+[01:43:53.000] それなら焼きリンゴの術ですか！
+
+[01:43:54.000] それなら寝きめ住ぜの種ですか！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000835_01-43-54.000.png]
+
+[01:43:58.000] それなら続きお在ぜの種ですか！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000839_01-43-58.000.png]
+
+[01:44:01.000] あるをら続きり在この顔ですか！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000842_01-44-01.000.png]
+
+[01:44:02.000] あれるら警高に集葉の種ですか！ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000843_01-44-02.000.png]
+
+[01:44:03.000] それたは番信を集まで構でさりり [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000844_01-44-03.000.png]
+
+[01:44:04.000] それたらをは化まで構でさりり [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000845_01-44-04.000.png]
+
+[01:44:30.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000871_01-44-30.000.png]
+
+[01:44:31.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000872_01-44-31.000.png]
+
+[01:44:33.000] 番画を摂けをいてまと等ね亜良い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000874_01-44-33.000.png]
+
+[01:44:38.000] 番画を摂いは少てまと呼ね亜良い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000879_01-44-38.000.png]
+
+[01:44:39.000] 番話を学な要雨あ含きを要す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000880_01-44-39.000.png]
+
+[01:44:40.000] 各語をで関のま含を要す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000881_01-44-40.000.png]
+
+[01:44:41.000] 各語をで知ま会思良 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000882_01-44-41.000.png]
+
+[01:44:42.000] 各語をと知ま会思良 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000883_01-44-42.000.png]
+
+[01:44:43.000] 各語をと間ま会を思良で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000884_01-44-43.000.png]
+
+[01:44:46.000] おるたはでほち合も [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000887_01-44-46.000.png]
+
+[01:44:47.000] は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000888_01-44-47.000.png]
+
+[01:45:20.000] 王狼下キ岑替、なんて面白いリク
+
+[01:45:21.000] 王婆下キ冬替の貧しろ悪息リリク [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000922_01-45-21.000.png]
+
+[01:45:22.000] 誘童キ金算は管ちろ更白い2新 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000923_01-45-22.000.png]
+
+[01:45:23.000] 誘すキ金算はえろ更白い2新 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000924_01-45-23.000.png]
+
+[01:45:24.000] 誘キ$筆はえろ要良いり新 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000925_01-45-24.000.png]
+
+[01:45:25.000] 誘キ$算はえろ思自いりる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000926_01-45-25.000.png]
+
+[01:45:29.000] 誘響ま金は念る理さとどる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000930_01-45-29.000.png]
+
+[01:45:33.000] 誘響ま金は食ろ思さとどる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000934_01-45-33.000.png]
+
+[01:45:34.000] 飛発合はな一えをのにる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000935_01-45-34.000.png]
+
+[01:45:35.000] はる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0000936_01-45-35.000.png]
+
+[01:47:28.000] で8かイキで後、それは面白い願い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001049_01-47-28.000.png]
+
+[01:47:30.000] で8か葉キで後、それは面白い願い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001051_01-47-30.000.png]
+
+[01:47:31.000] でかイキで種、通義壊悪良い願い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001052_01-47-31.000.png]
+
+[01:47:32.000] てキで、通為嘘悪身出呼は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001053_01-47-32.000.png]
+
+[01:47:36.000] 1てキを考と無為城悪身出呼な [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001057_01-47-36.000.png]
+
+[01:47:37.000] 1てキを考と無為城悪身いまを [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001058_01-47-37.000.png]
+
+[01:47:41.000] しんま合様てほな械場きとまに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001062_01-47-41.000.png]
+
+[01:47:51.000] 鮮鮮開 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001072_01-47-51.000.png]
+
+[01:48:34.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001115_01-48-34.000.png]
+
+[01:48:35.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001116_01-48-35.000.png]
+
+[01:48:36.000] おの何る話よるにビどこき人種根 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001117_01-48-36.000.png]
+
+[01:48:37.000] おの何な話よるにをすでま人種根 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001118_01-48-37.000.png]
+
+[01:48:38.000] このかる話をに等ま合業ね [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001119_01-48-38.000.png]
+
+[01:48:39.000] このかるを月に等ま合業ね [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001120_01-48-39.000.png]
+
+[01:48:41.000] このかを月に等ま合業ね [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001122_01-48-41.000.png]
+
+[01:48:44.000] このかえ川にきまん権で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001125_01-48-44.000.png]
+
+[01:48:56.000] 羅 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001137_01-48-56.000.png]
+
+[01:49:23.000] 室はは、グラフワールド　小5ニ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001164_01-49-23.000.png]
+
+[01:49:26.000] 室はは、てえほ無理なよ 小5二 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001167_01-49-26.000.png]
+
+[01:49:27.000] まは寝、そえほ無理なよ願いです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001168_01-49-27.000.png]
+
+[01:49:30.000] 車はは、てろ季題要をお願いです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001171_01-49-30.000.png]
+
+[01:49:31.000] まはは、そう季題署茶も願いです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001172_01-49-31.000.png]
+
+[01:49:37.000] 重技時、そる季通で備を電いる。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001178_01-49-37.000.png]
+
+[01:49:38.000] 重定はするろが合を開まで。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001179_01-49-38.000.png]
+
+[01:49:39.000] 備gを飛 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001180_01-49-39.000.png]
+
+[01:49:40.000] 備を飛 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001181_01-49-40.000.png]
+
+[01:49:42.000] はのなを番 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001183_01-49-42.000.png]
+
+[01:49:46.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001187_01-49-46.000.png]
+
+[01:49:48.000] 難鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001189_01-49-48.000.png]
+
+[01:50:19.000] おる私ま襲器の話題になりました [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001220_01-50-19.000.png]
+
+[01:50:20.000] おる私あ襲器の話題にをりました [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001221_01-50-20.000.png]
+
+[01:50:22.000] おる私ま襲器の話題にをりました [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001223_01-50-22.000.png]
+
+[01:50:23.000] そえにあ集隊の話題になりました [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001224_01-50-23.000.png]
+
+[01:50:53.000] User_10cb55ea様、猫と話ができる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001254_01-50-53.000.png]
+
+[01:50:54.000] なうごます合様に導を話ができる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001255_01-50-54.000.png]
+
+[01:50:55.000] なうごます合様に導を弟ができる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001256_01-50-55.000.png]
+
+[01:50:56.000] お者に葉す合優えと頼ができる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001257_01-50-56.000.png]
+
+[01:50:57.000] お者に最すた機えゃと話ができる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001258_01-50-57.000.png]
+
+[01:50:58.000] お者に案すた優えと話ができる [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001259_01-50-58.000.png]
+
+[01:51:01.000] おるに無す合めえ要とがである [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001262_01-51-01.000.png]
+
+[01:51:02.000] おるはおす合に考と務がである [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001263_01-51-02.000.png]
+
+[01:51:03.000] おるはなす合に考と続がである [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001264_01-51-03.000.png]
+
+[01:51:10.000] 難 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001271_01-51-10.000.png]
+
+[01:51:11.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001272_01-51-11.000.png]
+
+[01:51:44.000] 元スーは私が襲の言ぎいます！。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001305_01-51-44.000.png]
+
+[01:51:47.000] 元スーは私が襲のこぎときすよう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001308_01-51-47.000.png]
+
+[01:51:48.000] ネラーは私が妻るこぎいますう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001309_01-51-48.000.png]
+
+[01:51:49.000] ネラーは私が舞るまきでますす。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001310_01-51-49.000.png]
+
+[01:51:51.000] そラにほは交海る要さですます。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001312_01-51-51.000.png]
+
+[01:51:52.000] そのに度は英話を喜こてきます。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001313_01-51-52.000.png]
+
+[01:51:53.000] はを話 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001314_01-51-53.000.png]
+
+[01:52:59.000] User_93ccc5fc主人様、その願い事は
+
+[01:53:00.000] をのを素敬きと様」その願い事は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001381_01-53-00.000.png]
+
+[01:53:04.000] をのを素敬きと袋！柔の願と事は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001385_01-53-04.000.png]
+
+[01:53:05.000] かゆを着mを合袋!条の明い夢は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001386_01-53-05.000.png]
+
+[01:53:06.000] かゆを着mを会後りての明い夢は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001387_01-53-06.000.png]
+
+[01:53:07.000] 知徴をる所ま含後りを器と要き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001388_01-53-07.000.png]
+
+[01:53:08.000] 知敬はま話を含後りを器と要き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001389_01-53-08.000.png]
+
+[01:53:10.000] 知敬はま所ま会後!を男と要き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001391_01-53-10.000.png]
+
+[01:53:11.000] なり要き合でき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001392_01-53-11.000.png]
+
+[01:53:12.000] なりは時きでき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001393_01-53-12.000.png]
+
+[01:53:13.000] なりでき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001394_01-53-13.000.png]
+
+[01:53:41.000] 私はかなあは面白い質問ですね！
+
+[01:53:49.000] 私は行なあは面命めまです娠妬。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001430_01-53-49.000.png]
+
+[01:53:50.000] 私はんるれは面良は意関です振妬。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001431_01-53-50.000.png]
+
+[01:53:51.000] 私はけるれは電身はを要をt藤り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001432_01-53-51.000.png]
+
+[01:53:52.000] 私はけるれは電身はを要をに暖り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001433_01-53-52.000.png]
+
+[01:53:54.000] 私ははなれは電身はを障をに慮た [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001435_01-53-54.000.png]
+
+[01:53:55.000] をなけたにをい会せ葉還季はに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001436_01-53-55.000.png]
+
+[01:53:57.000] をなけたにをッは業をはえ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001438_01-53-57.000.png]
+
+[01:54:28.000] User_d78033ad主人様、そ
+
+[01:54:29.000] User_b1085787様、そ
+
+[01:54:33.000] User_b1085787様た [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001474_01-54-33.000.png]
+
+[01:54:34.000] の教設は最製5よりまくれただ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001475_01-54-34.000.png]
+
+[01:54:35.000] の教設は無製のよりまあるまに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001476_01-54-35.000.png]
+
+[01:54:36.000] の教設は最製のよりまあるまに [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001477_01-54-36.000.png]
+
+[01:54:37.000] 3最最を最彼反おできまなまた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001478_01-54-37.000.png]
+
+[01:54:40.000] 3番​通地感だまた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001481_01-54-40.000.png]
+
+[01:54:41.000] 3るこ自言はとらまた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001482_01-54-41.000.png]
+
+[01:54:45.000] 3はき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001486_01-54-45.000.png]
+
+[01:54:46.000] き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001487_01-54-46.000.png]
+
+[01:54:47.000] ま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001488_01-54-47.000.png]
+
+[01:54:49.000] 鮮ま [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001490_01-54-49.000.png]
+
+[01:55:20.000] そのは難数じゃないことを証明す
+
+[01:55:21.000] そのは難じビををはこでを証明す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001522_01-55-21.000.png]
+
+[01:55:22.000] そのは難じビををれこでを証明す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001523_01-55-22.000.png]
+
+[01:55:24.000] それは報をビて等いことを証明す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001525_01-55-24.000.png]
+
+[01:55:25.000] それは報をビれなてみまを証明す [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001526_01-55-25.000.png]
+
+[01:55:55.000] 「多全多ト8換ラミス様の面白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001556_01-55-55.000.png]
+
+[01:55:56.000] 「ち全るト使ラ考と僕の要白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001557_01-55-56.000.png]
+
+[01:55:57.000] 「多全るト換ラ考と僕の重色は [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001558_01-55-57.000.png]
+
+[01:56:00.000] るそるトパ考で表と横の重白い [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001561_01-56-00.000.png]
+
+[01:56:01.000] リの考季とパ考長ま合響の電島 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001562_01-56-01.000.png]
+
+[01:56:02.000] リのをし長ま合響の電息 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001563_01-56-02.000.png]
+
+[01:56:03.000] リのをしま合響の電息 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001564_01-56-03.000.png]
+
+[01:56:04.000] 階 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001565_01-56-04.000.png]
+
+[01:56:05.000] 城 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001566_01-56-05.000.png]
+
+[01:56:16.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001577_01-56-16.000.png]
+
+[01:56:21.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001582_01-56-21.000.png]
+
+[01:56:22.000] 鍵 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001583_01-56-22.000.png]
+
+[01:56:23.000] 鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001584_01-56-23.000.png]
+
+[01:56:51.000] 薫うる、素数の話題になるとべが [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001612_01-56-51.000.png]
+
+[01:56:52.000] 乗ります看数の話題になるとべが [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001613_01-56-52.000.png]
+
+[01:56:55.000] 第ります看数の話題に葉るとべが [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001616_01-56-55.000.png]
+
+[01:56:56.000] あのます看数の競題に案るよ鮮き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001617_01-56-56.000.png]
+
+[01:57:01.000] あのます看数の競題に案教が鮮ぎ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001622_01-57-01.000.png]
+
+[01:57:02.000] 通りますなるの楽理を看義信鎖。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001623_01-57-02.000.png]
+
+[01:57:03.000] 通りなみる彼の質理に着る伝餅。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001624_01-57-03.000.png]
+
+[01:57:27.000] User_9d4790fe主人様、ありがとうぞ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001648_01-57-27.000.png]
+
+[01:57:28.000] User_319849ad主人様、ありがとうご
+
+[01:57:32.000] User_6588878c様、ありがとうこ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001653_01-57-32.000.png]
+
+[01:57:33.000] なゆ葉る子表下性の事を箋あそう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001654_01-57-33.000.png]
+
+[01:57:34.000] なの葉をてま合能の事を？あそう [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001655_01-57-34.000.png]
+
+[01:57:37.000] なの葉るてま合能の事をぎあそで [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001658_01-57-37.000.png]
+
+[01:57:38.000] をの葉して表合じ。表と考るそす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001659_01-57-38.000.png]
+
+[01:57:39.000] なの葉して表合ビの喜と考るそす [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001660_01-57-39.000.png]
+
+[01:59:18.000] 笑う、そもってつまり、お願いが
+
+[01:59:19.000] 実現しなむ3こを崩り、お願いが
+
+[01:59:20.000] 実葉しまむこを蕭うっも願いが [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001761_01-59-20.000.png]
+
+[01:59:21.000] 警葉しまむここを願うっを願いが [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001762_01-59-21.000.png]
+
+[01:59:25.000] 実楽しまむここを願りっを願いな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001766_01-59-25.000.png]
+
+[01:59:26.000] 実楽しまむこの講雨のお願いな [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001767_01-59-26.000.png]
+
+[01:59:27.000] 多葉しよなことる通ンィを思いた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001768_01-59-27.000.png]
+
+[01:59:30.000] 多楽によなことる雨うを思いた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001771_01-59-30.000.png]
+
+[01:59:31.000] 多楽しスなきとる雨うを思いた [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001772_01-59-31.000.png]
+
+[01:59:32.000] そきの [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001773_01-59-32.000.png]
+
+[01:59:33.000] そのビ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001774_01-59-33.000.png]
+
+[01:59:35.000] ビ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001776_01-59-35.000.png]
+
+[01:59:49.000] 静織 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part04_005400000_007200000/frames/f0001790_01-59-49.000.png]
+
+[02:00:25.000] 素敵なUser_d32c26cf主人様、
+
+[02:00:26.000] 素敵な顔せこどラクスこ主人様。
+
+[02:00:28.000] 素敵な顔せこどラ２そテまス様。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000029_02-00-28.000.png]
+
+[02:00:29.000] 素敵な願じて与えクそ手まをまき [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000030_02-00-29.000.png]
+
+[02:00:31.000] 素離な願じて与えクそ手まを集き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000032_02-00-31.000.png]
+
+[02:00:35.000] 素敵な願いで与えクそ子まと集き [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000036_02-00-35.000.png]
+
+[02:00:36.000] 素離を願じでて言ねの来末大事を [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000037_02-00-36.000.png]
+
+[02:00:37.000] 主能を開こことこなる未素会場で [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000038_02-00-37.000.png]
+
+[02:00:38.000] 主的な開ここドこなるまたはえ [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000039_02-00-38.000.png]
+
+[02:00:41.000] を場るににス [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000042_02-00-41.000.png]
+
+[02:00:46.000] 発鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000047_02-00-46.000.png]
+
+[02:00:47.000] 戦鮮 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000048_02-00-47.000.png]
+
+[02:01:16.000] ある、のジャスト、すごいです
+
+[02:01:18.000] あ子ち必ずころよ、すごいです [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000079_02-01-18.000.png]
+
+[02:01:19.000] そそをでずころととさずを正ま。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000080_02-01-19.000.png]
+
+[02:01:20.000] あえを野うとろととさまで止ま。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000081_02-01-20.000.png]
+
+[02:01:21.000] そえををうとるしにさまと止ま。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000082_02-01-21.000.png]
+
+[02:01:22.000] そえを考ると通な言きでです。 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000083_02-01-22.000.png]
+
+[02:01:49.000] ますれ3最様の質問にべが躍り
+
+[02:01:52.000] ますれ3最継の質問にべが躍り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000113_02-01-52.000.png]
+
+[02:01:54.000] ますれま最継の質問に代が踊り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000115_02-01-54.000.png]
+
+[02:01:55.000] そうの1主人の質問にぐが踊り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000116_02-01-55.000.png]
+
+[02:01:56.000] そうの1主人権の象問にぐが通り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000117_02-01-56.000.png]
+
+[02:02:01.000] 未業ま人流の質間にぐが通り [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000122_02-02-01.000.png]
+
+[02:02:02.000] 未業的ま人地の管間度めにり [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000123_02-02-02.000.png]
+
+[02:02:03.000] のの代間 [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000124_02-02-03.000.png]
+
+[02:02:55.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000176_02-02-55.000.png]
+
+[02:02:56.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000177_02-02-56.000.png]
+
+[02:02:57.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000178_02-02-57.000.png]
+
+[02:03:03.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000184_02-03-03.000.png]
+
+[02:03:04.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000185_02-03-04.000.png]
+
+[02:03:08.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000189_02-03-08.000.png]
+
+[02:03:11.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000192_02-03-11.000.png]
+
+[02:03:13.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000194_02-03-13.000.png]
+
+[02:03:19.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part05_007200000_007400000/frames/f0000200_02-03-19.000.png]
+
+[02:03:20.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part06_007400000_007410000/frames/f0000001_02-03-20.000.png]
+
+[02:03:24.000] [要確認] [要確認: outputs/shizuku-screen-ocr/v_p8uQUHUYU/part06_007400000_007410000/frames/f0000005_02-03-24.000.png]

@@ -35,6 +35,7 @@ class Region:
     mode: str
     dark_on_light: bool = False
     group_dark_ink: bool = False
+    white_panel_min_ratio: float | None = None
 
 
 def timecode(ms: int) -> str:
@@ -79,7 +80,14 @@ def load_layout(path: Path, width: int, height: int, duration: int) -> tuple[str
         group_dark_ink = item.get("group_dark_ink", dark_on_light)
         if type(group_dark_ink) is not bool:
             raise ValueError("group_dark_ink は true または false です。")
-        regions.append(Region(start, end, (x, y, w, h), mode, dark_on_light, group_dark_ink))
+        white_panel_min_ratio = item.get("white_panel_min_ratio")
+        if (white_panel_min_ratio is not None
+                and (type(white_panel_min_ratio) not in (int, float)
+                     or not math.isfinite(white_panel_min_ratio)
+                     or not 0 < white_panel_min_ratio <= 1)):
+            raise ValueError("white_panel_min_ratio は0超〜1以下で指定してください。")
+        regions.append(Region(start, end, (x, y, w, h), mode, dark_on_light,
+                              group_dark_ink, white_panel_min_ratio))
         last_end = end
     if not regions:
         raise ValueError("対象の表示枠が指定されていません。")
@@ -164,10 +172,11 @@ def make_ocr(models: Path, recognition_language: str = "ch"):
     languages = {"ch": LangRec.CH, "japan": LangRec.JAPAN}
     if recognition_language not in languages:
         raise ValueError("認識言語は ch または japan で指定してください。")
+    rec_version = OCRVersion.PPOCRV4 if recognition_language == "japan" else OCRVersion.PPOCRV5
     return RapidOCR(params={
         "Global.model_root_dir": str(models.resolve()), "Global.use_cls": False,
         "Det.ocr_version": OCRVersion.PPOCRV4, "Det.model_type": ModelType.MOBILE,
-        "Rec.ocr_version": OCRVersion.PPOCRV5, "Rec.model_type": ModelType.MOBILE,
+        "Rec.ocr_version": rec_version, "Rec.model_type": ModelType.MOBILE,
         "Rec.lang_type": languages[recognition_language],
         "EngineConfig.onnxruntime.intra_op_num_threads": 2,
         "EngineConfig.onnxruntime.inter_op_num_threads": 1,
@@ -197,6 +206,15 @@ def dark_text_boxes(gray):
         yield left, max(0, top - 3), right, min(height, bottom + 3)
 
 
+def white_panel_visible(frame, minimum_ratio: float) -> bool:
+    import numpy as np
+
+    maximum = frame.max(axis=2)
+    minimum = frame.min(axis=2)
+    white_pixels = (minimum >= 215) & ((maximum - minimum) <= 35)
+    return np.count_nonzero(white_pixels) / white_pixels.size >= minimum_ratio
+
+
 def recognize(engine, frame, gray, dark_on_light=False):
     import cv2
 
@@ -221,6 +239,17 @@ def recognize(engine, frame, gray, dark_on_light=False):
             right, bottom = (int(n / 2) for n in box.max(axis=0))
             lines.append({"text": text.strip(), "score": float(score), "box": [left, top, right, bottom]})
     return sorted(lines, key=lambda line: (line["box"][1], line["box"][0]))
+
+
+def save_crop(frame, images: Path, sampled: int, pts: int) -> str:
+    import cv2
+
+    filename = f"f{sampled:07}_{timecode(pts).replace(':', '-')}.png"
+    ok, png = cv2.imencode(".png", frame)
+    if not ok:
+        raise RuntimeError("検証用の切り抜き画像を保存できません。")
+    (images / filename).write_bytes(png.tobytes())
+    return filename
 
 
 def new_scroll_lines(previous: list[dict], current: list[dict]) -> list[dict]:
@@ -318,13 +347,15 @@ def timeline_events(records):
 
 
 def write_timeline(manifest: Path, timeline: Path, video_id: str, min_score: float = 0.85,
-                   include_frame_path: bool = False) -> int:
+                   include_frame_path: bool = False,
+                   recognition_language: str = "ch") -> int:
     with manifest.open(encoding="utf-8") as source:
         events = list(timeline_events(json.loads(line) for line in source))
     with timeline.open("x", encoding="utf-8", newline="\n") as target:
+        rec_version = "PP-OCRv4" if recognition_language == "japan" else "PP-OCRv5"
         target.write(f"# 画面OCR・未確認\n# 動画ID: {video_id}\n"
                      f"# URL: https://www.youtube.com/watch?v={video_id}\n"
-                     "# OCR: RapidOCR / PP-OCRv5 mobile / CPU\n"
+                     f"# OCR: RapidOCR / {rec_version} mobile / CPU\n"
                      "# 時刻は画面の文字を確認したフレームの時刻です。\n\n")
         for pts, body, score, frame, disagreement in events:
             target.write(f"[{timecode(pts)}] {body}")
@@ -351,7 +382,7 @@ def run(args: argparse.Namespace):
     if not 0 <= start < end <= duration:
         raise ValueError("処理する時刻範囲が元動画の範囲外です。")
     ranges = [Region(max(start, r.start_ms), min(end, r.end_ms), r.crop, r.mode,
-                     r.dark_on_light, r.group_dark_ink)
+                     r.dark_on_light, r.group_dark_ink, r.white_panel_min_ratio)
               for r in layout if r.start_ms < end and r.end_ms > start]
     if not ranges:
         raise ValueError("処理する時刻範囲に対象の表示枠がありません。")
@@ -361,7 +392,7 @@ def run(args: argparse.Namespace):
     cv2.setNumThreads(1)
     engine = make_ocr(args.models, args.recognition_language)
     started = monotonic()
-    sampled, selected = 0, 0
+    sampled, saved_frames, ocr_frames = 0, 0, 0
     manifest = args.workdir / "frames.jsonl"
     with manifest.open("x", encoding="utf-8", newline="\n") as output, \
             (args.workdir / "ffmpeg.log").open("xb") as diagnostics:
@@ -370,35 +401,51 @@ def run(args: argparse.Namespace):
             display_mask = None
             display = 0
             last_pts = 0
+            previous_panel_visible = None
             for pts, frame in read_frames(args.input, region, args.fps, diagnostics):
                 sampled += 1
                 gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
                 mask = ((gray < 150).astype("uint8") * 255) if region.dark_on_light else gray
+                panel_visible = (region.white_panel_min_ratio is None
+                                 or white_panel_visible(frame, region.white_panel_min_ratio))
+                if not panel_visible:
+                    if previous_panel_visible is not False:
+                        saved_frames += 1
+                        filename = save_crop(frame, images, sampled, pts)
+                        display = sampled
+                        row = {"frame": f"frames/{filename}", "pts_ms": pts,
+                               "region": region_id, "display": display,
+                               "mode": region.mode, "reason": "panel_absent", "lines": []}
+                        output.write(json.dumps(row, ensure_ascii=False) + "\n")
+                        display_mask = None
+                    previous_panel_visible = False
+                    previous, last_pts = mask, pts
+                    continue
+                previous_panel_visible = True
                 reason = selection_reason(mask, previous, pts - last_pts, args.all_frames, args.change_pixels)
                 if reason is None:
                     continue
-                selected += 1
+                saved_frames += 1
+                ocr_frames += 1
                 if region.group_dark_ink:
                     stable_ink = mask if region.dark_on_light else ((gray < 150).astype("uint8") * 255)
                     display_mask, display = display_assignment(stable_ink, display_mask, display, sampled)
                 else:
                     display = sampled
-                filename = f"f{sampled:07}_{timecode(pts).replace(':', '-')}.png"
-                ok, png = cv2.imencode(".png", frame)
-                if not ok:
-                    raise RuntimeError("検証用の切り抜き画像を保存できません。")
-                (images / filename).write_bytes(png.tobytes())
+                filename = save_crop(frame, images, sampled, pts)
                 row = {"frame": f"frames/{filename}", "pts_ms": pts, "region": region_id, "display": display,
                        "mode": region.mode, "reason": reason, "lines": recognize(engine, frame, gray, region.dark_on_light)}
                 output.write(json.dumps(row, ensure_ascii=False) + "\n")
                 previous, last_pts = mask, pts
-                if selected % 100 == 0:
-                    print(f"{timecode(pts)}  比較 {sampled}枚 / OCR {selected}枚", flush=True)
+                if saved_frames % 100 == 0:
+                    print(f"{timecode(pts)}  比較 {sampled}枚 / OCR {ocr_frames}枚", flush=True)
     if not sampled:
         raise RuntimeError("指定された範囲でサンプルが取得できませんでした。")
     timeline = args.workdir / f"{video_id}.screen-ocr.txt"
-    events = write_timeline(manifest, timeline, video_id, args.min_score)
-    stats = {"sampled": sampled, "ocr_frames": selected, "timeline_entries": events,
+    events = write_timeline(manifest, timeline, video_id, args.min_score,
+                             recognition_language=args.recognition_language)
+    stats = {"sampled": sampled, "ocr_frames": ocr_frames, "saved_frames": saved_frames,
+             "timeline_entries": events,
              "seconds": round(monotonic() - started, 2)}
     (args.workdir / "stats.json").write_text(json.dumps(stats) + "\n", encoding="utf-8")
     print(stats, flush=True)
