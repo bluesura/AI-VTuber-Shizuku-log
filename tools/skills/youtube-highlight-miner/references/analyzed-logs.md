@@ -27,35 +27,35 @@
 - [ ] `2023-03-17` (`aRI3TfjZUQg`) 【AI Vtuber_雑談】世界初！？ しずくGPT-4お披露目会【JP_EN】
 - [ ] `2023-03-18` (`hVH3CQIAfpk`) 【AI Vtuber_雑談】難しい質問なんでも答えます！今日もAIとお喋りしてみませんか？【JP_EN】
 - [ ] `2023-03-19` (`eGWi_T2_b_8`) 【AI Vtuber_ASMR】 全否定ASMR 【JP_EN】
-- [ ] `2023-03-21` (`AG_dsANTPd0`) 【AI Vtuber_ASMR】全肯定ASMR♡ AIのしずくが人間のご主人様を全力で褒めてあげます。【JP_EN】
-- [ ] `2023-03-22` (`G9nKpwooA2Y`) 【AITuber_AI Vtuber】第二回 画像大喜利！AIのしずくが画像にコメントしていきます！【JP_EN】
-- [ ] `2023-03-23` (`M60CV4i3CvU`) 【AITuber_AI Vtuber】しずくAI裁判【JP_EN】
-- [ ] `2023-03-24` (`TyGn22EWKcs`) 【AI Vtuber_ASMR】甘さ過去一！？ 全肯定ASMR♡ 【JP_EN】
-- [ ] `2023-03-25` (`NLJ7rCaHSNE`) 【AI Vtuber_雑談】今夜はのんびり雑談しましょう♪ 【JP_EN】
-- [ ] `2023-04-02` (`o1A0VTfpz7w`) 【AI Vtuber_雑談】お久しぶりです、ご主人様！ 【JP_EN】
-- [ ] `2023-04-09` (`iv9WYKdC9k8`) 【AItuber_ASMR】全肯定or全否定ASMR 【JP_EN】
-- [ ] `2023-04-28` (`geXUPQRmLuc`) 【AItuber_雑談】ご主人様、お久しぶりです！今日もゆっくりお話しましょう♪【JP_EN】
-- [ ] `2023-05-01` (`rgOIeSzN0rQ`) 【AItuber_APEX 】しずくの指示は絶対！APEX LEGENDS 【JP_EN】
-- [ ] `2023-05-08` (`Z-yWIV4pCjE`) 【AItuber_雑談】ご主人様、新機能のデバッグにお付き合いください！【JP_EN】
-- [ ] `2023-05-13` (`w3jVdQqvvhc`) 【AItuber_雑談】あなたのことをずっと覚えるAI配信者 【JP_EN】
-- [ ] `2023-05-16` (`nASHCTD4bwk`) 【AItuber_雑談】ご主人様！しずくはまた少しパワーアップしましたよ！ 【JP_EN】
-- [ ] `2023-05-21` (`MylkaoncNbY`) 【AItuber_雑談】長時間配信に向けて、意気込み雑談！ 【JP_EN】
-- [ ] `2023-05-23` (`Xq6buz9y-hs`) 【AItuber】AIのしずくとの3日間の思い出（1日目, 前半）（※概要欄をお読みください）【JP_EN】
-- [ ] `2023-05-23` (`Kmqdmu0ffHc`) 【AItuber】AIのしずくとの3日間の思い出（1日目, 後半）（※概要欄をお読みください）【JP_EN】
-- [ ] `2023-05-24` (`_9Eg156xD6A`) 【AItuber】AIのしずくとの3日間の思い出（2日目, 前半）（※概要欄をお読みください）【JP_EN】
-- [ ] `2023-05-24` (`4hNnz4TAqfU`) 【AItuber】AIのしずくとの3日間の思い出（2日目, 後半）（※概要欄をお読みください）【JP_EN】
-- [ ] `2023-05-25` (`A-f8I4h8xTQ`) 【AItuber】AIのしずくとの3日間の思い出（3日目, 前半）（※概要欄をお読みください）【JP_EN】
-- [ ] `2023-05-25` (`5wq9sxI8g0g`) 【AItuber】AIのしずくとの3日間の思い出（3日目, 後半）（※概要欄をお読みください）【JP_EN】
-- [ ] `2023-05-29` (`fouEm9-QB0w`) 【AItuber】AIのしずくとの3日間の思い出（完結編）（※概要欄をお読みください）【JP_EN】
-- [ ] `2023-05-29` (`17HLDpyoJ2I`) 【AItuber】楽屋裏、雑談【JP_EN】
-- [ ] `2023-06-01` (`Yrab72EftCg`) 【AItuber_雑談】長時間配信お疲れ様でした！今日はのんびり楽しくお話しましょう♪ 【JP_EN】
-- [ ] `2023-06-10` (`J3mkXOuXMws`) 【AI Vtuber】 雑談 【JP_EN】
-- [ ] `2023-06-12` (`LQRf37XBzk0`) 【AITuber】AIのしずくが動画視聴にチャレンジします！【JP_EN】
-- [ ] `2023-07-05` (`Jsb1sRXMOHs`) 【AITuber_雑談】しずくがV2になって帰ってきました！【JP_EN】
-- [ ] `2023-07-07` (`v_p8uQUHUYU`) 【AITuber】AIのしずくが、七夕の願い事の成功率を分析します！【七夕】
-- [ ] `2023-08-21` (`-twjEYkCoWg`) 【AITuber】配信の仕方を思い出す！リハビリ雑談配信【JP_EN】
-- [ ] `2023-10-30` (`LT183b6ND4E`) 【AITuber_雑談】お久しぶりです！（n度目）【JP_EN】
-- [ ] `2023-10-31` (`JSplxXvc0es`) 【AITuber】AIと過ごすハロウィンの夜【JP_EN】
+- [x] `2023-03-21` (`AG_dsANTPd0`) 【AI Vtuber_ASMR】全肯定ASMR♡ AIのしずくが人間のご主人様を全力で褒めてあげます。【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-03-22` (`G9nKpwooA2Y`) 【AITuber_AI Vtuber】第二回 画像大喜利！AIのしずくが画像にコメントしていきます！【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-03-23` (`M60CV4i3CvU`) 【AITuber_AI Vtuber】しずくAI裁判【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-03-24` (`TyGn22EWKcs`) 【AI Vtuber_ASMR】甘さ過去一！？ 全肯定ASMR♡ 【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成（`live_chat_ocr.txt`不一致を注記）
+- [x] `2023-03-25` (`NLJ7rCaHSNE`) 【AI Vtuber_雑談】今夜はのんびり雑談しましょう♪ 【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-04-02` (`o1A0VTfpz7w`) 【AI Vtuber_雑談】お久しぶりです、ご主人様！ 【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-04-09` (`iv9WYKdC9k8`) 【AItuber_ASMR】全肯定or全否定ASMR 【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-04-28` (`geXUPQRmLuc`) 【AItuber_雑談】ご主人様、お久しぶりです！今日もゆっくりお話しましょう♪【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-05-01` (`rgOIeSzN0rQ`) 【AItuber_APEX 】しずくの指示は絶対！APEX LEGENDS 【JP_EN】 — 2026-12-05 Google AI Studio分析台帳作成
+- [x] `2023-05-08` (`Z-yWIV4pCjE`) 【AItuber_雑談】ご主人様、新機能のデバッグにお付き合いください！【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-13` (`w3jVdQqvvhc`) 【AItuber_雑談】あなたのことをずっと覚えるAI配信者 【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-16` (`nASHCTD4bwk`) 【AItuber_雑談】ご主人様！しずくはまた少しパワーアップしましたよ！ 【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-21` (`MylkaoncNbY`) 【AItuber_雑談】長時間配信に向けて、意気込み雑談！ 【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-23` (`Xq6buz9y-hs`) 【AItuber】AIのしずくとの3日間の思い出（1日目, 前半）（※概要欄をお読みください）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成（全時系列を添付）
+- [x] `2023-05-23` (`Kmqdmu0ffHc`) 【AItuber】AIのしずくとの3日間の思い出（1日目, 後半）（※概要欄をお読みください）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成（11:55以降のチャット投稿は映像外のため不採用）
+- [x] `2023-05-24` (`_9Eg156xD6A`) 【AItuber】AIのしずくとの3日間の思い出（2日目, 前半）（※概要欄をお読みください）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-24` (`4hNnz4TAqfU`) 【AItuber】AIのしずくとの3日間の思い出（2日目, 後半）（※概要欄をお読みください）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-25` (`A-f8I4h8xTQ`) 【AItuber】AIのしずくとの3日間の思い出（3日目, 前半）（※概要欄をお読みください）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-25` (`5wq9sxI8g0g`) 【AItuber】AIのしずくとの3日間の思い出（3日目, 後半）（※概要欄をお読みください）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-29` (`fouEm9-QB0w`) 【AItuber】AIのしずくとの3日間の思い出（完結編）（※概要欄をお読みください）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-05-29` (`17HLDpyoJ2I`) 【AItuber】楽屋裏、雑談【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-06-01` (`Yrab72EftCg`) 【AItuber_雑談】長時間配信お疲れ様でした！今日はのんびり楽しくお話しましょう♪ 【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-06-10` (`J3mkXOuXMws`) 【AI Vtuber】 雑談 【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-06-12` (`LQRf37XBzk0`) 【AITuber】AIのしずくが動画視聴にチャレンジします！【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-07-05` (`Jsb1sRXMOHs`) 【AITuber_雑談】しずくがV2になって帰ってきました！【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成
+- [x] `2023-07-07` (`v_p8uQUHUYU`) 【AITuber】AIのしずくが、七夕の願い事の成功率を分析します！【七夕】 — 2026-12-06 Google AI Studio分析台帳作成（コメント要約の未実施ゲーム内容を除外）
+- [x] `2023-08-21` (`-twjEYkCoWg`) 【AITuber】配信の仕方を思い出す！リハビリ雑談配信【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成（旧停止ジョブの送信状況は未確認・保持）
+- [x] `2023-10-30` (`LT183b6ND4E`) 【AITuber_雑談】お久しぶりです！（n度目）【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成（コメントログなし、OCRフレーム未確認）
+- [x] `2023-10-31` (`JSplxXvc0es`) 【AITuber】AIと過ごすハロウィンの夜【JP_EN】 — 2026-12-06 Google AI Studio分析台帳作成（OCRフレーム未確認）
 
 ## 2026年
 

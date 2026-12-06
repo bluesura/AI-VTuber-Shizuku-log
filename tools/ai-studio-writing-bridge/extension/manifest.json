@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "AI Studio Writing Bridge (Portable)",
+  "version": "0.5.4.2",
+  "description": "One-step portable local bridge with tab-scoped authorization.",
+  "permissions": [
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://aistudio.google.com/*",
+    "https://gemini.google.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_title": "AI Studio Writing Bridge"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA70ZeGjzRFOsVY0BORZWDDSiy76GnfgzDSsqCMvvOxrRkgvTNtN85WOcsERAZNyxAGbT1g9fWsWTO+uxAGK+T5+pFgRJN2vDW3Mf3Y/GTZj3Y80xUVJT4lh1wfS82B29Tob+LPUDv/xpdtvpuvwm0Stl8hDDcf0qyk05FPFbQ5553Cb3pcTcp3X3V63juw/MbBxtaNA5FEHtZJE9jEMuPhYw1L4yWQIqCG2Lq6QB77SOOLrrLL7OhOkH/8g445EMMsIc7x/T465UNBGuYtyvblKsLhOVdve0Sp2nxyTUl98rrYTqbGBNIvhK6Lua1eRPzOtXlyvzP08jWh6acnOG7JQIDAQAB"
+}
