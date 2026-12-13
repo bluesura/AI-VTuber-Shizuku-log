@@ -3,10 +3,13 @@ from __future__ import annotations
 
 import gzip
 import json
+import socket
 import sys
 import tempfile
 import unittest
+import urllib.parse
 from pathlib import Path
+from unittest.mock import MagicMock, patch
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
@@ -16,6 +19,34 @@ import fetch_wiki_pages as fwp  # noqa: E402
 
 
 class FetchWikiPagesTest(unittest.TestCase):
+    def test_dns_retry_recovers_without_changing_http_policy(self) -> None:
+        failure = fwp.urllib.error.URLError(socket.gaierror(11001, "getaddrinfo failed"))
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.read.return_value = b'{"query": {}}'
+        response.headers = {}
+        with patch.object(fwp.urllib.request, "urlopen", side_effect=[failure, response]) as opener, \
+                patch.object(fwp.time, "sleep") as sleep:
+            self.assertEqual(fwp._default_get_json("https://example.com/api"), {"query": {}})
+            self.assertEqual(opener.call_count, 2)
+            sleep.assert_called_once_with(5)
+
+    def test_persistent_dns_is_bounded_and_http_403_is_not_retried(self) -> None:
+        dns = fwp.urllib.error.URLError(socket.gaierror(11001, "getaddrinfo failed"))
+        http = fwp.urllib.error.HTTPError("https://example.com/api", 403, "Forbidden", {}, None)
+        with patch.object(fwp.urllib.request, "urlopen", side_effect=dns) as opener, \
+                patch.object(fwp.time, "sleep") as sleep:
+            with self.assertRaises(fwp.FetchError):
+                fwp._default_get_json("https://example.com/api")
+            self.assertEqual(opener.call_count, 3)
+            self.assertEqual([call.args[0] for call in sleep.call_args_list], [5, 15])
+        with patch.object(fwp.urllib.request, "urlopen", side_effect=http) as opener, \
+                patch.object(fwp.time, "sleep") as sleep:
+            with self.assertRaises(fwp.FetchError):
+                fwp._default_get_json("https://example.com/api")
+            opener.assert_called_once()
+            sleep.assert_not_called()
+
     def test_sanitize_filename_replaces_invalid_chars(self) -> None:
         self.assertEqual(
             fwp.sanitize_filename('A/B:C*?"<>| '),
@@ -144,6 +175,30 @@ class FetchWikiPagesTest(unittest.TestCase):
         self.assertIn("rvlimit=1", seen_urls[0])
         self.assertIn("maxlag=5", seen_urls[0])
         self.assertEqual(fwp.DEFAULT_BATCH_SIZE, 50)
+
+    def test_multi_title_batch_omits_single_page_only_rvlimit(self) -> None:
+        seen: list[dict[str, list[str]]] = []
+
+        def fake_get(url: str) -> dict:
+            params = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+            seen.append(params)
+            titles = params["titles"][0].split("|")
+            if len(titles) > 1:
+                self.assertNotIn("rvlimit", params)
+            else:
+                self.assertEqual(params["rvlimit"], ["1"])
+            return {"query": {"pages": [
+                {"title": title, "revisions": [{"revid": i + 1,
+                    "slots": {"main": {"content": title}}}]}
+                for i, title in enumerate(titles)
+            ]}}
+
+        snapshot = fwp.fetch_pages_by_titles(
+            ["しずく", "Shizuku", "年表"], batch_size=2, get_json=fake_get,
+        )
+        self.assertEqual(len(seen), 2)
+        self.assertEqual([p["title"] for p in snapshot["query"]["pages"]],
+                         ["しずく", "Shizuku", "年表"])
 
     def test_save_outputs_removes_stale_wikitext_for_missing_page(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

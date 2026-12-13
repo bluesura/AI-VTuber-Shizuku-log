@@ -65,6 +65,7 @@ GitHubとFandom Wikiの役割、収録範囲、取得・加工履歴の記録方
 
 ## よくある作業の入口
 
+- 定期ルーティン（手動起動）: [しずくアーカイブの定期ルーティン](tools/workflows/regular_update_routine.md)。ユーザーが「定期ルーティンの処理をして」等と明示的に依頼した場合のみ、期限が来ている項目を実行する。
 - YouTubeアクセスガード状態確認・停止ロック解除: `python tools/scripts/youtube_access_guard.py status` / `reset`
 - しずくのログ更新: `python tools/scripts/update_shizuku_logs.py --apply`
 - 収録済み動画コメントの一括更新（レート制御・再開対応）: `python tools/scripts/refresh_youtube_comments.py`（既定ドライラン、実更新は `--apply`）
@@ -73,14 +74,25 @@ GitHubとFandom Wikiの役割、収録範囲、取得・加工履歴の記録方
 - Fandom Wikiの調査・振り分け・差分提案・更新: 下記「Fandom Wiki編集スキル」と [スキル本体](tools/skills/shizuku-wiki/SKILL.md)
 - ログの取得（YouTube）: `tools/scripts/download_youtube_subtitles.py` の先頭説明と `--help`
 - X（Twitter）ログの収集・補完（Weir / FxTwitter / ブラウザ手動回収、および Codex・Junie Lite の使い分け）: [Xログ定期収集・統合ワークフロー手順書](tools/workflows/x_collection_workflow.md)
+- Xログの定期更新では、Weirに加えてGoogle検索で `Shizuku_AItuber` / `cumulo_autumn` / `ShizukuResearch` の過去1週間を毎回照合し、週1回は過去1か月も照合します。指定期間の欠落調査では旧 `twitter.com` も対象にします。検索URLは `python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries`（既定プロフィール形式）と `--variant status`（個別投稿パス形式）で生成し、結果0件または不一致時は `--variant unfiltered`（期間なしの対照検索）と `--variant keyword`（ドメイン＋ハンドル名）も確認します。検索結果の直接投稿URL・投稿IDだけを同スクリプトの `collect` へ渡してFxTwitterで確認・統合します。正常表示でも候補0件は `inconclusive` とし、検索不可・未確認や投稿の不存在を確認済み0件にせず、検索結果の断片を一次ログにしません。実行順・取得履歴・比較レポートは上記ワークフローに従います。
 - 既存ログの匿名化: `tools/scripts/anonymize_chat.py <対象ファイル>`。このスクリプトには `--help` がなく、既存ファイルを明示しないとカレントディレクトリ以下の一括処理へフォールバックします。必ず対象を確認して実行してください（ファイルを上書きします）
 - SRTからSBVへの変換: `tools/scripts/srt_to_sbv.py --help`
 - 伏せ字化: `tools/scripts/censor_sbv.py` は入出力パスがコード内に固定された作業用スクリプトです。現状のまま汎用CLIとして実行しません
 - 焼き付きチャットのOCR準備: `tools/workflows/Visual Chat-Timeline Syncの手順書.md`
 - ログ分析: `tools/prompts/shizuku_analysis/analysis_workflow_guide.md`
-- YouTubeコメント用タイムスタンプ: [スキルのREADME](tools/skills/youtube_timestamp_comment_skill/README.md)。保存済みコメントの目次の充実度を確認し、不足・未収録なら `python tools/scripts/check_youtube_timestamps.py <動画ID> --refresh` で再取得して再判定します。補助ツールの時刻検出だけで充実度を確定しません。必要な案をチャットに提示し、投稿はユーザーが手動で行います。投稿後は再取得して今回の本文を確認し、公開未確認なら再生成・再投稿を促さず保留します。生成案を一次ログへ混ぜません。YouTubeとFandom「動画・配信」の照合・Wiki更新は別スキルの作業であり、このスキルの必須手順にしません。
+- YouTubeコメント用タイムスタンプ: [スキルのREADME](tools/skills/youtube-timestamp-comment/README.md)。保存済みコメントの目次の充実度を確認し、不足・未収録なら `python tools/scripts/check_youtube_timestamps.py <動画ID> --refresh` で再取得して再判定します。補助ツールの時刻検出だけで充実度を確定しません。必要な案をチャットに提示し、投稿はユーザーが手動で行います。投稿後は再取得して今回の本文を確認し、公開未確認なら再生成・再投稿を促さず保留します。生成案を一次ログへ混ぜません。YouTubeとFandom「動画・配信」の照合・Wiki更新は別スキルの作業であり、このスキルの必須手順にしません。定期ルーティンでは自動起動せず、任意・不定期の個別依頼で実施します。
 - Wiki候補生成: `tools/shizuku-pipeline/MANUAL.md`
 - ペルソナ更新: `persona/99_prompts/analysis_prompt.md`
+
+## 定期ルーティンの実行規約
+
+ユーザーが「定期ルーティンの処理をして」「定期更新ルーティンを実行して」等と明示的に依頼したときだけ、[定期ルーティン手順書](tools/workflows/regular_update_routine.md) に従って前回の実行履歴を確認し、期限が来ている項目を実施します。スケジューラー等の定期実行を登録したり、別件の作業中に自動実行したりしません。個別の依頼は既存の個別手順を使用します。
+
+- YouTubeの終了済み配信は1〜2週間間隔。SRTの取得を優先し、字幕がないと確認できた場合のみ音声ASRを例外的に実行します。コメントは週次判定・動画別の可変間隔（1週間〜半年）、アクセス集中と制限検知時の再試行を避けます。DNS名前解決失敗はHTTP 429/403やBot検知とは区別し、同じ取得を5秒後・15秒後の最多2回だけ再試行します。上限到達後は未確認のまま保留し、単発で定期ルーティン全体を止めません。実際の制限検知・権限不足は通常のDNS再試行の対象外です。
+- Xは既存の収集手順を維持し、3アカウント一括定期収集ツールの開発は見送ります。
+- 週1回の日英Wiki差分・国内外メディア露出調査と、月1回のWiki全記事API取得・盲点分析・動的な検索語による広域探索調査では `shizuku-wiki` スキルを必須とします。月次の品質監査も行います。
+- 今回発見したWiki候補と前回からの未判定候補は、調査周期に関係なく同じルーティン内で現行Wikiの日英・連動ページと照合し、既掲載・掲載対象外・更新提案あり・保留を根拠付きで判定します。更新提案ありは実際のWikitext差分まで作り、候補一覧だけで完了しません。ローカルAPIが失敗した場合は利用可能なブラウザの公開API等も確認します。候補の差分作成に追加承認は求めず、公開には別途承認が必要です。
+- 実施記録・次回目安・未確認項目は手順書で定めた `outputs/regular-routine/` に保存します。Wikiの調査案は `outputs/shizuku-wiki/` に保存し、Wiki公開、YouTubeコメント投稿、Gitコミット・pushは別途承認がない限り行いません。
 
 ## Fandom Wiki編集スキル
 
@@ -138,7 +150,7 @@ logs/youtube/<YYYY>/<YYYY-MM-DD_タイトル>/<動画ID>.*
 
 - 予約枠と配信中の動画は取得しません。
 - 未収録が0件ならファイルを変更せず終了します。
-- 新規配信に字幕がない場合は、`download_youtube_subtitles.py` から `transcribe_youtube.py` を実行します。動画をWAV化し、1時間超なら55分ごとに分割してspeech.cppの日本語プロファイル（`qwen3-asr-1.7b --language ja` ＋発話検出・話者分離）で処理し、時刻を補正した `<動画ID>.transcribe.txt` を保存します。従来のNemotronの話者付きASRは `--profile nemotron` で比較できます。詳細は `tools/workflows/字幕なし配信の文字起こし.md` を参照してください。
+- 新規配信ではSRTの取得を優先します。字幕一覧を正常に確認し、投稿者提供字幕と自動字幕の両方が存在しないこと（ライブチャットは除く）を確認できた場合に限り、`download_youtube_subtitles.py` から例外的に `transcribe_youtube.py` を実行します。SRT未保存・字幕取得失敗・確認不能だけではASRを実行しません。動画をWAV化し、1時間超なら55分ごとに分割してspeech.cppの日本語プロファイル（`qwen3-asr-1.7b --language ja` ＋発話検出・話者分離）で処理し、時刻を補正した `<動画ID>.transcribe.txt` を保存します。従来のNemotronの話者付きASRは `--profile nemotron` で比較できます。詳細は `tools/workflows/字幕なし配信の文字起こし.md` を参照してください。
 - 文字起こしの中間ファイルは `outputs/shizuku-transcribe/` の実行別フォルダへ置き、全区間成功・保存検証後にそのフォルダだけを削除します。モデルの出力上限時は、その区間を5分以下へ再分割して自動再試行します。失敗・中断時は保持し、動画情報等が保存済みの場合も `python tools/scripts/transcribe_youtube.py <動画ID>` で再実行します。取得済みWAVの再利用は `--resume-workdir` で対象を明示します。既存ログやモデルは削除しません。
 - 既存ファイルへ異なる内容を上書きしません。
 - ユーザーがASRの修正・再生成を明示的に依頼した場合だけ、`--replace-transcript` で旧ASRを退避し、全区間成功と変更前ハッシュの照合後にそのASRを置き換えます。YouTube提供字幕や他の一次ログは置き換えません。内容確認まで中間データを残す場合は `--keep-staging` を使い、確認後にその実行の専用フォルダだけを削除します。
@@ -148,7 +160,7 @@ logs/youtube/<YYYY>/<YYYY-MM-DD_タイトル>/<動画ID>.*
 
 ## 字幕なし配信・日本語ASRのワークフロー
 
-「字幕がない動画を文字起こしして」「この動画IDの字幕を補完して」「ローマ字の字幕を日本語で作り直して」などの依頼では、既存の `tools/scripts/transcribe_youtube.py` を使います。手順の正本は [字幕なし配信の文字起こし](tools/workflows/字幕なし配信の文字起こし.md) です。通常のログ更新で新たに見つかった字幕なし配信も、同じ処理を自動実行します。
+「字幕がない動画を文字起こしして」「この動画IDの字幕を補完して」「ローマ字の字幕を日本語で作り直して」などの依頼では、既存の `tools/scripts/transcribe_youtube.py` を使います。手順の正本は [字幕なし配信の文字起こし](tools/workflows/字幕なし配信の文字起こし.md) です。通常のログ更新でも、提供字幕が存在しないことを確認できた配信のみ同じ処理を実行します。
 
 ### 実行方法
 

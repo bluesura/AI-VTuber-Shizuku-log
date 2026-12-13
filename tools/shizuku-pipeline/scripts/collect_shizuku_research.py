@@ -265,7 +265,7 @@ def verify_output(found, workdir):
         if not lines or lines[0].split("\t") != NEW_HEADER:
             raise backfill.CollectionError(f"{path.name}: 20列ヘッダーが一致しません")
         rows = [line.split("\t") for line in lines[1:] if line]
-        if any(len(row) != 20 or row[2] != HANDLE or row[18] != "weir+fx" for row in rows):
+        if any(len(row) != 20 or row[2] != HANDLE or row[18] not in backfill.FX_SOURCE_METHODS for row in rows):
             raise backfill.CollectionError(f"{path.name}: 列数・投稿者・source_methodに不正があります")
         dates = [backfill.parse_utc(row[1]) for row in rows]
         if dates != sorted(dates, reverse=True) or len({row[0] for row in rows}) != len(rows):
@@ -278,7 +278,6 @@ def run(args):
     if backfill.RAW_X_DIR == workdir or backfill.RAW_X_DIR in workdir.parents:
         raise backfill.CollectionError("作業キャッシュをXログのフォルダ内に指定できません")
     workdir.mkdir(parents=True, exist_ok=True)
-    backfill.HANDLE = HANDLE
 
     created = load_profile(workdir)
     if args.profile_only:
@@ -302,13 +301,12 @@ def run(args):
     collect_recent_replies(workdir, since, until, headers, searched)
     found = discoveries(workdir, windows)
 
-    known, _ = backfill.inventory()
+    known, _ = backfill.inventory(HANDLE)
     collect_args = argparse.Namespace(workdir=workdir)
-    backfill.collect(collect_args, known, found)
-    known, _ = backfill.inventory()
+    backfill.collect(collect_args, known, found, handle=HANDLE)
+    known, _ = backfill.inventory(HANDLE)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    backfill.destination = annual_destination
-    backfill.merge(collect_args, known)
+    backfill.merge(collect_args, known, handle=HANDLE)
 
     state, unresolved = verify_output(found, workdir)
     added = [event["row"] for event in backfill.read_journal(workdir / "fx.jsonl")

@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import Mock
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
@@ -88,6 +89,47 @@ class YoutubeAccessGuardTest(unittest.TestCase):
         self.assertIn("--limit-rate", flags)
         self.assertIn("--sleep-requests", flags)
         self.assertIn("--retry-sleep", flags)
+
+    def test_dns_failure_recovers_without_tripping(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            failure = subprocess.CompletedProcess(["yt-dlp"], 1, stdout="", stderr="[Errno 11001] getaddrinfo failed")
+            success = subprocess.CompletedProcess(["yt-dlp"], 0, stdout="{}", stderr="")
+            runner = Mock(side_effect=[failure, failure, success])
+            sleeps = []
+            self.assertEqual(yag.run_ytdlp_guarded(["yt-dlp"], script="test", action="read", repo_root=root,
+                                                  runner=runner, sleep_fn=sleeps.append).returncode, 0)
+            self.assertEqual(sleeps, [5.0, 15.0])
+            self.assertEqual(runner.call_count, 3)
+            self.assertIsNone(yag.read_circuit_breaker(root))
+            events = yag.summarize_status(root)["recent_events"]
+            self.assertEqual([x["dns_error"] for x in events], [True, True, False])
+
+    def test_dns_retry_stops_on_actual_rate_limit(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            runner = Mock(side_effect=[
+                subprocess.CompletedProcess([], 1, stdout="", stderr="getaddrinfo failed"),
+                subprocess.CompletedProcess([], 1, stdout="", stderr="HTTP Error 429: Too Many Requests"),
+            ])
+            sleeps = []
+            with self.assertRaises(yag.RateLimitTrippedError):
+                yag.run_ytdlp_guarded(["yt-dlp"], script="test", action="read", repo_root=root,
+                                      runner=runner, sleep_fn=sleeps.append)
+            self.assertEqual(sleeps, [5.0])
+            self.assertEqual(runner.call_count, 2)
+            self.assertTrue(yag.read_circuit_breaker(root)["tripped"])
+
+    def test_persistent_dns_is_bounded_and_not_a_rate_limit(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            runner = Mock(return_value=subprocess.CompletedProcess([], 1, stdout="", stderr="getaddrinfo failed"))
+            sleeps = []
+            result = yag.run_ytdlp_guarded(["yt-dlp"], script="test", action="read", repo_root=root,
+                                           runner=runner, sleep_fn=sleeps.append)
+            self.assertEqual(result.returncode, 1)
+            self.assertEqual(runner.call_count, 3)
+            self.assertIsNone(yag.read_circuit_breaker(root))
 
 
 if __name__ == "__main__":

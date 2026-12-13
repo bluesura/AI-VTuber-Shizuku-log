@@ -98,6 +98,37 @@ class RefreshTests(unittest.TestCase):
             self.check(fetcher=Mock(side_effect=RuntimeError("network failure")))
         self.assertEqual(self.target.read_bytes(), before)
 
+    def test_dns_retry_recovers(self):
+        failure = RuntimeError("[Errno 11001] getaddrinfo failed")
+        fetch = Mock(side_effect=[failure, self.info("新しいコメント")])
+        sleeps = []
+        result = self.check(fetcher=fetch, sleep_fn=sleeps.append)
+        self.assertEqual(result["status"], "needs_generation")
+        self.assertEqual(sleeps, [5.0])
+        self.assertEqual(fetch.call_count, 2)
+        self.assertIsNone(module.yag.read_circuit_breaker(self.repo))
+
+    def test_persistent_dns_preserves_comments(self):
+        before = self.target.read_bytes()
+        fetch = Mock(side_effect=RuntimeError("getaddrinfo failed"))
+        sleeps = []
+        with self.assertRaises(RuntimeError):
+            self.check(fetcher=fetch, sleep_fn=sleeps.append)
+        self.assertEqual(fetch.call_count, 3)
+        self.assertEqual(sleeps, [5.0, 15.0])
+        self.assertEqual(self.target.read_bytes(), before)
+
+    def test_rate_limit_after_dns_stops_without_second_retry(self):
+        fetch = Mock(side_effect=[RuntimeError("getaddrinfo failed"), RuntimeError("HTTP Error 403")])
+        sleeps = []
+        before = self.target.read_bytes()
+        with self.assertRaises(RuntimeError):
+            self.check(fetcher=fetch, sleep_fn=sleeps.append)
+        self.assertEqual(fetch.call_count, 2)
+        self.assertEqual(sleeps, [5.0])
+        self.assertTrue(module.yag.read_circuit_breaker(self.repo)["tripped"])
+        self.assertEqual(self.target.read_bytes(), before)
+
     def test_empty_refresh_does_not_erase_old_comments(self):
         before = self.target.read_bytes()
         with self.assertRaises(RuntimeError):

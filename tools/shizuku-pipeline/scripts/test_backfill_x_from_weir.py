@@ -1,19 +1,48 @@
 """Weirからの再開と、匿名化済み行の統合を外部通信なしで検証する。"""
 import io
 import json
+import socket
 import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
 from types import SimpleNamespace
-from unittest.mock import patch
-from urllib.error import HTTPError
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError, URLError
 
 import backfill_x_from_weir as backfill
 from s1_normalize import read_x_posts
 
 
 class BackfillTests(unittest.TestCase):
+    def test_dns_retry_does_not_consume_http_retry_budget(self):
+        failure = URLError(socket.gaierror(11001, "getaddrinfo failed"))
+        response = io.BytesIO(b'{"code": 200}')
+        response.code = 200
+        response.headers = {}
+        opener = Mock()
+        opener.open.side_effect = [failure, response]
+        with patch.object(backfill, "OPENER", opener), patch.object(backfill.time, "sleep") as sleep:
+            self.assertEqual(backfill.request_json("https://example.com")[0], 200)
+            self.assertEqual(opener.open.call_count, 2)
+            sleep.assert_called_once_with(5)
+
+    def test_dns_failure_is_bounded_and_other_connection_errors_not_retried(self):
+        opener = Mock()
+        opener.open.side_effect = URLError(socket.gaierror(11001, "getaddrinfo failed"))
+        with patch.object(backfill, "OPENER", opener), patch.object(backfill.time, "sleep") as sleep:
+            with self.assertRaises(backfill.CollectionError):
+                backfill.request_json("https://example.com")
+            self.assertEqual(opener.open.call_count, 3)
+            self.assertEqual([call.args[0] for call in sleep.call_args_list], [5, 15])
+        opener.reset_mock()
+        opener.open.side_effect = URLError("permission denied")
+        with patch.object(backfill, "OPENER", opener), patch.object(backfill.time, "sleep") as sleep:
+            with self.assertRaises(backfill.CollectionError):
+                backfill.request_json("https://example.com")
+            opener.open.assert_called_once()
+            sleep.assert_not_called()
+
     def test_stage_windows_cover_each_utc_day_once(self):
         root = Path("cache")
         baseline = {"2023-03": 1513, "2026-02": 1148}

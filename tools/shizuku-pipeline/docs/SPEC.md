@@ -141,6 +141,10 @@ repair_cards.py (引数なし=ドライラン) | --apply           # 既存カ�
 - 新旧で同じ投稿IDがあれば新形式を優先する。`RETWEET` は月別JSONLと後続の発言抽出から除外する。`--x` でXだけを再構築できる。
 - S2のX抽出パックは月別JSONLの `author` と `quote_author` を含む。取込時に `post_id` で正規化済み投稿を引き、`author` が `Shizuku_AItuber` と確認できる投稿だけをXの `quote_candidate` として受理する。他アカウントの資料は `event` や `capability` などに使える。
 
+### XログのGoogle検索補完
+
+`scripts/collect_x_from_google.py` はS0〜S5から独立した補助収集ツール。`queries` で3対象アカウントのGoogle検索URLを生成し、`--variant profile`（既定）、`status`、`unfiltered`（期間なし対照検索）、`keyword`（ドメイン＋ハンドル名の期間なし検索）を使い分ける。`collect --handle <アカウント> --variant <実際の検索式> --input <URL/ID一覧>` でFxTwitterによる確認を行う。表示候補0件は `inconclusive`（終了コード2）と記録し、検索完了や投稿不存在とみなさない。期間なし検索は `period=unfiltered` に区別する。`--apply` 指定時のみ検証済みの未収録IDを20列TSVへ追加する。Google由来の行は `source_method=google+fx` とし、Google検索の日付や検索結果本文を投稿の根拠としない。Weir/FxTwitterの名前解決失敗は同一要求を5秒・15秒の最多2回だけ再試行し、HTTP応答に対する既存の処理は変更しない。詳細は [Xログ定期収集・統合ワークフロー](../../workflows/x_collection_workflow.md) を参照。
+
 ### Xログ移行用の再構築（Phase 2）
 
 `scripts/reconstruct_x_from_fxtwitter.py` は、本流のS0〜S5から独立したローカル変換ツール。

@@ -4,6 +4,7 @@ import contextlib
 import io
 import json
 import subprocess
+import sys
 import tempfile
 import unittest
 import wave
@@ -213,20 +214,72 @@ class TranscribeTests(unittest.TestCase):
                 path.unlink()
 
     def test_downloader_automatically_transcribes_only_when_absence_is_confirmed(self):
-        for code, skip, should_call in ((0, False, True), (1, False, False), (0, True, False)):
-            with self.subTest(code=code, skip=skip), tempfile.TemporaryDirectory() as tmp:
+        cases = (
+            ({"subtitles": {}, "automatic_captions": {}}, 0, "", False, True),
+            ({"subtitles": {"live_chat": []}, "automatic_captions": {}}, 0, "", False, True),
+            ({"subtitles": {"en": [{}]}, "automatic_captions": {}}, 0, "", False, False),
+            ({"subtitles": {}, "automatic_captions": {"ja": [{}]}}, 0, "", False, False),
+            ({"subtitles": {}}, 0, "", False, False),
+            ({"subtitles": {}, "automatic_captions": None}, 0, "", False, False),
+            ({"subtitles": {}, "automatic_captions": {}}, 1, "", False, False),
+            ({"subtitles": {}, "automatic_captions": {}}, 0, "WARNING: incomplete data", False, False),
+            ({}, 0, "", True, False),
+        )
+        for tracks, code, warning, skip, should_call in cases:
+            with self.subTest(tracks=tracks, code=code, warning=warning, skip=skip), tempfile.TemporaryDirectory() as tmp:
                 args = DOWNLOADER.build_parser().parse_args(["--no-comments", "--no-chat"])
                 args.no_transcribe = skip
-                metadata = {"id": VIDEO_ID, "title": "テスト", "upload_date": "20260913"}
+                metadata = {"id": VIDEO_ID, "title": "テスト", "upload_date": "20260913", **tracks}
                 with patch.object(DOWNLOADER, "fetch_metadata", return_value=metadata), \
-                        patch.object(DOWNLOADER, "run_cmd", return_value=subprocess.CompletedProcess([], code)), \
+                        patch.object(DOWNLOADER, "run_cmd", return_value=subprocess.CompletedProcess([], code, stderr=warning)), \
                         patch.object(MODULE, "transcribe_video") as transcribe, contextlib.redirect_stdout(io.StringIO()):
-                    if code and not skip:
+                    if not should_call and not skip:
                         with self.assertRaises(RuntimeError):
                             DOWNLOADER.process_video("https://example.com", Path(tmp), args, None)
                     else:
                         self.assertTrue(DOWNLOADER.process_video("https://example.com", Path(tmp), args, None))
                     self.assertEqual(transcribe.called, should_call)
+
+    def test_downloader_preserves_existing_srt_without_asr(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            video_dir = root / "2026-09-13_テスト"
+            video_dir.mkdir()
+            subtitle = video_dir / f"{VIDEO_ID}.ja.srt"
+            subtitle.write_text("existing", encoding="utf-8")
+            metadata = {"id": VIDEO_ID, "title": "テスト", "upload_date": "20260913"}
+            args = DOWNLOADER.build_parser().parse_args(["--no-comments", "--no-chat"])
+            with patch.object(DOWNLOADER, "fetch_metadata", return_value=metadata), \
+                    patch.object(DOWNLOADER, "run_cmd", return_value=subprocess.CompletedProcess([], 0)), \
+                    patch.object(MODULE, "transcribe_video") as transcribe, contextlib.redirect_stdout(io.StringIO()):
+                self.assertTrue(DOWNLOADER.process_video("https://example.com", root, args, None))
+            transcribe.assert_not_called()
+            self.assertEqual(subtitle.read_text(encoding="utf-8"), "existing")
+
+    def test_downloader_combined_request_uses_access_guard(self):
+        cmd = ["yt-dlp", "example.com"]
+        with patch.object(DOWNLOADER.yag, "run_ytdlp_guarded", return_value=subprocess.CompletedProcess(cmd, 0)) as guarded, \
+                contextlib.redirect_stdout(io.StringIO()):
+            DOWNLOADER.run_cmd(cmd, "test", video_id=VIDEO_ID)
+        guarded.assert_called_once_with(cmd, script="download_youtube_subtitles.py",
+                                        action="fetch_subtitles_chat_comments", video_id=VIDEO_ID)
+
+    def test_downloader_stops_remaining_videos_on_rate_limit(self):
+        urls = [f"https://www.youtube.com/watch?v={VIDEO_ID}",
+                "https://www.youtube.com/watch?v=abcdefghijk"]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            argv = ["download_youtube_subtitles.py", "--outdir", str(out), *urls]
+            with patch.object(sys, "argv", argv), \
+                    patch.object(DOWNLOADER, "resolve_ytdlp", return_value=["yt-dlp"]), \
+                    patch.object(DOWNLOADER, "process_video", side_effect=DOWNLOADER.yag.RateLimitTrippedError("rate limit")) as process, \
+                    contextlib.redirect_stdout(io.StringIO()):
+                with self.assertRaises(SystemExit) as exc:
+                    DOWNLOADER.main()
+            self.assertEqual(exc.exception.code, 1)
+            self.assertEqual(process.call_count, 1)
+            failed_path = next(out.glob("downloads_*/_failed_urls.txt"))
+            self.assertEqual(failed_path.read_text(encoding="utf-8").splitlines(), urls)
 
     def test_empty_existing_transcript_is_not_overwritten(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -21,6 +21,7 @@ import io
 import json
 import os
 import re
+import socket
 import sys
 import time
 from collections import Counter
@@ -54,6 +55,7 @@ STAGE_RANGES = {
     3: ((date(2026, 1, 1), AUDIT_END),),
 }
 WEEKLY_THRESHOLD = 100
+FX_SOURCE_METHODS = {"weir+fx", "google+fx"}
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -92,7 +94,8 @@ def parse_utc(value):
     return parsed
 
 
-def inventory():
+def inventory(handle=None):
+    handle = handle or HANDLE
     known = set()
     target_dates = {}
     for path in x_log_files(RAW_X_DIR):
@@ -101,7 +104,7 @@ def inventory():
             continue
         lines = source.split("\n")
         header = lines[0].rstrip("\r").split("\t")
-        target_file = RAW_X_DIR / HANDLE in path.parents
+        target_file = RAW_X_DIR / handle in path.parents
         if target_file and header != NEW_HEADER:
             raise CollectionError(f"{path.name}: 対象TSVのヘッダーが20列仕様と一致しません")
         if not {"post_id", "URL"}.intersection(header):
@@ -116,7 +119,7 @@ def inventory():
                 raise CollectionError(f"{path.name}:{number}: TSVの列数または投稿IDが不正です")
             known.add(pid)
             if target_file:
-                if row["author"] != HANDLE:
+                if row["author"] != handle:
                     raise CollectionError(f"{path.name}:{number}: 投稿者が一致しません")
                 target_dates[pid] = parse_utc(row["date_utc"])
     return known, target_dates
@@ -166,13 +169,25 @@ def request_json(url, data=None, headers=None, record_retry=None):
     request = Request(url, data=data, headers={
         "Accept": "application/json", "User-Agent": "ShizukuArchive-X-backfill/1.0", **(headers or {})
     })
+    dns_retry_count = 0
+    dns_retry_delays = (5, 15)
     for attempt in range(8):
-        try:
-            response = OPENER.open(request, timeout=60)
-        except HTTPError as exc:
-            response = exc
-        except (URLError, TimeoutError) as exc:
-            raise CollectionError(f"通信失敗 ({type(exc).__name__}): {url}") from exc
+        while True:
+            try:
+                response = OPENER.open(request, timeout=60)
+                break
+            except HTTPError as exc:
+                response = exc
+                break
+            except (URLError, TimeoutError) as exc:
+                if (isinstance(exc, URLError) and isinstance(exc.reason, socket.gaierror)
+                        and dns_retry_count < len(dns_retry_delays)):
+                    delay = dns_retry_delays[dns_retry_count]
+                    dns_retry_count += 1
+                    print(f"DNS名前解決失敗: {delay}秒後に再試行 ({dns_retry_count}/2)", flush=True)
+                    time.sleep(delay)
+                    continue
+                raise CollectionError(f"通信失敗 ({type(exc).__name__}): {url}") from exc
         with response:
             status = response.code
             try:
@@ -380,7 +395,8 @@ def reply_relation(tweet):
     return post_id(tweet.get("replying_to_status")), parent or ""
 
 
-def complete_reply(pid, parent_id, parent_name, search_parent, calls):
+def complete_reply(pid, parent_id, parent_name, search_parent, calls, handle=None):
+    handle = handle or HANDLE
     for endpoint in ("thread", "conversation"):
         payload = fx_request(endpoint, pid, calls)
         if payload is None:
@@ -389,7 +405,7 @@ def complete_reply(pid, parent_id, parent_name, search_parent, calls):
         statuses = {post_id(item.get("id")): item for item in items
                     if isinstance(item, dict) and item.get("type") == "status"}
         focal = statuses.get(pid)
-        if focal and screen_name(focal).lower() == HANDLE.lower():
+        if focal and screen_name(focal).lower() == handle.lower():
             found_id, found_name = reply_relation(focal)
             if not parent_id or not found_id or found_id == parent_id:
                 parent_id = parent_id or found_id
@@ -405,12 +421,17 @@ def complete_reply(pid, parent_id, parent_name, search_parent, calls):
     return parent_id, parent_name
 
 
-def build_row(pid, discovered, hint, tweet, whitelist, calls):
+def build_row(pid, discovered, hint, tweet, whitelist, calls, handle=None, source_method="weir+fx"):
+    handle = handle or HANDLE
+    if source_method not in FX_SOURCE_METHODS:
+        raise UnverifiedPost("未定義の取得経路です")
+    if source_method == "weir+fx" and discovered is None:
+        raise UnverifiedPost("Weirの発見時の投稿日時がありません")
     created_timestamp = tweet.get("created_timestamp")
     if type(created_timestamp) is not int:
         raise UnverifiedPost("投稿日時がありません")
     created = datetime.fromtimestamp(created_timestamp, timezone.utc)
-    if int(discovered.timestamp()) != created_timestamp:
+    if discovered is not None and int(discovered.timestamp()) != created_timestamp:
         raise UnverifiedPost("Weirと投稿日時が一致しません")
     successful_call = next((call for call in calls if call.get("http") == 200 and call.get("code") == 200), calls[0])
     snapshot = successful_call["at_jst"][:10]
@@ -430,7 +451,7 @@ def build_row(pid, discovered, hint, tweet, whitelist, calls):
     search_parent = hint.get("parent", "")
     is_reply = bool(parent_id or parent_name or search_parent)
     if is_reply and not (parent_id and parent_name):
-        parent_id, parent_name = complete_reply(pid, parent_id, parent_name, search_parent, calls)
+        parent_id, parent_name = complete_reply(pid, parent_id, parent_name, search_parent, calls, handle)
     if quote_id or hint.get("quote"):
         kind = "QUOTE_RETWEET"
     elif is_reply:
@@ -450,11 +471,11 @@ def build_row(pid, discovered, hint, tweet, whitelist, calls):
         flags.append("short_url")
     media = [anonymize_text(url, whitelist) for url in extract_fx_media(tweet)]
     row = [
-        pid, created.isoformat(timespec="milliseconds").replace("+00:00", "Z"), HANDLE, kind,
+        pid, created.isoformat(timespec="milliseconds").replace("+00:00", "Z"), handle, kind,
         text, " ".join(urls), quote_id, anonymize_handle(quote_name, whitelist), quote_text,
         parent_id, anonymize_handle(parent_name, whitelist),
         " ".join(url for url in media if urlsplit(url).scheme in {"http", "https"}),
-        *metrics, snapshot, snapshot if any(metrics) else "", "weir+fx", "|".join(flags),
+        *metrics, snapshot, snapshot if any(metrics) else "", source_method, "|".join(flags),
     ]
     return [sanitize_cell(cell) for cell in row]
 
@@ -472,14 +493,19 @@ def discoveries(pages):
     return found
 
 
-def collect(args, known, found=None):
+def collect(args, known, found=None, *, handle=None, source_method="weir+fx", retry_unavailable=False):
+    handle = handle or HANDLE
+    if source_method not in FX_SOURCE_METHODS:
+        raise CollectionError("未定義の取得経路です")
     if found is None:
         found = discoveries(read_journal(args.workdir / "weir.jsonl"))
     path = args.workdir / "fx.jsonl"
-    done = {event["id"] for event in read_journal(path) if event["state"] != "error"}
-    pending = sorted(found.keys() - known - done, key=lambda pid: found[pid][0])
+    states = {event["id"]: event["state"] for event in read_journal(path)}
+    retryable = {"error", "unavailable"} if retry_unavailable else {"error"}
+    done = {pid for pid, state in states.items() if state not in retryable}
+    pending = sorted(found.keys() - known - done, key=lambda pid: (found[pid][0] is None, found[pid][0], pid))
     whitelist = load_whitelist()
-    if HANDLE.lower() not in whitelist:
+    if handle.lower() not in whitelist:
         raise CollectionError("X匿名化ホワイトリストを確認できません")
     for index, pid in enumerate(pending, 1):
         created, hint = found[pid]
@@ -492,10 +518,12 @@ def collect(args, known, found=None):
             elif tweet.get("reposted_by") or str(tweet.get("type", "")).upper() == "RETWEET":
                 event["state"] = "retweet"
             elif (tweet.get("type") != "status" or tweet.get("provider") != "twitter"
-                  or post_id(tweet.get("id")) != pid or screen_name(tweet).lower() != HANDLE.lower()):
+                  or post_id(tweet.get("id")) != pid or screen_name(tweet).lower() != handle.lower()):
                 event["state"] = "identity_mismatch"
+            elif (tweet.get("author") or {}).get("protected") is True:
+                event["state"] = "protected"
             else:
-                event["row"] = build_row(pid, created, hint, tweet, whitelist, event["calls"])
+                event["row"] = build_row(pid, created, hint, tweet, whitelist, event["calls"], handle, source_method)
                 event["state"] = "ready"
                 missing = []
                 if event["row"][9] and not event["row"][10]:
@@ -519,31 +547,34 @@ def collect(args, known, found=None):
         time.sleep(0.4)
 
 
-def destination(created):
+def destination(created, handle=None):
+    handle = handle or HANDLE
     year = created.year
-    if year == 2026:
+    if handle == SHIZUKU_X_HANDLE and year == 2026:
         name = "202601-05.txt" if created.month <= 5 else "202606-12.txt"
     else:
         name = f"{year}.txt"
-    return RAW_X_DIR / HANDLE / name
+    return RAW_X_DIR / handle / name
 
 
-def merge(args, known):
+def merge(args, known, *, handle=None, only_ids=None):
+    handle = handle or HANDLE
     grouped = {}
     whitelist = load_whitelist()
     for event in read_journal(args.workdir / "fx.jsonl"):
-        if event["state"] != "ready" or event["id"] in known:
+        if (event["state"] != "ready" or event["id"] in known
+                or (only_ids is not None and event["id"] not in only_ids)):
             continue
         cells = event["row"]
         if (len(cells) != len(NEW_HEADER) or cells[0] != event["id"] or not post_id(cells[0])
-                or cells[2] != HANDLE or cells[3] not in {"CONTEXT_TWEET", "QUOTE_RETWEET", "REPLY"}
-                or cells[18] != "weir+fx" or any(re.search(r"[\t\r\n]", cell) for cell in cells)):
+                or cells[2] != handle or cells[3] not in {"CONTEXT_TWEET", "QUOTE_RETWEET", "REPLY"}
+                or cells[18] not in FX_SOURCE_METHODS or any(re.search(r"[\t\r\n]", cell) for cell in cells)):
             raise CollectionError(f"{event['id']}: 追加行がTSVの仕様と一致しません")
         if (any(anonymize_handle(cells[i], whitelist) != cells[i] for i in (7, 10))
                 or (cells[8] and cells[7].lower() not in whitelist)):
             raise CollectionError(f"{event['id']}: 引用先・返信先の匿名化を確認できません")
         created = parse_utc(cells[1]).astimezone(JST)
-        grouped.setdefault(destination(created), []).append(cells)
+        grouped.setdefault(destination(created, handle), []).append(cells)
         known.add(event["id"])
 
     plans = {}
@@ -562,13 +593,14 @@ def merge(args, known):
         lines.sort(key=lambda line: parse_utc(line.split("\t", 2)[1]), reverse=True)
         checked = set()
         for row in csv.reader(lines, delimiter="\t", strict=True):
-            if len(row) != len(NEW_HEADER) or not post_id(row[0]) or row[0] in checked or row[2] != HANDLE:
+            if len(row) != len(NEW_HEADER) or not post_id(row[0]) or row[0] in checked or row[2] != handle:
                 raise CollectionError(f"{path.name}: マージ結果の列数、投稿IDまたは投稿者が不正です")
             checked.add(row[0])
         after = ("\t".join(NEW_HEADER) + "\n" + "\n".join(lines) + "\n").encode("utf-8")
         plans[path] = before, after
 
     for path, (before, after) in plans.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
         with NamedTemporaryFile(dir=path.parent, delete=False) as stream:
             temp = Path(stream.name)
             stream.write(after)

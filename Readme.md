@@ -53,15 +53,16 @@ Readme.md                       利用者向けの入口（本書）
 
 | 作業 | 入口 |
 |---|---|
+| 定期ルーティンを手動で実行する | [しずくアーカイブの定期ルーティン](tools/workflows/regular_update_routine.md)（ユーザーが明示的に依頼したときだけ実施） |
 | 終了済みの未収録配信を追加する | 下記「ログの更新」 |
 | 収録済み動画のコメントを慎重なペースで一括更新する | `python tools/scripts/refresh_youtube_comments.py --apply`（既定はドライラン・ランダム待機・429検知で停止） |
-| 未収録の X 投稿をアカウント別に追加する | [Xログの収集・統合手順](tools/workflows/x_collection_workflow.md) |
+| 未収録の X 投稿をアカウント別に追加する | [Xログの収集・統合手順](tools/workflows/x_collection_workflow.md)（Weir＋Google検索による照合＋FxTwitter） |
 | 字幕の補完・日本語ASRの再生成 | [字幕なし配信の文字起こし](tools/workflows/字幕なし配信の文字起こし.md) |
 | 既存字幕と比較するNemotron文字起こし | [比較用の一括処理](tools/workflows/字幕なし配信の文字起こし.md#既存字幕と比較するnemotron文字起こし) |
 | 配信ログを整理・分析する | [分析ワークフロー](tools/prompts/shizuku_analysis/analysis_workflow_guide.md) |
 | 動画内の発言欄・焼き付きチャットをOCRする | [Visual Chat-Timeline Sync](tools/workflows/Visual%20Chat-Timeline%20Syncの手順書.md) · [画面OCRの進行チェックリスト](tools/workflows/screen_ocr_progress.md) |
 | LLMで統合ログ・タイムスタンプを作る | [ログ整形の手順書](tools/workflows/youtube_log_prompt_v-divの手順書.md) |
-| YouTubeコメント用の目次を作る | [タイムスタンプ作成スキル](tools/skills/youtube_timestamp_comment_skill/README.md)。既存目次の充実度を確認→不足時にコメント再取得→必要な案を生成→ユーザーが手動投稿→公開コメントを再収録。YouTubeとWikiの一覧照合は別作業 |
+| YouTubeコメント用の目次を作る | [タイムスタンプ作成スキル](tools/skills/youtube-timestamp-comment/README.md)。既存目次の充実度を確認→不足時にコメント再取得→必要な案を生成→ユーザーが手動投稿→公開コメントを再収録。YouTubeとWikiの一覧照合は別作業 |
 | Wiki記事を調査・提案・公開する | 下記「Fandom Wikiの編集」 |
 | 半自動パイプラインでWiki候補を作る | [パイプラインのマニュアル](tools/shizuku-pipeline/MANUAL.md) |
 | ペルソナを更新する | [分析プロンプト](persona/99_prompts/analysis_prompt.md) |
@@ -78,7 +79,7 @@ python tools/scripts/update_shizuku_logs.py --apply
 
 予約枠と配信中の動画は対象外です。保存先は `logs/youtube/<年>/<日付_タイトル>/` で、既存の動画IDは重複取得しません。
 
-新規配信に字幕がなければ、日本語ASRを実行します。既定はspeech.cppのQwen3-ASRを日本語指定で使い、1時間を超える音声は55分ごとに分割して、時刻を補正した文字起こしを結合します。yt-dlpに加え、ffmpegとspeech.cppが必要です。
+新規配信はまずYouTube提供字幕のSRT取得を優先します。字幕一覧を正常に確認でき、利用可能な字幕が存在しない場合に限り、例外的に日本語ASRを実行します。未取得・取得失敗だけでは文字起こししません。既定はspeech.cppのQwen3-ASRを日本語指定で使い、1時間を超える音声は55分ごとに分割して、時刻を補正した文字起こしを結合します。yt-dlpに加え、ffmpegとspeech.cppが必要です。
 
 ```powershell
 # 収録済み動画の字幕を補完する

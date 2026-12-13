@@ -71,6 +71,7 @@
 - `fxtwitter`: FxTwitter API（`status` / `thread` 等）を主経路として新規取得したもの
 - `weir_search` / `weir_replies` / `weir_monitor`: Weir API / MCP（`search_x`、`get_x_user_replies`、`Monitors` 等）により取得したもの
 - `weir+fx`: Weir で `post_id` を発見・照合し、FxTwitter（`status` / `thread`）で本文・引用・返信先を補完したもの
+- `google+fx`: Google検索で発見した投稿IDについて、FxTwitter（`status` / `thread`）で投稿者・日時・本文等を確認したもの。検索結果の断片は本文にしない
 - `web_dom+fx+fx_thread`: 上記に加え、`thread` または `conversation` で返信先を補完したもの
 
 ### `quality_flags`（`｜` 区切り・正常時は空欄）
@@ -87,7 +88,8 @@
 
 ## 5. 収集ルールと単純リポスト（`RETWEET`）の扱い
 
-- **2段階収集の原則**: FxTwitter の `statuses` や `search` は過去ログ・返信の網羅取得に適さないため（2026年11月検証で返信取得率0.1%、検索は503）、「**Web手動スクロールまたは Weir（`search_x` / `Monitors` / REST API）で `post_id` を発見する**」段階と「**`post_id` を FxTwitter `status`（親欠損時は `thread`）または Weir で確定取得し、ローカルで匿名化・整形する**」段階を分離する。大量の一括取得や既存 `raw_text.facets` パイプラインへの投入では FxTwitter を優先し、Weir のクレジットを温存する。
+- **2段階収集の原則**: FxTwitter の `statuses` や `search` は過去ログ・返信の網羅取得に適さないため（2026年11月検証で返信取得率0.1%、検索は503）、「**Web手動スクロール、Weir（`search_x` / `Monitors` / REST API）、またはGoogle検索で `post_id` を発見する**」段階と「**`post_id` を FxTwitter `status`（親欠損時は `thread`）または Weir で確定取得し、ローカルで匿名化・整形する**」段階を分離する。大量の一括取得や既存 `raw_text.facets` パイプラインへの投入では FxTwitter を優先し、Weir のクレジットを温存する。
+- **Googleによる補完**: 定期更新では3対象アカウントの過去1週間、週次では過去1か月を追加確認し、指定期間の欠落調査では旧 `twitter.com` も対象にする。Googleの検索期間は投稿日時の証明にはならず、投稿者・ID・日時はFxTwitterで確認する。検索結果が0件でも投稿の不存在を確定しない。検索できなかった場合と検索確認済み0件を区別する。異なる発見経路で同じIDを得てもTSVは1行のままとし、照合結果をGit管理外の収集履歴に記録する。
 - **単純リポスト（`RETWEET`）の扱い**: 検索画面やタイムライン取得では、本人が他人の投稿を単純RTしたものも混入する。FxTwitter で該当IDを取得すると元投稿者の発言として返るため、**原則として収集対象から除外**する。記録する必要がある場合も `type=RETWEET` を明示し、パイプライン（`s1_normalize.py`）側でしずく本人の発言・名言抽出から自動除外する。
 - **周辺アカウントの収集方針**:
   - `@Shizuku_AItuber`（本体）に加え、仕様変更・障害・運営経緯の一次根拠として **`@cumulo_autumn`（あき先生）** を継続収集対象とする。

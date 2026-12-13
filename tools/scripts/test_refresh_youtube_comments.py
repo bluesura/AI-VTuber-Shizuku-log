@@ -118,6 +118,24 @@ class RefreshYoutubeCommentsTest(unittest.TestCase):
             self.assertEqual(summary["stop_reason"], "rate_limit_detected")
             self.assertEqual(summary["error_count"], 1)
 
+    def test_one_exhausted_dns_failure_does_not_stop_next_video(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = self._make_repo(Path(tmp))
+            called = []
+
+            def fake_refresh(_repo: Path, vid: str) -> dict:
+                called.append(vid)
+                if len(called) == 1:
+                    raise RuntimeError("[Errno 11001] getaddrinfo failed")
+                return {"video_id": vid, "file_changed": False, "comments_count": 1}
+
+            summary = ryc.run_batch(repo, apply=True, sleep_fn=lambda _: None,
+                                    refresh_fn=fake_refresh)
+            self.assertEqual(len(called), 3)
+            self.assertFalse(summary["stopped_early"])
+            self.assertEqual(summary["results"][0]["status"], "dns_error")
+            self.assertEqual(summary["unchanged_count"], 2)
+
     def test_is_recently_refreshed_respects_elapsed_hours(self) -> None:
         now = dt.datetime(2026, 11, 30, 12, 0, tzinfo=ryc.JST)
         state = {

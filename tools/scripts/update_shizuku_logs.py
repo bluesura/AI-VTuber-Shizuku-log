@@ -160,32 +160,9 @@ def fetch_streams(channel_url: str, playlist_end: int | None = 20) -> list[Strea
         command += ["--playlist-end", str(playlist_end)]
     command.append(channel_url)
 
-    with yag.acquire_youtube_lock("update_shizuku_logs.py"):
-        result = subprocess.run(
-            command,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            timeout=180,
-        )
-    combined = f"{result.stderr or ''}\n{result.stdout or ''}"
-    rate_limited = yag.detect_rate_limit(combined)
-    yag.append_access_log({
-        "script": "update_shizuku_logs.py",
-        "action": "fetch_streams",
-        "video_id": None,
-        "returncode": result.returncode,
-        "status_code": yag.extract_http_status(combined),
-        "rate_limited": rate_limited,
-    })
-    if rate_limited:
-        yag.trip_circuit_breaker(
-            script="update_shizuku_logs.py",
-            reason="チャンネル配信一覧取得中にレート制限またはBot検知を検出しました。",
-            status_code=yag.extract_http_status(combined),
-        )
-        raise yag.RateLimitTrippedError("YouTubeのレート制限/Bot検知を検出したため停止しました。")
+    result = yag.run_ytdlp_guarded(command, script="update_shizuku_logs.py",
+                                   action="fetch_streams", timeout=180,
+                                   runner=subprocess.run)
     if result.returncode != 0:
         detail = (result.stderr or result.stdout or "不明なエラー").strip()
         raise RuntimeError(f"YouTube配信一覧を取得できませんでした:\n{detail}")

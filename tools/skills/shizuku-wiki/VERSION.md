@@ -1,3 +1,13 @@
+# v3.3.6
+
+- `scripts/fetch_wiki_pages.py` の複数タイトル一括取得で、MediaWiki APIが単一ページにのみ許容する `rvlimit=1` を送っていた問題（`invalidparammix`）を修正。単一ページの場合だけ指定し、複数ページでは既定の最新リビジョン取得を使用する。
+- 複数タイトルと単一タイトルが混在するバッチの回帰テストを追加。2026-12-13、実APIの `--all --no-redirects` で全28ページ・Wikitext28件の取得および未取得0件を確認。
+
+# v3.3.5
+
+- `SKILL.md` §0 と `references/page-media-coverage.md` §0 に、定期ルーティンでは発見・現行日英Wikiの照合・採否・具体的差分案まで同じ回に実施する規約を追加。公開承認は維持。
+- ローカルAPIが接続できない場合にブラウザの公開MediaWiki API等による読み取りを確認する手順を追加。同一記事の別媒体URL・記事IDも照合する。
+
 # v3.3.4
 
 - `scripts/update_videos_streams.py` の `edit_page` ペイロードに `nocreate="1"` を追加し、既存ページ更新時の意図しない新規作成を防止。

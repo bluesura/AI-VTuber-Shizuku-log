@@ -373,11 +373,11 @@ def parse_duration_string(text: str | None):
     return total
 
 
-def run_cmd(cmd: list[str], label: str) -> subprocess.CompletedProcess:
+def run_cmd(cmd: list[str], label: str, *, video_id: str | None = None) -> subprocess.CompletedProcess:
     print(f"\n  ▶ {label}")
-    result = subprocess.run(
-        cmd, capture_output=True, text=True,
-        encoding="utf-8", errors="replace",
+    result = yag.run_ytdlp_guarded(
+        cmd, script="download_youtube_subtitles.py",
+        action="fetch_subtitles_chat_comments", video_id=video_id,
     )
     if result.returncode != 0:
         stderr = (result.stderr or "").strip()
@@ -741,6 +741,19 @@ def fetch_metadata(url: str) -> dict | None:
         return None
 
 
+def subtitle_availability(info: dict) -> str:
+    """音声ASRの判断用。字幕一覧の欠落は「なし」ではなく「不明」。"""
+    tracks = [info.get("subtitles"), info.get("automatic_captions")]
+    # 言語指定によって未取得となった字幕も含め、ライブチャット以外の
+    # トラックが一覧にあれば音声をダウンロードしない。
+    if any(isinstance(group, dict) and any(lang != "live_chat" for lang in group)
+           for group in tracks):
+        return "present"
+    if not all(isinstance(group, dict) for group in tracks):
+        return "unknown"
+    return "absent"
+
+
 def process_video(url: str, session_dir: Path, args, anon: Anonymizer) -> bool:
     sep = "─" * 55
 
@@ -817,12 +830,11 @@ def process_video(url: str, session_dir: Path, args, anon: Anonymizer) -> bool:
             combined_cmd += ["--extractor-args", f"youtube:max_comments={args.max_comments}"]
     combined_cmd += [url]
 
-    yag.assert_not_tripped()
-    with yag.acquire_youtube_lock("download_youtube_subtitles.py"):
-        subtitle_result = run_cmd(
-            combined_cmd,
-            f"字幕・ライブチャット・コメントのダウンロード（{sub_langs}）",
-        )
+    subtitle_result = run_cmd(
+        combined_cmd,
+        f"字幕・ライブチャット・コメントのダウンロード（{sub_langs}）",
+        video_id=video_id,
+    )
 
     vtt_files = sorted(video_dir.glob(f"{glob_escape(base_name)}.*.vtt"))
     if vtt_files:
@@ -880,12 +892,17 @@ def process_video(url: str, session_dir: Path, args, anon: Anonymizer) -> bool:
         else:
             print("    [WARN] info.json が見つからないためコメント抽出をスキップ")
 
-    # ── 5. 字幕のない配信の文字起こし ──────────────────────
+    # ── 5. 字幕が存在しないと確認できた配信のみ文字起こし ──
     from transcribe_youtube import has_subtitles, transcribe_video
     if not args.no_transcribe and not has_subtitles(video_dir, video_id):
-        # 通信エラー等による未取得を「字幕なし」と誤判定しない。
-        if subtitle_result.returncode != 0:
-            raise RuntimeError("字幕取得に失敗したため、字幕の有無を確定できません。再取得してください。")
+        # 正常終了しただけでは字幕不存在の根拠にならない。
+        if subtitle_result.returncode != 0 or (subtitle_result.stderr or "").strip():
+            raise RuntimeError("字幕取得に失敗または警告があり、字幕の有無を確定できません。再確認してください。")
+        availability = subtitle_availability(info)
+        if availability == "present":
+            raise RuntimeError("字幕トラックが存在しますが取得できていません。ASRを行わず字幕を再確認してください。")
+        if availability == "unknown":
+            raise RuntimeError("字幕一覧を確定できません。ASRを行わず字幕の有無を再確認してください。")
         transcribe_video(video_dir, video_id)
 
     # ── 6. 完了サマリ ─────────────────────────────────────
@@ -1031,6 +1048,7 @@ def main():
     success = 0
     failed: list[str] = []
     interrupted = False
+    rate_limited = False
 
     for i, url in enumerate(urls, 1):
         print(f"\n\n{'━'*55}")
@@ -1043,6 +1061,11 @@ def main():
         except KeyboardInterrupt:
             print("\n  [INFO] ユーザーによる中断を検知しました。")
             interrupted = True
+            failed.extend(urls[i - 1:])
+            break
+        except yag.RateLimitTrippedError as e:
+            print(f"\n  [WARN] {e}")
+            rate_limited = True
             failed.extend(urls[i - 1:])
             break
         except Exception as e:
@@ -1063,8 +1086,11 @@ def main():
     print(f"  完了: {success}/{len(urls)} 件成功")
     if failed:
         print(f"  失敗: {len(dedupe(failed))} 件 → {session_dir / '_failed_urls.txt'}")
-        print(f"        再実行: python {Path(sys.argv[0]).name} "
-              f"--file \"{session_dir / '_failed_urls.txt'}\"")
+        if rate_limited:
+            print("        アクセス制限による停止中です。直ちに再実行せず、アクセスガードの状態を確認してください。")
+        else:
+            print(f"        再実行: python {Path(sys.argv[0]).name} "
+                  f"--file \"{session_dir / '_failed_urls.txt'}\"")
     print(f"  保存先: {session_dir.resolve()}")
     print(f"{'='*55}\n")
 

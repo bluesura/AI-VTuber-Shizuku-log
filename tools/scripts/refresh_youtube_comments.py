@@ -26,6 +26,7 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 import check_youtube_timestamps as cyt  # noqa: E402
+import youtube_access_guard as yag  # noqa: E402
 
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -247,10 +248,12 @@ def run_batch(
             err_msg = str(exc)
             summary["error_count"] += 1
             consecutive_errors += 1
-            rate_limited = is_rate_limit_error(err_msg)
+            rate_limited = isinstance(exc, yag.RateLimitTrippedError) or is_rate_limit_error(err_msg)
+            dns_error = not rate_limited and yag.detect_dns_error(err_msg)
+            failure_status = "rate_limited" if rate_limited else "dns_error" if dns_error else "error"
             state["videos"][vid] = {
                 "last_refreshed_at": now_jst_iso(),
-                "last_status": "rate_limited" if rate_limited else "error",
+                "last_status": failure_status,
                 "error": err_msg,
                 "folder": item["folder"],
             }
@@ -258,13 +261,13 @@ def run_batch(
             summary["results"].append(
                 {
                     "video_id": vid,
-                    "status": "rate_limited" if rate_limited else "error",
+                    "status": failure_status,
                     "error": err_msg,
                 }
             )
             print(f"  -> ERROR: {err_msg}", file=sys.stderr, flush=True)
 
-            if rate_limited and not continue_on_rate_limit:
+            if rate_limited and (not continue_on_rate_limit or isinstance(exc, yag.RateLimitTrippedError)):
                 summary["stopped_early"] = True
                 summary["stop_reason"] = "rate_limit_detected"
                 break

@@ -13,6 +13,7 @@ import hashlib
 import json
 import re
 import tempfile
+import time
 import unicodedata
 from pathlib import Path
 from types import SimpleNamespace
@@ -67,7 +68,7 @@ def fetch_comments(video_id: str) -> dict:
             pass
 
         def warning(self, message):
-            if re.search(r"comment|incomplete|HTTP Error 429", message, re.I):
+            if re.search(r"comment|incomplete", message, re.I) or yag.detect_rate_limit(message) or yag.detect_dns_error(message):
                 self.problems.append(message)
 
         def error(self, message):
@@ -81,6 +82,10 @@ def fetch_comments(video_id: str) -> dict:
         info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False)
         ydl.post_extract(info)
     if logger.problems:
+        if any(yag.detect_rate_limit(problem) for problem in logger.problems):
+            raise RuntimeError("コメント取得でレート制限またはBot検知 (rate limit) を確認。旧ファイルは保持します。")
+        if all(yag.detect_dns_error(problem) for problem in logger.problems):
+            raise RuntimeError("コメント取得でDNS名前解決失敗 (getaddrinfo failed)。旧ファイルは保持します。")
         raise RuntimeError("コメント取得に警告・エラーがあり、完全な取得を確認できません。旧ファイルは保持します。")
     if not info or info.get("id") != video_id or not isinstance(info.get("comments"), list):
         raise RuntimeError("公開コメントの取得結果を確認できません。旧ファイルは保持します。")
@@ -88,7 +93,7 @@ def fetch_comments(video_id: str) -> dict:
 
 
 def check_video(repo: Path, video_id: str, *, refresh=False, check_only=False,
-                fetcher=fetch_comments) -> dict:
+                fetcher=fetch_comments, sleep_fn=time.sleep) -> dict:
     target, title = find_video(repo, video_id)
     before = target.read_bytes() if target.exists() else None
     old_text = before.decode("utf-8-sig") if before is not None else ""
@@ -100,36 +105,35 @@ def check_video(repo: Path, video_id: str, *, refresh=False, check_only=False,
     if check_only:
         return {**result, "status": "refresh_required", "generate": False}
 
-    yag.assert_not_tripped()
-    try:
-        with yag.acquire_youtube_lock("check_youtube_timestamps.py"):
-            info = fetcher(video_id)
-        yag.append_access_log({
-            "script": "check_youtube_timestamps.py",
-            "action": "fetch_comments",
-            "video_id": video_id,
-            "returncode": 0,
-            "rate_limited": False,
-        })
-    except Exception as exc:
-        msg = str(exc)
-        rate_limited = yag.detect_rate_limit(msg)
-        yag.append_access_log({
-            "script": "check_youtube_timestamps.py",
-            "action": "fetch_comments",
-            "video_id": video_id,
-            "returncode": 1,
-            "status_code": yag.extract_http_status(msg),
-            "rate_limited": rate_limited,
-        })
-        if rate_limited:
-            yag.trip_circuit_breaker(
-                script="check_youtube_timestamps.py",
-                reason="コメント取得中にレート制限またはBot検知を検出しました。",
-                video_id=video_id,
-                status_code=yag.extract_http_status(msg),
-            )
-        raise
+    yag.assert_not_tripped(repo)
+    with yag.acquire_youtube_lock("check_youtube_timestamps.py", repo_root=repo):
+        for attempt in range(len(yag.DNS_RETRY_DELAYS) + 1):
+            yag.assert_not_tripped(repo)
+            try:
+                info = fetcher(video_id)
+            except Exception as exc:
+                msg = str(exc)
+                rate_limited = yag.detect_rate_limit(msg)
+                dns_error = yag.detect_dns_error(msg)
+                delay = yag.DNS_RETRY_DELAYS[attempt] if dns_error and attempt < len(yag.DNS_RETRY_DELAYS) else None
+                yag.append_access_log({
+                    "script": "check_youtube_timestamps.py", "action": "fetch_comments", "video_id": video_id,
+                    "returncode": 1, "status_code": yag.extract_http_status(msg), "rate_limited": rate_limited,
+                    "dns_error": dns_error, "attempt": attempt + 1, "dns_retry_delay_sec": delay,
+                }, repo_root=repo)
+                if rate_limited:
+                    yag.trip_circuit_breaker(script="check_youtube_timestamps.py",
+                                             reason="コメント取得中にレート制限またはBot検知を検出しました。",
+                                             video_id=video_id, status_code=yag.extract_http_status(msg), repo_root=repo)
+                if delay is None:
+                    raise
+                print(f"DNS名前解決失敗: {delay:g}秒後にコメントを再取得します。", flush=True)
+                sleep_fn(delay)
+                continue
+            yag.append_access_log({"script": "check_youtube_timestamps.py", "action": "fetch_comments",
+                                   "video_id": video_id, "returncode": 0, "rate_limited": False,
+                                   "dns_error": False, "attempt": attempt + 1}, repo_root=repo)
+            break
     comments = info.get("comments")
     if info.get("id") != video_id or not isinstance(comments, list):
         raise RuntimeError("取得結果が対象動画のコメントではありません。")

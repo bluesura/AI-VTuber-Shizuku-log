@@ -13,7 +13,9 @@ import gzip
 import hashlib
 import json
 import re
+import socket
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -109,12 +111,22 @@ def _default_get_json(url: str, timeout: int = 45) -> dict[str, Any]:
         method="GET",
     )
     try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            raw = _decode_response_bytes(
-                response.read(),
-                response.headers.get("Content-Encoding") if response.headers else None,
-            )
-            payload = json.loads(raw.decode("utf-8"))
+        for attempt, delay in enumerate((5, 15, None), 1):
+            try:
+                with urllib.request.urlopen(request, timeout=timeout) as response:
+                    raw = _decode_response_bytes(
+                        response.read(),
+                        response.headers.get("Content-Encoding") if response.headers else None,
+                    )
+                    payload = json.loads(raw.decode("utf-8"))
+                break
+            except urllib.error.HTTPError:
+                raise  # 403/429等は名前解決障害とは別。従来どおり即時停止。
+            except urllib.error.URLError as exc:
+                if not isinstance(exc.reason, socket.gaierror) or delay is None:
+                    raise
+                print(f"Fandom API DNS名前解決失敗: {delay}秒後に再試行 ({attempt}/2)", file=sys.stderr)
+                time.sleep(delay)
     except urllib.error.HTTPError as exc:
         hint = ""
         if exc.code == 403:
@@ -203,9 +215,12 @@ def fetch_pages_by_titles(
             "prop": "revisions",
             "rvprop": "ids|timestamp|content",
             "rvslots": "main",
-            "rvlimit": "1",
             "titles": "|".join(batch),
         }
+        # MediaWiki は複数ページを指定したクエリでの rvlimit を拒否する。
+        # 複数ページでは省略すると各ページの最新リビジョンが返る。
+        if len(batch) == 1:
+            params["rvlimit"] = "1"
         if redirects:
             params["redirects"] = "1"
         if maxlag > 0:

@@ -327,6 +327,61 @@ python tools/shizuku-pipeline/scripts/backfill_x_from_weir.py audit-summary
 * **Junie Lite へ大量取得を直接投げない**: 軽量モデル・ステップ数制約のある環境では、MCP ツール呼び出しだけで数百件のタイムライン取得や TSV 全件照合を連続実行させるとコンテキスト肥大や途中抜けが起きやすくなります。定常収集・全件突合の実処理は Python スクリプト（REST API ＋ FxTwitter）に任せ、AI エージェントにはスクリプトの保守と結果の検証を任せてください。
 * **API キー管理**: `WEIR_API_KEY` は Windows のユーザー環境変数等で管理し、リポジトリ内の設定ファイル・プロンプト・チャットログへ実値を書き込まないでください。
 
+## 補助ルート: Google検索による取りこぼし確認
+
+Weirを主経路とし、定期収集時にはGoogle検索も独立した発見経路として併用する。Googleの検索結果にはインデックスの遅延や欠落があるため、投稿総数の推定や投稿の不存在・投稿日を確定する用途には使わない。検索結果で直接確認した投稿IDだけを候補とし、FxTwitterで投稿者・投稿ID・投稿日時・本文を確認してから既存20列TSVに追加する。
+
+### 確認頻度と検索クエリ
+
+| タイミング | 検索対象 | 検索範囲 |
+|---|---|---|
+| Xログ更新のたび | `Shizuku_AItuber` / `cumulo_autumn` / `ShizukuResearch` | 過去1週間 |
+| 週1回（未実施なら次回のログ更新時） | 同3アカウント | 過去1か月（索引遅延の再確認） |
+| 欠落調査時 | 対象アカウント | 指定期間。旧 `twitter.com` も確認 |
+
+リポジトリルートで次を実行すると、Google検索URLが生成される（ネットワーク接続・新規APIキーは不要）。
+
+```powershell
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries --variant status
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries --period month
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries --period month --variant status
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries --handle ShizukuResearch --variant unfiltered
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries --handle ShizukuResearch --variant keyword
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries --handle Shizuku_AItuber --period range --since 2023-04-01 --until 2023-05-01
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py queries --handle Shizuku_AItuber --period range --since 2023-04-01 --until 2023-05-01 --legacy
+```
+
+検索式を1つに依存しない。既定の **`site:https://x.com/Shizuku_AItuber`**（`profile`）を優先し、`site:https://x.com/Shizuku_AItuber/status/`（`status`）でも照合する。両方とも週間（`tbs=qdr:w`）または月間（`tbs=qdr:m`）を指定する。直接投稿候補が0件、または片方だけ0件の場合は、日付フィルターなしの `--variant unfiltered` と **`site:x.com "Shizuku_AItuber"`（`--variant keyword`、期間なし）** で索引の対照確認も行う。2026-12-13に同一の `/status/` 検索語でエージェント環境では表示なし、人間環境では投稿表示の差が観測された。さらにエージェント側で `site:https://x.com/ShizukuResearch` は期間制限有無の両方で0件だが、`site:x.com "ShizukuResearch"` ではプロフィールや投稿への言及が表示された。期間指定・地域／言語・検索環境の違いは未確定。候補0件を投稿不存在とみなさない。ドメイン検索には第三者の投稿も混ざるため、取り込み対象は本人の個別投稿URLに限定する。`after:` / `before:` や `tbs` は検索インデックス上の日付の絞り込みであり、実際の投稿日時は取得後に確認する。
+
+### 実行手順
+
+1. AIエージェントまたは人間が通常のGoogle検索画面で上記の各検索式を実行し、表示される結果を確認する。自動直接スクレイピングやCAPTCHAの回避は行わない。検索式・検索期間ごとに、対象ハンドルに属する直接投稿URLまたは確実な投稿IDを1行1件で記録する。Googleのリダイレクトリンクしか得られない場合は通常のブラウザでリンク先を開いて直接投稿URLを確認し、確認できなければ候補IDを推測せず保留とする。入力は `outputs/x_intake/` に置き、検索スニペット・画面全体・他の利用者のURLは保存しない。検索画面が異なる結果を返す場合は、確認した検索式・期間・取得日時・表示状況を区別して記録する。
+2. Weirの当該回で確認した同アカウントのID一覧があれば、同形式で別ファイルに用意する。先にWeir経路の収録を済ませれば、FxTwitterの重複取得も削減できる。
+3. 取得候補を照合する。`--apply` なしでは通信と確認用キャッシュの保存だけを行い、一次ログは変更しない。問題のない候補を追加するときは `--apply` を付ける。
+
+```powershell
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py collect --handle Shizuku_AItuber --input outputs/x_intake/google_shizuku_week.txt --weir-ids outputs/x_intake/weir_shizuku_week.txt
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py collect --handle Shizuku_AItuber --input outputs/x_intake/google_shizuku_week.txt --weir-ids outputs/x_intake/weir_shizuku_week.txt --apply
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py collect --handle Shizuku_AItuber --variant status --input outputs/x_intake/google_shizuku_week_status.txt --apply
+```
+
+`--weir-ids` は任意（省略時は経路間の重複件数を未算出とする）。月次・指定期間・旧ドメインの検索では `queries` と同じ `--period` / `--since` / `--until` / `--legacy` を `collect` にも指定する。Google検索の表示日付は保存せず、期間外の投稿でも新規に発見してFxTwitterで確認できた対象本人の投稿は実際の投稿日時で収録する。
+
+4. 画面が正常でも直接投稿候補0件の場合は空の入力ファイルを渡し、`inconclusive`（表示候補0、索引の網羅性未確認、終了コード2）を記録する。検索式を変えて対照確認し、確認できた追加候補を取得する。空の候補だけで検索完了・次回周期の起算日を更新しない。期間なしの対照検索は `--variant unfiltered` / `--variant keyword` として記録し、週間・月間の検索完了と混同しない。検索画面を開けない、アクセス制限、CAPTCHAなどの場合は `blocked` として区別する。検索結果を確認できない場合、別検索サービスの結果をGoogle検索済みとして記録しない。
+
+```powershell
+python tools/shizuku-pipeline/scripts/collect_x_from_google.py collect --handle Shizuku_AItuber --search-state blocked
+```
+
+5. 追加があった場合はStep 4に従いS0/S1と検証を行う。全3アカウント・対象期間ごとに、Google発見数、収録済み数、未収録候補数、Weirとの重複数（当該回の比較IDがある場合）、Googleのみ発見数、FxTwitter確認結果、新規追加数、保留数を報告する。
+
+### 取得履歴と未確認候補
+
+`outputs/x_intake/google_cache/<ハンドル>/` に `google_checks.jsonl`（検索クエリ、検索式 `query_variant`、確認時刻、候補ID、比較ID・検索状態）、`fx.jsonl`（取得・確認結果、匿名化済み行）、`google_results.jsonl`（集計・追加結果）を保存する。週次の過去1か月チェックは、当該アカウントの `google_checks.jsonl` と定期ルーティンの判定記録から `period=month` のプロフィール・個別投稿パス検索両方の確認状況を確認し、7日以上経過していれば実行する。`inconclusive`、`blocked`、過去の単一検索式の0件記録、期間なしの対照検索だけを確認済み扱いにしない。
+
+Google発見・FxTwitter確認済みの新規行は `source_method=google+fx` とし、既収録の `weir+fx` 行は書き換えない。単純リポスト・対象外投稿は追加せず、取得不可・投稿者不一致・非公開・通信失敗の候補はTSVに混ぜない。取得不可は `--retry-unavailable` で再確認できる。通常終了コードは0、未確認候補やGoogle検索保留は2、処理エラーは1とし、途中の取得結果は再利用できる。
+
 ## Step 3: 差分抽出と FxTwitter による 20 列データ生成（AI / スクリプト実行）
 
 保存した `shizuku_post_ids_YYYY-MM-DD.txt` をリポジトリ作業フォルダ（例: `outputs/x_intake/`）に置き、以下の処理を実行します。

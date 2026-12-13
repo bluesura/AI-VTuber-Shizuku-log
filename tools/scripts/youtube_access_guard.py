@@ -56,6 +56,14 @@ RATE_LIMIT_RE = re.compile(
 )
 HTTP_STATUS_RE = re.compile(r"HTTP Error (\d{3})", re.I)
 RETRY_DETECTED_RE = re.compile(r"(?:Retrying|Got error:.*retrying|fragment.*retry)", re.I)
+DNS_ERROR_RE = re.compile(
+    r"getaddrinfo failed|\[Errno 11001\]|\[Errno 11002\]|"
+    r"temporary failure in name resolution|name or service not known|"
+    r"could not resolve host|nodename nor servname provided|socket\.gaierror",
+    re.I,
+)
+# 実際のHTTP応答がない名前解決エラーだけに適用する。HTTP制限は常に即時停止。
+DNS_RETRY_DELAYS = (5.0, 15.0)
 
 
 class RateLimitTrippedError(RuntimeError):
@@ -85,6 +93,11 @@ def lock_file_path(repo_root: Path | None = None) -> Path:
 
 def detect_rate_limit(text: str) -> bool:
     return bool(text and RATE_LIMIT_RE.search(text))
+
+
+def detect_dns_error(text: str) -> bool:
+    return bool(text and DNS_ERROR_RE.search(text)
+                and not detect_rate_limit(text) and extract_http_status(text) is None)
 
 
 def extract_http_status(text: str) -> int | None:
@@ -278,56 +291,46 @@ def run_ytdlp_guarded(
     check_circuit_breaker: bool = True,
     use_lock: bool = True,
     runner: Any = subprocess.run,
+    sleep_fn: Any = time.sleep,
+    dns_retry_delays: Sequence[float] = DNS_RETRY_DELAYS,
 ) -> subprocess.CompletedProcess[str]:
     """サーキットブレーカー確認・排他ロック・監査ログ記録付きで yt-dlp を実行する。"""
     if check_circuit_breaker:
         assert_not_tripped(repo_root)
 
-    start = time.monotonic()
     ctx = acquire_youtube_lock(script, repo_root=repo_root) if use_lock else contextlib.nullcontext()
     with ctx:
-        result = runner(
-            list(command),
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            timeout=timeout,
-        )
-    elapsed = round(time.monotonic() - start, 3)
-    combined_err = f"{result.stderr or ''}\n{result.stdout or ''}"
-    rate_limited = detect_rate_limit(combined_err)
-    status_code = extract_http_status(combined_err)
-    retries_detected = len(RETRY_DETECTED_RE.findall(combined_err))
-
-    append_access_log(
-        {
-            "script": script,
-            "action": action,
-            "video_id": video_id,
-            "returncode": result.returncode,
-            "status_code": status_code,
-            "rate_limited": rate_limited,
-            "retries_detected": retries_detected,
-            "elapsed_sec": elapsed,
-            "command": _sanitize_command(command),
-        },
-        repo_root=repo_root,
-    )
-
-    if rate_limited:
-        trip_circuit_breaker(
-            script=script,
-            reason=f"{action} 中にレート制限または Bot 検知を検出しました。",
-            video_id=video_id,
-            status_code=status_code,
-            repo_root=repo_root,
-        )
-        raise RateLimitTrippedError(
-            f"YouTube のレート制限 / Bot 検知を検出したため即時停止しました ({action})。"
-        )
-
-    return result
+        for attempt in range(len(dns_retry_delays) + 1):
+            if check_circuit_breaker:
+                assert_not_tripped(repo_root)
+            start = time.monotonic()
+            result = runner(list(command), capture_output=True, text=True,
+                            encoding="utf-8", errors="replace", timeout=timeout)
+            elapsed = round(time.monotonic() - start, 3)
+            combined_err = f"{result.stderr or ''}\n{result.stdout or ''}"
+            rate_limited = detect_rate_limit(combined_err)
+            status_code = extract_http_status(combined_err)
+            dns_error = result.returncode != 0 and detect_dns_error(combined_err)
+            next_delay = dns_retry_delays[attempt] if dns_error and attempt < len(dns_retry_delays) else None
+            append_access_log({
+                "script": script, "action": action, "video_id": video_id,
+                "returncode": result.returncode, "status_code": status_code,
+                "rate_limited": rate_limited, "dns_error": dns_error,
+                "attempt": attempt + 1, "dns_retry_delay_sec": next_delay,
+                "retries_detected": len(RETRY_DETECTED_RE.findall(combined_err)),
+                "elapsed_sec": elapsed, "command": _sanitize_command(command),
+            }, repo_root=repo_root)
+            if rate_limited:
+                trip_circuit_breaker(script=script,
+                                     reason=f"{action} 中にレート制限または Bot 検知を検出しました。",
+                                     video_id=video_id, status_code=status_code, repo_root=repo_root)
+                raise RateLimitTrippedError(
+                    f"YouTube のレート制限 / Bot 検知を検出したため即時停止しました ({action})。")
+            if next_delay is None:
+                return result
+            print(f"DNS名前解決失敗: {next_delay:g}秒後に同じ取得を再試行します ({attempt + 1}/{len(dns_retry_delays)})。", file=sys.stderr)
+            sleep_fn(next_delay)
+    raise AssertionError("yt-dlp retry loop ended unexpectedly")
 
 
 def summarize_status(repo_root: Path | None = None, tail: int = 10) -> dict[str, Any]:
