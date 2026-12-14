@@ -2,10 +2,13 @@
 from __future__ import annotations
 
 import importlib.util
+import io
 import json
 import sys
 import tempfile
 import unittest
+import urllib.error
+from email.message import Message
 from pathlib import Path
 from unittest import mock
 
@@ -245,6 +248,89 @@ class UpdateTests(unittest.TestCase):
         new_rev = client.edit_page(snap, BASE_SOURCE + "\n", "test")
         self.assertEqual(new_rev, 999)
         self.assertEqual(captured_params[0].get("nocreate"), "1")
+
+
+class LoginRecheckTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.client = updater.MediaWikiClient()
+        self.client.opener.open = mock.Mock()
+
+    def http_error(self, code: int, **fields: str) -> urllib.error.HTTPError:
+        headers = Message()
+        for key, value in fields.items():
+            headers[key] = value
+        return urllib.error.HTTPError(updater.API_URL, code, "", headers, io.BytesIO())
+
+    def test_login_token_403_rechecks_after_retry_after(self) -> None:
+        self.client.opener.open.side_effect = [
+            self.http_error(403, **{"Retry-After": "45"}),
+            io.BytesIO(b'{"query":{"tokens":{"logintoken":"test-token"}}}'),
+            io.BytesIO(b'{"login":{"result":"Success"}}'),
+        ]
+        with mock.patch.object(updater.time, "sleep") as sleep:
+            self.client.login("wiki-user@bot", "test-password")
+        sleep.assert_called_once_with(45)
+        methods = [call.args[0].get_method() for call in self.client.opener.open.call_args_list]
+        self.assertEqual(methods, ["GET", "GET", "POST"])
+
+    def test_challenge_respects_authentication_attempt_limit(self) -> None:
+        self.client.opener.open.side_effect = [
+            self.http_error(403, **{"cf-mitigated": "challenge"}) for _ in range(3)
+        ]
+        with mock.patch.object(updater.time, "sleep") as sleep, mock.patch.object(updater, "LOGIN_MAX_ATTEMPTS", 3):
+            with self.assertRaisesRegex(updater.UpdateError, "HTTP 403"):
+                self.client.login("wiki-user@bot", "test-password")
+        self.assertEqual(sleep.call_args_list, [mock.call(15), mock.call(15)])
+        self.assertEqual(self.client.opener.open.call_count, 3)
+
+    def test_real_login_rejection_stops_and_asks_requester(self) -> None:
+        self.client.opener.open.side_effect = [
+            io.BytesIO(b'{"query":{"tokens":{"logintoken":"test-token"}}}'),
+            io.BytesIO(b'{"login":{"result":"WrongPass","reason":"test-password"}}'),
+        ]
+        with mock.patch.object(updater.time, "sleep") as sleep:
+            with self.assertRaisesRegex(updater.UpdateError, "依頼したユーザー") as registered:
+                self.client.login("wiki-user@bot", "test-password")
+        sleep.assert_not_called()
+        self.assertEqual(self.client.opener.open.call_count, 2)
+        self.assertNotIn("test-password", str(registered.exception))
+
+    def test_login_post_challenge_waits_and_fetches_a_new_token(self) -> None:
+        self.client.opener.open.side_effect = [
+            io.BytesIO(b'{"query":{"tokens":{"logintoken":"first-token"}}}'),
+            self.http_error(403, **{"cf-mitigated": "challenge"}),
+            io.BytesIO(b'{"query":{"tokens":{"logintoken":"second-token"}}}'),
+            io.BytesIO(b'{"login":{"result":"Success"}}'),
+        ]
+        with mock.patch.object(updater.time, "sleep") as sleep:
+            self.client.login("wiki-user@bot", "test-password")
+        sleep.assert_called_once_with(15)
+        requests = [call.args[0] for call in self.client.opener.open.call_args_list]
+        self.assertEqual([request.get_method() for request in requests], ["GET", "POST", "GET", "POST"])
+        self.assertIn(b"lgtoken=second-token", requests[3].data)
+
+    def test_access_denial_and_unspecified_rate_limit_do_not_retry_login(self) -> None:
+        for error in (
+            self.http_error(403, **{"Content-Type": "application/json; charset=UTF-8"}),
+            self.http_error(429),
+            self.http_error(429, **{"Retry-After": "300"}),
+        ):
+            with self.subTest(code=error.code, headers=error.headers):
+                self.client.opener.open.reset_mock()
+                self.client.opener.open.side_effect = error
+                with mock.patch.object(updater.time, "sleep") as sleep:
+                    with self.assertRaisesRegex(updater.UpdateError, f"HTTP {error.code}"):
+                        self.client.login("wiki-user@bot", "test-password")
+                sleep.assert_not_called()
+                self.client.opener.open.assert_called_once()
+
+    def test_edit_request_is_never_replayed(self) -> None:
+        self.client.opener.open.side_effect = self.http_error(403, **{"cf-mitigated": "challenge"})
+        with mock.patch.object(updater.time, "sleep") as sleep:
+            with self.assertRaisesRegex(updater.UpdateError, "HTTP 403"):
+                self.client.request({"action": "edit"}, post=True)
+        sleep.assert_not_called()
+        self.client.opener.open.assert_called_once()
 
 
 if __name__ == "__main__":

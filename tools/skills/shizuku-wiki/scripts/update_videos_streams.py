@@ -16,14 +16,17 @@ import difflib
 import hashlib
 import http.cookiejar
 import json
+import math
 import os
 import re
 import shutil
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Iterable, Sequence
 
@@ -44,6 +47,9 @@ CORE_CHANNEL_TABS = (
 SHORTS_TAB = ("short", "https://www.youtube.com/@aivtuber_shizuku/shorts")
 USERNAME_ENV = "SHIZUKU_FANDOM_BOT_USERNAME"
 PASSWORD_ENV = "SHIZUKU_FANDOM_BOT_PASSWORD"
+LOGIN_RECHECK_SECONDS = 15
+LOGIN_WINDOW_SECONDS = 180
+LOGIN_MAX_ATTEMPTS = 12
 PLAN_SCHEMA = 1
 DEFAULT_PLAN_DIR = Path("outputs/shizuku-wiki")
 VIDEO_ID_PATTERN = r"[A-Za-z0-9_-]{11}"
@@ -146,6 +152,39 @@ def _json_object(value: Any, context: str) -> dict[str, Any]:
     return value
 
 
+def login_recheck_delay(error: BaseException | None) -> int | None:
+    if not isinstance(error, urllib.error.HTTPError):
+        if isinstance(error, (urllib.error.URLError, TimeoutError, json.JSONDecodeError)):
+            return LOGIN_RECHECK_SECONDS
+        return None
+
+    headers = error.headers
+    if error.code not in (403, 429, 500, 502, 503, 504):
+        return None
+    if headers is not None and error.code == 403 and (
+        headers.get("cf-mitigated", "").lower() != "challenge"
+        and (
+            headers.get("WWW-Authenticate")
+            or headers.get("Content-Type", "").lower().startswith("application/json")
+        )
+    ):
+        return None
+
+    retry_after = headers.get("Retry-After", "").strip() if headers is not None else ""
+    if retry_after.isascii() and retry_after.isdecimal():
+        return max(LOGIN_RECHECK_SECONDS, int(retry_after))
+    if retry_after:
+        try:
+            retry_at = parsedate_to_datetime(retry_after)
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+            remaining = retry_at - dt.datetime.now(dt.timezone.utc)
+            return max(LOGIN_RECHECK_SECONDS, math.ceil(remaining.total_seconds()))
+        except (TypeError, ValueError, OverflowError):
+            pass
+    return None if error.code == 429 else LOGIN_RECHECK_SECONDS
+
+
 class MediaWikiClient:
     def __init__(self, api_url: str = API_URL) -> None:
         self.api_url = api_url
@@ -176,9 +215,10 @@ class MediaWikiClient:
             with self.opener.open(request, timeout=45) as response:
                 payload = json.loads(response.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
+            exc.close()
             raise UpdateError(f"Fandom APIがHTTP {exc.code}を返しました。") from exc
-        except urllib.error.URLError as exc:
-            raise UpdateError(f"Fandom APIへ接続できませんでした: {exc.reason}") from exc
+        except (urllib.error.URLError, TimeoutError) as exc:
+            raise UpdateError("Fandom APIへの接続に失敗しました。") from exc
         except (UnicodeDecodeError, json.JSONDecodeError) as exc:
             raise UpdateError("Fandom APIの応答をJSONとして解析できませんでした。") from exc
 
@@ -203,20 +243,33 @@ class MediaWikiClient:
         return token
 
     def login(self, username: str, password: str) -> None:
-        token = self._token("login")
-        payload = self.request(
-            {
-                "action": "login",
-                "lgname": username,
-                "lgpassword": password,
-                "lgtoken": token,
-            },
-            post=True,
-        )
-        login = _json_object(payload.get("login"), "ログイン")
-        if login.get("result") != "Success":
-            reason = str(login.get("reason") or login.get("result") or "不明")
-            raise UpdateError(f"Bot Passwordでログインできませんでした: {reason}")
+        deadline = time.monotonic() + LOGIN_WINDOW_SECONDS
+        for attempt in range(1, LOGIN_MAX_ATTEMPTS + 1):
+            try:
+                token = self._token("login")
+                payload = self.request(
+                    {
+                        "action": "login",
+                        "lgname": username,
+                        "lgpassword": password,
+                        "lgtoken": token,
+                    },
+                    post=True,
+                )
+            except UpdateError as exc:
+                delay = login_recheck_delay(exc.__cause__)
+                if delay is None or attempt == LOGIN_MAX_ATTEMPTS or time.monotonic() + delay >= deadline:
+                    raise
+                print(f"Fandom APIの認証に接続できませんでした。{delay}秒後に再確認します ({attempt}/{LOGIN_MAX_ATTEMPTS})。", file=sys.stderr)
+                time.sleep(delay)
+                continue
+
+            login = _json_object(payload.get("login"), "ログイン")
+            if login.get("result") == "Success":
+                return
+            if login.get("result") == "Throttled":
+                raise UpdateError("Fandomがログインのレート制限を返しました。")
+            raise UpdateError("Fandomがログインを受理しませんでした。依頼したユーザーにBotPasswordの登録内容を確認してください。")
 
     def fetch_page(self) -> PageSnapshot:
         payload = self.request(
