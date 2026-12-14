@@ -10,7 +10,6 @@
 from __future__ import annotations
 
 import argparse
-import glob
 import re
 import sys
 from collections import Counter
@@ -39,6 +38,7 @@ DEFAULT_CORNER = [
 SBV_TS_RE = re.compile(r"(\d+(?::\d{2})+(?:\.\d+)?),(\d+(?::\d{2})+(?:\.\d+)?)")
 SRT_TS_RE = re.compile(r"(\d+(?::\d{2})+(?:[.,]\d+)?)\s*-->\s*(\d+(?::\d{2})+(?:[.,]\d+)?)")
 CHAT_RE = re.compile(r"\s*\[(-?\d+(?::\d{2})+)\]\s*@?\s*(.+?)\s*[:：]\s*(.*)")
+VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}")
 
 
 def to_sec(ts: str) -> int:
@@ -58,12 +58,12 @@ def fmt(sec: int) -> str:
 
 
 def find_files(base_dir: Path, pattern: str, video_id: str | None) -> list[Path]:
-    paths = sorted(Path(p) for p in glob.glob(str(base_dir / pattern)))
-    if video_id:
-        matched = [p for p in paths if video_id in p.name]
-        if matched:
-            return matched
-    return paths
+    paths = sorted(p for p in base_dir.glob(pattern) if p.is_file() and not p.name.endswith(".audit.txt"))
+    if not video_id:
+        return paths
+    # 一致しない形式は空にし、別動画のSBVや通常チャットを優先させない。
+    token = re.compile(rf"(?<![A-Za-z0-9_-]){re.escape(video_id)}(?![A-Za-z0-9_-])")
+    return [p for p in paths if token.search(p.name)]
 
 
 def parse_sbv(paths: list[Path]) -> list[tuple[int, str]]:
@@ -161,6 +161,8 @@ def main() -> int:
     args = parser.parse_args()
 
     base_dir = resolve_input_dir(args.input_dir)
+    if args.video_id and not VIDEO_ID.fullmatch(args.video_id):
+        parser.error("--video-id には11文字の動画IDを指定してください。")
     out_dir = Path(args.out_dir).expanduser().resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -168,27 +170,38 @@ def main() -> int:
     corner_words = DEFAULT_CORNER + [w.strip() for w in args.corner.split(",") if w.strip()]
 
     # ---- sbv（優先） / srt（フォールバック） ----
-    sbv_paths = find_files(base_dir, "*sbv*.txt", args.video_id)
-    sub_format = "SBV"
-    sub_paths = sbv_paths
-    sbv = parse_sbv(sbv_paths)
-
-    if not sbv:
-        srt_paths = sorted(
-            set(find_files(base_dir, "*.srt", args.video_id))
-            | set(find_files(base_dir, "*srt*.txt", args.video_id))
-        )
-        if srt_paths:
-            sbv = parse_srt(srt_paths)
-            sub_format = "SRT (フォールバック)"
-            sub_paths = srt_paths
-
-    # ---- live_chat（通常版 / OCR復元版）----
+    sbv_paths = sorted(
+        find_files(base_dir, "*sbv*.txt", args.video_id)
+        + find_files(base_dir, "*.sbv", args.video_id)
+    )
+    srt_paths = sorted(
+        set(find_files(base_dir, "*.srt", args.video_id))
+        | set(find_files(base_dir, "*srt*.txt", args.video_id))
+    )
     cand = sorted(
         set(find_files(base_dir, "*live_chat*.txt", args.video_id))
         | set(find_files(base_dir, "*chat*ocr*.txt", args.video_id))
     )
-    ocr_paths = [p for p in cand if "ocr" in p.name.lower()]
+    prefixes = {p.name.partition(".")[0] for p in sbv_paths + srt_paths + cand}
+    ids = {prefix for prefix in prefixes if VIDEO_ID.fullmatch(prefix)}
+    if not args.video_id and len(ids) > 1:
+        parser.error("複数の動画IDがあります。--video-id で対象を指定してください。")
+
+    sub_format = "SBV"
+    sub_paths = sbv_paths
+    sbv = parse_sbv(sbv_paths)
+    if not sbv and srt_paths:
+        sbv = parse_srt(srt_paths)
+        sub_format = "SRT (フォールバック)"
+        sub_paths = srt_paths
+
+    # ---- live_chat（通常版 / OCR復元版）----
+    ocr_paths = []
+    for path in cand:
+        prefix, _, suffix = path.name.partition(".")
+        label = suffix if prefix in ids else path.name
+        if "ocr" in label.lower():
+            ocr_paths.append(path)
     raw_paths = [p for p in cand if p not in ocr_paths]
     use_paths = raw_paths or ocr_paths
     ocr_mode = bool(ocr_paths) and not raw_paths

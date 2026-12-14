@@ -1,25 +1,38 @@
 flowchart TD
     Start(["ユーザー入力: 動画ID・URL / ログファイル / 思い出・思想 / NGワード・ファンマーク"]) --> StepM1["Step -1: 既存コメント & 公式チャプター確認"]
     
-    StepM1 -->|"十分な既存目次あり"| EndSkip(["生成省略して完了 / 投稿後なら3分待って公開確認"])
-    StepM1 -->|"目次なし・不足"| Pre["Step 0〜2: build_timeline.py 実行<br/>(sbv優先 / 無ければsrtフォールバック)<br/>condensed.txt 通読・info確認"]
+    StepM1 -->|"新規依頼で既存目次が十分 / 投稿待ち・公開未確認"| EndSkip(["生成を省略 / 投稿後なら3分待って公開確認"])
+    StepM1 -->|"新規依頼で目次なし・不足"| Refresh{"再取得して不足を再判定<br/>単体環境は提供資料で判定"}
+    Refresh -->|"十分・取得失敗・判断不能"| EndReview(["生成を省略または保留"])
+    Refresh -->|"不足あり"| Pre["Step 0〜2: build_timeline.py 実行<br/>(sbv優先 / 無ければsrtフォールバック)<br/>condensed.txt 通読・info確認"]
+    StepM1 -->|"自分の本文・提示済み案の改稿指定"| Pre
     
-    Pre --> Research{"固有名詞・曲名が<br/>ログで確定できるか?"}
+    Pre --> Mine["対象回のログから多軸で候補を抽出<br/>極端なこだわり・フリと回収も確認"]
+    Mine --> Cross{"横断の指示あり、または<br/>過去の事実の厳密な確認が不可欠?"}
+    Cross -->|"はい"| History["対象を絞り、必要な区間のみ照合"]
+    Cross -->|"いいえ"| Research{"固有名詞・曲名が<br/>ログで確定できるか?"}
+    History --> Research
     Research -->|"不明あり"| WebSearch["最小限のWeb検索で公式表記を確定"]
     Research -->|"確定済み"| ModeBranch{"実行モード分岐"}
     WebSearch --> ModeBranch
 
-    ModeBranch -->|"パターンA: さくっと指示"| DefaultRun["既定設定で即生成<br/>(話題階層型 × standard × バランス文字数 × パワーワード解禁)"]
+    ModeBranch -->|"パターンC: 複数案・別案の指定を優先"| Explore["ログの別の区間や切り口を探索<br/>場面・フリ・見出しを試作して比較"]
+    Explore --> Compare["9型から選び、指定数で提案（既定5案）<br/>独自デザインは最大1案"]
+    Compare --> VerifyC["案ごとに双方向照合・指定条件を確認<br/>おすすめ理由と各案の違いは本文の外へ"]
+    VerifyC --> DraftCheck
+
+    ModeBranch -->|"パターンA: さくっと単独"| DefaultRun["既定設定で即生成<br/>(話題階層型 × standard × バランス文字数 × パワーワード解禁)"]
     DefaultRun --> CheckVerifyA["双方向照合 & NGワード・AI臭さチェック"]
-    CheckVerifyA --> SuggestAlt["出力 ＋ 末尾に他のおすすめ型を1行提案"]
+    CheckVerifyA --> SuggestAlt["末尾に他のおすすめ型を1行添える"]
 
     ModeBranch -->|"パターンB: 通常依頼 / 思い出・こだわり語りあり"| Grill["grilling ラウンド制対話 (1回1〜3問・推奨案付き)"]
-    Grill --> SelectType["① 作成スタイル(型)を選択<br/>1. 厳選ハイライト型<br/>2. 話題階層・構造型 (├ └・時間なし補足)<br/>3. ここ好き・ファン特化型 (特殊性癖・感想添え)<br/>4. セトリ・インデックス型 (歌枠・ゲスト出入り)<br/>5. 区間リスト型 (ネタバレ完全ゼロ)"]
+    Grill --> SelectType["① 作成スタイルを選択<br/>1. 厳選ハイライト  2. 話題階層<br/>3. ファン特化  4. セトリ  5. 区間リスト<br/>6. 伏線回収  7. 掛け合い・対決<br/>8. 目的別分岐  9. 取扱説明書"]
     SelectType --> SelectTune["② 表現オプションを選択<br/>・トーン (標準/固め/やわらかめ/面白さ)<br/>・文字数 (短め〜20字 / バランス / 長め)<br/>・装飾 (罫線・括弧・*太字*・-打消し-) & 絵文字/ファンマーク<br/>・ネタバレ加減 & 言語 (日本語 / 指定言語 / 併記)"]
     SelectTune --> CustomRun["指定方針でタイムスタンプ執筆<br/>(1〜5秒前フリ調整・ゲスト出入り明記)"]
     CustomRun --> CheckVerifyB["双方向照合 (timeline.txt裏取り & 漏れ確認)<br/>NGワード除外 & AI臭さ排除"]
 
-    CheckVerifyB --> LenCheck{"8,000文字超過?"}
-    SuggestAlt --> LenCheck
-    LenCheck -->|"Yes"| SplitOut(["親コメント ＋ 返信コメントへ自動分割して出力"])
-    LenCheck -->|"No"| SingleOut(["1つのコードブロックで出力"])
+    CheckVerifyB --> DraftCheck["check_draft.py で各案の時刻・尺・重複を検査<br/>スマホ表示の折り返しを確認し、修正後は再検査"]
+    SuggestAlt --> DraftCheck
+    DraftCheck --> LenCheck{"各案の本文が8,000文字超過?"}
+    LenCheck -->|"Yes"| SplitOut(["親コメント ＋ 返信コメントへ分割して再検査・出力"])
+    LenCheck -->|"No"| SingleOut(["1案につき1つのコードブロックで出力"])

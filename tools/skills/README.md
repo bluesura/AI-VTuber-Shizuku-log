@@ -6,7 +6,7 @@
 |---|---|---|
 | しずくのFandom Wikiを調査し、差分を提案・反映する | [しずくWiki編集](shizuku-wiki/README.md) | [shizuku-wiki](shizuku-wiki/SKILL.md) |
 | YouTubeなどの動画URLから再生時間を集める | [動画時間収集](video-duration-collector/README.md) | [video-duration-collector](video-duration-collector/SKILL.md) |
-| 配信ログからYouTubeコメント用の目次を作る | [YouTubeコメント用タイムスタンプ](youtube_timestamp_comment_skill/README.md) | [youtube-timestamp-comment](youtube_timestamp_comment_skill/SKILL.md) |
+| 配信ログからYouTubeコメント用の目次を作る・複数案を比べる | [YouTubeコメント用タイムスタンプ](youtube-timestamp-comment/README.md) | [youtube-timestamp-comment](youtube-timestamp-comment/SKILL.md) |
 
 Wikiの「動画・配信」の一覧照合、URLからの再生時間取得、コメント用の目次作成は、それぞれ独立した作業です。ログの収集や字幕の補完は、リポジトリの案内を参照してください。[リポジトリのREADME](../../Readme.md)
 

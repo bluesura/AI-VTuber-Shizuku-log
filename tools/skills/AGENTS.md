@@ -8,7 +8,7 @@
 
 - `shizuku-wiki/` はFandom Wikiの調査・提案・反映を担当します。依頼文の例は [プロンプトパターン集](shizuku-wiki/PROMPT_PATTERNS.md) にあります。
 - `video-duration-collector/` は動画URLから再生時間を取得する独立したスキルです。CLIと同梱ファイルの一覧は [README](video-duration-collector/README.md) と [manifest.txt](video-duration-collector/manifest.txt) を参照します。
-- `youtube_timestamp_comment_skill/` はタイムスタンプコメントの作成と手動投稿後の確認を担当します。コメント確認の補助スクリプトはリポジトリ側にあります。[既存目次と投稿確認の手順](youtube_timestamp_comment_skill/references/existing-timestamps.md)
+- `youtube-timestamp-comment/` はタイムスタンプコメントの作成と手動投稿後の確認を担当します。コメント確認の補助スクリプトはリポジトリ側にあります。[既存目次と投稿確認の手順](youtube-timestamp-comment/references/existing-timestamps.md)
 
 ## 保守と検証
 
