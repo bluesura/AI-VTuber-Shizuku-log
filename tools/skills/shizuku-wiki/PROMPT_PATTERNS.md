@@ -12,7 +12,7 @@
 | トップページに更新が必要か調べる | [トップページの点検](#トップページの点検) |
 | 既存ページの文章を読みやすくする | [既存ページの推敲](#既存ページの推敲) |
 | 更新済みの日本語ページから英語版を作る | [英語版の翻訳全文](#英語版の翻訳全文) |
-| Virtual YouTuber Wikiの「Shizuku」を更新する | [外部Wikiとの照合](#外部wikiとの照合) |
+| 外部Wiki・百科事典（Wikidata・Wikipedia・VTuber Wiki・百度百科等）を更新・照合する | [外部Wikiとの照合](#外部wikiとの照合) |
 | 作業中に見つかったスキルの改善点を確認する | [作業後の振り返り](#作業後の振り返り) |
 
 ## 作業前の準備
@@ -158,7 +158,22 @@ https://virtualyoutuber.fandom.com/wiki/Shizuku
 今回は、Virtual YouTuber Wiki向けの出典付きWikitext差分と、Shizuku Wikiへの取り込み候補の提示までお願いします。
 ```
 
-編集先ごとの進め方は [外部Wiki・百科事典との連携ワークフロー](references/external-wikis-sync.md) を参照してください。
+Wikidata（`Q117713196`）と日本語Wikipediaの最新取得は、ローカル環境で次のコマンドを実行して `outputs/shizuku-wiki/external/` の出力を添付できます（認証不要）。
+
+```powershell
+python tools/skills/shizuku-wiki/scripts/fetch_external_sources.py
+```
+
+```text
+添付の shizuku-wiki スキル、Shizuku Wikiの現行ソース、および fetch_external_sources.py で取得した Wikidata（Q117713196）と日本語Wikipedia（しずく (AIVtuber)）の現行データをもとに、両媒体の更新案を作ってください。
+
+1. Wikidata（Q117713196）は、現行 Claim との差分対照表と、そのまま貼り付けて実行できる QuickStatements V1 形式のバッチコマンドを出力してください。変動数値には時点修飾子（P585）と出典URL（S854）を付けてください。
+2. 日本語Wikipedia（しずく (AIVtuber)）は、Shizuku Wiki の「メディア露出」「年表」等と照合し、二次報道で確認できる未反映事項について、出典テンプレート付きのWikitext差分案（挿入位置・目印行つき）を出力してください。
+
+今回は更新案の出力までお願いします（自動投稿は不要です）。
+```
+
+編集先ごとの進め方（Wikidata・日本語Wikipedia・Grokipedia・百度百科・定期監視候補を含む）は [外部Wiki・百科事典との連携ワークフロー](references/external-wikis-sync.md) を参照してください。
 
 ## 作業後の振り返り
 

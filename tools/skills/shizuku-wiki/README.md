@@ -25,7 +25,7 @@ Wikiの編集をLLMに手伝わせると、日付の書き方が毎回違った�
 
 このリポジトリでは `source/shizuku-wiki/SKILL.md` を直接読んで使えます。グローバルにインストール済みとは仮定しません。
 
-別の環境へ持ち込む場合は `shizuku-wiki-v3.3.11.skill`（v3.3.11）を利用します。ZIPとして展開し、展開した `shizuku-wiki/` を利用環境の手順に従って導入します。
+別の環境へ持ち込む場合は `shizuku-wiki-v3.4.4.skill`（v3.4.4）を利用します。ZIPとして展開し、展開した `shizuku-wiki/` を利用環境の手順に従って導入します。
 
 リポジトリでの編集用の正本は `source/shizuku-wiki/` です。更新時はREADMEの2コピーを揃え、新しい版の配布物を生成します。Wiki本文や一時的な実行スクリプトを配布物へ入れません。
 
@@ -257,6 +257,7 @@ shizuku-wiki/
 ├── vendor/                           yomiyasu・補助診断器
 ├── scripts/
 │   ├── editorial_pipeline.py         Wiki形式・年表の審査記録の検証
+│   ├── fetch_external_sources.py     Wikidata・日本語Wikipediaの取得（読み取り専用・認証不要）
 │   ├── fetch_wiki_pages.py           現行Wikiソースの取得（読み取り専用・認証不要）
 │   └── update_videos_streams.py      動画・配信ページの確認・承認後反映
 └── references/
@@ -269,6 +270,7 @@ shizuku-wiki/
     ├── page-media-coverage.md        メディア露出
     ├── page-fan-activities.md        ファン活動
     ├── page-official-links.md        公式リンク
+    ├── external-wikis-sync.md        外部Wiki・百科事典連携と定期監視候補
     ├── article-workflow.md           記事調査・文脈確認・新規作成・公開確認
     └── monitoring-runbook.md         モニタリング運用手順
 ```

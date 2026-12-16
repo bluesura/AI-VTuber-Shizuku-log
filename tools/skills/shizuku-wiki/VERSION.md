@@ -1,3 +1,33 @@
+# v3.4.4
+
+- `references/external-wikis-sync.md` §2 の **Grokipedia** 出力仕様を更新。Suggest edit フォームへそのまま貼り付けられるよう、1件ごとに「変更前（省略なしの段落全文）」「変更後（省略なしの段落全文）」「Why this change?」「Sources（マークダウン記法なしのURL直打ち）」の4点セットで出力する型を明記。
+- `SKILL.md`・`README.md` のバージョン表記を `v3.4.4` に更新。
+
+# v3.4.3
+
+- `references/external-wikis-sync.md` ステップ3（相手媒体からの逆輸入）に**取り込み実行前の再確認ゲート（文脈の引きずり防止）**を追加。外部媒体の情報を Shizuku Wiki へ取り込む提案・更新を行う際は、外部文体をリセットしたうえで `references/tone-style-guide.md`・反映先の `references/page-*.md`・現行Wikitextの前後文脈を必ず再確認してから作成する原則を明記。
+- `SKILL.md`・`README.md` のバージョン表記および参照表を `v3.4.3` に更新。
+
+# v3.4.2
+
+- `references/external-wikis-sync.md` §2 の**日本語版Wikipedia**編集ルールを強化。時系列の機械的追記を禁止して節ごとの文脈（`背景` / `キャラクター的特徴` / `技術的特徴` / `受容`）に沿って配置する原則、PR TIMES等のプレスリリース単独出典・一次情報のみ項目の排除と独立二次報道の優先採用、重複出典・薄い言及の整理、Infobox `stats_update` 同期と `{{Sfn}}` 衝突回避を明記。
+- 同節の**Wikidata（`Q117713196`）**ルールに、`autoconfirmed` 未達アカウント向けのUI手動編集案内（修飾子と情報源の区別、`P5436` の意味）を追記。
+- `SKILL.md`・`README.md` のバージョン表記を `v3.4.2` に更新。
+
+# v3.4.1
+
+- `scripts/fetch_external_sources.py` および単体テスト `scripts/test_fetch_external_sources.py` を新規追加。認証不要の公開APIから **Wikidata（`Q117713196`）** のJSON・サマリーMarkdownと、**日本語Wikipedia（`しずく (AIVtuber)`・`AITuber`）** の現行Wikitextを `outputs/shizuku-wiki/external/` へ一括取得可能に。
+- `references/external-wikis-sync.md` と `PROMPT_PATTERNS.md` に、Wikidataの **QuickStatements V1形式**での出力仕様、および日本語Wikipediaの取得済みWikitextに基づく**出典テンプレート付き差分生成手順**（人間確認後の手動反映）を追記。
+- `SKILL.md`・`README.md` のバージョン表記およびスクリプト構成表を `v3.4.1` に更新。
+
+# v3.4.0
+
+- `references/external-wikis-sync.md` の外部反映先・連携ルールを拡張し、既存ページがある対象として **Wikidata（`Q117713196`）** と **百度百科（`Shizuku AI`）** を追加。
+- 関連・紐づきページ確認対象として、日本語Wikipediaの `AITuber` 節・関連人物記事・しずく関連リンク整合、およびピクシブ百科事典の親記事 `AIVTuber` を明記。
+- 推奨更新ルート（`Wikidata ＋ 日本語Wikipedia → Grokipedia`）を追加し、時点依存の鮮度・更新履歴はスキル本体に書かず `outputs/shizuku-wiki/` 側で軽量管理する方針を明記。
+- 編集負荷をむやみに増やさないため、未作成媒体（英語版Wikipedia・ニコニコ大百科・萌娘百科・中国語版Wikipedia・Bilibili/vtbs.moe系・ナムウィキ・韓国語版Wikipedia・スペイン語版Virtual YouTuber Wiki・スペイン語版Wikipedia）および参照用DB（VTuber統計DB・スタートアップDB）を**定期監視候補（未作成・新規立項チェック用）**として分離整理。
+- `SKILL.md`、`README.md`、`PROMPT_PATTERNS.md`、`references/monitoring-runbook.md` の外部媒体一覧・バージョン表記を `v3.4.0` に同期。
+
 # v3.3.11
 
 - [ページの分量を見直す目安](references/monitoring-runbook.md#ページの分量を見直す目安)を追加。本人ページでは初めて読む人向けの情報を選び直し、年表では出来事と出典を保って年代別の分割を検討する。目安に達したときの記録方法と、移動前後の照合手順を明記。
