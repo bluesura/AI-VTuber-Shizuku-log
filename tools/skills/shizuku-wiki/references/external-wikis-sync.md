@@ -109,7 +109,7 @@ Shizuku Wikiの最新情報を優先基準としつつ、相手媒体の既存�
 | **中国語圏** | 萌娘百科（Moegirlpedia） | <https://zh.moegirl.org.cn/> | 中華圏VTuber・オタク文化辞書での記事作成リクエスト・新規立項を確認 |
 | **中国語圏** | 中国語版 Wikipedia | <https://zh.wikipedia.org/> | 単独記事の立項や関連項目での言及を確認 |
 | **中国語圏** | Bilibili专栏 / B站Wiki・vtbs.moe系 | — | 切り抜き・中国語圏ファン解説記事や集計連携の動向を確認 |
-| **韓国語圏** | ナムウィキ（Namuwiki / 나무위키） | <https://namu.wiki/> | 海外AI VTuber文脈やa16z関連での言及・新規立項の有無を確認 |
+| **韓国語圏** | ナムウィキ（Namuwiki / 나무위키） | <https://namu.wiki/><br>親記事 `인공지능 버츄얼 유튜버`（<https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%B2%84%EC%B8%84%EC%96%BC%20%EC%9C%A0%ED%8A%9C%EB%B2%84>） | 親記事の一覧（`목록`）は「歴史的起点・超大手（紡ネン／Neuro-sama／AIこより）」と「韓国国内AI VTuber史」の二層構造。韓国メディアの言及も主に投資・AIコンパニオン文脈にとどまるため、**一覧への積極的な追記は見送り監視のみ**とする（海外IP制限のため編集要請経由になりやすい点にも留意）。韓国コミュニティでの視聴実績が定着した際、または `인공지능 컴패니언` 側や `Shizuku AI` 単独記事が立項された際に昇格を検討する |
 | **韓国語圏** | 韓国語版 Wikipedia（한국어 위키백과） | <https://ko.wikipedia.org/> | 単独記事の立項の有無を確認 |
 | **スペイン語圏** | スペイン語版 Virtual YouTuber Wiki（Fandom） | <https://virtualyoutuber.fandom.com/es/> | 英語版からの翻訳・移植による新規立項の有無を確認 |
 | **スペイン語圏** | スペイン語版 Wikipedia（Wikipedia en español） | <https://es.wikipedia.org/> | 単独記事の立項の有無を確認 |

@@ -1,3 +1,13 @@
+# v3.4.6
+
+- `references/external-wikis-sync.md` §3（定期監視候補）の**ナムウィキ（Namuwiki / 나무위키）**行に、親記事 `인공지능 버츄얼 유튜버` の二層構造（海外の起点・超大手＋韓国国内史）を踏まえた方針（一覧への積極追記は見送り監視のみとし、韓国コミュニティ定着または `인공지능 컴패니언`／`Shizuku AI` 単独記事化時に再検討）を追記。
+- `SKILL.md`・`README.md` のバージョン表記を `v3.4.6` に更新。
+
+# v3.4.5
+
+- `references/external-wikis-sync.md` §3（定期監視候補）の**ナムウィキ（Namuwiki / 나무위키）**行に、親記事 `인공지능 버츄얼 유튜버`（`AI 버튜버` からリダイレクト）のURLと一覧掲載状況の監視観点を追記。
+- `SKILL.md`・`README.md` のバージョン表記を `v3.4.5` に更新。
+
 # v3.4.4
 
 - `references/external-wikis-sync.md` §2 の **Grokipedia** 出力仕様を更新。Suggest edit フォームへそのまま貼り付けられるよう、1件ごとに「変更前（省略なしの段落全文）」「変更後（省略なしの段落全文）」「Why this change?」「Sources（マークダウン記法なしのURL直打ち）」の4点セットで出力する型を明記。
