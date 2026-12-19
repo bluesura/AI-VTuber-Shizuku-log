@@ -219,7 +219,7 @@ class BackfillTests(unittest.TestCase):
         self.assertEqual(row[18:], ["weir+fx", ""])
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            log = root / backfill.HANDLE / "202606-12.txt"
+            log = root / backfill.HANDLE / "2026.txt"
             log.parent.mkdir()
             old = ["105", "2026-06-02T00:00:00.000Z", backfill.HANDLE, "POST"] + [""] * 16
             old_line = "\t".join(old) + "\n"

@@ -549,12 +549,7 @@ def collect(args, known, found=None, *, handle=None, source_method="weir+fx", re
 
 def destination(created, handle=None):
     handle = handle or HANDLE
-    year = created.year
-    if handle == SHIZUKU_X_HANDLE and year == 2026:
-        name = "202601-05.txt" if created.month <= 5 else "202606-12.txt"
-    else:
-        name = f"{year}.txt"
-    return RAW_X_DIR / handle / name
+    return RAW_X_DIR / handle / f"{created.year}.txt"
 
 
 def merge(args, known, *, handle=None, only_ids=None):

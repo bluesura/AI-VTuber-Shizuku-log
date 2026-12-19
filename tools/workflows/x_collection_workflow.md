@@ -463,7 +463,7 @@ Google発見・FxTwitter確認済みの新規行は `source_method=google+fx` �
 
 1. **対象 TSV ファイルへの統合**:
 
-   * `logs/twitter(x)/<ハンドル>/<対象期間>.txt` に追加する。フォルダ名は `@` を除いたハンドルとし、年・月の区切りは JST で判定する。例として、しずく本体の2026年6〜12月分は `logs/twitter(x)/Shizuku_AItuber/202606-12.txt`、開発・運営の投稿を年別に保存する場合は `cumulo_autumn/2026.txt` や `ShizukuResearch/2026.txt` を使う。
+   * `logs/twitter(x)/<ハンドル>/<年>.txt` に追加する。フォルダ名は `@` を除いたハンドルとし、年の区切りは JST で判定する。例として、しずく本体は `logs/twitter(x)/Shizuku_AItuber/2026.txt`、開発・運営は `cumulo_autumn/2026.txt` や `ShizukuResearch/2026.txt` を使う。
 
    * ファイルの全行で `author` とフォルダ名が一致することを確認し、`post_id` で重複排除して `date_utc` 降順でソートする。
 

@@ -104,6 +104,19 @@ class ShizukuResearchCollectionTests(unittest.TestCase):
                                                      {"1": "ready", "2": "retweet"}),
                          {"3": "not_collected"})
 
+    def test_use_handle_switches_account_and_rejects_invalid_names(self):
+        saved = (collector.HANDLE, collector.PROFILE_URL, collector.REPLIES_URL, collector.OUTPUT_DIR)
+        try:
+            collector.use_handle("ShizukuAILabs")
+            self.assertEqual(collector.HANDLE, "ShizukuAILabs")
+            self.assertTrue(collector.PROFILE_URL.endswith("/x/users/ShizukuAILabs"))
+            self.assertTrue(str(collector.OUTPUT_DIR).endswith("ShizukuAILabs"))
+            self.assertTrue(str(collector.default_workdir("ShizukuResearch")).endswith("shizuku_research_cache"))
+            with self.assertRaises(collector.backfill.CollectionError):
+                collector.use_handle("not a handle")
+        finally:
+            collector.HANDLE, collector.PROFILE_URL, collector.REPLIES_URL, collector.OUTPUT_DIR = saved
+
 
 if __name__ == "__main__":
     unittest.main()

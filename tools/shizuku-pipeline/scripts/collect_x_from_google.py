@@ -10,7 +10,7 @@ from urllib.parse import urlencode, urlsplit
 import backfill_x_from_weir as backfill
 
 
-HANDLES = (backfill.SHIZUKU_X_HANDLE, "cumulo_autumn", "ShizukuResearch")
+HANDLES = (backfill.SHIZUKU_X_HANDLE, "cumulo_autumn", "ShizukuResearch", "ShizukuAILabs")
 DEFAULT_WORKDIR = backfill.BASE / "outputs" / "x_intake" / "google_cache"
 STATUS_PATH = re.compile(r"/([a-zA-Z0-9_]+)/status/([0-9]+)(?:/(?:photo|video)/[0-9]+)?/?")
 X_HOSTS = {"x.com", "www.x.com", "twitter.com", "www.twitter.com", "mobile.twitter.com"}

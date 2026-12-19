@@ -114,7 +114,7 @@ AI-VTuber-Shizuku-log/          ← ここを --src に渡す
 └─ logs/
    ├─ discord/                  （現状スキップ。将来の拡張ポイント）
    ├─ twitter(x)/
-   │  └─ Shizuku_AItuber/       2023.txt 2024.txt 2025.txt 202601-05.txt 202606-12.txt
+   │  └─ Shizuku_AItuber/       2023.txt 2024.txt 2025.txt 2026.txt
    └─ youtube/2023/, 2026/ …    配信フォルダは何階層でも、名前が何でも可
 ```
 

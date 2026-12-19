@@ -7,7 +7,7 @@
 ## 1. ファイル配置と基本フォーマット
 
 - **保存先**: `logs/twitter(x)/<ハンドル>/`。`@` を除いた投稿者ハンドルをフォルダ名に使い、全行の `author` をそのハンドルにそろえる。
-- **ファイル分割**: アカウントごとに JST の年・月で分ける（例：`Shizuku_AItuber/202601-05.txt`、`cumulo_autumn/2026.txt`、`ShizukuResearch/2026.txt`）。`post_id` は全ファイルを通して一意とする。
+- **ファイル分割**: アカウントごとに JST の年で分ける（例：`Shizuku_AItuber/2026.txt`、`cumulo_autumn/2026.txt`、`ShizukuResearch/2026.txt`、`ShizukuAILabs/2026.txt`）。年は投稿日時を JST に換算して決める。`post_id` は全ファイルを通して一意とする。
 - **取り込み**: S0 はアカウントのフォルダ構成を保って `tools/shizuku-pipeline/data/raw/x/` に同期する。S1 は `author` を保持した月別JSONLを生成する。 [収集・統合手順](../tools/workflows/x_collection_workflow.md)
 - **文字コード・改行**: UTF-8（BOMなし）、改行コード **LF（`\n`）** に統一
 - **区切り文字**: タブ区切り（TSV）。セル内の改行・タブはエスケープまたはスペース正規化し、1レコード1行を厳守する

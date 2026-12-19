@@ -1,6 +1,7 @@
-"""Collect public @ShizukuResearch X posts via Weir discovery and FxTwitter detail."""
+"""Collect one public official X account via Weir discovery and FxTwitter detail."""
 import argparse
 import json
+import re
 import sys
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -18,6 +19,23 @@ SEARCH_URL = "https://api.weirapp.io/v1/x/search"
 OUTPUT_DIR = BASE / "logs" / "twitter(x)" / HANDLE
 DEFAULT_WORKDIR = BASE / "outputs" / "x_intake" / "shizuku_research_cache"
 DEFAULT_THROUGH = date(2026, 12, 2)
+HANDLE_RE = re.compile(r"[A-Za-z0-9_]{1,15}")
+
+
+def use_handle(handle):
+    """Point this process at one official account. The default remains ShizukuResearch."""
+    global HANDLE, PROFILE_URL, REPLIES_URL, OUTPUT_DIR
+    if not isinstance(handle, str) or not HANDLE_RE.fullmatch(handle):
+        raise backfill.CollectionError("対象ハンドルの形式が不正です")
+    HANDLE = handle
+    PROFILE_URL = f"https://api.weirapp.io/v1/x/users/{HANDLE}"
+    REPLIES_URL = f"{PROFILE_URL}/replies"
+    OUTPUT_DIR = BASE / "logs" / "twitter(x)" / HANDLE
+
+
+def default_workdir(handle):
+    name = "shizuku_research_cache" if handle == "ShizukuResearch" else f"{handle}_cache"
+    return BASE / "outputs" / "x_intake" / name
 
 
 def safe_meta(status, headers):
@@ -331,14 +349,19 @@ def run(args):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--handle", default=HANDLE,
+                        help="収集する公開公式アカウント（既定: ShizukuResearch）")
     parser.add_argument("--through", type=date.fromisoformat, default=DEFAULT_THROUGH,
                         help="JSTの最終対象日（既定: 2026-12-02、当日を含む）")
-    parser.add_argument("--workdir", type=Path, default=DEFAULT_WORKDIR,
+    parser.add_argument("--workdir", type=Path, default=None,
                         help="再開可能な匿名化済みキャッシュの場所")
     parser.add_argument("--profile-only", action="store_true",
                         help="プロフィール確認だけを行い、検索・投稿取得はしない")
     args = parser.parse_args(argv)
     try:
+        use_handle(args.handle)
+        if args.workdir is None:
+            args.workdir = default_workdir(HANDLE)
         return run(args)
     except (backfill.CollectionError, OSError, ValueError, json.JSONDecodeError) as exc:
         print(f"停止: {exc}", file=sys.stderr)
