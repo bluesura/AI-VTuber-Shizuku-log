@@ -1,0 +1,2 @@
+post_id	date_utc	author	type	text	extracted_urls	quote_post_id	quote_author	quote_text	reply_to_post_id	reply_to_author	media_urls	likes	reposts	replies	views	snapshot_date	metrics_date	source_method	quality_flags
+2133292540095045927	2026-12-16T20:05:50.000Z	cumulo_autumn	REPLY	The capybara fixing itself up in the mirror is so funny😂					2133280621531365417	User_635eb552		2	0	1	291	2026-12-19	2026-12-19	google+fx	

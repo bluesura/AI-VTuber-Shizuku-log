@@ -1,0 +1,2 @@
+post_id	date_utc	author	type	text	extracted_urls	quote_post_id	quote_author	quote_text	reply_to_post_id	reply_to_author	media_urls	likes	reposts	replies	views	snapshot_date	metrics_date	source_method	quality_flags
+1639753919915245568	2023-03-25T22:19:34.000Z	cumulo_autumn	QUOTE_RETWEET	ちなみに、しずくの誕生日1月15日というのは、初めてしずくを稼働させた日が由来(当時はLINEのチャットボットだったし、アイコンイラストも今とは違うけど) あれ？この話前にもしたっけな？なんかデジャブが		1614558498364493826	cumulo_autumn	新しく「メイド型」と「戦闘アンドロイド型」のAIチャットボット出来た！！ どっちもめちゃくちゃいい仕上がり。 デバッグのつもりで文字打ってたのに、楽しくなっちゃっていつの間にかこっちも結構役に入ってしまう(笑)				42	2	3	20533	2026-12-19	2026-12-19	google+fx	
